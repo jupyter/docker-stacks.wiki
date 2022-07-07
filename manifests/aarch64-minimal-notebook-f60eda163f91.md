@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-07-06T06:17:11Z
+* Build datetime: 2022-07-07T12:24:51Z
 * Docker image: jupyter/minimal-notebook:f60eda163f91
 * Docker image size: 1.45GB
 * Git commit SHA: [f60eda163f9164e5264335933dfeddd04323450c](https://github.com/jupyter/docker-stacks/commit/f60eda163f9164e5264335933dfeddd04323450c)
@@ -76,7 +76,7 @@ colorama                  0.4.5              pyhd8ed1ab_0    conda-forge
 conda                     4.13.0          py310h4c7bcd0_1    conda-forge
 conda-package-handling    1.8.1           py310h761cc84_1    conda-forge
 configurable-http-proxy   4.5.1           node17_hfaf594c_1    conda-forge
-cryptography              37.0.2          py310h07dd38e_0    conda-forge
+cryptography              37.0.4          py310h07dd38e_0    conda-forge
 debugpy                   1.6.0           py310h130cc07_0    conda-forge
 decorator                 5.1.1              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
@@ -98,7 +98,7 @@ json5                     0.9.5              pyh9f0ad1d_0    conda-forge
 jsonschema                4.6.1              pyhd8ed1ab_0    conda-forge
 jupyter_client            7.3.4              pyhd8ed1ab_0    conda-forge
 jupyter_core              4.10.0          py310h4c7bcd0_0    conda-forge
-jupyter_server            1.18.0             pyhd8ed1ab_1    conda-forge
+jupyter_server            1.18.1             pyhd8ed1ab_0    conda-forge
 jupyter_telemetry         0.1.0              pyhd8ed1ab_1    conda-forge
 jupyterhub                2.3.1              pyhd8ed1ab_0    conda-forge
 jupyterhub-base           2.3.1              pyhd8ed1ab_0    conda-forge
@@ -147,7 +147,7 @@ nodejs                    17.9.0               he850d6a_0    conda-forge
 notebook                  6.4.12             pyha770c72_0    conda-forge
 notebook-shim             0.1.0              pyhd8ed1ab_0    conda-forge
 oauthlib                  3.2.0              pyhd8ed1ab_0    conda-forge
-openssl                   1.1.1p               h4e544f5_0    conda-forge
+openssl                   1.1.1q               h4e544f5_0    conda-forge
 packaging                 21.3               pyhd8ed1ab_0    conda-forge
 pamela                    1.0.0                      py_0    conda-forge
 pandoc                    2.18                 h8af1aa0_0    conda-forge

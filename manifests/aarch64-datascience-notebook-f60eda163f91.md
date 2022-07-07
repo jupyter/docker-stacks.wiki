@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-07-06T06:12:55Z
+* Build datetime: 2022-07-07T12:21:33Z
 * Docker image: jupyter/datascience-notebook:f60eda163f91
 * Docker image size: 4.27GB
 * Git commit SHA: [f60eda163f9164e5264335933dfeddd04323450c](https://github.com/jupyter/docker-stacks/commit/f60eda163f9164e5264335933dfeddd04323450c)
@@ -98,7 +98,7 @@ colorama                  0.4.5              pyhd8ed1ab_0    conda-forge
 conda                     4.13.0          py310h4c7bcd0_1    conda-forge
 conda-package-handling    1.8.1           py310h761cc84_1    conda-forge
 configurable-http-proxy   4.5.1           node14_hcdd88fd_1    conda-forge
-cryptography              37.0.2          py310h07dd38e_0    conda-forge
+cryptography              37.0.4          py310h07dd38e_0    conda-forge
 curl                      7.83.1               h8fd98b7_0    conda-forge
 cycler                    0.11.0             pyhd8ed1ab_0    conda-forge
 cython                    0.29.30         py310h130cc07_0    conda-forge
@@ -121,7 +121,7 @@ font-ttf-ubuntu           0.83                 hab24e00_0    conda-forge
 fontconfig                2.14.0               h856ede2_0    conda-forge
 fonts-conda-ecosystem     1                             0    conda-forge
 fonts-conda-forge         1                             0    conda-forge
-fonttools                 4.33.3          py310h761cc84_0    conda-forge
+fonttools                 4.34.2          py310h761cc84_0    conda-forge
 freetype                  2.10.4               hdf53a3c_1    conda-forge
 fribidi                   1.0.10               hb9de7d4_0    conda-forge
 fsspec                    2022.5.0           pyhd8ed1ab_0    conda-forge
@@ -162,7 +162,7 @@ json5                     0.9.5              pyh9f0ad1d_0    conda-forge
 jsonschema                4.6.1              pyhd8ed1ab_0    conda-forge
 jupyter_client            7.3.4              pyhd8ed1ab_0    conda-forge
 jupyter_core              4.10.0          py310h4c7bcd0_0    conda-forge
-jupyter_server            1.18.0             pyhd8ed1ab_1    conda-forge
+jupyter_server            1.18.1             pyhd8ed1ab_0    conda-forge
 jupyter_telemetry         0.1.0              pyhd8ed1ab_1    conda-forge
 jupyterhub                2.3.1              pyhd8ed1ab_0    conda-forge
 jupyterhub-base           2.3.1              pyhd8ed1ab_0    conda-forge
@@ -206,7 +206,7 @@ libmambapy                0.24.0          py310h76fea7e_1    conda-forge
 libnghttp2                1.47.0               h75cb1c7_0    conda-forge
 libnsl                    2.0.0                hf897c2e_0    conda-forge
 libopenblas               0.3.20          pthreads_h6cb6f83_0    conda-forge
-libpng                    1.6.37               hbd635b3_2    conda-forge
+libpng                    1.6.37               hf9034f9_3    conda-forge
 libprotobuf               3.20.1               h7866ba4_0    conda-forge
 libsanitizer              9.4.0               h4d00405_16    conda-forge
 libsodium                 1.0.18               hb9de7d4_1    conda-forge
@@ -259,7 +259,7 @@ numpy                     1.22.4          py310h7f880a9_0    conda-forge
 oauthlib                  3.2.0              pyhd8ed1ab_0    conda-forge
 openblas                  0.3.20          pthreads_h2d9dd7e_0    conda-forge
 openjpeg                  2.4.0                h45037e0_1    conda-forge
-openssl                   1.1.1p               h4e544f5_0    conda-forge
+openssl                   1.1.1q               h4e544f5_0    conda-forge
 packaging                 21.3               pyhd8ed1ab_0    conda-forge
 pamela                    1.0.0                      py_0    conda-forge
 pandas                    1.4.3           py310h9e1bc84_0    conda-forge

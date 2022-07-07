@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-07-06T06:08:28Z
+* Build datetime: 2022-07-07T11:47:31Z
 * Docker image: jupyter/r-notebook:f60eda163f91
 * Docker image size: 2.66GB
 * Git commit SHA: [f60eda163f9164e5264335933dfeddd04323450c](https://github.com/jupyter/docker-stacks/commit/f60eda163f9164e5264335933dfeddd04323450c)
@@ -82,7 +82,7 @@ colorama                  0.4.5              pyhd8ed1ab_0    conda-forge
 conda                     4.13.0          py310hff52083_1    conda-forge
 conda-package-handling    1.8.1           py310h5764c6d_1    conda-forge
 configurable-http-proxy   4.5.1           node17_h7e777a6_1    conda-forge
-cryptography              37.0.2          py310h597c629_0    conda-forge
+cryptography              37.0.4          py310h597c629_0    conda-forge
 curl                      7.83.1               h7bff187_0    conda-forge
 debugpy                   1.6.0           py310hd8f1fbe_0    conda-forge
 decorator                 5.1.1              pyhd8ed1ab_0    conda-forge
@@ -126,7 +126,7 @@ json5                     0.9.5              pyh9f0ad1d_0    conda-forge
 jsonschema                4.6.1              pyhd8ed1ab_0    conda-forge
 jupyter_client            7.3.4              pyhd8ed1ab_0    conda-forge
 jupyter_core              4.10.0          py310hff52083_0    conda-forge
-jupyter_server            1.18.0             pyhd8ed1ab_1    conda-forge
+jupyter_server            1.18.1             pyhd8ed1ab_0    conda-forge
 jupyter_telemetry         0.1.0              pyhd8ed1ab_1    conda-forge
 jupyterhub                2.3.1              pyhd8ed1ab_0    conda-forge
 jupyterhub-base           2.3.1              pyhd8ed1ab_0    conda-forge
@@ -160,7 +160,7 @@ libmambapy                0.24.0          py310hab0e683_1    conda-forge
 libnghttp2                1.47.0               h727a467_0    conda-forge
 libnsl                    2.0.0                h7f98852_0    conda-forge
 libopenblas               0.3.20          pthreads_h78a6416_0    conda-forge
-libpng                    1.6.37               h21135ba_2    conda-forge
+libpng                    1.6.37               h753d276_3    conda-forge
 libsanitizer              10.3.0              h26c7422_16    conda-forge
 libsodium                 1.0.18               h36c2ea0_1    conda-forge
 libsolv                   0.7.22               h6239696_0    conda-forge
@@ -194,7 +194,7 @@ nodejs                    17.9.0               h96d913c_0    conda-forge
 notebook                  6.4.12             pyha770c72_0    conda-forge
 notebook-shim             0.1.0              pyhd8ed1ab_0    conda-forge
 oauthlib                  3.2.0              pyhd8ed1ab_0    conda-forge
-openssl                   1.1.1p               h166bdaf_0    conda-forge
+openssl                   1.1.1q               h166bdaf_0    conda-forge
 packaging                 21.3               pyhd8ed1ab_0    conda-forge
 pamela                    1.0.0                      py_0    conda-forge
 pandoc                    2.18                 ha770c72_0    conda-forge
@@ -276,7 +276,7 @@ r-e1071                   1.7_11            r41h7525677_0    conda-forge
 r-ellipsis                0.3.2             r41hcfec24a_0    conda-forge
 r-evaluate                0.15              r41hc72bb7e_0    conda-forge
 r-fansi                   1.0.3             r41h06615bd_0    conda-forge
-r-farver                  2.1.0             r41h03ef668_0    conda-forge
+r-farver                  2.1.1             r41h7525677_0    conda-forge
 r-fastmap                 1.1.0             r41h03ef668_0    conda-forge
 r-fontawesome             0.2.2             r41hc72bb7e_0    conda-forge
 r-forcats                 0.5.1             r41hc72bb7e_0    conda-forge
@@ -934,7 +934,7 @@ e1071         "e1071"         "1.7-11"
 ellipsis      "ellipsis"      "0.3.2"     
 evaluate      "evaluate"      "0.15"      
 fansi         "fansi"         "1.0.3"     
-farver        "farver"        "2.1.0"     
+farver        "farver"        "2.1.1"     
 fastmap       "fastmap"       "1.1.0"     
 fontawesome   "fontawesome"   "0.2.2"     
 forcats       "forcats"       "0.5.1"     

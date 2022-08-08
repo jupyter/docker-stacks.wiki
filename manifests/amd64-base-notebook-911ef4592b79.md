@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-08-06T08:11:42Z
+* Build datetime: 2022-08-08T04:38:01Z
 * Docker image: jupyter/base-notebook:911ef4592b79
 * Docker image size: 893MB
 * Git commit SHA: [911ef4592b79f6601b20332dbfad602baf83c8b7](https://github.com/jupyter/docker-stacks/commit/911ef4592b79f6601b20332dbfad602baf83c8b7)
@@ -190,7 +190,7 @@ ruamel.yaml               0.17.21         py310h5764c6d_1    conda-forge
 ruamel.yaml.clib          0.2.6           py310h5764c6d_1    conda-forge
 ruamel_yaml               0.15.80         py310h5764c6d_1007    conda-forge
 send2trash                1.8.0              pyhd8ed1ab_0    conda-forge
-setuptools                63.4.1          py310hff52083_0    conda-forge
+setuptools                63.4.2          py310hff52083_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 sniffio                   1.2.0           py310hff52083_3    conda-forge
 soupsieve                 2.3.2.post1        pyhd8ed1ab_0    conda-forge

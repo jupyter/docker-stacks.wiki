@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-08-06T09:11:12Z
+* Build datetime: 2022-08-08T04:52:07Z
 * Docker image: jupyter/r-notebook:911ef4592b79
 * Docker image size: 2.7GB
 * Git commit SHA: [911ef4592b79f6601b20332dbfad602baf83c8b7](https://github.com/jupyter/docker-stacks/commit/911ef4592b79f6601b20332dbfad602baf83c8b7)
@@ -143,7 +143,7 @@ libarchive                3.5.2                h37be732_1    conda-forge
 libblas                   3.9.0           15_linuxaarch64_openblas    conda-forge
 libcblas                  3.9.0           15_linuxaarch64_openblas    conda-forge
 libcurl                   7.83.1               h8fd98b7_0    conda-forge
-libdeflate                1.12                 h4e544f5_0    conda-forge
+libdeflate                1.13                 h4e544f5_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
 libev                     4.33                 h516909a_1    conda-forge
 libffi                    3.4.2                h3557bc0_5    conda-forge
@@ -167,7 +167,7 @@ libsolv                   0.7.22               h7866ba4_0    conda-forge
 libssh2                   1.10.0               h1ab2c7b_2    conda-forge
 libstdcxx-devel_linux-aarch64 9.5.0               he9ee612_16    conda-forge
 libstdcxx-ng              12.1.0              hd01590b_16    conda-forge
-libtiff                   4.4.0                hd185ee5_2    conda-forge
+libtiff                   4.4.0                hb3f8b40_3    conda-forge
 libuuid                   2.32.1            hf897c2e_1000    conda-forge
 libuv                     1.43.0               hf897c2e_0    conda-forge
 libwebp-base              1.2.3                h4e544f5_2    conda-forge
@@ -418,7 +418,7 @@ ruamel.yaml.clib          0.2.6           py310h761cc84_1    conda-forge
 ruamel_yaml               0.15.80         py310h761cc84_1007    conda-forge
 sed                       4.8                  ha0d5d3d_0    conda-forge
 send2trash                1.8.0              pyhd8ed1ab_0    conda-forge
-setuptools                63.4.1          py310hbbe02a8_0    conda-forge
+setuptools                63.4.2          py310hbbe02a8_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 sniffio                   1.2.0           py310h4c7bcd0_3    conda-forge
 soupsieve                 2.3.2.post1        pyhd8ed1ab_0    conda-forge

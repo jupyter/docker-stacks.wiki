@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-08-06T08:13:25Z
+* Build datetime: 2022-08-08T04:39:42Z
 * Docker image: jupyter/pyspark-notebook:911ef4592b79
 * Docker image size: 3.88GB
 * Git commit SHA: [911ef4592b79f6601b20332dbfad602baf83c8b7](https://github.com/jupyter/docker-stacks/commit/911ef4592b79f6601b20332dbfad602baf83c8b7)
@@ -134,7 +134,7 @@ hdf5                      1.12.1          nompi_h2386368_104    conda-forge
 heapdict                  1.0.1                      py_0    conda-forge
 icu                       70.1                 h27087fc_0    conda-forge
 idna                      3.3                pyhd8ed1ab_0    conda-forge
-imagecodecs               2022.7.31       py310h2708a72_0    conda-forge
+imagecodecs               2022.7.31       py310hfa28e48_1    conda-forge
 imageio                   2.21.0             pyhfa7a67d_0    conda-forge
 importlib-metadata        4.11.4          py310hff52083_0    conda-forge
 importlib_metadata        4.11.4               hd8ed1ab_0    conda-forge
@@ -177,7 +177,7 @@ libbrotlienc              1.0.9                h166bdaf_7    conda-forge
 libcblas                  3.9.0           15_linux64_openblas    conda-forge
 libcrc32c                 1.1.2                h9c3ff4c_0    conda-forge
 libcurl                   7.83.1               h7bff187_0    conda-forge
-libdeflate                1.12                 h166bdaf_0    conda-forge
+libdeflate                1.13                 h166bdaf_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
 libev                     4.33                 h516909a_1    conda-forge
 libevent                  2.1.10               h9b69904_4    conda-forge
@@ -203,7 +203,7 @@ libsolv                   0.7.22               h6239696_0    conda-forge
 libssh2                   1.10.0               ha56f1ee_2    conda-forge
 libstdcxx-ng              12.1.0              ha89aaad_16    conda-forge
 libthrift                 0.16.0               h519c5ea_1    conda-forge
-libtiff                   4.4.0                h0d92c0b_2    conda-forge
+libtiff                   4.4.0                h0e0dad5_3    conda-forge
 libutf8proc               2.7.0                h7f98852_0    conda-forge
 libuuid                   2.32.1            h7f98852_1000    conda-forge
 libuv                     1.43.0               h7f98852_0    conda-forge
@@ -308,7 +308,7 @@ scipy                     1.9.0           py310hdfbd76f_0    conda-forge
 seaborn                   0.11.2               hd8ed1ab_0    conda-forge
 seaborn-base              0.11.2             pyhd8ed1ab_0    conda-forge
 send2trash                1.8.0              pyhd8ed1ab_0    conda-forge
-setuptools                63.4.1          py310hff52083_0    conda-forge
+setuptools                63.4.2          py310hff52083_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 snappy                    1.1.9                hbd366e4_1    conda-forge
 sniffio                   1.2.0           py310hff52083_3    conda-forge

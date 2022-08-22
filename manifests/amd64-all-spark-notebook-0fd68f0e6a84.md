@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-08-20T08:50:53Z
+* Build datetime: 2022-08-22T04:51:27Z
 * Docker image: jupyter/all-spark-notebook:0fd68f0e6a84
 * Docker image size: 4.54GB
 * Git commit SHA: [0fd68f0e6a84a01b4fda82dfc7cc0978bc7c6ec9](https://github.com/jupyter/docker-stacks/commit/0fd68f0e6a84a01b4fda82dfc7cc0978bc7c6ec9)
@@ -283,7 +283,7 @@ libmamba                  0.25.0               hd8a31e3_1    conda-forge
 libmambapy                0.25.0          py310hab0e683_1    conda-forge
 libnghttp2                1.47.0               hdcd2b5c_1    conda-forge
 libnsl                    2.0.0                h7f98852_0    conda-forge
-libopenblas               0.3.21          pthreads_h78a6416_1    conda-forge
+libopenblas               0.3.21          pthreads_h78a6416_2    conda-forge
 libpng                    1.6.37               h753d276_4    conda-forge
 libprotobuf               3.20.1               h6239696_1    conda-forge
 libsanitizer              12.1.0              ha89aaad_16    conda-forge
@@ -340,7 +340,7 @@ numba                     0.55.2          py310ha5257ce_0    conda-forge
 numexpr                   2.8.3           py310hf05e7a9_100    conda-forge
 numpy                     1.22.4          py310h4ef5377_0    conda-forge
 oauthlib                  3.2.0              pyhd8ed1ab_0    conda-forge
-openblas                  0.3.21          pthreads_h320a7e8_1    conda-forge
+openblas                  0.3.21          pthreads_h320a7e8_2    conda-forge
 openjpeg                  2.5.0                h7d73246_1    conda-forge
 openssl                   1.1.1q               h166bdaf_0    conda-forge
 orc                       1.7.5                h6c59b99_0    conda-forge
@@ -464,7 +464,7 @@ r-rstudioapi              0.13              r41hc72bb7e_0    conda-forge
 r-scales                  1.2.1             r41hc72bb7e_0    conda-forge
 r-sparklyr                1.7.8             r41hc72bb7e_0    conda-forge
 r-stringi                 1.7.8             r41h30a9eb7_0    conda-forge
-r-stringr                 1.4.0             r41hc72bb7e_2    conda-forge
+r-stringr                 1.4.1             r41hc72bb7e_0    conda-forge
 r-sys                     3.4               r41hcfec24a_0    conda-forge
 r-testthat                3.1.4             r41h7525677_0    conda-forge
 r-tibble                  3.1.8             r41h06615bd_0    conda-forge
@@ -494,7 +494,7 @@ seaborn                   0.11.2               hd8ed1ab_0    conda-forge
 seaborn-base              0.11.2             pyhd8ed1ab_0    conda-forge
 sed                       4.8                  he412f7d_0    conda-forge
 send2trash                1.8.0              pyhd8ed1ab_0    conda-forge
-setuptools                65.1.0          py310hff52083_0    conda-forge
+setuptools                65.1.1          py310hff52083_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 snappy                    1.1.9                hbd366e4_1    conda-forge
 sniffio                   1.2.0           py310hff52083_3    conda-forge
@@ -1118,7 +1118,7 @@ splines      "splines"      "4.1.3"
 stats        "stats"        "4.1.3"   
 stats4       "stats4"       "4.1.3"   
 stringi      "stringi"      "1.7.8"   
-stringr      "stringr"      "1.4.0"   
+stringr      "stringr"      "1.4.1"   
 sys          "sys"          "3.4"     
 tcltk        "tcltk"        "4.1.3"   
 testthat     "testthat"     "3.1.4"   

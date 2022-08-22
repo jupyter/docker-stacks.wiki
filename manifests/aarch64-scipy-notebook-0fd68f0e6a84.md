@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-08-20T09:02:03Z
+* Build datetime: 2022-08-22T05:07:28Z
 * Docker image: jupyter/scipy-notebook:0fd68f0e6a84
 * Docker image size: 2.78GB
 * Git commit SHA: [0fd68f0e6a84a01b4fda82dfc7cc0978bc7c6ec9](https://github.com/jupyter/docker-stacks/commit/0fd68f0e6a84a01b4fda82dfc7cc0978bc7c6ec9)
@@ -244,7 +244,7 @@ libmamba                  0.25.0               h8683862_1    conda-forge
 libmambapy                0.25.0          py310h76fea7e_1    conda-forge
 libnghttp2                1.47.0               h4173d3e_1    conda-forge
 libnsl                    2.0.0                hf897c2e_0    conda-forge
-libopenblas               0.3.21          pthreads_h6cb6f83_1    conda-forge
+libopenblas               0.3.21          pthreads_h6cb6f83_2    conda-forge
 libpng                    1.6.37               hf9034f9_4    conda-forge
 libprotobuf               3.20.1               h7866ba4_1    conda-forge
 libsodium                 1.0.18               hb9de7d4_1    conda-forge
@@ -295,7 +295,7 @@ numba                     0.55.2          py310h7e061d2_0    conda-forge
 numexpr                   2.8.3           py310h71c1c19_0    conda-forge
 numpy                     1.22.4          py310h7f880a9_0    conda-forge
 oauthlib                  3.2.0              pyhd8ed1ab_0    conda-forge
-openblas                  0.3.21          pthreads_h2d9dd7e_1    conda-forge
+openblas                  0.3.21          pthreads_h2d9dd7e_2    conda-forge
 openjpeg                  2.5.0                h9b6de37_1    conda-forge
 openssl                   1.1.1q               h4e544f5_0    conda-forge
 packaging                 21.3               pyhd8ed1ab_0    conda-forge
@@ -351,7 +351,7 @@ scipy                     1.9.0           py310hdd6f644_0    conda-forge
 seaborn                   0.11.2               hd8ed1ab_0    conda-forge
 seaborn-base              0.11.2             pyhd8ed1ab_0    conda-forge
 send2trash                1.8.0              pyhd8ed1ab_0    conda-forge
-setuptools                65.1.0          py310hbbe02a8_0    conda-forge
+setuptools                65.1.1          py310hbbe02a8_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 snappy                    1.1.9                hc7e91e1_1    conda-forge
 sniffio                   1.2.0           py310h4c7bcd0_3    conda-forge

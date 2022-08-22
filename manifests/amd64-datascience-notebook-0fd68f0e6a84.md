@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-08-20T08:50:48Z
+* Build datetime: 2022-08-22T04:51:43Z
 * Docker image: jupyter/datascience-notebook:0fd68f0e6a84
 * Docker image size: 4.45GB
 * Git commit SHA: [0fd68f0e6a84a01b4fda82dfc7cc0978bc7c6ec9](https://github.com/jupyter/docker-stacks/commit/0fd68f0e6a84a01b4fda82dfc7cc0978bc7c6ec9)
@@ -270,7 +270,7 @@ libmamba                  0.25.0               hd8a31e3_1    conda-forge
 libmambapy                0.25.0          py310hab0e683_1    conda-forge
 libnghttp2                1.47.0               hdcd2b5c_1    conda-forge
 libnsl                    2.0.0                h7f98852_0    conda-forge
-libopenblas               0.3.21          pthreads_h78a6416_1    conda-forge
+libopenblas               0.3.21          pthreads_h78a6416_2    conda-forge
 libpng                    1.6.37               h753d276_4    conda-forge
 libprotobuf               3.20.1               h6239696_1    conda-forge
 libsanitizer              12.1.0              ha89aaad_16    conda-forge
@@ -325,7 +325,7 @@ numba                     0.55.2          py310ha5257ce_0    conda-forge
 numexpr                   2.8.3           py310hf05e7a9_100    conda-forge
 numpy                     1.22.4          py310h4ef5377_0    conda-forge
 oauthlib                  3.2.0              pyhd8ed1ab_0    conda-forge
-openblas                  0.3.21          pthreads_h320a7e8_1    conda-forge
+openblas                  0.3.21          pthreads_h320a7e8_2    conda-forge
 openjpeg                  2.5.0                h7d73246_1    conda-forge
 openssl                   1.1.1q               h166bdaf_0    conda-forge
 packaging                 21.3               pyhd8ed1ab_0    conda-forge
@@ -413,7 +413,7 @@ r-diffobj                 0.3.5             r41hcfec24a_0    conda-forge
 r-digest                  0.6.29            r41h03ef668_0    conda-forge
 r-downlit                 0.4.2             r41hc72bb7e_0    conda-forge
 r-dplyr                   1.0.9             r41h7525677_0    conda-forge
-r-dtplyr                  1.2.1             r41hc72bb7e_0    conda-forge
+r-dtplyr                  1.2.2             r41hc72bb7e_0    conda-forge
 r-e1071                   1.7_11            r41h7525677_0    conda-forge
 r-ellipsis                0.3.2             r41hcfec24a_0    conda-forge
 r-evaluate                0.16              r41hc72bb7e_0    conda-forge
@@ -421,7 +421,7 @@ r-fansi                   1.0.3             r41h06615bd_0    conda-forge
 r-farver                  2.1.1             r41h7525677_0    conda-forge
 r-fastmap                 1.1.0             r41h03ef668_0    conda-forge
 r-fontawesome             0.3.0             r41hc72bb7e_0    conda-forge
-r-forcats                 0.5.1             r41hc72bb7e_0    conda-forge
+r-forcats                 0.5.2             r41hc72bb7e_0    conda-forge
 r-foreach                 1.5.2             r41hc72bb7e_0    conda-forge
 r-forecast                8.17.0            r41h37cf8d7_0    conda-forge
 r-fracdiff                1.5_1             r41hb699f27_1    conda-forge
@@ -541,7 +541,7 @@ r-rsample                 1.1.0             r41hc72bb7e_0    conda-forge
 r-rsqlite                 2.2.8             r41h03ef668_0    conda-forge
 r-rstudioapi              0.13              r41hc72bb7e_0    conda-forge
 r-rversions               2.1.1             r41hc72bb7e_0    conda-forge
-r-rvest                   1.0.2             r41hc72bb7e_0    conda-forge
+r-rvest                   1.0.3             r41hc72bb7e_0    conda-forge
 r-sass                    0.4.2             r41h7525677_0    conda-forge
 r-scales                  1.2.1             r41hc72bb7e_0    conda-forge
 r-selectr                 0.4_2             r41hc72bb7e_1    conda-forge
@@ -551,7 +551,7 @@ r-slider                  0.2.2             r41hcfec24a_0    conda-forge
 r-sourcetools             0.1.7           r41h03ef668_1002    conda-forge
 r-squarem                 2021.1            r41hc72bb7e_0    conda-forge
 r-stringi                 1.7.8             r41h30a9eb7_0    conda-forge
-r-stringr                 1.4.0             r41hc72bb7e_2    conda-forge
+r-stringr                 1.4.1             r41hc72bb7e_0    conda-forge
 r-survival                3.4_0             r41h06615bd_0    conda-forge
 r-sys                     3.4               r41hcfec24a_0    conda-forge
 r-systemfonts             1.0.4             r41hef9c87a_0    conda-forge
@@ -606,7 +606,7 @@ seaborn                   0.11.2               hd8ed1ab_0    conda-forge
 seaborn-base              0.11.2             pyhd8ed1ab_0    conda-forge
 sed                       4.8                  he412f7d_0    conda-forge
 send2trash                1.8.0              pyhd8ed1ab_0    conda-forge
-setuptools                65.1.0          py310hff52083_0    conda-forge
+setuptools                65.1.1          py310hff52083_0    conda-forge
 simplegeneric             0.8.1                      py_1    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 snappy                    1.1.9                hbd366e4_1    conda-forge
@@ -1165,7 +1165,7 @@ diffobj       "diffobj"       "0.3.5"
 digest        "digest"        "0.6.29"    
 downlit       "downlit"       "0.4.2"     
 dplyr         "dplyr"         "1.0.9"     
-dtplyr        "dtplyr"        "1.2.1"     
+dtplyr        "dtplyr"        "1.2.2"     
 e1071         "e1071"         "1.7-11"    
 ellipsis      "ellipsis"      "0.3.2"     
 evaluate      "evaluate"      "0.16"      
@@ -1173,7 +1173,7 @@ fansi         "fansi"         "1.0.3"
 farver        "farver"        "2.1.1"     
 fastmap       "fastmap"       "1.1.0"     
 fontawesome   "fontawesome"   "0.3.0"     
-forcats       "forcats"       "0.5.1"     
+forcats       "forcats"       "0.5.2"     
 foreach       "foreach"       "1.5.2"     
 forecast      "forecast"      "8.17.0"    
 fracdiff      "fracdiff"      "1.5-1"     
@@ -1298,7 +1298,7 @@ rsample       "rsample"       "1.1.0"
 RSQLite       "RSQLite"       "2.2.8"     
 rstudioapi    "rstudioapi"    "0.13"      
 rversions     "rversions"     "2.1.1"     
-rvest         "rvest"         "1.0.2"     
+rvest         "rvest"         "1.0.3"     
 sass          "sass"          "0.4.2"     
 scales        "scales"        "1.2.1"     
 selectr       "selectr"       "0.4-2"     
@@ -1311,7 +1311,7 @@ SQUAREM       "SQUAREM"       "2021.1"
 stats         "stats"         "4.1.3"     
 stats4        "stats4"        "4.1.3"     
 stringi       "stringi"       "1.7.8"     
-stringr       "stringr"       "1.4.0"     
+stringr       "stringr"       "1.4.1"     
 survival      "survival"      "3.4-0"     
 sys           "sys"           "3.4"       
 systemfonts   "systemfonts"   "1.0.4"     
@@ -1365,10 +1365,10 @@ Julia Version 1.8.0
 Commit 5544a0fab76 (2022-08-17 13:38 UTC)
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 2 × Intel(R) Xeon(R) Platinum 8272CL CPU @ 2.60GHz
+  CPU: 2 × Intel(R) Xeon(R) CPU E5-2673 v3 @ 2.40GHz
   WORD_SIZE: 64
   LIBM: libopenlibm
-  LLVM: libLLVM-13.0.1 (ORCJIT, skylake-avx512)
+  LLVM: libLLVM-13.0.1 (ORCJIT, haswell)
   Threads: 1 on 2 virtual cores
 Environment:
   JULIA_DEPOT_PATH = /opt/julia

@@ -2,9 +2,9 @@
 
 ## Build Info
 
-* Build datetime: 2022-09-08T21:50:46Z
+* Build datetime: 2022-09-12T05:00:45Z
 * Docker image: jupyter/base-notebook:bbe3bbcfa4c2
-* Docker image size: 857MB
+* Docker image size: 856MB
 * Git commit SHA: [bbe3bbcfa4c249e7aa8d153eccce694633303858](https://github.com/jupyter/docker-stacks/commit/bbe3bbcfa4c249e7aa8d153eccce694633303858)
 * Git commit message:
 ```
@@ -75,15 +75,15 @@ blinker                   1.4                        py_1    conda-forge
 brotlipy                  0.7.0           py310h761cc84_1004    conda-forge
 bzip2                     1.0.8                hf897c2e_4    conda-forge
 c-ares                    1.18.1               hf897c2e_0    conda-forge
-ca-certificates           2022.6.15            h4fd8a4c_0    conda-forge
-certifi                   2022.6.15          pyhd8ed1ab_1    conda-forge
+ca-certificates           2022.6.15.1          h4fd8a4c_0    conda-forge
+certifi                   2022.6.15.1        pyhd8ed1ab_0    conda-forge
 certipy                   0.1.3                      py_0    conda-forge
 cffi                      1.15.1          py310hf0c4615_0    conda-forge
 charset-normalizer        2.1.1              pyhd8ed1ab_0    conda-forge
 colorama                  0.4.5              pyhd8ed1ab_0    conda-forge
 conda                     4.14.0          py310h4c7bcd0_0    conda-forge
 conda-package-handling    1.8.1           py310h761cc84_1    conda-forge
-configurable-http-proxy   4.5.1           node17_hfaf594c_1    conda-forge
+configurable-http-proxy   4.5.3           node17_hfaf594c_0    conda-forge
 cryptography              37.0.4          py310h07dd38e_0    conda-forge
 debugpy                   1.6.3           py310h130cc07_0    conda-forge
 decorator                 5.1.1              pyhd8ed1ab_0    conda-forge
@@ -103,7 +103,7 @@ ipython_genutils          0.2.0                      py_1    conda-forge
 jedi                      0.18.1             pyhd8ed1ab_2    conda-forge
 jinja2                    3.1.2              pyhd8ed1ab_1    conda-forge
 json5                     0.9.5              pyh9f0ad1d_0    conda-forge
-jsonschema                4.15.0             pyhd8ed1ab_0    conda-forge
+jsonschema                4.16.0             pyhd8ed1ab_0    conda-forge
 jupyter_client            7.3.5              pyhd8ed1ab_0    conda-forge
 jupyter_core              4.11.1          py310h4c7bcd0_0    conda-forge
 jupyter_server            1.18.1             pyhd8ed1ab_0    conda-forge
@@ -147,7 +147,7 @@ markupsafe                2.1.1           py310hdc54845_1    conda-forge
 matplotlib-inline         0.1.6              pyhd8ed1ab_0    conda-forge
 mistune                   2.0.4              pyhd8ed1ab_0    conda-forge
 nbclassic                 0.4.3              pyhd8ed1ab_0    conda-forge
-nbclient                  0.6.7              pyhd8ed1ab_0    conda-forge
+nbclient                  0.6.8              pyhd8ed1ab_0    conda-forge
 nbconvert                 7.0.0              pyhd8ed1ab_0    conda-forge
 nbconvert-core            7.0.0              pyhd8ed1ab_0    conda-forge
 nbconvert-pandoc          7.0.0              pyhd8ed1ab_0    conda-forge
@@ -157,7 +157,7 @@ nest-asyncio              1.5.5              pyhd8ed1ab_0    conda-forge
 nodejs                    17.9.0               he850d6a_0    conda-forge
 notebook                  6.4.12             pyha770c72_0    conda-forge
 notebook-shim             0.1.0              pyhd8ed1ab_0    conda-forge
-oauthlib                  3.2.0              pyhd8ed1ab_0    conda-forge
+oauthlib                  3.2.1              pyhd8ed1ab_0    conda-forge
 openssl                   1.1.1q               h4e544f5_0    conda-forge
 packaging                 21.3               pyhd8ed1ab_0    conda-forge
 pamela                    1.0.0                      py_0    conda-forge

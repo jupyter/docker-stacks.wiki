@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-09-24T14:47:14Z
+* Build datetime: 2022-09-25T18:30:56Z
 * Docker image: jupyter/datascience-notebook:73d25bd3d557
 * Docker image size: 4.45GB
 * Git commit SHA: [73d25bd3d5573637b2d5d2dea1dd1a449dfe4feb](https://github.com/jupyter/docker-stacks/commit/73d25bd3d5573637b2d5d2dea1dd1a449dfe4feb)
@@ -82,11 +82,11 @@ bwidget                   1.9.14               ha770c72_1    conda-forge
 bzip2                     1.0.8                h7f98852_4    conda-forge
 c-ares                    1.18.1               h7f98852_0    conda-forge
 c-blosc2                  2.4.1                h7a311fb_0    conda-forge
-ca-certificates           2022.9.14            ha878542_0    conda-forge
+ca-certificates           2022.9.24            ha878542_0    conda-forge
 cached-property           1.5.2                hd8ed1ab_1    conda-forge
 cached_property           1.5.2              pyha770c72_1    conda-forge
 cairo                     1.16.0            ha61ee94_1014    conda-forge
-certifi                   2022.9.14          pyhd8ed1ab_0    conda-forge
+certifi                   2022.9.24          pyhd8ed1ab_0    conda-forge
 certipy                   0.1.3                      py_0    conda-forge
 cffi                      1.15.1          py310h255011f_0    conda-forge
 cfitsio                   4.1.0                hd9d235c_0    conda-forge
@@ -113,7 +113,7 @@ defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 dill                      0.3.5.1            pyhd8ed1ab_0    conda-forge
 distributed               2022.9.1           pyhd8ed1ab_0    conda-forge
 entrypoints               0.4                pyhd8ed1ab_0    conda-forge
-executing                 1.0.0              pyhd8ed1ab_0    conda-forge
+executing                 1.1.0              pyhd8ed1ab_0    conda-forge
 expat                     2.4.9                h27087fc_0    conda-forge
 flit-core                 3.7.1              pyhd8ed1ab_0    conda-forge
 font-ttf-dejavu-sans-mono 2.37                 hab24e00_0    conda-forge
@@ -197,7 +197,7 @@ libgfortran5              12.1.0              hdcd56e2_16    conda-forge
 libgit2                   1.5.0                h6529ace_0    conda-forge
 libglib                   2.72.1               h2d90d5f_0    conda-forge
 libgomp                   12.1.0              h8d9b700_16    conda-forge
-libiconv                  1.16                 h516909a_0    conda-forge
+libiconv                  1.17                 h166bdaf_0    conda-forge
 liblapack                 3.9.0           16_linux64_openblas    conda-forge
 liblapacke                3.9.0           16_linux64_openblas    conda-forge
 libllvm11                 11.1.0               hf817b99_3    conda-forge
@@ -220,7 +220,7 @@ libuuid                   2.32.1            h7f98852_1000    conda-forge
 libuv                     1.43.0               h7f98852_0    conda-forge
 libwebp-base              1.2.4                h166bdaf_0    conda-forge
 libxcb                    1.13              h7f98852_1004    conda-forge
-libxml2                   2.9.14               h22db469_4    conda-forge
+libxml2                   2.10.2               h4c7fe37_1    conda-forge
 libxslt                   1.1.35               h8affb1d_0    conda-forge
 libzlib                   1.2.12               h166bdaf_3    conda-forge
 libzopfli                 1.0.3                h9c3ff4c_0    conda-forge
@@ -549,7 +549,7 @@ sniffio                   1.3.0              pyhd8ed1ab_0    conda-forge
 sortedcontainers          2.4.0              pyhd8ed1ab_0    conda-forge
 soupsieve                 2.3.2.post1        pyhd8ed1ab_0    conda-forge
 sqlalchemy                1.4.41          py310h5764c6d_0    conda-forge
-stack_data                0.5.0              pyhd8ed1ab_0    conda-forge
+stack_data                0.5.1              pyhd8ed1ab_0    conda-forge
 statsmodels               0.13.2          py310hde88566_0    conda-forge
 sympy                     1.10.1          py310hff52083_1    conda-forge
 sysroot_linux-64          2.12                he073ed8_15    conda-forge
@@ -1300,10 +1300,10 @@ Julia Version 1.8.1
 Commit afb6c60d69a (2022-09-06 15:09 UTC)
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 2 × Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+  CPU: 2 × Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz
   WORD_SIZE: 64
   LIBM: libopenlibm
-  LLVM: libLLVM-13.0.1 (ORCJIT, icelake-server)
+  LLVM: libLLVM-13.0.1 (ORCJIT, broadwell)
   Threads: 1 on 2 virtual cores
 Environment:
   JULIA_DEPOT_PATH = /opt/julia

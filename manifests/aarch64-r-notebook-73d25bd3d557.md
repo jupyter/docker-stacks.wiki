@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-09-24T14:29:51Z
+* Build datetime: 2022-09-25T18:15:11Z
 * Docker image: jupyter/r-notebook:73d25bd3d557
 * Docker image size: 2.55GB
 * Git commit SHA: [73d25bd3d5573637b2d5d2dea1dd1a449dfe4feb](https://github.com/jupyter/docker-stacks/commit/73d25bd3d5573637b2d5d2dea1dd1a449dfe4feb)
@@ -71,9 +71,9 @@ brotlipy                  0.7.0           py310h761cc84_1004    conda-forge
 bwidget                   1.9.14               h8af1aa0_1    conda-forge
 bzip2                     1.0.8                hf897c2e_4    conda-forge
 c-ares                    1.18.1               hf897c2e_0    conda-forge
-ca-certificates           2022.9.14            h4fd8a4c_0    conda-forge
+ca-certificates           2022.9.24            h4fd8a4c_0    conda-forge
 cairo                     1.16.0            h2b21b7e_1008    conda-forge
-certifi                   2022.9.14          pyhd8ed1ab_0    conda-forge
+certifi                   2022.9.24          pyhd8ed1ab_0    conda-forge
 certipy                   0.1.3                      py_0    conda-forge
 cffi                      1.15.1          py310hf0c4615_0    conda-forge
 charset-normalizer        2.1.1              pyhd8ed1ab_0    conda-forge
@@ -87,7 +87,7 @@ debugpy                   1.6.3           py310h130cc07_0    conda-forge
 decorator                 5.1.1              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 entrypoints               0.4                pyhd8ed1ab_0    conda-forge
-executing                 1.0.0              pyhd8ed1ab_0    conda-forge
+executing                 1.1.0              pyhd8ed1ab_0    conda-forge
 expat                     2.4.9                ha18d298_0    conda-forge
 flit-core                 3.7.1              pyhd8ed1ab_0    conda-forge
 font-ttf-dejavu-sans-mono 2.37                 hab24e00_0    conda-forge
@@ -137,7 +137,7 @@ keyutils                  1.6.1                h4e544f5_0    conda-forge
 krb5                      1.19.3               h7c456eb_0    conda-forge
 ld_impl_linux-aarch64     2.36.1               h02ad14f_2    conda-forge
 lerc                      4.0.0                h4de3ea5_0    conda-forge
-libarchive                3.5.2                h37be732_1    conda-forge
+libarchive                3.5.2                h610d84a_3    conda-forge
 libblas                   3.9.0           16_linuxaarch64_openblas    conda-forge
 libcblas                  3.9.0           16_linuxaarch64_openblas    conda-forge
 libcurl                   7.83.1               h8fd98b7_0    conda-forge
@@ -151,7 +151,7 @@ libgfortran-ng            12.1.0              he9431aa_16    conda-forge
 libgfortran5              12.1.0              h41d5c85_16    conda-forge
 libglib                   2.72.1               hd4f7528_0    conda-forge
 libgomp                   12.1.0              h3242a24_16    conda-forge
-libiconv                  1.16                 h6dd45c4_0    conda-forge
+libiconv                  1.17                 h9cdd2b7_0    conda-forge
 liblapack                 3.9.0           16_linuxaarch64_openblas    conda-forge
 libmamba                  0.25.0               h8683862_2    conda-forge
 libmambapy                0.25.0          py310h76fea7e_2    conda-forge
@@ -424,7 +424,7 @@ six                       1.16.0             pyh6c4a22f_0    conda-forge
 sniffio                   1.3.0              pyhd8ed1ab_0    conda-forge
 soupsieve                 2.3.2.post1        pyhd8ed1ab_0    conda-forge
 sqlalchemy                1.4.41          py310hdc54845_0    conda-forge
-stack_data                0.5.0              pyhd8ed1ab_0    conda-forge
+stack_data                0.5.1              pyhd8ed1ab_0    conda-forge
 sysroot_linux-aarch64     2.17                h43d7e78_13    conda-forge
 terminado                 0.15.0          py310hbbe02a8_0    conda-forge
 tinycss2                  1.1.1              pyhd8ed1ab_0    conda-forge

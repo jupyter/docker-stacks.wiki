@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-09-24T14:44:17Z
+* Build datetime: 2022-09-25T18:30:06Z
 * Docker image: jupyter/pyspark-notebook:73d25bd3d557
 * Docker image size: 3.59GB
 * Git commit SHA: [73d25bd3d5573637b2d5d2dea1dd1a449dfe4feb](https://github.com/jupyter/docker-stacks/commit/73d25bd3d5573637b2d5d2dea1dd1a449dfe4feb)
@@ -85,10 +85,10 @@ brunsli                   0.1                  h01db608_0    conda-forge
 bzip2                     1.0.8                hf897c2e_4    conda-forge
 c-ares                    1.18.1               hf897c2e_0    conda-forge
 c-blosc2                  2.4.1                h861a2bc_0    conda-forge
-ca-certificates           2022.9.14            h4fd8a4c_0    conda-forge
+ca-certificates           2022.9.24            h4fd8a4c_0    conda-forge
 cached-property           1.5.2                hd8ed1ab_1    conda-forge
 cached_property           1.5.2              pyha770c72_1    conda-forge
-certifi                   2022.9.14          pyhd8ed1ab_0    conda-forge
+certifi                   2022.9.24          pyhd8ed1ab_0    conda-forge
 certipy                   0.1.3                      py_0    conda-forge
 cffi                      1.15.1          py310hf0c4615_0    conda-forge
 cfitsio                   4.1.0                h8b262d6_0    conda-forge
@@ -114,7 +114,7 @@ defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 dill                      0.3.5.1            pyhd8ed1ab_0    conda-forge
 distributed               2022.9.1           pyhd8ed1ab_0    conda-forge
 entrypoints               0.4                pyhd8ed1ab_0    conda-forge
-executing                 1.0.0              pyhd8ed1ab_0    conda-forge
+executing                 1.1.0              pyhd8ed1ab_0    conda-forge
 flit-core                 3.7.1              pyhd8ed1ab_0    conda-forge
 fonttools                 4.37.3          py310h761cc84_0    conda-forge
 freetype                  2.12.1               hbbbf32d_0    conda-forge
@@ -185,7 +185,7 @@ libgfortran-ng            12.1.0              he9431aa_16    conda-forge
 libgfortran5              12.1.0              h41d5c85_16    conda-forge
 libgomp                   12.1.0              h3242a24_16    conda-forge
 libgoogle-cloud           2.2.0                he02e20a_1    conda-forge
-libiconv                  1.16                 h6dd45c4_0    conda-forge
+libiconv                  1.17                 h9cdd2b7_0    conda-forge
 liblapack                 3.9.0           16_linuxaarch64_openblas    conda-forge
 liblapacke                3.9.0           16_linuxaarch64_openblas    conda-forge
 libllvm11                 11.1.0               h6293a0b_3    conda-forge
@@ -208,7 +208,7 @@ libuuid                   2.32.1            hf897c2e_1000    conda-forge
 libuv                     1.43.0               hf897c2e_0    conda-forge
 libwebp-base              1.2.4                h4e544f5_0    conda-forge
 libxcb                    1.13              h3557bc0_1004    conda-forge
-libxml2                   2.9.14               h370961a_4    conda-forge
+libxml2                   2.10.2               hd2439e0_1    conda-forge
 libxslt                   1.1.35               h55d2cec_0    conda-forge
 libzlib                   1.2.12               h4e544f5_3    conda-forge
 libzopfli                 1.0.3                h01db608_0    conda-forge
@@ -314,7 +314,7 @@ sniffio                   1.3.0              pyhd8ed1ab_0    conda-forge
 sortedcontainers          2.4.0              pyhd8ed1ab_0    conda-forge
 soupsieve                 2.3.2.post1        pyhd8ed1ab_0    conda-forge
 sqlalchemy                1.4.41          py310hdc54845_0    conda-forge
-stack_data                0.5.0              pyhd8ed1ab_0    conda-forge
+stack_data                0.5.1              pyhd8ed1ab_0    conda-forge
 statsmodels               0.13.2          py310h7943a33_0    conda-forge
 sympy                     1.10.1          py310h4c7bcd0_1    conda-forge
 tblib                     1.7.0              pyhd8ed1ab_0    conda-forge

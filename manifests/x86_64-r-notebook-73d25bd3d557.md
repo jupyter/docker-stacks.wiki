@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-09-25T18:15:20Z
+* Build datetime: 2022-09-26T04:15:33Z
 * Docker image: jupyter/r-notebook:73d25bd3d557
 * Docker image size: 2.61GB
 * Git commit SHA: [73d25bd3d5573637b2d5d2dea1dd1a449dfe4feb](https://github.com/jupyter/docker-stacks/commit/73d25bd3d5573637b2d5d2dea1dd1a449dfe4feb)
@@ -39,7 +39,7 @@ Python 3.10.6
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/4.14.0 requests/2.28.1 CPython/3.10.6 Linux/5.15.0-1020-azure ubuntu/22.04.1 glibc/2.35
+             user-agent : conda/4.14.0 requests/2.28.1 CPython/3.10.6 Linux/5.15.0-1019-azure ubuntu/22.04.1 glibc/2.35
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False

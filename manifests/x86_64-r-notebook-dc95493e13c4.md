@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-09-30T09:59:00Z
+* Build datetime: 2022-10-03T03:48:29Z
 * Docker image: jupyter/r-notebook:dc95493e13c4
 * Docker image size: 2.61GB
 * Git commit SHA: [dc95493e13c4fa2fc567d62344dbc77f09b24830](https://github.com/jupyter/docker-stacks/commit/dc95493e13c4fa2fc567d62344dbc77f09b24830)
@@ -22,7 +22,7 @@ Python 3.10.6
      active environment : None
        user config file : /home/jovyan/.condarc
  populated config files : /opt/conda/.condarc
-          conda version : 4.14.0
+          conda version : 22.9.0
     conda-build version : not installed
          python version : 3.10.6.final.0
        virtual packages : __linux=5.15.0=0
@@ -39,7 +39,7 @@ Python 3.10.6
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/4.14.0 requests/2.28.1 CPython/3.10.6 Linux/5.15.0-1020-azure ubuntu/22.04.1 glibc/2.35
+             user-agent : conda/22.9.0 requests/2.28.1 CPython/3.10.6 Linux/5.15.0-1020-azure ubuntu/22.04.1 glibc/2.35
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -78,7 +78,7 @@ certipy                   0.1.3                      py_0    conda-forge
 cffi                      1.15.1          py310h255011f_0    conda-forge
 charset-normalizer        2.1.1              pyhd8ed1ab_0    conda-forge
 colorama                  0.4.5              pyhd8ed1ab_0    conda-forge
-conda                     4.14.0          py310hff52083_0    conda-forge
+conda                     22.9.0          py310hff52083_1    conda-forge
 conda-package-handling    1.9.0           py310h5764c6d_0    conda-forge
 configurable-http-proxy   4.5.3           node17_h7e777a6_0    conda-forge
 cryptography              37.0.4          py310h597c629_0    conda-forge
@@ -151,8 +151,8 @@ libglib                   2.74.0               h7a41b64_0    conda-forge
 libgomp                   12.1.0              h8d9b700_16    conda-forge
 libiconv                  1.17                 h166bdaf_0    conda-forge
 liblapack                 3.9.0           16_linux64_openblas    conda-forge
-libmamba                  0.25.0               hd8a31e3_2    conda-forge
-libmambapy                0.25.0          py310hab0e683_2    conda-forge
+libmamba                  0.26.0               h0dd8ff0_0    conda-forge
+libmambapy                0.26.0          py310hab0e683_0    conda-forge
 libnghttp2                1.47.0               hdcd2b5c_1    conda-forge
 libnsl                    2.0.0                h7f98852_0    conda-forge
 libopenblas               0.3.21          pthreads_h78a6416_3    conda-forge
@@ -177,18 +177,18 @@ lz4-c                     1.9.3                h9c3ff4c_1    conda-forge
 lzo                       2.10              h516909a_1000    conda-forge
 make                      4.3                  hd18ef5c_1    conda-forge
 mako                      1.2.3              pyhd8ed1ab_0    conda-forge
-mamba                     0.25.0          py310hf87f941_2    conda-forge
+mamba                     0.26.0          py310hf87f941_0    conda-forge
 markupsafe                2.1.1           py310h5764c6d_1    conda-forge
 matplotlib-inline         0.1.6              pyhd8ed1ab_0    conda-forge
 mistune                   2.0.4              pyhd8ed1ab_0    conda-forge
-nbclassic                 0.4.3              pyhd8ed1ab_0    conda-forge
+nbclassic                 0.4.4              pyhd8ed1ab_0    conda-forge
 nbclient                  0.6.8              pyhd8ed1ab_0    conda-forge
 nbconvert                 7.0.0              pyhd8ed1ab_0    conda-forge
 nbconvert-core            7.0.0              pyhd8ed1ab_0    conda-forge
 nbconvert-pandoc          7.0.0              pyhd8ed1ab_0    conda-forge
 nbformat                  5.6.1              pyhd8ed1ab_0    conda-forge
 ncurses                   6.3                  h27087fc_1    conda-forge
-nest-asyncio              1.5.5              pyhd8ed1ab_0    conda-forge
+nest-asyncio              1.5.6              pyhd8ed1ab_0    conda-forge
 nodejs                    17.9.0               h96d913c_0    conda-forge
 notebook                  6.4.12             pyha770c72_0    conda-forge
 notebook-shim             0.1.0              pyhd8ed1ab_0    conda-forge
@@ -238,7 +238,7 @@ r-bit                     4.0.4             r41hcfec24a_0    conda-forge
 r-bit64                   4.0.5             r41hcfec24a_0    conda-forge
 r-bitops                  1.0_7             r41h06615bd_0    conda-forge
 r-blob                    1.2.3             r41hc72bb7e_0    conda-forge
-r-brew                    1.0_7             r41hc72bb7e_0    conda-forge
+r-brew                    1.0_8             r41hc72bb7e_0    conda-forge
 r-brio                    1.1.3             r41hcfec24a_0    conda-forge
 r-broom                   1.0.1             r41hc72bb7e_0    conda-forge
 r-bslib                   0.4.0             r41hc72bb7e_0    conda-forge
@@ -254,7 +254,7 @@ r-colorspace              2.0_3             r41h06615bd_0    conda-forge
 r-commonmark              1.8.0             r41h06615bd_0    conda-forge
 r-conflicted              1.1.0             r41hc72bb7e_0    conda-forge
 r-cpp11                   0.4.2             r41hc72bb7e_0    conda-forge
-r-crayon                  1.5.1             r41hc72bb7e_0    conda-forge
+r-crayon                  1.5.2             r41hc72bb7e_0    conda-forge
 r-credentials             1.3.2             r41hc72bb7e_0    conda-forge
 r-curl                    4.3.2             r41hcfec24a_0    conda-forge
 r-data.table              1.14.2            r41hcfec24a_0    conda-forge
@@ -315,7 +315,7 @@ r-irkernel                1.3               r41hc72bb7e_0    conda-forge
 r-isoband                 0.2.5             r41h03ef668_0    conda-forge
 r-iterators               1.0.14            r41hc72bb7e_0    conda-forge
 r-jquerylib               0.1.4             r41hc72bb7e_0    conda-forge
-r-jsonlite                1.8.0             r41h06615bd_0    conda-forge
+r-jsonlite                1.8.2             r41h06615bd_0    conda-forge
 r-kernsmooth              2.23_20           r41h742201e_0    conda-forge
 r-knitr                   1.40              r41hc72bb7e_0    conda-forge
 r-labeling                0.4.2             r41hc72bb7e_1    conda-forge
@@ -344,7 +344,7 @@ r-numderiv                2016.8_1.1        r41hc72bb7e_3    conda-forge
 r-nycflights13            1.0.2             r41hc72bb7e_0    conda-forge
 r-openssl                 2.0.3             r41hfaab4ff_0    conda-forge
 r-parallelly              1.32.1            r41hc72bb7e_0    conda-forge
-r-parsnip                 1.0.1             r41hc72bb7e_0    conda-forge
+r-parsnip                 1.0.2             r41hc72bb7e_0    conda-forge
 r-patchwork               1.1.2             r41hc72bb7e_0    conda-forge
 r-pbdzmq                  0.3_7             r41h42bf92c_0    conda-forge
 r-pillar                  1.8.1             r41hc72bb7e_0    conda-forge
@@ -369,7 +369,7 @@ r-purrr                   0.3.4             r41hcfec24a_1    conda-forge
 r-quadprog                1.5_8             r41h742201e_3    conda-forge
 r-quantmod                0.4.20            r41hc72bb7e_0    conda-forge
 r-r6                      2.5.1             r41hc72bb7e_0    conda-forge
-r-ragg                    1.2.2             r41hc1f6985_0    conda-forge
+r-ragg                    1.2.3             r41hc1f6985_0    conda-forge
 r-randomforest            4.7_1.1           r41h8da6f51_0    conda-forge
 r-rappdirs                0.3.3             r41hcfec24a_0    conda-forge
 r-rcmdcheck               1.4.0             r41h785f33e_0    conda-forge
@@ -377,7 +377,7 @@ r-rcolorbrewer            1.1_3             r41h785f33e_0    conda-forge
 r-rcpp                    1.0.9             r41h7525677_1    conda-forge
 r-rcpparmadillo           0.11.2.3.1        r41h9f5de39_0    conda-forge
 r-rcurl                   1.98_1.8          r41h06615bd_0    conda-forge
-r-readr                   2.1.2             r41h03ef668_0    conda-forge
+r-readr                   2.1.3             r41h7525677_0    conda-forge
 r-readxl                  1.4.1             r41hf23e330_0    conda-forge
 r-recipes                 1.0.1             r41hc72bb7e_0    conda-forge
 r-rematch                 1.0.1           r41hc72bb7e_1004    conda-forge
@@ -417,7 +417,7 @@ r-tidymodels              1.0.0             r41hc72bb7e_0    conda-forge
 r-tidyr                   1.2.1             r41h7525677_0    conda-forge
 r-tidyselect              1.1.2             r41hc72bb7e_0    conda-forge
 r-tidyverse               1.3.2             r41hc72bb7e_0    conda-forge
-r-timedate                4021.104          r41hc72bb7e_0    conda-forge
+r-timedate                4021.106          r41hc72bb7e_0    conda-forge
 r-tinytex                 0.42              r41hc72bb7e_0    conda-forge
 r-tseries                 0.10_51           r41h1463581_0    conda-forge
 r-ttr                     0.24.3            r41h06615bd_0    conda-forge
@@ -428,9 +428,9 @@ r-urlchecker              1.0.1             r41hc72bb7e_0    conda-forge
 r-usethis                 2.1.6             r41hc72bb7e_0    conda-forge
 r-utf8                    1.2.2             r41hcfec24a_0    conda-forge
 r-uuid                    1.1_0             r41h06615bd_0    conda-forge
-r-vctrs                   0.4.1             r41h7525677_0    conda-forge
+r-vctrs                   0.4.2             r41h7525677_0    conda-forge
 r-viridislite             0.4.1             r41hc72bb7e_0    conda-forge
-r-vroom                   1.5.7             r41h03ef668_0    conda-forge
+r-vroom                   1.6.0             r41h7525677_0    conda-forge
 r-waldo                   0.4.0             r41hc72bb7e_0    conda-forge
 r-warp                    0.2.0             r41hcfec24a_1    conda-forge
 r-whisker                 0.4               r41hc72bb7e_1    conda-forge
@@ -820,7 +820,7 @@ bit           "bit"           "4.0.4"
 bit64         "bit64"         "4.0.5"     
 bitops        "bitops"        "1.0-7"     
 blob          "blob"          "1.2.3"     
-brew          "brew"          "1.0-7"     
+brew          "brew"          "1.0-8"     
 brio          "brio"          "1.1.3"     
 broom         "broom"         "1.0.1"     
 bslib         "bslib"         "0.4.0"     
@@ -837,7 +837,7 @@ commonmark    "commonmark"    "1.8.0"
 compiler      "compiler"      "4.1.3"     
 conflicted    "conflicted"    "1.1.0"     
 cpp11         "cpp11"         "0.4.2"     
-crayon        "crayon"        "1.5.1"     
+crayon        "crayon"        "1.5.2"     
 credentials   "credentials"   "1.3.2"     
 curl          "curl"          "4.3.2"     
 data.table    "data.table"    "1.14.2"    
@@ -902,7 +902,7 @@ IRkernel      "IRkernel"      "1.3"
 isoband       "isoband"       "0.2.5"     
 iterators     "iterators"     "1.0.14"    
 jquerylib     "jquerylib"     "0.1.4"     
-jsonlite      "jsonlite"      "1.8.0"     
+jsonlite      "jsonlite"      "1.8.2"     
 KernSmooth    "KernSmooth"    "2.23-20"   
 knitr         "knitr"         "1.40"      
 labeling      "labeling"      "0.4.2"     
@@ -933,7 +933,7 @@ nycflights13  "nycflights13"  "1.0.2"
 openssl       "openssl"       "2.0.3"     
 parallel      "parallel"      "4.1.3"     
 parallelly    "parallelly"    "1.32.1"    
-parsnip       "parsnip"       "1.0.1"     
+parsnip       "parsnip"       "1.0.2"     
 patchwork     "patchwork"     "1.1.2"     
 pbdZMQ        "pbdZMQ"        "0.3-7"     
 pillar        "pillar"        "1.8.1"     
@@ -958,7 +958,7 @@ purrr         "purrr"         "0.3.4"
 quadprog      "quadprog"      "1.5-8"     
 quantmod      "quantmod"      "0.4.20"    
 R6            "R6"            "2.5.1"     
-ragg          "ragg"          "1.2.2"     
+ragg          "ragg"          "1.2.3"     
 randomForest  "randomForest"  "4.7-1.1"   
 rappdirs      "rappdirs"      "0.3.3"     
 rcmdcheck     "rcmdcheck"     "1.4.0"     
@@ -966,7 +966,7 @@ RColorBrewer  "RColorBrewer"  "1.1-3"
 Rcpp          "Rcpp"          "1.0.9"     
 RcppArmadillo "RcppArmadillo" "0.11.2.3.1"
 RCurl         "RCurl"         "1.98-1.8"  
-readr         "readr"         "2.1.2"     
+readr         "readr"         "2.1.3"     
 readxl        "readxl"        "1.4.1"     
 recipes       "recipes"       "1.0.1"     
 rematch       "rematch"       "1.0.1"     
@@ -1010,7 +1010,7 @@ tidymodels    "tidymodels"    "1.0.0"
 tidyr         "tidyr"         "1.2.1"     
 tidyselect    "tidyselect"    "1.1.2"     
 tidyverse     "tidyverse"     "1.3.2"     
-timeDate      "timeDate"      "4021.104"  
+timeDate      "timeDate"      "4021.106"  
 tinytex       "tinytex"       "0.42"      
 tools         "tools"         "4.1.3"     
 tseries       "tseries"       "0.10-51"   
@@ -1023,9 +1023,9 @@ usethis       "usethis"       "2.1.6"
 utf8          "utf8"          "1.2.2"     
 utils         "utils"         "4.1.3"     
 uuid          "uuid"          "1.1-0"     
-vctrs         "vctrs"         "0.4.1"     
+vctrs         "vctrs"         "0.4.2"     
 viridisLite   "viridisLite"   "0.4.1"     
-vroom         "vroom"         "1.5.7"     
+vroom         "vroom"         "1.6.0"     
 waldo         "waldo"         "0.4.0"     
 warp          "warp"          "0.2.0"     
 whisker       "whisker"       "0.4"       

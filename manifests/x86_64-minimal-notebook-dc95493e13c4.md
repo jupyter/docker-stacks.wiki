@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-09-30T09:50:42Z
+* Build datetime: 2022-10-03T03:40:23Z
 * Docker image: jupyter/minimal-notebook:dc95493e13c4
 * Docker image size: 1.4GB
 * Git commit SHA: [dc95493e13c4fa2fc567d62344dbc77f09b24830](https://github.com/jupyter/docker-stacks/commit/dc95493e13c4fa2fc567d62344dbc77f09b24830)
@@ -22,7 +22,7 @@ Python 3.10.6
      active environment : None
        user config file : /home/jovyan/.condarc
  populated config files : /opt/conda/.condarc
-          conda version : 4.14.0
+          conda version : 22.9.0
     conda-build version : not installed
          python version : 3.10.6.final.0
        virtual packages : __linux=5.15.0=0
@@ -39,7 +39,7 @@ Python 3.10.6
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/4.14.0 requests/2.28.1 CPython/3.10.6 Linux/5.15.0-1020-azure ubuntu/22.04.1 glibc/2.35
+             user-agent : conda/22.9.0 requests/2.28.1 CPython/3.10.6 Linux/5.15.0-1020-azure ubuntu/22.04.1 glibc/2.35
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -74,7 +74,7 @@ certipy                   0.1.3                      py_0    conda-forge
 cffi                      1.15.1          py310h255011f_0    conda-forge
 charset-normalizer        2.1.1              pyhd8ed1ab_0    conda-forge
 colorama                  0.4.5              pyhd8ed1ab_0    conda-forge
-conda                     4.14.0          py310hff52083_0    conda-forge
+conda                     22.9.0          py310hff52083_1    conda-forge
 conda-package-handling    1.9.0           py310h5764c6d_0    conda-forge
 configurable-http-proxy   4.5.3           node17_h7e777a6_0    conda-forge
 cryptography              37.0.4          py310h597c629_0    conda-forge
@@ -117,8 +117,8 @@ libffi                    3.4.2                h7f98852_5    conda-forge
 libgcc-ng                 12.1.0              h8d9b700_16    conda-forge
 libgomp                   12.1.0              h8d9b700_16    conda-forge
 libiconv                  1.17                 h166bdaf_0    conda-forge
-libmamba                  0.25.0               hd8a31e3_2    conda-forge
-libmambapy                0.25.0          py310hab0e683_2    conda-forge
+libmamba                  0.26.0               h0dd8ff0_0    conda-forge
+libmambapy                0.26.0          py310hab0e683_0    conda-forge
 libnghttp2                1.47.0               hdcd2b5c_1    conda-forge
 libnsl                    2.0.0                h7f98852_0    conda-forge
 libsodium                 1.0.18               h36c2ea0_1    conda-forge
@@ -135,18 +135,18 @@ lxml                      4.9.1           py310h5764c6d_0    conda-forge
 lz4-c                     1.9.3                h9c3ff4c_1    conda-forge
 lzo                       2.10              h516909a_1000    conda-forge
 mako                      1.2.3              pyhd8ed1ab_0    conda-forge
-mamba                     0.25.0          py310hf87f941_2    conda-forge
+mamba                     0.26.0          py310hf87f941_0    conda-forge
 markupsafe                2.1.1           py310h5764c6d_1    conda-forge
 matplotlib-inline         0.1.6              pyhd8ed1ab_0    conda-forge
 mistune                   2.0.4              pyhd8ed1ab_0    conda-forge
-nbclassic                 0.4.3              pyhd8ed1ab_0    conda-forge
+nbclassic                 0.4.4              pyhd8ed1ab_0    conda-forge
 nbclient                  0.6.8              pyhd8ed1ab_0    conda-forge
 nbconvert                 7.0.0              pyhd8ed1ab_0    conda-forge
 nbconvert-core            7.0.0              pyhd8ed1ab_0    conda-forge
 nbconvert-pandoc          7.0.0              pyhd8ed1ab_0    conda-forge
 nbformat                  5.6.1              pyhd8ed1ab_0    conda-forge
 ncurses                   6.3                  h27087fc_1    conda-forge
-nest-asyncio              1.5.5              pyhd8ed1ab_0    conda-forge
+nest-asyncio              1.5.6              pyhd8ed1ab_0    conda-forge
 nodejs                    17.9.0               h96d913c_0    conda-forge
 notebook                  6.4.12             pyha770c72_0    conda-forge
 notebook-shim             0.1.0              pyhd8ed1ab_0    conda-forge

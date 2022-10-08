@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-10-05T21:05:27Z
+* Build datetime: 2022-10-08T18:07:22Z
 * Docker image: jupyter/scipy-notebook:f47f6258d707
 * Docker image size: 2.95GB
 * Git commit SHA: [f47f6258d707d404a4657fdb6f9df32016795e17](https://github.com/jupyter/docker-stacks/commit/f47f6258d707d404a4657fdb6f9df32016795e17)
@@ -126,7 +126,7 @@ imagecodecs               2022.9.26       py310h1689d63_0    conda-forge
 imageio                   2.22.0             pyhfa7a67d_0    conda-forge
 importlib-metadata        4.11.4          py310hff52083_0    conda-forge
 importlib_metadata        4.11.4               hd8ed1ab_0    conda-forge
-importlib_resources       5.9.0              pyhd8ed1ab_0    conda-forge
+importlib_resources       5.10.0             pyhd8ed1ab_0    conda-forge
 ipykernel                 6.16.0             pyh210e3f2_0    conda-forge
 ipympl                    0.9.2              pyhd8ed1ab_0    conda-forge
 ipython                   8.5.0              pyh41d4057_1    conda-forge
@@ -213,11 +213,11 @@ mpfr                      4.1.0                h9202a9a_1    conda-forge
 mpmath                    1.2.1              pyhd8ed1ab_0    conda-forge
 msgpack-python            1.0.4           py310hbf28c38_0    conda-forge
 munkres                   1.1.4              pyh9f0ad1d_0    conda-forge
-nbclassic                 0.4.4              pyhd8ed1ab_0    conda-forge
-nbclient                  0.6.8              pyhd8ed1ab_0    conda-forge
-nbconvert                 7.1.0              pyhd8ed1ab_0    conda-forge
-nbconvert-core            7.1.0              pyhd8ed1ab_0    conda-forge
-nbconvert-pandoc          7.1.0              pyhd8ed1ab_0    conda-forge
+nbclassic                 0.4.5              pyhd8ed1ab_0    conda-forge
+nbclient                  0.7.0              pyhd8ed1ab_0    conda-forge
+nbconvert                 7.2.1              pyhd8ed1ab_0    conda-forge
+nbconvert-core            7.2.1              pyhd8ed1ab_0    conda-forge
+nbconvert-pandoc          7.2.1              pyhd8ed1ab_0    conda-forge
 nbformat                  5.6.1              pyhd8ed1ab_0    conda-forge
 ncurses                   6.3                  h27087fc_1    conda-forge
 nest-asyncio              1.5.6              pyhd8ed1ab_0    conda-forge
@@ -307,7 +307,7 @@ toolz                     0.12.0             pyhd8ed1ab_0    conda-forge
 tornado                   6.1             py310h5764c6d_3    conda-forge
 tqdm                      4.64.1             pyhd8ed1ab_0    conda-forge
 traitlets                 5.4.0              pyhd8ed1ab_0    conda-forge
-typing_extensions         4.3.0              pyha770c72_0    conda-forge
+typing_extensions         4.4.0              pyha770c72_0    conda-forge
 tzdata                    2022d                h191b570_0    conda-forge
 unicodedata2              14.0.0          py310h5764c6d_1    conda-forge
 urllib3                   1.26.11            pyhd8ed1ab_0    conda-forge

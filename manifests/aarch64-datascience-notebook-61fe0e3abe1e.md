@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-10-09T23:24:04Z
+* Build datetime: 2022-10-10T04:19:23Z
 * Docker image: jupyter/datascience-notebook:61fe0e3abe1e
 * Docker image size: 4.26GB
 * Git commit SHA: [61fe0e3abe1ede994e2f1aeca5488d3cb02ddb96](https://github.com/jupyter/docker-stacks/commit/61fe0e3abe1ede994e2f1aeca5488d3cb02ddb96)
@@ -270,7 +270,7 @@ pandocfilters             1.5.0              pyhd8ed1ab_0    conda-forge
 pango                     1.48.10              hc191093_2    conda-forge
 parso                     0.8.3              pyhd8ed1ab_0    conda-forge
 partd                     1.3.0              pyhd8ed1ab_0    conda-forge
-patsy                     0.5.2              pyhd8ed1ab_0    conda-forge
+patsy                     0.5.3              pyhd8ed1ab_0    conda-forge
 pcre                      8.45                 h01db608_0    conda-forge
 pcre2                     10.37                he7b27c6_1    conda-forge
 pexpect                   4.8.0              pyh9f0ad1d_2    conda-forge

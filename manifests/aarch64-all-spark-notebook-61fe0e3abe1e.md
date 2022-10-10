@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-10-09T23:42:10Z
+* Build datetime: 2022-10-10T04:39:54Z
 * Docker image: jupyter/all-spark-notebook:61fe0e3abe1e
 * Docker image size: 4.37GB
 * Git commit SHA: [61fe0e3abe1ede994e2f1aeca5488d3cb02ddb96](https://github.com/jupyter/docker-stacks/commit/61fe0e3abe1ede994e2f1aeca5488d3cb02ddb96)
@@ -284,7 +284,7 @@ pango                     1.50.11              h3f2bcdb_0    conda-forge
 parquet-cpp               1.5.1                         2    conda-forge
 parso                     0.8.3              pyhd8ed1ab_0    conda-forge
 partd                     1.3.0              pyhd8ed1ab_0    conda-forge
-patsy                     0.5.2              pyhd8ed1ab_0    conda-forge
+patsy                     0.5.3              pyhd8ed1ab_0    conda-forge
 pcre2                     10.37                he7b27c6_1    conda-forge
 pexpect                   4.8.0              pyh9f0ad1d_2    conda-forge
 pickleshare               0.7.5                   py_1003    conda-forge
@@ -379,7 +379,7 @@ r-praise                  1.0.0           r41hc72bb7e_1006    conda-forge
 r-processx                3.7.0             r41h8e445f0_1    conda-forge
 r-ps                      1.7.1             r41h8e445f0_1    conda-forge
 r-purrr                   0.3.5             r41h8e445f0_1    conda-forge
-r-r2d3                    0.2.6             r41hc72bb7e_0    conda-forge
+r-r2d3                    0.2.6             r41hc72bb7e_1    conda-forge
 r-r6                      2.5.1             r41hc72bb7e_1    conda-forge
 r-rappdirs                0.3.3             r41h8e445f0_1    conda-forge
 r-rcolorbrewer            1.1_3             r41h785f33e_1    conda-forge

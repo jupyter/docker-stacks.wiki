@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-10-09T23:26:19Z
+* Build datetime: 2022-10-10T04:19:22Z
 * Docker image: jupyter/datascience-notebook:61fe0e3abe1e
 * Docker image size: 4.43GB
 * Git commit SHA: [61fe0e3abe1ede994e2f1aeca5488d3cb02ddb96](https://github.com/jupyter/docker-stacks/commit/61fe0e3abe1ede994e2f1aeca5488d3cb02ddb96)
@@ -269,7 +269,7 @@ pandocfilters             1.5.0              pyhd8ed1ab_0    conda-forge
 pango                     1.50.11              h382ae3d_0    conda-forge
 parso                     0.8.3              pyhd8ed1ab_0    conda-forge
 partd                     1.3.0              pyhd8ed1ab_0    conda-forge
-patsy                     0.5.2              pyhd8ed1ab_0    conda-forge
+patsy                     0.5.3              pyhd8ed1ab_0    conda-forge
 pcre2                     10.37                hc3806b6_1    conda-forge
 pexpect                   4.8.0              pyh9f0ad1d_2    conda-forge
 pickleshare               0.7.5                   py_1003    conda-forge
@@ -345,7 +345,7 @@ r-diffobj                 0.3.5             r41h06615bd_1    conda-forge
 r-digest                  0.6.29            r41h7525677_1    conda-forge
 r-downlit                 0.4.2             r41hc72bb7e_1    conda-forge
 r-dplyr                   1.0.10            r41h7525677_1    conda-forge
-r-dtplyr                  1.2.2             r41hc72bb7e_0    conda-forge
+r-dtplyr                  1.2.2             r41hc72bb7e_1    conda-forge
 r-e1071                   1.7_11            r41h7525677_1    conda-forge
 r-ellipsis                0.3.2             r41h06615bd_1    conda-forge
 r-evaluate                0.17              r41hc72bb7e_1    conda-forge
@@ -383,7 +383,7 @@ r-htmltools               0.5.3             r41h7525677_1    conda-forge
 r-htmlwidgets             1.5.4             r41hc72bb7e_1    conda-forge
 r-httpuv                  1.6.6             r41h7525677_1    conda-forge
 r-httr                    1.4.4             r41hc72bb7e_1    conda-forge
-r-ids                     1.0.1             r41hc72bb7e_1    conda-forge
+r-ids                     1.0.1             r41hc72bb7e_2    conda-forge
 r-infer                   1.0.3             r41hc72bb7e_0    conda-forge
 r-ini                     0.3.1           r41hc72bb7e_1004    conda-forge
 r-ipred                   0.9_13            r41h06615bd_0    conda-forge
@@ -498,7 +498,7 @@ r-timedate                4021.106          r41hc72bb7e_1    conda-forge
 r-tinytex                 0.42              r41hc72bb7e_1    conda-forge
 r-tseries                 0.10_51           r41h1463581_0    conda-forge
 r-ttr                     0.24.3            r41h06615bd_1    conda-forge
-r-tune                    1.0.0             r41hc72bb7e_0    conda-forge
+r-tune                    1.0.1             r41hc72bb7e_0    conda-forge
 r-tzdb                    0.3.0             r41h7525677_1    conda-forge
 r-urca                    1.3_0           r41h8da6f51_1006    conda-forge
 r-urlchecker              1.0.1             r41hc72bb7e_1    conda-forge
@@ -1261,7 +1261,7 @@ tinytex       "tinytex"       "0.42"
 tools         "tools"         "4.1.3"     
 tseries       "tseries"       "0.10-51"   
 TTR           "TTR"           "0.24.3"    
-tune          "tune"          "1.0.0"     
+tune          "tune"          "1.0.1"     
 tzdb          "tzdb"          "0.3.0"     
 urca          "urca"          "1.3-0"     
 urlchecker    "urlchecker"    "1.0.1"     

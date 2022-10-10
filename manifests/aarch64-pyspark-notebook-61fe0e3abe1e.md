@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-10-09T23:22:49Z
+* Build datetime: 2022-10-10T04:20:27Z
 * Docker image: jupyter/pyspark-notebook:61fe0e3abe1e
 * Docker image size: 3.58GB
 * Git commit SHA: [61fe0e3abe1ede994e2f1aeca5488d3cb02ddb96](https://github.com/jupyter/docker-stacks/commit/61fe0e3abe1ede994e2f1aeca5488d3cb02ddb96)
@@ -256,7 +256,7 @@ pandocfilters             1.5.0              pyhd8ed1ab_0    conda-forge
 parquet-cpp               1.5.1                         2    conda-forge
 parso                     0.8.3              pyhd8ed1ab_0    conda-forge
 partd                     1.3.0              pyhd8ed1ab_0    conda-forge
-patsy                     0.5.2              pyhd8ed1ab_0    conda-forge
+patsy                     0.5.3              pyhd8ed1ab_0    conda-forge
 pexpect                   4.8.0              pyh9f0ad1d_2    conda-forge
 pickleshare               0.7.5                   py_1003    conda-forge
 pillow                    9.2.0           py310h8764778_2    conda-forge

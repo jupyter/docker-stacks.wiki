@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-11-18T14:37:52Z
+* Build datetime: 2022-11-21T03:58:33Z
 * Docker image: jupyter/pyspark-notebook:2ace7f71087a
 * Docker image size: 3.75GB
 * Git commit SHA: [2ace7f71087a09e9a21f2ecb757bf8a5d9cd164d](https://github.com/jupyter/docker-stacks/commit/2ace7f71087a09e9a21f2ecb757bf8a5d9cd164d)
@@ -91,7 +91,7 @@ cached_property           1.5.2              pyha770c72_1    conda-forge
 certifi                   2022.9.24          pyhd8ed1ab_0    conda-forge
 certipy                   0.1.3                      py_0    conda-forge
 cffi                      1.15.1          py310hf0c4615_2    conda-forge
-cfitsio                   4.1.0                h8b262d6_0    conda-forge
+cfitsio                   4.2.0                h8b262d6_0    conda-forge
 charls                    2.3.4                h01db608_0    conda-forge
 charset-normalizer        2.1.1              pyhd8ed1ab_0    conda-forge
 click                     8.1.3           unix_pyhd8ed1ab_2    conda-forge
@@ -132,7 +132,7 @@ hdf5                      1.12.2          nompi_h7bde11e_100    conda-forge
 heapdict                  1.0.1                      py_0    conda-forge
 icu                       70.1                 ha18d298_0    conda-forge
 idna                      3.4                pyhd8ed1ab_0    conda-forge
-imagecodecs               2022.9.26       py310hd246ef8_3    conda-forge
+imagecodecs               2022.9.26       py310h5201c5d_4    conda-forge
 imageio                   2.22.0             pyhfa7a67d_0    conda-forge
 importlib-metadata        5.0.0              pyha770c72_1    conda-forge
 importlib_resources       5.10.0             pyhd8ed1ab_0    conda-forge
@@ -162,7 +162,7 @@ keyutils                  1.6.1                h4e544f5_0    conda-forge
 kiwisolver                1.4.4           py310h9ceb0a0_1    conda-forge
 krb5                      1.19.3               h7c456eb_0    conda-forge
 lcms2                     2.14                 h5246980_0    conda-forge
-ld_impl_linux-aarch64     2.39                 ha75b1e8_0    conda-forge
+ld_impl_linux-aarch64     2.39                 h16cd69b_1    conda-forge
 lerc                      4.0.0                h4de3ea5_0    conda-forge
 libabseil                 20220623.0      cxx17_h7d90558_5    conda-forge
 libaec                    1.0.6                h01db608_0    conda-forge
@@ -243,7 +243,7 @@ notebook                  6.5.2              pyha770c72_1    conda-forge
 notebook-shim             0.2.2              pyhd8ed1ab_0    conda-forge
 numba                     0.56.3          py310h7e061d2_0    conda-forge
 numexpr                   2.8.3           py310h71c1c19_1    conda-forge
-numpy                     1.23.4          py310he617cf3_1    conda-forge
+numpy                     1.23.5          py310he617cf3_0    conda-forge
 oauthlib                  3.2.2              pyhd8ed1ab_0    conda-forge
 openblas                  0.3.21          pthreads_h2d9dd7e_3    conda-forge
 openjpeg                  2.5.0                h9b6de37_1    conda-forge
@@ -293,7 +293,7 @@ pytz                      2022.6             pyhd8ed1ab_0    conda-forge
 pywavelets                1.3.0           py310h7943a33_2    conda-forge
 pyyaml                    6.0             py310h761cc84_5    conda-forge
 pyzmq                     24.0.1          py310h7c6bb8d_1    conda-forge
-re2                       2022.06.01           h4de3ea5_0    conda-forge
+re2                       2022.06.01           h4de3ea5_1    conda-forge
 readline                  8.1.2                h38e3740_0    conda-forge
 reproc                    14.2.3               hf897c2e_0    conda-forge
 reproc-cpp                14.2.3               h01db608_0    conda-forge

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-11-18T14:38:29Z
+* Build datetime: 2022-11-21T04:00:41Z
 * Docker image: jupyter/datascience-notebook:2ace7f71087a
 * Docker image size: 4.55GB
 * Git commit SHA: [2ace7f71087a09e9a21f2ecb757bf8a5d9cd164d](https://github.com/jupyter/docker-stacks/commit/2ace7f71087a09e9a21f2ecb757bf8a5d9cd164d)
@@ -66,7 +66,7 @@ backcall                  0.2.0              pyh9f0ad1d_0    conda-forge
 backports                 1.0                        py_2    conda-forge
 backports.functools_lru_cache 1.6.4              pyhd8ed1ab_0    conda-forge
 beautifulsoup4            4.11.1             pyha770c72_0    conda-forge
-binutils_impl_linux-64    2.39                 h6ceecb4_0    conda-forge
+binutils_impl_linux-64    2.39                 he00db2b_1    conda-forge
 blas                      2.116                  openblas    conda-forge
 blas-devel                3.9.0           16_linux64_openblas    conda-forge
 bleach                    5.0.1              pyhd8ed1ab_0    conda-forge
@@ -89,7 +89,7 @@ cairo                     1.16.0            ha61ee94_1014    conda-forge
 certifi                   2022.9.24          pyhd8ed1ab_0    conda-forge
 certipy                   0.1.3                      py_0    conda-forge
 cffi                      1.15.1          py310h255011f_2    conda-forge
-cfitsio                   4.1.0                hd9d235c_0    conda-forge
+cfitsio                   4.2.0                hd9d235c_0    conda-forge
 charls                    2.3.4                h9c3ff4c_0    conda-forge
 charset-normalizer        2.1.1              pyhd8ed1ab_0    conda-forge
 click                     8.1.3           unix_pyhd8ed1ab_2    conda-forge
@@ -145,7 +145,7 @@ hdf5                      1.12.2          nompi_h4df4325_100    conda-forge
 heapdict                  1.0.1                      py_0    conda-forge
 icu                       70.1                 h27087fc_0    conda-forge
 idna                      3.4                pyhd8ed1ab_0    conda-forge
-imagecodecs               2022.9.26       py310h90cd304_3    conda-forge
+imagecodecs               2022.9.26       py310h543e91f_4    conda-forge
 imageio                   2.22.0             pyhfa7a67d_0    conda-forge
 importlib-metadata        5.0.0              pyha770c72_1    conda-forge
 importlib_resources       5.10.0             pyhd8ed1ab_0    conda-forge
@@ -176,7 +176,7 @@ keyutils                  1.6.1                h166bdaf_0    conda-forge
 kiwisolver                1.4.4           py310hbf28c38_1    conda-forge
 krb5                      1.19.3               h08a2579_0    conda-forge
 lcms2                     2.14                 h6ed2654_0    conda-forge
-ld_impl_linux-64          2.39                 hc81fddc_0    conda-forge
+ld_impl_linux-64          2.39                 hcc3a1bd_1    conda-forge
 lerc                      4.0.0                h27087fc_0    conda-forge
 libaec                    1.0.6                h9c3ff4c_0    conda-forge
 libarchive                3.5.2                hada088e_3    conda-forge
@@ -257,7 +257,7 @@ notebook                  6.5.2              pyha770c72_1    conda-forge
 notebook-shim             0.2.2              pyhd8ed1ab_0    conda-forge
 numba                     0.56.3          py310ha5257ce_0    conda-forge
 numexpr                   2.8.3           py310hf05e7a9_101    conda-forge
-numpy                     1.23.4          py310h53a5b5f_1    conda-forge
+numpy                     1.23.5          py310h53a5b5f_0    conda-forge
 oauthlib                  3.2.2              pyhd8ed1ab_0    conda-forge
 openblas                  0.3.21          pthreads_h320a7e8_3    conda-forge
 openjpeg                  2.5.0                h7d73246_1    conda-forge
@@ -359,7 +359,7 @@ r-fastmap                 1.1.0             r42h7525677_1    conda-forge
 r-fontawesome             0.4.0             r42hc72bb7e_0    conda-forge
 r-forcats                 0.5.2             r42hc72bb7e_1    conda-forge
 r-foreach                 1.5.2             r42hc72bb7e_1    conda-forge
-r-forecast                8.18              r42h37cf8d7_0    conda-forge
+r-forecast                8.19              r42h37cf8d7_0    conda-forge
 r-fracdiff                1.5_2             r42h64d53c3_0    conda-forge
 r-fs                      1.5.2             r42h7525677_2    conda-forge
 r-furrr                   0.3.1             r42hc72bb7e_1    conda-forge
@@ -398,7 +398,7 @@ r-iterators               1.0.14            r42hc72bb7e_1    conda-forge
 r-jquerylib               0.1.4             r42hc72bb7e_1    conda-forge
 r-jsonlite                1.8.3             r42h06615bd_0    conda-forge
 r-kernsmooth              2.23_20           r42hd009a43_1    conda-forge
-r-knitr                   1.40              r42hc72bb7e_1    conda-forge
+r-knitr                   1.41              r42hc72bb7e_0    conda-forge
 r-labeling                0.4.2             r42hc72bb7e_2    conda-forge
 r-later                   1.2.0             r42h7525677_1    conda-forge
 r-lattice                 0.20_45           r42h06615bd_1    conda-forge
@@ -416,6 +416,7 @@ r-mgcv                    1.8_41            r42h5f7b363_0    conda-forge
 r-mime                    0.12              r42h06615bd_1    conda-forge
 r-miniui                  0.1.1.1         r42hc72bb7e_1003    conda-forge
 r-modeldata               1.0.1             r42hc72bb7e_1    conda-forge
+r-modelenv                0.1.0             r42hc72bb7e_0    conda-forge
 r-modelmetrics            1.2.2.2           r42h7525677_2    conda-forge
 r-modelr                  0.1.10            r42hc72bb7e_0    conda-forge
 r-munsell                 0.5.0           r42hc72bb7e_1005    conda-forge
@@ -478,7 +479,7 @@ r-rsqlite                 2.2.18            r42h7525677_0    conda-forge
 r-rstudioapi              0.14              r42hc72bb7e_1    conda-forge
 r-rversions               2.1.2             r42hc72bb7e_1    conda-forge
 r-rvest                   1.0.3             r42hc72bb7e_1    conda-forge
-r-sass                    0.4.2             r42h7525677_1    conda-forge
+r-sass                    0.4.3             r42h7525677_0    conda-forge
 r-scales                  1.2.1             r42hc72bb7e_1    conda-forge
 r-selectr                 0.4_2             r42hc72bb7e_2    conda-forge
 r-sessioninfo             1.2.2             r42hc72bb7e_1    conda-forge
@@ -516,7 +517,7 @@ r-waldo                   0.4.0             r42hc72bb7e_1    conda-forge
 r-warp                    0.2.0             r42h06615bd_2    conda-forge
 r-whisker                 0.4               r42hc72bb7e_2    conda-forge
 r-withr                   2.5.0             r42hc72bb7e_1    conda-forge
-r-workflows               1.1.0             r42hc72bb7e_1    conda-forge
+r-workflows               1.1.2             r42hc72bb7e_0    conda-forge
 r-workflowsets            1.0.0             r42hc72bb7e_1    conda-forge
 r-xfun                    0.35              r42h7525677_0    conda-forge
 r-xml2                    1.3.3             r42h044e5c7_2    conda-forge
@@ -1114,7 +1115,7 @@ fastmap       "fastmap"       "1.1.0"
 fontawesome   "fontawesome"   "0.4.0"     
 forcats       "forcats"       "0.5.2"     
 foreach       "foreach"       "1.5.2"     
-forecast      "forecast"      "8.18"      
+forecast      "forecast"      "8.19"      
 fracdiff      "fracdiff"      "1.5-2"     
 fs            "fs"            "1.5.2"     
 furrr         "furrr"         "0.3.1"     
@@ -1156,7 +1157,7 @@ iterators     "iterators"     "1.0.14"
 jquerylib     "jquerylib"     "0.1.4"     
 jsonlite      "jsonlite"      "1.8.3"     
 KernSmooth    "KernSmooth"    "2.23-20"   
-knitr         "knitr"         "1.40"      
+knitr         "knitr"         "1.41"      
 labeling      "labeling"      "0.4.2"     
 later         "later"         "1.2.0"     
 lattice       "lattice"       "0.20-45"   
@@ -1175,6 +1176,7 @@ mgcv          "mgcv"          "1.8-41"
 mime          "mime"          "0.12"      
 miniUI        "miniUI"        "0.1.1.1"   
 modeldata     "modeldata"     "1.0.1"     
+modelenv      "modelenv"      "0.1.0"     
 ModelMetrics  "ModelMetrics"  "1.2.2.2"   
 modelr        "modelr"        "0.1.10"    
 munsell       "munsell"       "0.5.0"     
@@ -1238,7 +1240,7 @@ RSQLite       "RSQLite"       "2.2.18"
 rstudioapi    "rstudioapi"    "0.14"      
 rversions     "rversions"     "2.1.2"     
 rvest         "rvest"         "1.0.3"     
-sass          "sass"          "0.4.2"     
+sass          "sass"          "0.4.3"     
 scales        "scales"        "1.2.1"     
 selectr       "selectr"       "0.4-2"     
 sessioninfo   "sessioninfo"   "1.2.2"     
@@ -1282,7 +1284,7 @@ waldo         "waldo"         "0.4.0"
 warp          "warp"          "0.2.0"     
 whisker       "whisker"       "0.4"       
 withr         "withr"         "2.5.0"     
-workflows     "workflows"     "1.1.0"     
+workflows     "workflows"     "1.1.2"     
 workflowsets  "workflowsets"  "1.0.0"     
 xfun          "xfun"          "0.35"      
 xml2          "xml2"          "1.3.3"     
@@ -1304,10 +1306,10 @@ Julia Version 1.8.3
 Commit 0434deb161e (2022-11-14 20:14 UTC)
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 2 × Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+  CPU: 2 × Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz
   WORD_SIZE: 64
   LIBM: libopenlibm
-  LLVM: libLLVM-13.0.1 (ORCJIT, icelake-server)
+  LLVM: libLLVM-13.0.1 (ORCJIT, broadwell)
   Threads: 1 on 2 virtual cores
 Environment:
   JULIA_DEPOT_PATH = /opt/julia

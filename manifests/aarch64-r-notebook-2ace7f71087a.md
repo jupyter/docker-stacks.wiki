@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-11-18T14:22:11Z
+* Build datetime: 2022-11-21T03:42:41Z
 * Docker image: jupyter/r-notebook:2ace7f71087a
 * Docker image size: 2.61GB
 * Git commit SHA: [2ace7f71087a09e9a21f2ecb757bf8a5d9cd164d](https://github.com/jupyter/docker-stacks/commit/2ace7f71087a09e9a21f2ecb757bf8a5d9cd164d)
@@ -63,7 +63,7 @@ backcall                  0.2.0              pyh9f0ad1d_0    conda-forge
 backports                 1.0                        py_2    conda-forge
 backports.functools_lru_cache 1.6.4              pyhd8ed1ab_0    conda-forge
 beautifulsoup4            4.11.1             pyha770c72_0    conda-forge
-binutils_impl_linux-aarch64 2.39                 hb04425f_0    conda-forge
+binutils_impl_linux-aarch64 2.39                 h48546ad_1    conda-forge
 binutils_linux-aarch64    2.39                h489c705_11    conda-forge
 bleach                    5.0.1              pyhd8ed1ab_0    conda-forge
 blinker                   1.5                pyhd8ed1ab_0    conda-forge
@@ -135,7 +135,7 @@ jupyterlab_server         2.16.3             pyhd8ed1ab_0    conda-forge
 kernel-headers_linux-aarch64 4.18.0              h5b4a56d_13    conda-forge
 keyutils                  1.6.1                h4e544f5_0    conda-forge
 krb5                      1.19.3               h7c456eb_0    conda-forge
-ld_impl_linux-aarch64     2.39                 ha75b1e8_0    conda-forge
+ld_impl_linux-aarch64     2.39                 h16cd69b_1    conda-forge
 lerc                      4.0.0                h4de3ea5_0    conda-forge
 libarchive                3.5.2                h37be732_1    conda-forge
 libblas                   3.9.0           16_linuxaarch64_openblas    conda-forge

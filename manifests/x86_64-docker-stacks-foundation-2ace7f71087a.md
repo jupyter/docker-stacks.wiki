@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-11-18T14:05:36Z
+* Build datetime: 2022-11-21T03:26:31Z
 * Docker image: jupyter/docker-stacks-foundation:2ace7f71087a
 * Docker image size: 366MB
 * Git commit SHA: [2ace7f71087a09e9a21f2ecb757bf8a5d9cd164d](https://github.com/jupyter/docker-stacks/commit/2ace7f71087a09e9a21f2ecb757bf8a5d9cd164d)
@@ -68,7 +68,7 @@ idna                      3.4                pyhd8ed1ab_0    conda-forge
 jupyter_core              5.0.0           py310hff52083_0    conda-forge
 keyutils                  1.6.1                h166bdaf_0    conda-forge
 krb5                      1.19.3               h08a2579_0    conda-forge
-ld_impl_linux-64          2.39                 hc81fddc_0    conda-forge
+ld_impl_linux-64          2.39                 hcc3a1bd_1    conda-forge
 libarchive                3.5.2                hada088e_3    conda-forge
 libcurl                   7.86.0               h2283fc2_1    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-12-11T08:07:47Z
+* Build datetime: 2022-12-12T03:44:15Z
 * Docker image: jupyter/datascience-notebook:08d6f2287049
 * Docker image size: 4.56GB
 * Git commit SHA: [08d6f2287049fd3a03b127682fd4a4a31fc6ea4c](https://github.com/jupyter/docker-stacks/commit/08d6f2287049fd3a03b127682fd4a4a31fc6ea4c)
@@ -352,7 +352,7 @@ r-devtools                2.4.5             r42hc72bb7e_1    conda-forge
 r-dials                   1.1.0             r42hc72bb7e_1    conda-forge
 r-dicedesign              1.9               r42h06615bd_1    conda-forge
 r-diffobj                 0.3.5             r42h06615bd_1    conda-forge
-r-digest                  0.6.30            r42h7525677_0    conda-forge
+r-digest                  0.6.31            r42h38f115c_0    conda-forge
 r-downlit                 0.4.2             r42hc72bb7e_1    conda-forge
 r-dplyr                   1.0.10            r42h7525677_1    conda-forge
 r-dtplyr                  1.2.2             r42hc72bb7e_2    conda-forge
@@ -1109,7 +1109,7 @@ devtools      "devtools"      "2.4.5"
 dials         "dials"         "1.1.0"     
 DiceDesign    "DiceDesign"    "1.9"       
 diffobj       "diffobj"       "0.3.5"     
-digest        "digest"        "0.6.30"    
+digest        "digest"        "0.6.31"    
 downlit       "downlit"       "0.4.2"     
 dplyr         "dplyr"         "1.0.10"    
 dtplyr        "dtplyr"        "1.2.2"     
@@ -1314,10 +1314,10 @@ Julia Version 1.8.3
 Commit 0434deb161e (2022-11-14 20:14 UTC)
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 2 × Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+  CPU: 2 × Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz
   WORD_SIZE: 64
   LIBM: libopenlibm
-  LLVM: libLLVM-13.0.1 (ORCJIT, icelake-server)
+  LLVM: libLLVM-13.0.1 (ORCJIT, broadwell)
   Threads: 1 on 2 virtual cores
 Environment:
   JULIA_DEPOT_PATH = /opt/julia

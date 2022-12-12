@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2022-12-11T08:23:33Z
+* Build datetime: 2022-12-12T04:09:43Z
 * Docker image: jupyter/all-spark-notebook:08d6f2287049
 * Docker image size: 5.03GB
 * Git commit SHA: [08d6f2287049fd3a03b127682fd4a4a31fc6ea4c](https://github.com/jupyter/docker-stacks/commit/08d6f2287049fd3a03b127682fd4a4a31fc6ea4c)
@@ -352,7 +352,7 @@ r-crayon                  1.5.2             r42hc72bb7e_1    conda-forge
 r-curl                    4.3.3             r42h8e445f0_1    conda-forge
 r-dbi                     1.1.3             r42hc72bb7e_1    conda-forge
 r-dbplyr                  2.2.1             r42hc72bb7e_1    conda-forge
-r-digest                  0.6.30            r42h526691d_0    conda-forge
+r-digest                  0.6.31            r42he0e9005_0    conda-forge
 r-dplyr                   1.0.10            r42h526691d_1    conda-forge
 r-ellipsis                0.3.2             r42h8e445f0_1    conda-forge
 r-evaluate                0.18              r42hc72bb7e_0    conda-forge
@@ -986,7 +986,7 @@ curl         "curl"         "4.3.3"
 datasets     "datasets"     "4.2.2"   
 DBI          "DBI"          "1.1.3"   
 dbplyr       "dbplyr"       "2.2.1"   
-digest       "digest"       "0.6.30"  
+digest       "digest"       "0.6.31"  
 dplyr        "dplyr"        "1.0.10"  
 ellipsis     "ellipsis"     "0.3.2"   
 evaluate     "evaluate"     "0.18"    

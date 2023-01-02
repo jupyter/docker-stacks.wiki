@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-01-01T09:43:50Z
+* Build datetime: 2023-01-02T03:42:41Z
 * Docker image: jupyter/datascience-notebook:c9ac681f8f93
 * Docker image size: 4.56GB
 * Git commit SHA: [c9ac681f8f93de226952c784acd591c8e3296a61](https://github.com/jupyter/docker-stacks/commit/c9ac681f8f93de226952c784acd591c8e3296a61)
@@ -150,7 +150,7 @@ icu                       70.1                 h27087fc_0    conda-forge
 idna                      3.4                pyhd8ed1ab_0    conda-forge
 imagecodecs               2022.12.24      py310h17758e3_0    conda-forge
 imageio                   2.23.0             pyhfa7a67d_0    conda-forge
-importlib-metadata        5.2.0              pyha770c72_0    conda-forge
+importlib-metadata        6.0.0              pyha770c72_0    conda-forge
 importlib_resources       5.10.1             pyhd8ed1ab_1    conda-forge
 ipykernel                 6.19.4             pyh210e3f2_0    conda-forge
 ipympl                    0.9.2              pyhd8ed1ab_0    conda-forge
@@ -1314,10 +1314,10 @@ Julia Version 1.8.3
 Commit 0434deb161e (2022-11-14 20:14 UTC)
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 2 × Intel(R) Xeon(R) Platinum 8272CL CPU @ 2.60GHz
+  CPU: 2 × Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
   WORD_SIZE: 64
   LIBM: libopenlibm
-  LLVM: libLLVM-13.0.1 (ORCJIT, skylake-avx512)
+  LLVM: libLLVM-13.0.1 (ORCJIT, icelake-server)
   Threads: 1 on 2 virtual cores
 Environment:
   JULIA_DEPOT_PATH = /opt/julia

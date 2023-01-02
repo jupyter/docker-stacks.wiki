@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-01-01T09:40:55Z
+* Build datetime: 2023-01-02T03:39:55Z
 * Docker image: jupyter/tensorflow-notebook:c9ac681f8f93
 * Docker image size: 4.03GB
 * Git commit SHA: [c9ac681f8f93de226952c784acd591c8e3296a61](https://github.com/jupyter/docker-stacks/commit/c9ac681f8f93de226952c784acd591c8e3296a61)
@@ -143,7 +143,7 @@ icu                       70.1                 h27087fc_0    conda-forge
 idna                      3.4                pyhd8ed1ab_0    conda-forge
 imagecodecs               2022.12.24      py310h17758e3_0    conda-forge
 imageio                   2.23.0             pyhfa7a67d_0    conda-forge
-importlib-metadata        5.2.0              pyha770c72_0    conda-forge
+importlib-metadata        6.0.0              pyha770c72_0    conda-forge
 importlib_resources       5.10.1             pyhd8ed1ab_1    conda-forge
 ipykernel                 6.19.4             pyh210e3f2_0    conda-forge
 ipympl                    0.9.2              pyhd8ed1ab_0    conda-forge

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-01-01T09:12:18Z
+* Build datetime: 2023-01-02T03:07:26Z
 * Docker image: jupyter/base-notebook:c9ac681f8f93
 * Docker image size: 839MB
 * Git commit SHA: [c9ac681f8f93de226952c784acd591c8e3296a61](https://github.com/jupyter/docker-stacks/commit/c9ac681f8f93de226952c784acd591c8e3296a61)
@@ -90,7 +90,7 @@ fmt                       9.1.0                hdd96247_0    conda-forge
 greenlet                  2.0.1           py310h130cc07_0    conda-forge
 icu                       70.1                 ha18d298_0    conda-forge
 idna                      3.4                pyhd8ed1ab_0    conda-forge
-importlib-metadata        5.2.0              pyha770c72_0    conda-forge
+importlib-metadata        6.0.0              pyha770c72_0    conda-forge
 importlib_resources       5.10.1             pyhd8ed1ab_1    conda-forge
 ipykernel                 6.19.4             pyh210e3f2_0    conda-forge
 ipython                   8.7.0              pyh41d4057_0    conda-forge

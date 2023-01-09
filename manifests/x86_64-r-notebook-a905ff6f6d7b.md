@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-01-04T06:46:55Z
+* Build datetime: 2023-01-09T03:24:08Z
 * Docker image: jupyter/r-notebook:a905ff6f6d7b
 * Docker image size: 2.7GB
 * Git commit SHA: [a905ff6f6d7b5e89e75ba603c9b4802a15b7d88f](https://github.com/jupyter/docker-stacks/commit/a905ff6f6d7b5e89e75ba603c9b4802a15b7d88f)
@@ -91,7 +91,7 @@ conda-package-streaming   0.7.0              pyhd8ed1ab_1    conda-forge
 configurable-http-proxy   4.5.3                he2f69ee_3    conda-forge
 cryptography              39.0.0          py310h34c0648_0    conda-forge
 curl                      7.87.0               hdc1c0ab_0    conda-forge
-debugpy                   1.6.4           py310hd8f1fbe_0    conda-forge
+debugpy                   1.6.5           py310heca2aa9_0    conda-forge
 decorator                 5.1.1              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 entrypoints               0.4                pyhd8ed1ab_0    conda-forge
@@ -289,7 +289,7 @@ r-fastmap                 1.1.0             r42h7525677_1    conda-forge
 r-fontawesome             0.4.0             r42hc72bb7e_0    conda-forge
 r-forcats                 0.5.2             r42hc72bb7e_1    conda-forge
 r-foreach                 1.5.2             r42hc72bb7e_1    conda-forge
-r-forecast                8.19              r42h37cf8d7_0    conda-forge
+r-forecast                8.20              r42hbf9dc1e_0    conda-forge
 r-fracdiff                1.5_2             r42h64d53c3_0    conda-forge
 r-fs                      1.5.2             r42h7525677_2    conda-forge
 r-furrr                   0.3.1             r42hc72bb7e_1    conda-forge
@@ -314,7 +314,7 @@ r-hexbin                  1.28.2            r42h8da6f51_1    conda-forge
 r-highr                   0.10              r42hc72bb7e_0    conda-forge
 r-hms                     1.1.2             r42hc72bb7e_1    conda-forge
 r-htmltools               0.5.4             r42h38f115c_0    conda-forge
-r-htmlwidgets             1.6.0             r42hc72bb7e_0    conda-forge
+r-htmlwidgets             1.6.1             r42hc72bb7e_0    conda-forge
 r-httpuv                  1.6.7             r42h38f115c_0    conda-forge
 r-httr                    1.4.4             r42hc72bb7e_1    conda-forge
 r-ids                     1.0.1             r42hc72bb7e_2    conda-forge
@@ -332,7 +332,7 @@ r-knitr                   1.41              r42hc72bb7e_0    conda-forge
 r-labeling                0.4.2             r42hc72bb7e_2    conda-forge
 r-later                   1.3.0             r42h7525677_1    conda-forge
 r-lattice                 0.20_45           r42h06615bd_1    conda-forge
-r-lava                    1.7.0             r42hc72bb7e_0    conda-forge
+r-lava                    1.7.1             r42hc72bb7e_0    conda-forge
 r-lhs                     1.1.6             r42h38f115c_0    conda-forge
 r-lifecycle               1.0.3             r42hc72bb7e_1    conda-forge
 r-listenv                 0.9.0             r42hc72bb7e_0    conda-forge
@@ -430,7 +430,7 @@ r-tidyr                   1.2.1             r42h7525677_1    conda-forge
 r-tidyselect              1.2.0             r42hc72bb7e_0    conda-forge
 r-tidyverse               1.3.2             r42hc72bb7e_1    conda-forge
 r-timechange              0.1.1             r42h38f115c_1    conda-forge
-r-timedate                4021.107          r42hc72bb7e_0    conda-forge
+r-timedate                4022.108          r42hc72bb7e_0    conda-forge
 r-tinytex                 0.43              r42hc72bb7e_0    conda-forge
 r-tseries                 0.10_52           r42hd009a43_0    conda-forge
 r-ttr                     0.24.3            r42h06615bd_1    conda-forge
@@ -595,8 +595,8 @@ libcrypt-dev/now 1:4.4.27-1 amd64 [installed,local]
 libcrypt1/now 1:4.4.27-1 amd64 [installed,local]
 libctf-nobfd0/now 2.38-4ubuntu2.1 amd64 [installed,local]
 libctf0/now 2.38-4ubuntu2.1 amd64 [installed,local]
-libcurl3-gnutls/now 7.81.0-1ubuntu1.6 amd64 [installed,local]
-libcurl4/now 7.81.0-1ubuntu1.6 amd64 [installed,local]
+libcurl3-gnutls/now 7.81.0-1ubuntu1.7 amd64 [installed,local]
+libcurl4/now 7.81.0-1ubuntu1.7 amd64 [installed,local]
 libdatrie1/now 0.2.13-2 amd64 [installed,local]
 libdb5.3/now 5.3.28+dfsg1-0.8ubuntu3 amd64 [installed,local]
 libdebconfclient0/now 0.261ubuntu1 amd64 [installed,local]
@@ -686,8 +686,8 @@ libpython3.10-stdlib/now 3.10.6-1~22.04.2 amd64 [installed,local]
 libquadmath0/now 12.1.0-2ubuntu1~22.04 amd64 [installed,local]
 libreadline8/now 8.1.2-1 amd64 [installed,local]
 librtmp1/now 2.4+20151223.gitfa8646d.1-2build4 amd64 [installed,local]
-libsasl2-2/now 2.1.27+dfsg2-3ubuntu1 amd64 [installed,local]
-libsasl2-modules-db/now 2.1.27+dfsg2-3ubuntu1 amd64 [installed,local]
+libsasl2-2/now 2.1.27+dfsg2-3ubuntu1.1 amd64 [installed,local]
+libsasl2-modules-db/now 2.1.27+dfsg2-3ubuntu1.1 amd64 [installed,local]
 libseccomp2/now 2.5.3-2ubuntu2 amd64 [installed,local]
 libselinux1/now 3.3-1build2 amd64 [installed,local]
 libsemanage-common/now 3.3-1build2 all [installed,local]
@@ -740,7 +740,7 @@ libxt6/now 1:1.2.1-1 amd64 [installed,local]
 libxxhash0/now 0.8.1-1 amd64 [installed,local]
 libzstd1/now 1.4.8+dfsg-3build1 amd64 [installed,local]
 libzzip-0-13/now 0.13.72+dfsg.1-1.1 amd64 [installed,local]
-linux-libc-dev/now 5.15.0-56.62 amd64 [installed,local]
+linux-libc-dev/now 5.15.0-57.63 amd64 [installed,local]
 locales/now 2.35-0ubuntu3.1 all [installed,local]
 login/now 1:4.8.1-2ubuntu2.1 amd64 [installed,local]
 logsave/now 1.46.5-2ubuntu1.1 amd64 [installed,local]
@@ -878,7 +878,7 @@ fastmap       "fastmap"       "1.1.0"
 fontawesome   "fontawesome"   "0.4.0"     
 forcats       "forcats"       "0.5.2"     
 foreach       "foreach"       "1.5.2"     
-forecast      "forecast"      "8.19"      
+forecast      "forecast"      "8.20"      
 fracdiff      "fracdiff"      "1.5-2"     
 fs            "fs"            "1.5.2"     
 furrr         "furrr"         "0.3.1"     
@@ -906,7 +906,7 @@ hexbin        "hexbin"        "1.28.2"
 highr         "highr"         "0.10"      
 hms           "hms"           "1.1.2"     
 htmltools     "htmltools"     "0.5.4"     
-htmlwidgets   "htmlwidgets"   "1.6.0"     
+htmlwidgets   "htmlwidgets"   "1.6.1"     
 httpuv        "httpuv"        "1.6.7"     
 httr          "httr"          "1.4.4"     
 ids           "ids"           "1.0.1"     
@@ -924,7 +924,7 @@ knitr         "knitr"         "1.41"
 labeling      "labeling"      "0.4.2"     
 later         "later"         "1.3.0"     
 lattice       "lattice"       "0.20-45"   
-lava          "lava"          "1.7.0"     
+lava          "lava"          "1.7.1"     
 lhs           "lhs"           "1.1.6"     
 lifecycle     "lifecycle"     "1.0.3"     
 listenv       "listenv"       "0.9.0"     
@@ -1028,7 +1028,7 @@ tidyr         "tidyr"         "1.2.1"
 tidyselect    "tidyselect"    "1.2.0"     
 tidyverse     "tidyverse"     "1.3.2"     
 timechange    "timechange"    "0.1.1"     
-timeDate      "timeDate"      "4021.107"  
+timeDate      "timeDate"      "4022.108"  
 tinytex       "tinytex"       "0.43"      
 tools         "tools"         "4.2.2"     
 tseries       "tseries"       "0.10-52"   

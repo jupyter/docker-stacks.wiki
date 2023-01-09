@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-01-04T06:44:06Z
+* Build datetime: 2023-01-09T03:23:41Z
 * Docker image: jupyter/r-notebook:a905ff6f6d7b
 * Docker image size: 2.62GB
 * Git commit SHA: [a905ff6f6d7b5e89e75ba603c9b4802a15b7d88f](https://github.com/jupyter/docker-stacks/commit/a905ff6f6d7b5e89e75ba603c9b4802a15b7d88f)
@@ -45,7 +45,7 @@ Python 3.10.8
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-aarch64
-             user-agent : conda/22.11.1 requests/2.28.1 CPython/3.10.8 Linux/5.15.0-1025-oracle ubuntu/22.04.1 glibc/2.35
+             user-agent : conda/22.11.1 requests/2.28.1 CPython/3.10.8 Linux/5.15.0-1026-oracle ubuntu/22.04.1 glibc/2.35
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -91,7 +91,7 @@ conda-package-streaming   0.7.0              pyhd8ed1ab_1    conda-forge
 configurable-http-proxy   4.5.4                hcdd88fd_0    conda-forge
 cryptography              39.0.0          py310h991fadd_0    conda-forge
 curl                      7.86.0               h8fd98b7_1    conda-forge
-debugpy                   1.6.4           py310h130cc07_0    conda-forge
+debugpy                   1.6.5           py310hbc44c02_0    conda-forge
 decorator                 5.1.1              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 entrypoints               0.4                pyhd8ed1ab_0    conda-forge
@@ -556,8 +556,8 @@ libcrypt-dev/now 1:4.4.27-1 arm64 [installed,local]
 libcrypt1/now 1:4.4.27-1 arm64 [installed,local]
 libctf-nobfd0/now 2.38-4ubuntu2.1 arm64 [installed,local]
 libctf0/now 2.38-4ubuntu2.1 arm64 [installed,local]
-libcurl3-gnutls/now 7.81.0-1ubuntu1.6 arm64 [installed,local]
-libcurl4/now 7.81.0-1ubuntu1.6 arm64 [installed,local]
+libcurl3-gnutls/now 7.81.0-1ubuntu1.7 arm64 [installed,local]
+libcurl4/now 7.81.0-1ubuntu1.7 arm64 [installed,local]
 libdatrie1/now 0.2.13-2 arm64 [installed,local]
 libdb5.3/now 5.3.28+dfsg1-0.8ubuntu3 arm64 [installed,local]
 libdebconfclient0/now 0.261ubuntu1 arm64 [installed,local]
@@ -647,8 +647,8 @@ libpython3.10-minimal/now 3.10.6-1~22.04.2 arm64 [installed,local]
 libpython3.10-stdlib/now 3.10.6-1~22.04.2 arm64 [installed,local]
 libreadline8/now 8.1.2-1 arm64 [installed,local]
 librtmp1/now 2.4+20151223.gitfa8646d.1-2build4 arm64 [installed,local]
-libsasl2-2/now 2.1.27+dfsg2-3ubuntu1 arm64 [installed,local]
-libsasl2-modules-db/now 2.1.27+dfsg2-3ubuntu1 arm64 [installed,local]
+libsasl2-2/now 2.1.27+dfsg2-3ubuntu1.1 arm64 [installed,local]
+libsasl2-modules-db/now 2.1.27+dfsg2-3ubuntu1.1 arm64 [installed,local]
 libseccomp2/now 2.5.3-2ubuntu2 arm64 [installed,local]
 libselinux1/now 3.3-1build2 arm64 [installed,local]
 libsemanage-common/now 3.3-1build2 all [installed,local]
@@ -700,7 +700,7 @@ libxt6/now 1:1.2.1-1 arm64 [installed,local]
 libxxhash0/now 0.8.1-1 arm64 [installed,local]
 libzstd1/now 1.4.8+dfsg-3build1 arm64 [installed,local]
 libzzip-0-13/now 0.13.72+dfsg.1-1.1 arm64 [installed,local]
-linux-libc-dev/now 5.15.0-56.62 arm64 [installed,local]
+linux-libc-dev/now 5.15.0-57.63 arm64 [installed,local]
 locales/now 2.35-0ubuntu3.1 all [installed,local]
 login/now 1:4.8.1-2ubuntu2.1 arm64 [installed,local]
 logsave/now 1.46.5-2ubuntu1.1 arm64 [installed,local]

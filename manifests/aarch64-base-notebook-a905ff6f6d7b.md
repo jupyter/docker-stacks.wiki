@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-01-04T06:29:15Z
+* Build datetime: 2023-01-09T03:08:07Z
 * Docker image: jupyter/base-notebook:a905ff6f6d7b
 * Docker image size: 839MB
 * Git commit SHA: [a905ff6f6d7b5e89e75ba603c9b4802a15b7d88f](https://github.com/jupyter/docker-stacks/commit/a905ff6f6d7b5e89e75ba603c9b4802a15b7d88f)
@@ -45,7 +45,7 @@ Python 3.10.8
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-aarch64
-             user-agent : conda/22.11.1 requests/2.28.1 CPython/3.10.8 Linux/5.15.0-1025-oracle ubuntu/22.04.1 glibc/2.35
+             user-agent : conda/22.11.1 requests/2.28.1 CPython/3.10.8 Linux/5.15.0-1026-oracle ubuntu/22.04.1 glibc/2.35
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -85,7 +85,7 @@ conda-package-handling    2.0.2              pyh38be061_0    conda-forge
 conda-package-streaming   0.7.0              pyhd8ed1ab_1    conda-forge
 configurable-http-proxy   4.5.3                hc2da131_3    conda-forge
 cryptography              39.0.0          py310he4ba0b1_0    conda-forge
-debugpy                   1.6.4           py310h130cc07_0    conda-forge
+debugpy                   1.6.5           py310hbc44c02_0    conda-forge
 decorator                 5.1.1              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 entrypoints               0.4                pyhd8ed1ab_0    conda-forge

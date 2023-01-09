@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-01-04T06:25:34Z
+* Build datetime: 2023-01-09T03:04:20Z
 * Docker image: jupyter/docker-stacks-foundation:a905ff6f6d7b
 * Docker image size: 317MB
 * Git commit SHA: [a905ff6f6d7b5e89e75ba603c9b4802a15b7d88f](https://github.com/jupyter/docker-stacks/commit/a905ff6f6d7b5e89e75ba603c9b4802a15b7d88f)
@@ -45,7 +45,7 @@ Python 3.10.8
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-aarch64
-             user-agent : conda/22.11.1 requests/2.28.1 CPython/3.10.8 Linux/5.15.0-1025-oracle ubuntu/22.04.1 glibc/2.35
+             user-agent : conda/22.11.1 requests/2.28.1 CPython/3.10.8 Linux/5.15.0-1026-oracle ubuntu/22.04.1 glibc/2.35
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False

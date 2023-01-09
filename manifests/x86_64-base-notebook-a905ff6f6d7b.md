@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-01-04T06:31:11Z
+* Build datetime: 2023-01-09T03:09:07Z
 * Docker image: jupyter/base-notebook:a905ff6f6d7b
 * Docker image size: 978MB
 * Git commit SHA: [a905ff6f6d7b5e89e75ba603c9b4802a15b7d88f](https://github.com/jupyter/docker-stacks/commit/a905ff6f6d7b5e89e75ba603c9b4802a15b7d88f)
@@ -86,7 +86,7 @@ conda-package-handling    2.0.2              pyh38be061_0    conda-forge
 conda-package-streaming   0.7.0              pyhd8ed1ab_1    conda-forge
 configurable-http-proxy   4.5.3                he2f69ee_3    conda-forge
 cryptography              39.0.0          py310h34c0648_0    conda-forge
-debugpy                   1.6.4           py310hd8f1fbe_0    conda-forge
+debugpy                   1.6.5           py310heca2aa9_0    conda-forge
 decorator                 5.1.1              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 entrypoints               0.4                pyhd8ed1ab_0    conda-forge

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-02-17T20:50:46Z
+* Build datetime: 2023-02-20T03:09:28Z
 * Docker image: jupyter/docker-stacks-foundation:cde8b4389ade
 * Docker image size: 356MB
 * Git commit SHA: [cde8b4389ade5d150180dd9f93408fb90bd4f1d6](https://github.com/jupyter/docker-stacks/commit/cde8b4389ade5d150180dd9f93408fb90bd4f1d6)
@@ -94,7 +94,7 @@ lzo                       2.10              h516909a_1000    conda-forge
 mamba                     1.3.1           py310h51d5547_1    conda-forge
 ncurses                   6.3                  h27087fc_1    conda-forge
 openssl                   3.0.8                h0b41bf4_0    conda-forge
-pip                       23.0               pyhd8ed1ab_0    conda-forge
+pip                       23.0.1             pyhd8ed1ab_0    conda-forge
 platformdirs              3.0.0              pyhd8ed1ab_0    conda-forge
 pluggy                    1.0.0              pyhd8ed1ab_5    conda-forge
 pybind11-abi              4                    hd8ed1ab_3    conda-forge

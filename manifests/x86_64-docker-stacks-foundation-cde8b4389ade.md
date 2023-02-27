@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-02-20T03:09:28Z
+* Build datetime: 2023-02-27T03:09:05Z
 * Docker image: jupyter/docker-stacks-foundation:cde8b4389ade
 * Docker image size: 356MB
 * Git commit SHA: [cde8b4389ade5d150180dd9f93408fb90bd4f1d6](https://github.com/jupyter/docker-stacks/commit/cde8b4389ade5d150180dd9f93408fb90bd4f1d6)
@@ -22,7 +22,7 @@ Python 3.10.9
      active environment : None
        user config file : /home/jovyan/.condarc
  populated config files : /opt/conda/.condarc
-          conda version : 22.11.1
+          conda version : 23.1.0
     conda-build version : not installed
          python version : 3.10.9.final.0
        virtual packages : __archspec=1=x86_64
@@ -39,7 +39,7 @@ Python 3.10.9
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/22.11.1 requests/2.28.2 CPython/3.10.9 Linux/5.15.0-1033-azure ubuntu/22.04.2 glibc/2.35
+             user-agent : conda/23.1.0 requests/2.28.2 CPython/3.10.9 Linux/5.15.0-1033-azure ubuntu/22.04.2 glibc/2.35
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -59,7 +59,7 @@ certifi                   2022.12.7          pyhd8ed1ab_0    conda-forge
 cffi                      1.15.1          py310h255011f_3    conda-forge
 charset-normalizer        2.1.1              pyhd8ed1ab_0    conda-forge
 colorama                  0.4.6              pyhd8ed1ab_0    conda-forge
-conda                     22.11.1         py310hff52083_1    conda-forge
+conda                     23.1.0          py310hff52083_0    conda-forge
 conda-package-handling    2.0.2              pyh38be061_0    conda-forge
 conda-package-streaming   0.7.0              pyhd8ed1ab_1    conda-forge
 cryptography              39.0.1          py310h34c0648_0    conda-forge
@@ -71,7 +71,7 @@ keyutils                  1.6.1                h166bdaf_0    conda-forge
 krb5                      1.20.1               h81ceb04_0    conda-forge
 ld_impl_linux-64          2.40                 h41732ed_0    conda-forge
 libarchive                3.6.2                h3d51595_0    conda-forge
-libcurl                   7.88.0               hdc1c0ab_0    conda-forge
+libcurl                   7.88.1               hdc1c0ab_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
 libev                     4.33                 h516909a_1    conda-forge
 libffi                    3.4.2                h7f98852_5    conda-forge
@@ -110,7 +110,7 @@ reproc-cpp                14.2.4               hcb278e6_0    conda-forge
 requests                  2.28.2             pyhd8ed1ab_0    conda-forge
 ruamel.yaml               0.17.21         py310h5764c6d_2    conda-forge
 ruamel.yaml.clib          0.2.7           py310h1fa729e_1    conda-forge
-setuptools                67.3.2             pyhd8ed1ab_0    conda-forge
+setuptools                67.4.0             pyhd8ed1ab_0    conda-forge
 tk                        8.6.12               h27826a3_0    conda-forge
 toolz                     0.12.0             pyhd8ed1ab_0    conda-forge
 tqdm                      4.64.1             pyhd8ed1ab_0    conda-forge

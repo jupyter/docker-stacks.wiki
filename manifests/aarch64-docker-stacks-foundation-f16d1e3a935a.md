@@ -1,0 +1,262 @@
+# Build manifest for image: docker-stacks-foundation:f16d1e3a935a
+
+## Build Info
+
+* Build datetime: 2023-03-03T19:42:20Z
+* Docker image: jupyter/docker-stacks-foundation:f16d1e3a935a
+* Docker image size: 316MB
+* Git commit SHA: [f16d1e3a935aa7efc7a512608b5664e2bc5ef239](https://github.com/jupyter/docker-stacks/commit/f16d1e3a935aa7efc7a512608b5664e2bc5ef239)
+* Git commit message:
+```
+Update docker_healthcheck.py (#1882)
+
+* Update docker_healthcheck.py
+
+This does not (always) work. Sometimes, other JSON files appear in the directory, like this kernel-xxx file
+
+jpserver-6.json
+jpserver-6-open.html
+kernel-374f4977-29fc-43e0-8a48-231f6980fdab.json
+
+changing the glob expression to something like "jpserver*.json" instead of simply "*.json" should solve the problem (at least in my case, I checked with a quick patch on a live container, the healthcheck immediately turned 'healthy' again...)
+
+* Update base-notebook/docker_healthcheck.py
+
+* Update docker_healthcheck.py
+
+---------
+
+Co-authored-by: Ayaz Salikhov <mathbunnyru@users.noreply.github.com>
+```
+
+## Python Packages
+
+```
+Python 3.10.9
+```
+
+```
+
+     active environment : None
+       user config file : /home/jovyan/.condarc
+ populated config files : /opt/conda/.condarc
+          conda version : 23.1.0
+    conda-build version : not installed
+         python version : 3.10.9.final.0
+       virtual packages : __archspec=1=aarch64
+                          __glibc=2.35=0
+                          __linux=5.15.0=0
+                          __unix=0=0
+       base environment : /opt/conda  (writable)
+      conda av data dir : /opt/conda/etc/conda
+  conda av metadata url : None
+           channel URLs : https://conda.anaconda.org/conda-forge/linux-aarch64
+                          https://conda.anaconda.org/conda-forge/noarch
+          package cache : /opt/conda/pkgs
+                          /home/jovyan/.conda/pkgs
+       envs directories : /opt/conda/envs
+                          /home/jovyan/.conda/envs
+               platform : linux-aarch64
+             user-agent : conda/23.1.0 requests/2.28.2 CPython/3.10.9 Linux/5.15.0-1030-oracle ubuntu/22.04.2 glibc/2.35
+                UID:GID : 1000:100
+             netrc file : None
+           offline mode : False
+```
+
+```
+# packages in environment at /opt/conda:
+#
+# Name                    Version                   Build  Channel
+_openmp_mutex             4.5                       2_gnu    conda-forge
+brotlipy                  0.7.0           py310h761cc84_1005    conda-forge
+bzip2                     1.0.8                hf897c2e_4    conda-forge
+c-ares                    1.18.1               hf897c2e_0    conda-forge
+ca-certificates           2022.12.7            h4fd8a4c_0    conda-forge
+certifi                   2022.12.7          pyhd8ed1ab_0    conda-forge
+cffi                      1.15.1          py310hf0c4615_3    conda-forge
+charset-normalizer        2.1.1              pyhd8ed1ab_0    conda-forge
+colorama                  0.4.6              pyhd8ed1ab_0    conda-forge
+conda                     23.1.0          py310h4c7bcd0_0    conda-forge
+conda-package-handling    2.0.2              pyh38be061_0    conda-forge
+conda-package-streaming   0.7.0              pyhd8ed1ab_1    conda-forge
+cryptography              39.0.2          py310he4ba0b1_0    conda-forge
+fmt                       9.1.0                hdd96247_0    conda-forge
+icu                       70.1                 ha18d298_0    conda-forge
+idna                      3.4                pyhd8ed1ab_0    conda-forge
+jupyter_core              5.2.0           py310h4c7bcd0_0    conda-forge
+keyutils                  1.6.1                h4e544f5_0    conda-forge
+krb5                      1.20.1               h113d92e_0    conda-forge
+ld_impl_linux-aarch64     2.40                 h2d8c526_0    conda-forge
+libarchive                3.6.2                hc81d4a0_0    conda-forge
+libcurl                   7.88.1               h6ad7c7a_0    conda-forge
+libedit                   3.1.20191231         he28a2e2_2    conda-forge
+libev                     4.33                 h516909a_1    conda-forge
+libffi                    3.4.2                h3557bc0_5    conda-forge
+libgcc-ng                 12.2.0              h607ecd0_19    conda-forge
+libgomp                   12.2.0              h607ecd0_19    conda-forge
+libiconv                  1.17                 h9cdd2b7_0    conda-forge
+libmamba                  1.3.1                h4a4fd89_1    conda-forge
+libmambapy                1.3.1           py310hbc2a718_1    conda-forge
+libnghttp2                1.52.0               h250e5c5_0    conda-forge
+libnsl                    2.0.0                hf897c2e_0    conda-forge
+libsolv                   0.7.23               h3cb9bc8_0    conda-forge
+libsqlite                 3.40.0               hf9034f9_0    conda-forge
+libssh2                   1.10.0               he5a64b1_3    conda-forge
+libstdcxx-ng              12.2.0              hc13a102_19    conda-forge
+libuuid                   2.32.1            hf897c2e_1000    conda-forge
+libxml2                   2.10.3               h249b6dd_0    conda-forge
+libzlib                   1.2.13               h4e544f5_4    conda-forge
+lz4-c                     1.9.4                hd600fc2_0    conda-forge
+lzo                       2.10              h516909a_1000    conda-forge
+mamba                     1.3.1           py310hcbdc16a_1    conda-forge
+ncurses                   6.3                  headf329_1    conda-forge
+openssl                   3.0.8                hb4cce97_0    conda-forge
+pip                       23.0.1             pyhd8ed1ab_0    conda-forge
+platformdirs              3.0.0              pyhd8ed1ab_0    conda-forge
+pluggy                    1.0.0              pyhd8ed1ab_5    conda-forge
+pybind11-abi              4                    hd8ed1ab_3    conda-forge
+pycosat                   0.6.4           py310h761cc84_1    conda-forge
+pycparser                 2.21               pyhd8ed1ab_0    conda-forge
+pyopenssl                 23.0.0             pyhd8ed1ab_0    conda-forge
+pysocks                   1.7.1              pyha2e5f31_6    conda-forge
+python                    3.10.9          ha43d526_0_cpython    conda-forge
+python_abi                3.10                    3_cp310    conda-forge
+readline                  8.1.2                h38e3740_0    conda-forge
+reproc                    14.2.4               hb4cce97_0    conda-forge
+reproc-cpp                14.2.4               hd600fc2_0    conda-forge
+requests                  2.28.2             pyhd8ed1ab_0    conda-forge
+ruamel.yaml               0.17.21         py310h761cc84_2    conda-forge
+ruamel.yaml.clib          0.2.7           py310hb89b984_1    conda-forge
+setuptools                67.4.0             pyhd8ed1ab_0    conda-forge
+tk                        8.6.12               hd8af866_0    conda-forge
+toolz                     0.12.0             pyhd8ed1ab_0    conda-forge
+tqdm                      4.64.1             pyhd8ed1ab_0    conda-forge
+traitlets                 5.9.0              pyhd8ed1ab_0    conda-forge
+typing-extensions         4.4.0                hd8ed1ab_0    conda-forge
+typing_extensions         4.4.0              pyha770c72_0    conda-forge
+tzdata                    2022g                h191b570_0    conda-forge
+urllib3                   1.26.14            pyhd8ed1ab_0    conda-forge
+wheel                     0.38.4             pyhd8ed1ab_0    conda-forge
+xz                        5.2.6                h9cdd2b7_0    conda-forge
+yaml-cpp                  0.7.0                h4de3ea5_2    conda-forge
+zstandard                 0.19.0          py310hde4b81c_1    conda-forge
+zstd                      1.5.2                h44f6412_6    conda-forge
+```
+
+## Apt Packages
+
+```
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Listing...
+adduser/now 3.118ubuntu5 all [installed,local]
+apt/now 2.4.8 arm64 [installed,local]
+base-files/now 12ubuntu4.3 arm64 [installed,local]
+base-passwd/now 3.5.52build1 arm64 [installed,local]
+bash/now 5.1-6ubuntu1 arm64 [installed,local]
+bsdutils/now 1:2.37.2-4ubuntu3 arm64 [installed,local]
+bzip2/now 1.0.8-5build1 arm64 [installed,local]
+ca-certificates/now 20211016ubuntu0.22.04.1 all [installed,local]
+coreutils/now 8.32-4.1ubuntu1 arm64 [installed,local]
+dash/now 0.5.11+git20210903+057cd650a4ed-3build1 arm64 [installed,local]
+debconf/now 1.5.79ubuntu1 all [installed,local]
+debianutils/now 5.5-1ubuntu2 arm64 [installed,local]
+diffutils/now 1:3.8-0ubuntu2 arm64 [installed,local]
+dpkg/now 1.21.1ubuntu2.1 arm64 [installed,local]
+e2fsprogs/now 1.46.5-2ubuntu1.1 arm64 [installed,local]
+findutils/now 4.8.0-1ubuntu3 arm64 [installed,local]
+gcc-12-base/now 12.1.0-2ubuntu1~22.04 arm64 [installed,local]
+gpgv/now 2.2.27-3ubuntu2.1 arm64 [installed,local]
+grep/now 3.7-1build1 arm64 [installed,local]
+gzip/now 1.10-4ubuntu4.1 arm64 [installed,local]
+hostname/now 3.23ubuntu2 arm64 [installed,local]
+init-system-helpers/now 1.62 all [installed,local]
+libacl1/now 2.3.1-1 arm64 [installed,local]
+libapt-pkg6.0/now 2.4.8 arm64 [installed,local]
+libattr1/now 1:2.5.1-1build1 arm64 [installed,local]
+libaudit-common/now 1:3.0.7-1build1 all [installed,local]
+libaudit1/now 1:3.0.7-1build1 arm64 [installed,local]
+libblkid1/now 2.37.2-4ubuntu3 arm64 [installed,local]
+libbz2-1.0/now 1.0.8-5build1 arm64 [installed,local]
+libc-bin/now 2.35-0ubuntu3.1 arm64 [installed,local]
+libc6/now 2.35-0ubuntu3.1 arm64 [installed,local]
+libcap-ng0/now 0.7.9-2.2build3 arm64 [installed,local]
+libcap2/now 1:2.44-1build3 arm64 [installed,local]
+libcom-err2/now 1.46.5-2ubuntu1.1 arm64 [installed,local]
+libcrypt1/now 1:4.4.27-1 arm64 [installed,local]
+libdb5.3/now 5.3.28+dfsg1-0.8ubuntu3 arm64 [installed,local]
+libdebconfclient0/now 0.261ubuntu1 arm64 [installed,local]
+libext2fs2/now 1.46.5-2ubuntu1.1 arm64 [installed,local]
+libffi8/now 3.4.2-4 arm64 [installed,local]
+libgcc-s1/now 12.1.0-2ubuntu1~22.04 arm64 [installed,local]
+libgcrypt20/now 1.9.4-3ubuntu3 arm64 [installed,local]
+libgmp10/now 2:6.2.1+dfsg-3ubuntu1 arm64 [installed,local]
+libgnutls30/now 3.7.3-4ubuntu1.2 arm64 [installed,local]
+libgpg-error0/now 1.43-3 arm64 [installed,local]
+libgssapi-krb5-2/now 1.19.2-2ubuntu0.1 arm64 [installed,local]
+libhogweed6/now 3.7.3-1build2 arm64 [installed,local]
+libidn2-0/now 2.3.2-2build1 arm64 [installed,local]
+libk5crypto3/now 1.19.2-2ubuntu0.1 arm64 [installed,local]
+libkeyutils1/now 1.6.1-2ubuntu3 arm64 [installed,local]
+libkrb5-3/now 1.19.2-2ubuntu0.1 arm64 [installed,local]
+libkrb5support0/now 1.19.2-2ubuntu0.1 arm64 [installed,local]
+liblz4-1/now 1.9.3-2build2 arm64 [installed,local]
+liblzma5/now 5.2.5-2ubuntu1 arm64 [installed,local]
+libmount1/now 2.37.2-4ubuntu3 arm64 [installed,local]
+libncurses6/now 6.3-2 arm64 [installed,local]
+libncursesw6/now 6.3-2 arm64 [installed,local]
+libnettle8/now 3.7.3-1build2 arm64 [installed,local]
+libnsl2/now 1.3.0-2build2 arm64 [installed,local]
+libp11-kit0/now 0.24.0-6build1 arm64 [installed,local]
+libpam-modules-bin/now 1.4.0-11ubuntu2.3 arm64 [installed,local]
+libpam-modules/now 1.4.0-11ubuntu2.3 arm64 [installed,local]
+libpam-runtime/now 1.4.0-11ubuntu2.3 all [installed,local]
+libpam0g/now 1.4.0-11ubuntu2.3 arm64 [installed,local]
+libpcre2-8-0/now 10.39-3ubuntu0.1 arm64 [installed,local]
+libpcre3/now 2:8.39-13ubuntu0.22.04.1 arm64 [installed,local]
+libprocps8/now 2:3.3.17-6ubuntu2 arm64 [installed,local]
+libpsl5/now 0.21.0-1.2build2 arm64 [installed,local]
+libseccomp2/now 2.5.3-2ubuntu2 arm64 [installed,local]
+libselinux1/now 3.3-1build2 arm64 [installed,local]
+libsemanage-common/now 3.3-1build2 all [installed,local]
+libsemanage2/now 3.3-1build2 arm64 [installed,local]
+libsepol2/now 3.3-1build1 arm64 [installed,local]
+libsmartcols1/now 2.37.2-4ubuntu3 arm64 [installed,local]
+libss2/now 1.46.5-2ubuntu1.1 arm64 [installed,local]
+libssl3/now 3.0.2-0ubuntu1.8 arm64 [installed,local]
+libstdc++6/now 12.1.0-2ubuntu1~22.04 arm64 [installed,local]
+libsystemd0/now 249.11-0ubuntu3.6 arm64 [installed,local]
+libtasn1-6/now 4.18.0-4build1 arm64 [installed,local]
+libtinfo6/now 6.3-2 arm64 [installed,local]
+libtirpc-common/now 1.3.2-2ubuntu0.1 all [installed,local]
+libtirpc3/now 1.3.2-2ubuntu0.1 arm64 [installed,local]
+libudev1/now 249.11-0ubuntu3.6 arm64 [installed,local]
+libunistring2/now 1.0-1 arm64 [installed,local]
+libuuid1/now 2.37.2-4ubuntu3 arm64 [installed,local]
+libxxhash0/now 0.8.1-1 arm64 [installed,local]
+libzstd1/now 1.4.8+dfsg-3build1 arm64 [installed,local]
+locales/now 2.35-0ubuntu3.1 all [installed,local]
+login/now 1:4.8.1-2ubuntu2.1 arm64 [installed,local]
+logsave/now 1.46.5-2ubuntu1.1 arm64 [installed,local]
+lsb-base/now 11.1.0ubuntu4 all [installed,local]
+mawk/now 1.3.4.20200120-3 arm64 [installed,local]
+mount/now 2.37.2-4ubuntu3 arm64 [installed,local]
+ncurses-base/now 6.3-2 all [installed,local]
+ncurses-bin/now 6.3-2 arm64 [installed,local]
+openssl/now 3.0.2-0ubuntu1.8 arm64 [installed,local]
+passwd/now 1:4.8.1-2ubuntu2.1 arm64 [installed,local]
+perl-base/now 5.34.0-3ubuntu1.1 arm64 [installed,local]
+procps/now 2:3.3.17-6ubuntu2 arm64 [installed,local]
+sed/now 4.8-1ubuntu2 arm64 [installed,local]
+sensible-utils/now 0.0.17 all [installed,local]
+sudo/now 1.9.9-1ubuntu2.3 arm64 [installed,local]
+sysvinit-utils/now 3.01-1ubuntu1 arm64 [installed,local]
+tar/now 1.34+dfsg-1ubuntu0.1.22.04.1 arm64 [installed,local]
+tini/now 0.19.0-1 arm64 [installed,local]
+ubuntu-keyring/now 2021.03.26 all [installed,local]
+usrmerge/now 25ubuntu2 all [installed,local]
+util-linux/now 2.37.2-4ubuntu3 arm64 [installed,local]
+wget/now 1.21.2-2ubuntu1 arm64 [installed,local]
+zlib1g/now 1:1.2.11.dfsg-2ubuntu9.2 arm64 [installed,local]
+```

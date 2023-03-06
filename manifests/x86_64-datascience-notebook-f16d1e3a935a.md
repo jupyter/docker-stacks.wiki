@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-03-03T20:26:49Z
+* Build datetime: 2023-03-06T03:50:55Z
 * Docker image: jupyter/datascience-notebook:f16d1e3a935a
 * Docker image size: 4.58GB
 * Git commit SHA: [f16d1e3a935aa7efc7a512608b5664e2bc5ef239](https://github.com/jupyter/docker-stacks/commit/f16d1e3a935aa7efc7a512608b5664e2bc5ef239)
@@ -150,7 +150,7 @@ fonts-conda-forge         1                             0    conda-forge
 fonttools                 4.38.0          py310h5764c6d_1    conda-forge
 freetype                  2.12.1               hca18f0e_1    conda-forge
 fribidi                   1.0.10               h36c2ea0_0    conda-forge
-fsspec                    2023.1.0           pyhd8ed1ab_0    conda-forge
+fsspec                    2023.3.0           pyhd8ed1ab_0    conda-forge
 gcc_impl_linux-64         12.2.0              hcc96c02_19    conda-forge
 gettext                   0.21.1               h27087fc_0    conda-forge
 gfortran_impl_linux-64    12.2.0              h55be85b_19    conda-forge
@@ -307,7 +307,7 @@ pillow                    9.4.0           py310h023d228_1    conda-forge
 pip                       23.0.1             pyhd8ed1ab_0    conda-forge
 pixman                    0.40.0               h36c2ea0_0    conda-forge
 pkgutil-resolve-name      1.3.10             pyhd8ed1ab_0    conda-forge
-platformdirs              3.0.0              pyhd8ed1ab_0    conda-forge
+platformdirs              3.1.0              pyhd8ed1ab_0    conda-forge
 pluggy                    1.0.0              pyhd8ed1ab_5    conda-forge
 pooch                     1.7.0              pyhd8ed1ab_0    conda-forge
 prometheus_client         0.16.0             pyhd8ed1ab_0    conda-forge
@@ -599,7 +599,7 @@ tktable                   2.10                 hb7b940f_3    conda-forge
 tomli                     2.0.1              pyhd8ed1ab_0    conda-forge
 toolz                     0.12.0             pyhd8ed1ab_0    conda-forge
 tornado                   6.2             py310h5764c6d_1    conda-forge
-tqdm                      4.64.1             pyhd8ed1ab_0    conda-forge
+tqdm                      4.65.0             pyhd8ed1ab_1    conda-forge
 traitlets                 5.9.0              pyhd8ed1ab_0    conda-forge
 typing-extensions         4.4.0                hd8ed1ab_0    conda-forge
 typing_extensions         4.4.0              pyha770c72_0    conda-forge
@@ -1344,10 +1344,10 @@ Julia Version 1.8.5
 Commit 17cfb8e65ea (2023-01-08 06:45 UTC)
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 2 × Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+  CPU: 2 × Intel(R) Xeon(R) Platinum 8272CL CPU @ 2.60GHz
   WORD_SIZE: 64
   LIBM: libopenlibm
-  LLVM: libLLVM-13.0.1 (ORCJIT, icelake-server)
+  LLVM: libLLVM-13.0.1 (ORCJIT, skylake-avx512)
   Threads: 1 on 2 virtual cores
 Environment:
   JULIA_DEPOT_PATH = /opt/julia

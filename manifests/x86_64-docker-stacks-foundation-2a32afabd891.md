@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-04-14T16:03:51Z
+* Build datetime: 2023-04-17T03:04:35Z
 * Docker image: jupyter/docker-stacks-foundation:2a32afabd891
 * Docker image size: 356MB
 * Git commit SHA: [2a32afabd8915f38bbedcddd7355c9e9e5d31efb](https://github.com/jupyter/docker-stacks/commit/2a32afabd8915f38bbedcddd7355c9e9e5d31efb)
@@ -85,7 +85,7 @@ colorama                  0.4.6              pyhd8ed1ab_0    conda-forge
 conda                     23.3.1          py310hff52083_0    conda-forge
 conda-package-handling    2.0.2              pyh38be061_0    conda-forge
 conda-package-streaming   0.7.0              pyhd8ed1ab_1    conda-forge
-cryptography              40.0.1          py310h34c0648_0    conda-forge
+cryptography              40.0.2          py310h34c0648_0    conda-forge
 fmt                       9.1.0                h924138e_0    conda-forge
 icu                       72.1                 hcb278e6_0    conda-forge
 idna                      3.4                pyhd8ed1ab_0    conda-forge
@@ -120,7 +120,7 @@ mamba                     1.4.2           py310h51d5547_0    conda-forge
 ncurses                   6.3                  h27087fc_1    conda-forge
 openssl                   3.1.0                h0b41bf4_0    conda-forge
 packaging                 23.1               pyhd8ed1ab_0    conda-forge
-pip                       23.0.1             pyhd8ed1ab_0    conda-forge
+pip                       23.1               pyhd8ed1ab_0    conda-forge
 platformdirs              3.2.0              pyhd8ed1ab_0    conda-forge
 pluggy                    1.0.0              pyhd8ed1ab_5    conda-forge
 pybind11-abi              4                    hd8ed1ab_3    conda-forge

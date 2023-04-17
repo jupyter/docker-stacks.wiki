@@ -2,9 +2,9 @@
 
 ## Build Info
 
-* Build datetime: 2023-04-14T17:55:39Z
+* Build datetime: 2023-04-17T04:07:04Z
 * Docker image: jupyter/all-spark-notebook:2a32afabd891
-* Docker image size: 5.36GB
+* Docker image size: 5.32GB
 * Git commit SHA: [2a32afabd8915f38bbedcddd7355c9e9e5d31efb](https://github.com/jupyter/docker-stacks/commit/2a32afabd8915f38bbedcddd7355c9e9e5d31efb)
 * Git commit message:
 ```
@@ -110,7 +110,7 @@ blas-devel                3.9.0           16_linux64_openblas    conda-forge
 bleach                    6.0.0              pyhd8ed1ab_0    conda-forge
 blinker                   1.6.2              pyhd8ed1ab_0    conda-forge
 blosc                     1.21.3               hafa529b_0    conda-forge
-bokeh                     2.4.3              pyhd8ed1ab_3    conda-forge
+bokeh                     3.1.0              pyhd8ed1ab_0    conda-forge
 boltons                   23.0.0             pyhd8ed1ab_0    conda-forge
 bottleneck                1.3.7           py310h0a54255_0    conda-forge
 brotli                    1.0.9                h166bdaf_8    conda-forge
@@ -140,19 +140,19 @@ conda-package-handling    2.0.2              pyh38be061_0    conda-forge
 conda-package-streaming   0.7.0              pyhd8ed1ab_1    conda-forge
 configurable-http-proxy   4.5.4                h3b247e2_2    conda-forge
 contourpy                 1.0.7           py310hdf3cbec_0    conda-forge
-cryptography              40.0.1          py310h34c0648_0    conda-forge
+cryptography              40.0.2          py310h34c0648_0    conda-forge
 curl                      8.0.1                h588be90_0    conda-forge
 cycler                    0.11.0             pyhd8ed1ab_0    conda-forge
 cython                    0.29.34         py310heca2aa9_0    conda-forge
 cytoolz                   0.12.0          py310h5764c6d_1    conda-forge
-dask                      2023.3.2           pyhd8ed1ab_0    conda-forge
-dask-core                 2023.3.2           pyhd8ed1ab_0    conda-forge
+dask                      2023.4.0           pyhd8ed1ab_0    conda-forge
+dask-core                 2023.4.0           pyhd8ed1ab_0    conda-forge
 dav1d                     1.0.0                h166bdaf_1    conda-forge
 debugpy                   1.6.7           py310heca2aa9_0    conda-forge
 decorator                 5.1.1              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 dill                      0.3.6              pyhd8ed1ab_1    conda-forge
-distributed               2023.3.2.1         pyhd8ed1ab_0    conda-forge
+distributed               2023.4.0           pyhd8ed1ab_0    conda-forge
 entrypoints               0.4                pyhd8ed1ab_0    conda-forge
 et_xmlfile                1.1.0              pyhd8ed1ab_0    conda-forge
 executing                 1.2.0              pyhd8ed1ab_0    conda-forge
@@ -190,8 +190,8 @@ icu                       70.1                 h27087fc_0    conda-forge
 idna                      3.4                pyhd8ed1ab_0    conda-forge
 imagecodecs               2023.1.23       py310h241fb82_2    conda-forge
 imageio                   2.27.0             pyh24c5eb1_0    conda-forge
-importlib-metadata        6.3.0              pyha770c72_0    conda-forge
-importlib_metadata        6.3.0                hd8ed1ab_0    conda-forge
+importlib-metadata        6.4.1              pyha770c72_0    conda-forge
+importlib_metadata        6.4.1                hd8ed1ab_0    conda-forge
 importlib_resources       5.12.0             pyhd8ed1ab_0    conda-forge
 ipykernel                 6.22.0             pyh210e3f2_0    conda-forge
 ipympl                    0.9.3              pyhd8ed1ab_0    conda-forge
@@ -339,7 +339,7 @@ pcre2                     10.40                hc3806b6_0    conda-forge
 pexpect                   4.8.0              pyh1a96a4e_2    conda-forge
 pickleshare               0.7.5                   py_1003    conda-forge
 pillow                    9.5.0           py310h065c6d2_0    conda-forge
-pip                       23.0.1             pyhd8ed1ab_0    conda-forge
+pip                       23.1               pyhd8ed1ab_0    conda-forge
 pixman                    0.40.0               h36c2ea0_0    conda-forge
 pkgutil-resolve-name      1.3.10             pyhd8ed1ab_0    conda-forge
 platformdirs              3.2.0              pyhd8ed1ab_0    conda-forge
@@ -528,6 +528,7 @@ xorg-libxt                1.2.1                h7f98852_2    conda-forge
 xorg-renderproto          0.11.1            h7f98852_1002    conda-forge
 xorg-xextproto            7.3.0             h0b41bf4_1003    conda-forge
 xorg-xproto               7.0.31            h7f98852_1007    conda-forge
+xyzservices               2023.2.0           pyhd8ed1ab_0    conda-forge
 xz                        5.2.6                h166bdaf_0    conda-forge
 y-py                      0.5.9           py310h4426083_0    conda-forge
 yaml                      0.2.5                h7f98852_2    conda-forge

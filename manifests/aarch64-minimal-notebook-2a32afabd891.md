@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-04-14T16:14:28Z
+* Build datetime: 2023-04-17T03:15:10Z
 * Docker image: jupyter/minimal-notebook:2a32afabd891
 * Docker image size: 1.33GB
 * Git commit SHA: [2a32afabd8915f38bbedcddd7355c9e9e5d31efb](https://github.com/jupyter/docker-stacks/commit/2a32afabd8915f38bbedcddd7355c9e9e5d31efb)
@@ -103,7 +103,7 @@ conda                     23.3.1          py310h4c7bcd0_0    conda-forge
 conda-package-handling    2.0.2              pyh38be061_0    conda-forge
 conda-package-streaming   0.7.0              pyhd8ed1ab_1    conda-forge
 configurable-http-proxy   4.5.4                hd4e4d0b_2    conda-forge
-cryptography              40.0.1          py310he4ba0b1_0    conda-forge
+cryptography              40.0.2          py310he4ba0b1_0    conda-forge
 debugpy                   1.6.7           py310hbc44c02_0    conda-forge
 decorator                 5.1.1              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
@@ -114,8 +114,8 @@ fmt                       9.1.0                hdd96247_0    conda-forge
 greenlet                  2.0.2           py310hbc44c02_0    conda-forge
 icu                       72.1                 hcf00150_0    conda-forge
 idna                      3.4                pyhd8ed1ab_0    conda-forge
-importlib-metadata        6.3.0              pyha770c72_0    conda-forge
-importlib_metadata        6.3.0                hd8ed1ab_0    conda-forge
+importlib-metadata        6.4.1              pyha770c72_0    conda-forge
+importlib_metadata        6.4.1                hd8ed1ab_0    conda-forge
 importlib_resources       5.12.0             pyhd8ed1ab_0    conda-forge
 ipykernel                 6.22.0             pyh210e3f2_0    conda-forge
 ipython                   8.12.0             pyh41d4057_0    conda-forge
@@ -191,7 +191,7 @@ pandocfilters             1.5.0              pyhd8ed1ab_0    conda-forge
 parso                     0.8.3              pyhd8ed1ab_0    conda-forge
 pexpect                   4.8.0              pyh1a96a4e_2    conda-forge
 pickleshare               0.7.5                   py_1003    conda-forge
-pip                       23.0.1             pyhd8ed1ab_0    conda-forge
+pip                       23.1               pyhd8ed1ab_0    conda-forge
 pkgutil-resolve-name      1.3.10             pyhd8ed1ab_0    conda-forge
 platformdirs              3.2.0              pyhd8ed1ab_0    conda-forge
 pluggy                    1.0.0              pyhd8ed1ab_5    conda-forge

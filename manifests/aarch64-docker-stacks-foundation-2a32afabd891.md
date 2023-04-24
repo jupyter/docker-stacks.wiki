@@ -2,9 +2,9 @@
 
 ## Build Info
 
-* Build datetime: 2023-04-17T03:04:10Z
+* Build datetime: 2023-04-24T03:04:17Z
 * Docker image: jupyter/docker-stacks-foundation:2a32afabd891
-* Docker image size: 322MB
+* Docker image size: 325MB
 * Git commit SHA: [2a32afabd8915f38bbedcddd7355c9e9e5d31efb](https://github.com/jupyter/docker-stacks/commit/2a32afabd8915f38bbedcddd7355c9e9e5d31efb)
 * Git commit message:
 ```
@@ -107,7 +107,7 @@ libmambapy                1.4.2           py310hbc2a718_0    conda-forge
 libnghttp2                1.52.0               h250e5c5_0    conda-forge
 libnsl                    2.0.0                hf897c2e_0    conda-forge
 libsolv                   0.7.23               h3cb9bc8_0    conda-forge
-libsqlite                 3.40.0               hf9034f9_0    conda-forge
+libsqlite                 3.40.0               hf9034f9_1    conda-forge
 libssh2                   1.10.0               he5a64b1_3    conda-forge
 libstdcxx-ng              12.2.0              hc13a102_19    conda-forge
 libuuid                   2.38.1               hb4cce97_0    conda-forge
@@ -117,9 +117,9 @@ lz4-c                     1.9.4                hd600fc2_0    conda-forge
 lzo                       2.10              h516909a_1000    conda-forge
 mamba                     1.4.2           py310hcbdc16a_0    conda-forge
 ncurses                   6.3                  headf329_1    conda-forge
-openssl                   3.1.0                hb4cce97_0    conda-forge
+openssl                   3.1.0                h31becfc_1    conda-forge
 packaging                 23.1               pyhd8ed1ab_0    conda-forge
-pip                       23.1               pyhd8ed1ab_0    conda-forge
+pip                       23.1.1             pyhd8ed1ab_0    conda-forge
 platformdirs              3.2.0              pyhd8ed1ab_0    conda-forge
 pluggy                    1.0.0              pyhd8ed1ab_5    conda-forge
 pybind11-abi              4                    hd8ed1ab_3    conda-forge
@@ -135,7 +135,7 @@ reproc-cpp                14.2.4               hd600fc2_0    conda-forge
 requests                  2.28.2             pyhd8ed1ab_1    conda-forge
 ruamel.yaml               0.17.21         py310hb89b984_3    conda-forge
 ruamel.yaml.clib          0.2.7           py310hb89b984_1    conda-forge
-setuptools                67.6.1             pyhd8ed1ab_0    conda-forge
+setuptools                67.7.1             pyhd8ed1ab_0    conda-forge
 tk                        8.6.12               hd8af866_0    conda-forge
 toolz                     0.12.0             pyhd8ed1ab_0    conda-forge
 tqdm                      4.65.0             pyhd8ed1ab_1    conda-forge
@@ -159,7 +159,7 @@ WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
 
 Listing...
 adduser/now 3.118ubuntu5 all [installed,local]
-apt/now 2.4.8 arm64 [installed,local]
+apt/now 2.4.9 arm64 [installed,local]
 base-files/now 12ubuntu4.3 arm64 [installed,local]
 base-passwd/now 3.5.52build1 arm64 [installed,local]
 bash/now 5.1-6ubuntu1 arm64 [installed,local]
@@ -181,7 +181,7 @@ gzip/now 1.10-4ubuntu4.1 arm64 [installed,local]
 hostname/now 3.23ubuntu2 arm64 [installed,local]
 init-system-helpers/now 1.62 all [installed,local]
 libacl1/now 2.3.1-1 arm64 [installed,local]
-libapt-pkg6.0/now 2.4.8 arm64 [installed,local]
+libapt-pkg6.0/now 2.4.9 arm64 [installed,local]
 libattr1/now 1:2.5.1-1build1 arm64 [installed,local]
 libaudit-common/now 1:3.0.7-1build1 all [installed,local]
 libaudit1/now 1:3.0.7-1build1 arm64 [installed,local]

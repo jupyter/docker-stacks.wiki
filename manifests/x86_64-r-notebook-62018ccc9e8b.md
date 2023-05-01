@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-04-27T11:17:17Z
+* Build datetime: 2023-05-01T03:26:14Z
 * Docker image: jupyter/r-notebook:62018ccc9e8b
 * Docker image size: 2.81GB
 * Git commit SHA: [62018ccc9e8b1ed5d9b775903cc22aa03c327cd5](https://github.com/jupyter/docker-stacks/commit/62018ccc9e8b1ed5d9b775903cc22aa03c327cd5)
@@ -133,7 +133,7 @@ importlib-metadata        6.6.0              pyha770c72_0    conda-forge
 importlib_metadata        6.6.0                hd8ed1ab_0    conda-forge
 importlib_resources       5.12.0             pyhd8ed1ab_0    conda-forge
 ipykernel                 6.22.0             pyh210e3f2_0    conda-forge
-ipython                   8.12.0             pyh41d4057_0    conda-forge
+ipython                   8.13.1             pyh41d4057_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
 jedi                      0.18.2             pyhd8ed1ab_0    conda-forge
 jinja2                    3.1.2              pyhd8ed1ab_1    conda-forge
@@ -207,7 +207,7 @@ mamba                     1.4.2           py310h51d5547_0    conda-forge
 markupsafe                2.1.2           py310h1fa729e_0    conda-forge
 matplotlib-inline         0.1.6              pyhd8ed1ab_0    conda-forge
 mistune                   2.0.5              pyhd8ed1ab_0    conda-forge
-nbclassic                 0.5.5              pyhb4ecaf3_1    conda-forge
+nbclassic                 0.5.6              pyhb4ecaf3_1    conda-forge
 nbclient                  0.7.4              pyhd8ed1ab_0    conda-forge
 nbconvert                 7.3.1              pyhd8ed1ab_0    conda-forge
 nbconvert-core            7.3.1              pyhd8ed1ab_0    conda-forge
@@ -232,7 +232,7 @@ pickleshare               0.7.5                   py_1003    conda-forge
 pip                       23.1.2             pyhd8ed1ab_0    conda-forge
 pixman                    0.40.0               h36c2ea0_0    conda-forge
 pkgutil-resolve-name      1.3.10             pyhd8ed1ab_0    conda-forge
-platformdirs              3.4.0              pyhd8ed1ab_0    conda-forge
+platformdirs              3.5.0              pyhd8ed1ab_0    conda-forge
 pluggy                    1.0.0              pyhd8ed1ab_5    conda-forge
 prometheus_client         0.16.0             pyhd8ed1ab_0    conda-forge
 prompt-toolkit            3.0.38             pyha770c72_0    conda-forge
@@ -419,7 +419,7 @@ r-remotes                 2.4.2             r42hc72bb7e_1    conda-forge
 r-repr                    1.1.6             r42h785f33e_0    conda-forge
 r-reprex                  2.0.2             r42hc72bb7e_1    conda-forge
 r-reshape2                1.4.4             r42h7525677_2    conda-forge
-r-rlang                   1.1.0             r42h38f115c_0    conda-forge
+r-rlang                   1.1.1             r42ha503ecb_0    conda-forge
 r-rmarkdown               2.21              r42hc72bb7e_0    conda-forge
 r-rodbc                   1.3_20            r42h133d619_0    conda-forge
 r-roxygen2                7.2.3             r42h38f115c_0    conda-forge
@@ -465,7 +465,7 @@ r-utf8                    1.2.3             r42h133d619_0    conda-forge
 r-uuid                    1.1_0             r42h06615bd_1    conda-forge
 r-vctrs                   0.6.2             r42ha503ecb_0    conda-forge
 r-viridislite             0.4.1             r42hc72bb7e_1    conda-forge
-r-vroom                   1.6.1             r42h38f115c_0    conda-forge
+r-vroom                   1.6.3             r42ha503ecb_0    conda-forge
 r-waldo                   0.4.0             r42hc72bb7e_1    conda-forge
 r-warp                    0.2.0             r42h133d619_2    conda-forge
 r-whisker                 0.4.1             r42hc72bb7e_0    conda-forge
@@ -490,7 +490,7 @@ rfc3986-validator         0.1.1              pyh9f0ad1d_0    conda-forge
 ruamel.yaml               0.17.21         py310h1fa729e_3    conda-forge
 ruamel.yaml.clib          0.2.7           py310h1fa729e_1    conda-forge
 sed                       4.8                  he412f7d_0    conda-forge
-send2trash                1.8.0              pyhd8ed1ab_0    conda-forge
+send2trash                1.8.2              pyh41d4057_0    conda-forge
 setuptools                67.7.2             pyhd8ed1ab_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 sniffio                   1.3.0              pyhd8ed1ab_0    conda-forge
@@ -644,7 +644,7 @@ libgdbm-compat4/now 1.23-1 amd64 [installed,local]
 libgdbm6/now 1.23-1 amd64 [installed,local]
 libgfortran-11-dev/now 11.3.0-1ubuntu1~22.04 amd64 [installed,local]
 libgfortran5/now 12.1.0-2ubuntu1~22.04 amd64 [installed,local]
-libglib2.0-0/now 2.72.4-0ubuntu1 amd64 [installed,local]
+libglib2.0-0/now 2.72.4-0ubuntu2 amd64 [installed,local]
 libgmp10/now 2:6.2.1+dfsg-3ubuntu1 amd64 [installed,local]
 libgnutls30/now 3.7.3-4ubuntu1.2 amd64 [installed,local]
 libgomp1/now 12.1.0-2ubuntu1~22.04 amd64 [installed,local]
@@ -1020,7 +1020,7 @@ remotes       "remotes"       "2.4.2"
 repr          "repr"          "1.1.6"     
 reprex        "reprex"        "2.0.2"     
 reshape2      "reshape2"      "1.4.4"     
-rlang         "rlang"         "1.1.0"     
+rlang         "rlang"         "1.1.1"     
 rmarkdown     "rmarkdown"     "2.21"      
 RODBC         "RODBC"         "1.3-20"    
 roxygen2      "roxygen2"      "7.2.3"     
@@ -1072,7 +1072,7 @@ utils         "utils"         "4.2.3"
 uuid          "uuid"          "1.1-0"     
 vctrs         "vctrs"         "0.6.2"     
 viridisLite   "viridisLite"   "0.4.1"     
-vroom         "vroom"         "1.6.1"     
+vroom         "vroom"         "1.6.3"     
 waldo         "waldo"         "0.4.0"     
 warp          "warp"          "0.2.0"     
 whisker       "whisker"       "0.4.1"     

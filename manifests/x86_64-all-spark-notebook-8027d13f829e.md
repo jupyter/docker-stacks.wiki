@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-05-28T08:57:52Z
+* Build datetime: 2023-05-29T04:18:10Z
 * Docker image: jupyter/all-spark-notebook:8027d13f829e
 * Docker image size: 5.29GB
 * Git commit SHA: [8027d13f829ef6f54c20e96d035910720d292950](https://github.com/jupyter/docker-stacks/commit/8027d13f829ef6f54c20e96d035910720d292950)
@@ -77,8 +77,8 @@ aws-c-mqtt                0.8.11               h2282364_1    conda-forge
 aws-c-s3                  0.3.0                hcb5a9b2_2    conda-forge
 aws-c-sdkutils            0.1.9                hbad4bc6_2    conda-forge
 aws-checksums             0.1.14               hbad4bc6_7    conda-forge
-aws-crt-cpp               0.20.1               he0fdcb3_3    conda-forge
-aws-sdk-cpp               1.10.57             hb0b1f3a_12    conda-forge
+aws-crt-cpp               0.20.2               he0fdcb3_0    conda-forge
+aws-sdk-cpp               1.10.57             h059227d_13    conda-forge
 babel                     2.12.1             pyhd8ed1ab_1    conda-forge
 backcall                  0.2.0              pyh9f0ad1d_0    conda-forge
 backports                 1.0                pyhd8ed1ab_3    conda-forge
@@ -212,7 +212,7 @@ lerc                      4.0.0                h27087fc_0    conda-forge
 libabseil                 20230125.2      cxx17_h59595ed_2    conda-forge
 libaec                    1.0.6                hcb278e6_1    conda-forge
 libarchive                3.6.2                h039dbb9_1    conda-forge
-libarrow                  12.0.0           h6564b11_2_cpu    conda-forge
+libarrow                  12.0.0           h96638e8_3_cpu    conda-forge
 libavif                   0.11.1               hff004cb_1    conda-forge
 libblas                   3.9.0           16_linux64_openblas    conda-forge
 libbrotlicommon           1.0.9                h166bdaf_8    conda-forge
@@ -335,7 +335,7 @@ pthread-stubs             0.4               h36c2ea0_1001    conda-forge
 ptyprocess                0.7.0              pyhd3deb0d_0    conda-forge
 pure_eval                 0.2.2              pyhd8ed1ab_0    conda-forge
 py-cpuinfo                9.0.0              pyhd8ed1ab_0    conda-forge
-pyarrow                   12.0.0          py310he6bfd7f_2_cpu    conda-forge
+pyarrow                   12.0.0          py310he6bfd7f_3_cpu    conda-forge
 pybind11-abi              4                    hd8ed1ab_3    conda-forge
 pycosat                   0.6.4           py310h5764c6d_1    conda-forge
 pycparser                 2.21               pyhd8ed1ab_0    conda-forge

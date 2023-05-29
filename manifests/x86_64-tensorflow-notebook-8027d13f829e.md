@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-05-28T08:31:30Z
+* Build datetime: 2023-05-29T03:52:28Z
 * Docker image: jupyter/tensorflow-notebook:8027d13f829e
 * Docker image size: 4.94GB
 * Git commit SHA: [8027d13f829ef6f54c20e96d035910720d292950](https://github.com/jupyter/docker-stacks/commit/8027d13f829ef6f54c20e96d035910720d292950)
@@ -137,7 +137,7 @@ distributed               2023.5.1           pyhd8ed1ab_0    conda-forge
 entrypoints               0.4                pyhd8ed1ab_0    conda-forge
 et_xmlfile                1.1.0              pyhd8ed1ab_0    conda-forge
 executing                 1.2.0              pyhd8ed1ab_0    conda-forge
-flatbuffers               23.3.3               hcb278e6_0    conda-forge
+flatbuffers               23.3.3               hcb278e6_1    conda-forge
 flit-core                 3.9.0              pyhd8ed1ab_0    conda-forge
 fmt                       9.1.0                h924138e_0    conda-forge
 fonttools                 4.39.4          py310h2372a71_0    conda-forge

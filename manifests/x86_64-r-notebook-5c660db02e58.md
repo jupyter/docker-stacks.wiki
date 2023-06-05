@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-06-04T19:53:50Z
+* Build datetime: 2023-06-05T03:29:49Z
 * Docker image: jupyter/r-notebook:5c660db02e58
 * Docker image size: 2.78GB
 * Git commit SHA: [5c660db02e58948f057962bc6f1a352fef77285b](https://github.com/jupyter/docker-stacks/commit/5c660db02e58948f057962bc6f1a352fef77285b)
@@ -146,11 +146,11 @@ krb5                      1.20.1               h81ceb04_0    conda-forge
 ld_impl_linux-64          2.40                 h41732ed_0    conda-forge
 lerc                      4.0.0                h27087fc_0    conda-forge
 libarchive                3.6.2                h039dbb9_1    conda-forge
-libblas                   3.9.0           16_linux64_openblas    conda-forge
+libblas                   3.9.0           17_linux64_openblas    conda-forge
 libbrotlicommon           1.0.9                h166bdaf_8    conda-forge
 libbrotlidec              1.0.9                h166bdaf_8    conda-forge
 libbrotlienc              1.0.9                h166bdaf_8    conda-forge
-libcblas                  3.9.0           16_linux64_openblas    conda-forge
+libcblas                  3.9.0           17_linux64_openblas    conda-forge
 libcurl                   8.1.2                h409715c_0    conda-forge
 libdeflate                1.18                 h0b41bf4_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
@@ -166,12 +166,12 @@ libglib                   2.76.3               hebfc3b9_0    conda-forge
 libgomp                   13.1.0               he5830b7_0    conda-forge
 libiconv                  1.17                 h166bdaf_0    conda-forge
 libjpeg-turbo             2.1.5.1              h0b41bf4_0    conda-forge
-liblapack                 3.9.0           16_linux64_openblas    conda-forge
+liblapack                 3.9.0           17_linux64_openblas    conda-forge
 libmamba                  1.4.2                hcea66bb_0    conda-forge
 libmambapy                1.4.2           py311h1f88262_0    conda-forge
 libnghttp2                1.52.0               h61bc06f_0    conda-forge
 libnsl                    2.0.0                h7f98852_0    conda-forge
-libopenblas               0.3.21          pthreads_h78a6416_3    conda-forge
+libopenblas               0.3.23          pthreads_h80387f5_0    conda-forge
 libpng                    1.6.39               h753d276_0    conda-forge
 libsanitizer              13.1.0               hfd8a6a1_0    conda-forge
 libsodium                 1.0.18               h36c2ea0_1    conda-forge

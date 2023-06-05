@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-06-04T20:29:43Z
+* Build datetime: 2023-06-05T03:59:49Z
 * Docker image: jupyter/tensorflow-notebook:5c660db02e58
 * Docker image size: 5.7GB
 * Git commit SHA: [5c660db02e58948f057962bc6f1a352fef77285b](https://github.com/jupyter/docker-stacks/commit/5c660db02e58948f057962bc6f1a352fef77285b)
@@ -81,8 +81,8 @@ backcall                  0.2.0              pyh9f0ad1d_0    conda-forge
 backports                 1.0                pyhd8ed1ab_3    conda-forge
 backports.functools_lru_cache 1.6.4              pyhd8ed1ab_0    conda-forge
 beautifulsoup4            4.12.2             pyha770c72_0    conda-forge
-blas                      2.116                  openblas    conda-forge
-blas-devel                3.9.0           16_linux64_openblas    conda-forge
+blas                      2.117                  openblas    conda-forge
+blas-devel                3.9.0           17_linux64_openblas    conda-forge
 bleach                    6.0.0              pyhd8ed1ab_0    conda-forge
 blinker                   1.6.2              pyhd8ed1ab_0    conda-forge
 blosc                     1.21.4               h0f2a231_0    conda-forge
@@ -200,11 +200,11 @@ libaec                    1.0.6                hcb278e6_1    conda-forge
 libarchive                3.6.2                h039dbb9_1    conda-forge
 libarrow                  12.0.0           hed73b3e_6_cpu    conda-forge
 libavif                   0.11.1               h8182462_2    conda-forge
-libblas                   3.9.0           16_linux64_openblas    conda-forge
+libblas                   3.9.0           17_linux64_openblas    conda-forge
 libbrotlicommon           1.0.9                h166bdaf_8    conda-forge
 libbrotlidec              1.0.9                h166bdaf_8    conda-forge
 libbrotlienc              1.0.9                h166bdaf_8    conda-forge
-libcblas                  3.9.0           16_linux64_openblas    conda-forge
+libcblas                  3.9.0           17_linux64_openblas    conda-forge
 libclang                  16.0.0                   pypi_0    pypi
 libcrc32c                 1.1.2                h9c3ff4c_0    conda-forge
 libcurl                   8.1.2                h409715c_0    conda-forge
@@ -222,15 +222,15 @@ libgoogle-cloud           2.11.0               hac9eb74_0    conda-forge
 libgrpc                   1.54.2               hb20ce57_2    conda-forge
 libiconv                  1.17                 h166bdaf_0    conda-forge
 libjpeg-turbo             2.1.5.1              h0b41bf4_0    conda-forge
-liblapack                 3.9.0           16_linux64_openblas    conda-forge
-liblapacke                3.9.0           16_linux64_openblas    conda-forge
+liblapack                 3.9.0           17_linux64_openblas    conda-forge
+liblapacke                3.9.0           17_linux64_openblas    conda-forge
 libllvm14                 14.0.6               hcd5def8_3    conda-forge
 libmamba                  1.4.2                hcea66bb_0    conda-forge
 libmambapy                1.4.2           py311h1f88262_0    conda-forge
 libnghttp2                1.52.0               h61bc06f_0    conda-forge
 libnsl                    2.0.0                h7f98852_0    conda-forge
 libnuma                   2.0.16               h0b41bf4_1    conda-forge
-libopenblas               0.3.21          pthreads_h78a6416_3    conda-forge
+libopenblas               0.3.23          pthreads_h80387f5_0    conda-forge
 libpng                    1.6.39               h753d276_0    conda-forge
 libprotobuf               3.21.12              h3eb15da_0    conda-forge
 libsodium                 1.0.18               h36c2ea0_1    conda-forge
@@ -285,7 +285,7 @@ numba                     0.57.0          py311h96b013e_1    conda-forge
 numexpr                   2.8.4           py311h6d5cd4e_100    conda-forge
 numpy                     1.23.5                   pypi_0    pypi
 oauthlib                  3.2.2              pyhd8ed1ab_0    conda-forge
-openblas                  0.3.21          pthreads_h320a7e8_3    conda-forge
+openblas                  0.3.23          pthreads_h855a84d_0    conda-forge
 openjpeg                  2.5.0                hfec8fc6_2    conda-forge
 openpyxl                  3.1.2           py311h459d7ec_0    conda-forge
 openssl                   3.1.1                hd590300_1    conda-forge

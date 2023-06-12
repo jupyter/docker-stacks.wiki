@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-06-06T15:20:15Z
+* Build datetime: 2023-06-12T03:28:41Z
 * Docker image: jupyter/r-notebook:9e3ab9075a5e
 * Docker image size: 2.63GB
 * Git commit SHA: [9e3ab9075a5e8de49de9b46b810d5d3a016980c2](https://github.com/jupyter/docker-stacks/commit/9e3ab9075a5e8de49de9b46b810d5d3a016980c2)
@@ -14,7 +14,7 @@ Add local_sparklyr test (#1916)
 ## Python Packages
 
 ```
-Python 3.11.3
+Python 3.11.4
 ```
 
 ```
@@ -24,7 +24,7 @@ Python 3.11.3
  populated config files : /opt/conda/.condarc
           conda version : 23.3.1
     conda-build version : not installed
-         python version : 3.11.3.final.0
+         python version : 3.11.4.final.0
        virtual packages : __archspec=1=aarch64
                           __glibc=2.35=0
                           __linux=5.19.0=0
@@ -39,7 +39,7 @@ Python 3.11.3
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-aarch64
-             user-agent : conda/23.3.1 requests/2.31.0 CPython/3.11.3 Linux/5.19.0-1025-gcp ubuntu/22.04.2 glibc/2.35
+             user-agent : conda/23.3.1 requests/2.31.0 CPython/3.11.4 Linux/5.19.0-1025-gcp ubuntu/22.04.2 glibc/2.35
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -135,9 +135,9 @@ jupyter_events            0.6.3              pyhd8ed1ab_0    conda-forge
 jupyter_server            2.6.0              pyhd8ed1ab_0    conda-forge
 jupyter_server_terminals  0.4.4              pyhd8ed1ab_1    conda-forge
 jupyter_telemetry         0.1.0              pyhd8ed1ab_1    conda-forge
-jupyterhub                4.0.0              pyh2a2186d_0    conda-forge
-jupyterhub-base           4.0.0              pyh2a2186d_0    conda-forge
-jupyterlab                4.0.1              pyhd8ed1ab_0    conda-forge
+jupyterhub                4.0.1              pyh2a2186d_0    conda-forge
+jupyterhub-base           4.0.1              pyh2a2186d_0    conda-forge
+jupyterlab                4.0.2              pyhd8ed1ab_0    conda-forge
 jupyterlab_pygments       0.2.2              pyhd8ed1ab_0    conda-forge
 jupyterlab_server         2.22.1             pyhd8ed1ab_0    conda-forge
 kernel-headers_linux-aarch64 4.18.0              h5b4a56d_13    conda-forge
@@ -201,7 +201,7 @@ nbconvert                 7.4.0              pyhd8ed1ab_0    conda-forge
 nbconvert-core            7.4.0              pyhd8ed1ab_0    conda-forge
 nbconvert-pandoc          7.4.0              pyhd8ed1ab_0    conda-forge
 nbformat                  5.9.0              pyhd8ed1ab_0    conda-forge
-ncurses                   6.3                  headf329_1    conda-forge
+ncurses                   6.4                  h2e1726e_0    conda-forge
 nest-asyncio              1.5.6              pyhd8ed1ab_0    conda-forge
 nodejs                    18.15.0              hcab9400_1    conda-forge
 notebook                  6.5.4              pyha770c72_0    conda-forge
@@ -221,7 +221,7 @@ pickleshare               0.7.5                   py_1003    conda-forge
 pip                       23.1.2             pyhd8ed1ab_0    conda-forge
 pixman                    0.40.0               hb9de7d4_0    conda-forge
 pkgutil-resolve-name      1.3.10             pyhd8ed1ab_0    conda-forge
-platformdirs              3.5.1              pyhd8ed1ab_0    conda-forge
+platformdirs              3.5.3              pyhd8ed1ab_0    conda-forge
 pluggy                    1.0.0              pyhd8ed1ab_5    conda-forge
 prometheus_client         0.17.0             pyhd8ed1ab_0    conda-forge
 prompt-toolkit            3.0.38             pyha770c72_0    conda-forge
@@ -239,7 +239,7 @@ pyjwt                     2.7.0              pyhd8ed1ab_0    conda-forge
 pyopenssl                 23.2.0             pyhd8ed1ab_1    conda-forge
 pyrsistent                0.19.3          py311h9f62e77_0    conda-forge
 pysocks                   1.7.1              pyha2e5f31_6    conda-forge
-python                    3.11.3          h07235ee_0_cpython    conda-forge
+python                    3.11.4          h43d1f9e_0_cpython    conda-forge
 python-dateutil           2.8.2              pyhd8ed1ab_0    conda-forge
 python-fastjsonschema     2.17.1             pyhd8ed1ab_0    conda-forge
 python-json-logger        2.0.7              pyhd8ed1ab_0    conda-forge
@@ -258,8 +258,8 @@ r-bitops                  1.0_7             r42h8e445f0_1    conda-forge
 r-blob                    1.2.4             r42hc72bb7e_0    conda-forge
 r-brew                    1.0_8             r42hc72bb7e_1    conda-forge
 r-brio                    1.1.3             r42h8e445f0_1    conda-forge
-r-broom                   1.0.4             r42hc72bb7e_0    conda-forge
-r-bslib                   0.4.2             r42hc72bb7e_0    conda-forge
+r-broom                   1.0.5             r42hc72bb7e_0    conda-forge
+r-bslib                   0.5.0             r42hc72bb7e_0    conda-forge
 r-cachem                  1.0.8             r42h25e906a_0    conda-forge
 r-callr                   3.7.3             r42hc72bb7e_0    conda-forge
 r-caret                   6.0_94            r42h4fed366_0    conda-forge
@@ -304,7 +304,7 @@ r-fs                      1.6.2             r42h93f32a7_0    conda-forge
 r-furrr                   0.3.1             r42hc72bb7e_1    conda-forge
 r-future                  1.32.0            r42hc72bb7e_0    conda-forge
 r-future.apply            1.11.0            r42hc72bb7e_0    conda-forge
-r-gargle                  1.4.0             r42h785f33e_0    conda-forge
+r-gargle                  1.5.0             r42h785f33e_0    conda-forge
 r-generics                0.1.3             r42hc72bb7e_1    conda-forge
 r-gert                    1.9.2             r42h3a3a766_1    conda-forge
 r-ggplot2                 3.4.2             r42hc72bb7e_0    conda-forge
@@ -312,8 +312,8 @@ r-gh                      1.4.0             r42hc72bb7e_0    conda-forge
 r-gitcreds                0.1.2             r42hc72bb7e_1    conda-forge
 r-globals                 0.16.2            r42hc72bb7e_0    conda-forge
 r-glue                    1.6.2             r42h8e445f0_1    conda-forge
-r-googledrive             2.1.0             r42hc72bb7e_0    conda-forge
-r-googlesheets4           1.1.0             r42h785f33e_0    conda-forge
+r-googledrive             2.1.1             r42hc72bb7e_0    conda-forge
+r-googlesheets4           1.1.1             r42h785f33e_0    conda-forge
 r-gower                   1.0.1             r42h4fed366_0    conda-forge
 r-gpfit                   1.0_8             r42hc72bb7e_2    conda-forge
 r-gtable                  0.3.3             r42hc72bb7e_0    conda-forge
@@ -484,7 +484,7 @@ setuptools                67.7.2             pyhd8ed1ab_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 sniffio                   1.3.0              pyhd8ed1ab_0    conda-forge
 soupsieve                 2.3.2.post1        pyhd8ed1ab_0    conda-forge
-sqlalchemy                2.0.15          py311hc8f2f60_0    conda-forge
+sqlalchemy                2.0.16          py311hc8f2f60_0    conda-forge
 stack_data                0.6.2              pyhd8ed1ab_0    conda-forge
 sysroot_linux-aarch64     2.17                h5b4a56d_13    conda-forge
 terminado                 0.17.1             pyh41d4057_0    conda-forge
@@ -501,15 +501,15 @@ typing_extensions         4.6.3              pyha770c72_0    conda-forge
 typing_utils              0.1.0              pyhd8ed1ab_0    conda-forge
 tzdata                    2023c                h71feb2d_0    conda-forge
 unixodbc                  2.3.10               h04155f4_0    conda-forge
-urllib3                   2.0.2              pyhd8ed1ab_0    conda-forge
+urllib3                   2.0.3              pyhd8ed1ab_0    conda-forge
 wcwidth                   0.2.6              pyhd8ed1ab_0    conda-forge
 webencodings              0.5.1                      py_1    conda-forge
-websocket-client          1.5.2              pyhd8ed1ab_0    conda-forge
+websocket-client          1.5.3              pyhd8ed1ab_0    conda-forge
 wheel                     0.40.0             pyhd8ed1ab_0    conda-forge
 xorg-kbproto              1.0.7             h3557bc0_1002    conda-forge
 xorg-libice               1.0.10               h3557bc0_0    conda-forge
 xorg-libsm                1.2.3             h965e137_1000    conda-forge
-xorg-libx11               1.8.4                h055a233_1    conda-forge
+xorg-libx11               1.8.5                h055a233_0    conda-forge
 xorg-libxau               1.0.11               h31becfc_0    conda-forge
 xorg-libxdmcp             1.1.3                h3557bc0_0    conda-forge
 xorg-libxext              1.3.4                h2a766a3_2    conda-forge
@@ -850,8 +850,8 @@ bitops        "bitops"        "1.0-7"
 blob          "blob"          "1.2.4"     
 brew          "brew"          "1.0-8"     
 brio          "brio"          "1.1.3"     
-broom         "broom"         "1.0.4"     
-bslib         "bslib"         "0.4.2"     
+broom         "broom"         "1.0.5"     
+bslib         "bslib"         "0.5.0"     
 cachem        "cachem"        "1.0.8"     
 callr         "callr"         "3.7.3"     
 caret         "caret"         "6.0-94"    
@@ -898,7 +898,7 @@ fs            "fs"            "1.6.2"
 furrr         "furrr"         "0.3.1"     
 future        "future"        "1.32.0"    
 future.apply  "future.apply"  "1.11.0"    
-gargle        "gargle"        "1.4.0"     
+gargle        "gargle"        "1.5.0"     
 generics      "generics"      "0.1.3"     
 gert          "gert"          "1.9.2"     
 ggplot2       "ggplot2"       "3.4.2"     
@@ -906,8 +906,8 @@ gh            "gh"            "1.4.0"
 gitcreds      "gitcreds"      "0.1.2"     
 globals       "globals"       "0.16.2"    
 glue          "glue"          "1.6.2"     
-googledrive   "googledrive"   "2.1.0"     
-googlesheets4 "googlesheets4" "1.1.0"     
+googledrive   "googledrive"   "2.1.1"     
+googlesheets4 "googlesheets4" "1.1.1"     
 gower         "gower"         "1.0.1"     
 GPfit         "GPfit"         "1.0-8"     
 graphics      "graphics"      "4.2.3"     

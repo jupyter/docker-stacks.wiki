@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-06-06T15:01:57Z
+* Build datetime: 2023-06-12T03:10:05Z
 * Docker image: jupyter/docker-stacks-foundation:9e3ab9075a5e
 * Docker image size: 407MB
 * Git commit SHA: [9e3ab9075a5e8de49de9b46b810d5d3a016980c2](https://github.com/jupyter/docker-stacks/commit/9e3ab9075a5e8de49de9b46b810d5d3a016980c2)
@@ -14,7 +14,7 @@ Add local_sparklyr test (#1916)
 ## Python Packages
 
 ```
-Python 3.11.3
+Python 3.11.4
 ```
 
 ```
@@ -24,7 +24,7 @@ Python 3.11.3
  populated config files : /opt/conda/.condarc
           conda version : 23.3.1
     conda-build version : not installed
-         python version : 3.11.3.final.0
+         python version : 3.11.4.final.0
        virtual packages : __archspec=1=x86_64
                           __glibc=2.35=0
                           __linux=5.15.0=0
@@ -39,7 +39,7 @@ Python 3.11.3
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/23.3.1 requests/2.31.0 CPython/3.11.3 Linux/5.15.0-1038-azure ubuntu/22.04.2 glibc/2.35
+             user-agent : conda/23.3.1 requests/2.31.0 CPython/3.11.4 Linux/5.15.0-1038-azure ubuntu/22.04.2 glibc/2.35
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -100,18 +100,18 @@ libzlib                   1.2.13               h166bdaf_4    conda-forge
 lz4-c                     1.9.4                hcb278e6_0    conda-forge
 lzo                       2.10              h516909a_1000    conda-forge
 mamba                     1.4.2           py311h3072747_0    conda-forge
-ncurses                   6.3                  h27087fc_1    conda-forge
+ncurses                   6.4                  hcb278e6_0    conda-forge
 openssl                   3.1.1                hd590300_1    conda-forge
 packaging                 23.1               pyhd8ed1ab_0    conda-forge
 pip                       23.1.2             pyhd8ed1ab_0    conda-forge
-platformdirs              3.5.1              pyhd8ed1ab_0    conda-forge
+platformdirs              3.5.3              pyhd8ed1ab_0    conda-forge
 pluggy                    1.0.0              pyhd8ed1ab_5    conda-forge
 pybind11-abi              4                    hd8ed1ab_3    conda-forge
 pycosat                   0.6.4           py311hd4cff14_1    conda-forge
 pycparser                 2.21               pyhd8ed1ab_0    conda-forge
 pyopenssl                 23.2.0             pyhd8ed1ab_1    conda-forge
 pysocks                   1.7.1              pyha2e5f31_6    conda-forge
-python                    3.11.3          h2755cc3_0_cpython    conda-forge
+python                    3.11.4          hab00c5b_0_cpython    conda-forge
 python_abi                3.11                    3_cp311    conda-forge
 readline                  8.2                  h8228510_1    conda-forge
 reproc                    14.2.4               h0b41bf4_0    conda-forge
@@ -127,7 +127,7 @@ traitlets                 5.9.0              pyhd8ed1ab_0    conda-forge
 typing-extensions         4.6.3                hd8ed1ab_0    conda-forge
 typing_extensions         4.6.3              pyha770c72_0    conda-forge
 tzdata                    2023c                h71feb2d_0    conda-forge
-urllib3                   2.0.2              pyhd8ed1ab_0    conda-forge
+urllib3                   2.0.3              pyhd8ed1ab_0    conda-forge
 wheel                     0.40.0             pyhd8ed1ab_0    conda-forge
 xz                        5.2.6                h166bdaf_0    conda-forge
 yaml-cpp                  0.7.0                h27087fc_2    conda-forge

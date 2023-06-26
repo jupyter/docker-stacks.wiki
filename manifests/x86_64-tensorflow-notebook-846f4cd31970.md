@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-06-23T17:41:22Z
+* Build datetime: 2023-06-26T04:12:38Z
 * Docker image: jupyter/tensorflow-notebook:846f4cd31970
 * Docker image size: 5.7GB
 * Git commit SHA: [846f4cd3197051ba4963fabc4b7561e70043266e](https://github.com/jupyter/docker-stacks/commit/846f4cd3197051ba4963fabc4b7561e70043266e)
@@ -99,7 +99,7 @@ brotli-bin                1.0.9                h166bdaf_8    conda-forge
 brunsli                   0.1                  h9c3ff4c_0    conda-forge
 bzip2                     1.0.8                h7f98852_4    conda-forge
 c-ares                    1.19.1               hd590300_0    conda-forge
-c-blosc2                  2.9.2                hb4ffafa_0    conda-forge
+c-blosc2                  2.9.3                hb4ffafa_0    conda-forge
 ca-certificates           2023.5.7             hbcca054_0    conda-forge
 cached-property           1.5.2                hd8ed1ab_1    conda-forge
 cached_property           1.5.2              pyha770c72_1    conda-forge
@@ -163,7 +163,7 @@ imageio                   2.31.1             pyh24c5eb1_0    conda-forge
 importlib-metadata        6.7.0              pyha770c72_0    conda-forge
 importlib_metadata        6.7.0                hd8ed1ab_0    conda-forge
 importlib_resources       5.12.0             pyhd8ed1ab_0    conda-forge
-ipykernel                 6.23.2             pyh210e3f2_0    conda-forge
+ipykernel                 6.23.3             pyh71e2992_0    conda-forge
 ipympl                    0.9.3              pyhd8ed1ab_0    conda-forge
 ipython                   8.14.0             pyh41d4057_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
@@ -178,7 +178,7 @@ jsonpointer               2.0                        py_0    conda-forge
 jsonschema                4.17.3             pyhd8ed1ab_0    conda-forge
 jupyter-lsp               2.2.0              pyhd8ed1ab_0    conda-forge
 jupyter-server-mathjax    0.2.6              pyh5bfe37b_1    conda-forge
-jupyter_client            8.2.0              pyhd8ed1ab_0    conda-forge
+jupyter_client            8.3.0              pyhd8ed1ab_0    conda-forge
 jupyter_core              5.3.1           py311h38be061_0    conda-forge
 jupyter_events            0.6.3              pyhd8ed1ab_0    conda-forge
 jupyter_server            2.6.0              pyhd8ed1ab_0    conda-forge
@@ -310,7 +310,7 @@ pickleshare               0.7.5                   py_1003    conda-forge
 pillow                    9.5.0           py311h0b84326_1    conda-forge
 pip                       23.1.2             pyhd8ed1ab_0    conda-forge
 pkgutil-resolve-name      1.3.10             pyhd8ed1ab_0    conda-forge
-platformdirs              3.6.0              pyhd8ed1ab_0    conda-forge
+platformdirs              3.8.0              pyhd8ed1ab_0    conda-forge
 pluggy                    1.0.0              pyhd8ed1ab_5    conda-forge
 pooch                     1.7.0              pyha770c72_3    conda-forge
 prometheus_client         0.17.0             pyhd8ed1ab_0    conda-forge

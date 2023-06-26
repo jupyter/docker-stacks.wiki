@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-06-23T17:19:30Z
+* Build datetime: 2023-06-26T04:14:26Z
 * Docker image: jupyter/datascience-notebook:846f4cd31970
 * Docker image size: 5.53GB
 * Git commit SHA: [846f4cd3197051ba4963fabc4b7561e70043266e](https://github.com/jupyter/docker-stacks/commit/846f4cd3197051ba4963fabc4b7561e70043266e)
@@ -100,7 +100,7 @@ brunsli                   0.1                  h01db608_0    conda-forge
 bwidget                   1.9.14               h8af1aa0_1    conda-forge
 bzip2                     1.0.8                hf897c2e_4    conda-forge
 c-ares                    1.19.1               h31becfc_0    conda-forge
-c-blosc2                  2.9.2                h1a8d543_0    conda-forge
+c-blosc2                  2.9.3                h1a8d543_0    conda-forge
 ca-certificates           2023.5.7             hcefe29a_0    conda-forge
 cached-property           1.5.2                hd8ed1ab_1    conda-forge
 cached_property           1.5.2              pyha770c72_1    conda-forge
@@ -175,7 +175,7 @@ imageio                   2.31.1             pyh24c5eb1_0    conda-forge
 importlib-metadata        6.7.0              pyha770c72_0    conda-forge
 importlib_metadata        6.7.0                hd8ed1ab_0    conda-forge
 importlib_resources       5.12.0             pyhd8ed1ab_0    conda-forge
-ipykernel                 6.23.2             pyh210e3f2_0    conda-forge
+ipykernel                 6.23.3             pyh71e2992_0    conda-forge
 ipympl                    0.9.3              pyhd8ed1ab_0    conda-forge
 ipython                   8.14.0             pyh41d4057_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
@@ -189,7 +189,7 @@ jsonpointer               2.0                        py_0    conda-forge
 jsonschema                4.17.3             pyhd8ed1ab_0    conda-forge
 jupyter-lsp               2.2.0              pyhd8ed1ab_0    conda-forge
 jupyter-server-mathjax    0.2.6              pyh5bfe37b_1    conda-forge
-jupyter_client            8.2.0              pyhd8ed1ab_0    conda-forge
+jupyter_client            8.3.0              pyhd8ed1ab_0    conda-forge
 jupyter_core              5.3.1           py311hec3470c_0    conda-forge
 jupyter_events            0.6.3              pyhd8ed1ab_0    conda-forge
 jupyter_server            2.6.0              pyhd8ed1ab_0    conda-forge
@@ -325,7 +325,7 @@ pillow                    9.5.0           py311h170abe6_1    conda-forge
 pip                       23.1.2             pyhd8ed1ab_0    conda-forge
 pixman                    0.40.0               hb9de7d4_0    conda-forge
 pkgutil-resolve-name      1.3.10             pyhd8ed1ab_0    conda-forge
-platformdirs              3.6.0              pyhd8ed1ab_0    conda-forge
+platformdirs              3.8.0              pyhd8ed1ab_0    conda-forge
 pluggy                    1.0.0              pyhd8ed1ab_5    conda-forge
 pooch                     1.7.0              pyha770c72_3    conda-forge
 prometheus_client         0.17.0             pyhd8ed1ab_0    conda-forge
@@ -374,7 +374,7 @@ r-broom                   1.0.5             r42hc72bb7e_1    conda-forge
 r-bslib                   0.5.0             r42hc72bb7e_1    conda-forge
 r-cachem                  1.0.8             r42h25e906a_1    conda-forge
 r-callr                   3.7.3             r42hc72bb7e_1    conda-forge
-r-caret                   6.0_94            r42h4fed366_0    conda-forge
+r-caret                   6.0_94            r42h25e906a_1    conda-forge
 r-cellranger              1.1.0           r42hc72bb7e_1006    conda-forge
 r-class                   7.3_22            r42h25e906a_1    conda-forge
 r-cli                     3.6.1             r42h93f32a7_1    conda-forge
@@ -561,7 +561,7 @@ r-tune                    1.1.1             r42hc72bb7e_1    conda-forge
 r-tzdb                    0.4.0             r42h93f32a7_1    conda-forge
 r-urca                    1.3_3             r42hd5055e1_1    conda-forge
 r-urlchecker              1.0.1             r42hc72bb7e_2    conda-forge
-r-usethis                 2.2.0             r42hc72bb7e_1    conda-forge
+r-usethis                 2.2.1             r42hc72bb7e_0    conda-forge
 r-utf8                    1.2.3             r42h25e906a_1    conda-forge
 r-uuid                    1.1_0             r42h25e906a_2    conda-forge
 r-vctrs                   0.6.3             r42h93f32a7_0    conda-forge
@@ -1335,7 +1335,7 @@ tune          "tune"          "1.1.1"
 tzdb          "tzdb"          "0.4.0"     
 urca          "urca"          "1.3-3"     
 urlchecker    "urlchecker"    "1.0.1"     
-usethis       "usethis"       "2.2.0"     
+usethis       "usethis"       "2.2.1"     
 utf8          "utf8"          "1.2.3"     
 utils         "utils"         "4.2.3"     
 uuid          "uuid"          "1.1-0"     

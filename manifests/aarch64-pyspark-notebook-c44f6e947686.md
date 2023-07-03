@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-07-02T22:07:13Z
+* Build datetime: 2023-07-03T04:16:25Z
 * Docker image: jupyter/pyspark-notebook:c44f6e947686
 * Docker image size: 4.5GB
 * Git commit SHA: [c44f6e9476867f252ca77a75f58cf6c243607101](https://github.com/jupyter/docker-stacks/commit/c44f6e9476867f252ca77a75f58cf6c243607101)
@@ -818,14 +818,14 @@ ucf/now 3.0043 all [installed,local]
 unzip/now 6.0-26ubuntu3.1 arm64 [installed,local]
 usrmerge/now 25ubuntu2 all [installed,local]
 util-linux/now 2.37.2-4ubuntu3 arm64 [installed,local]
-vim-common/now 2:8.2.3995-1ubuntu2.8 all [installed,local]
-vim-tiny/now 2:8.2.3995-1ubuntu2.8 arm64 [installed,local]
+vim-common/now 2:8.2.3995-1ubuntu2.9 all [installed,local]
+vim-tiny/now 2:8.2.3995-1ubuntu2.9 arm64 [installed,local]
 wget/now 1.21.2-2ubuntu1 arm64 [installed,local]
 x11-common/now 1:7.7+23ubuntu2 all [installed,local]
 xclip/now 0.13-2 arm64 [installed,local]
 xdg-utils/now 1.1.3-4.1ubuntu3~22.04.1 all [installed,local]
 xkb-data/now 2.33-1 all [installed,local]
-xxd/now 2:8.2.3995-1ubuntu2.8 arm64 [installed,local]
+xxd/now 2:8.2.3995-1ubuntu2.9 arm64 [installed,local]
 xz-utils/now 5.2.5-2ubuntu1 arm64 [installed,local]
 zlib1g/now 1:1.2.11.dfsg-2ubuntu9.2 arm64 [installed,local]
 ```

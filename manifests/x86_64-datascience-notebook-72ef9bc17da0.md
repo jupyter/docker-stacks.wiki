@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-08-13T20:02:59Z
+* Build datetime: 2023-08-14T03:49:25Z
 * Docker image: jupyter/datascience-notebook:72ef9bc17da0
 * Docker image size: 5.87GB
 * Git commit SHA: [72ef9bc17da0617ae3b408983b8122a396bb87a6](https://github.com/jupyter/docker-stacks/commit/72ef9bc17da0617ae3b408983b8122a396bb87a6)
@@ -1407,10 +1407,10 @@ Julia Version 1.9.2
 Commit e4ee485e909 (2023-07-05 09:39 UTC)
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 2 × Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz
+  CPU: 2 × Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
   WORD_SIZE: 64
   LIBM: libopenlibm
-  LLVM: libLLVM-14.0.6 (ORCJIT, broadwell)
+  LLVM: libLLVM-14.0.6 (ORCJIT, icelake-server)
   Threads: 1 on 2 virtual cores
 Environment:
   JULIA_DEPOT_PATH = /opt/julia

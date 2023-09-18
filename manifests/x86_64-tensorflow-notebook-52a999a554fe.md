@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-09-16T17:33:40Z
+* Build datetime: 2023-09-18T03:41:41Z
 * Docker image: jupyter/tensorflow-notebook:52a999a554fe
 * Docker image size: 5.81GB
 * Git commit SHA: [52a999a554fe42951e017f7be132d808695a1261](https://github.com/jupyter/docker-stacks/commit/52a999a554fe42951e017f7be132d808695a1261)
@@ -94,7 +94,7 @@ aws-c-s3                  0.3.17               h1678ad6_0    conda-forge
 aws-c-sdkutils            0.1.12               h4d4d85c_1    conda-forge
 aws-checksums             0.1.17               h4d4d85c_1    conda-forge
 aws-crt-cpp               0.23.1               hffbee3f_1    conda-forge
-aws-sdk-cpp               1.11.156             h8bde0db_1    conda-forge
+aws-sdk-cpp               1.11.156             he6c2984_2    conda-forge
 babel                     2.12.1             pyhd8ed1ab_1    conda-forge
 backcall                  0.2.0              pyh9f0ad1d_0    conda-forge
 backports                 1.0                pyhd8ed1ab_3    conda-forge
@@ -132,7 +132,7 @@ conda                     23.7.4          py311h38be061_0    conda-forge
 conda-package-handling    2.2.0              pyh38be061_0    conda-forge
 conda-package-streaming   0.9.0              pyhd8ed1ab_0    conda-forge
 configurable-http-proxy   4.5.6                h92b4e83_1    conda-forge
-contourpy                 1.1.0           py311h9547e67_0    conda-forge
+contourpy                 1.1.1           py311h9547e67_0    conda-forge
 cryptography              41.0.3          py311h63ff55d_0    conda-forge
 cycler                    0.11.0             pyhd8ed1ab_0    conda-forge
 cython                    3.0.2           py311hb755f60_0    conda-forge

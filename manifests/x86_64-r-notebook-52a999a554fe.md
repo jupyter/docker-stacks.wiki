@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-09-16T17:18:28Z
+* Build datetime: 2023-09-18T03:25:16Z
 * Docker image: jupyter/r-notebook:52a999a554fe
 * Docker image size: 2.83GB
 * Git commit SHA: [52a999a554fe42951e017f7be132d808695a1261](https://github.com/jupyter/docker-stacks/commit/52a999a554fe42951e017f7be132d808695a1261)
@@ -173,7 +173,7 @@ libarchive                3.6.2                h039dbb9_1    conda-forge
 libblas                   3.9.0           18_linux64_openblas    conda-forge
 libcblas                  3.9.0           18_linux64_openblas    conda-forge
 libcurl                   8.3.0                hca28451_0    conda-forge
-libdeflate                1.18                 h0b41bf4_0    conda-forge
+libdeflate                1.19                 hd590300_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
 libev                     4.33                 h516909a_1    conda-forge
 libexpat                  2.5.0                hcb278e6_1    conda-forge
@@ -201,7 +201,7 @@ libsqlite                 3.43.0               h2797004_0    conda-forge
 libssh2                   1.11.0               h0841786_0    conda-forge
 libstdcxx-devel_linux-64  13.2.0               ha9c7c90_1    conda-forge
 libstdcxx-ng              13.2.0               h7e041cc_1    conda-forge
-libtiff                   4.6.0                h8b53f26_0    conda-forge
+libtiff                   4.6.0                h29866fb_1    conda-forge
 libuuid                   2.38.1               h0b41bf4_0    conda-forge
 libuv                     1.46.0               hd590300_0    conda-forge
 libwebp-base              1.3.2                hd590300_0    conda-forge
@@ -512,7 +512,7 @@ sysroot_linux-64          2.12                he073ed8_16    conda-forge
 terminado                 0.17.1             pyh41d4057_0    conda-forge
 tinycss2                  1.2.1              pyhd8ed1ab_0    conda-forge
 tk                        8.6.12               h27826a3_0    conda-forge
-tktable                   2.10                 hb7b940f_3    conda-forge
+tktable                   2.10                 h0c5db8f_3    conda-forge
 tomli                     2.0.1              pyhd8ed1ab_0    conda-forge
 toolz                     0.12.0             pyhd8ed1ab_0    conda-forge
 tornado                   6.3.3           py311h459d7ec_0    conda-forge

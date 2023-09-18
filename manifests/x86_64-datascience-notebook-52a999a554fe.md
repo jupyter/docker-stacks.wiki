@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-09-16T17:38:50Z
+* Build datetime: 2023-09-18T03:46:11Z
 * Docker image: jupyter/datascience-notebook:52a999a554fe
 * Docker image size: 5.99GB
 * Git commit SHA: [52a999a554fe42951e017f7be132d808695a1261](https://github.com/jupyter/docker-stacks/commit/52a999a554fe42951e017f7be132d808695a1261)
@@ -96,7 +96,7 @@ aws-c-s3                  0.3.17               h1678ad6_0    conda-forge
 aws-c-sdkutils            0.1.12               h4d4d85c_1    conda-forge
 aws-checksums             0.1.17               h4d4d85c_1    conda-forge
 aws-crt-cpp               0.23.1               hffbee3f_1    conda-forge
-aws-sdk-cpp               1.11.156             h8bde0db_1    conda-forge
+aws-sdk-cpp               1.11.156             he6c2984_2    conda-forge
 babel                     2.12.1             pyhd8ed1ab_1    conda-forge
 backcall                  0.2.0              pyh9f0ad1d_0    conda-forge
 backports                 1.0                pyhd8ed1ab_3    conda-forge
@@ -136,7 +136,7 @@ conda                     23.7.4          py311h38be061_0    conda-forge
 conda-package-handling    2.2.0              pyh38be061_0    conda-forge
 conda-package-streaming   0.9.0              pyhd8ed1ab_0    conda-forge
 configurable-http-proxy   4.5.6                h92b4e83_1    conda-forge
-contourpy                 1.1.0           py311h9547e67_0    conda-forge
+contourpy                 1.1.1           py311h9547e67_0    conda-forge
 cryptography              41.0.3          py311h63ff55d_0    conda-forge
 curl                      8.3.0                hca28451_0    conda-forge
 cycler                    0.11.0             pyhd8ed1ab_0    conda-forge
@@ -648,7 +648,7 @@ threadpoolctl             3.2.0              pyha21a80b_0    conda-forge
 tifffile                  2023.8.30          pyhd8ed1ab_0    conda-forge
 tinycss2                  1.2.1              pyhd8ed1ab_0    conda-forge
 tk                        8.6.12               h27826a3_0    conda-forge
-tktable                   2.10                 hb7b940f_3    conda-forge
+tktable                   2.10                 h0c5db8f_3    conda-forge
 tomli                     2.0.1              pyhd8ed1ab_0    conda-forge
 toolz                     0.12.0             pyhd8ed1ab_0    conda-forge
 tornado                   6.3.3           py311h459d7ec_0    conda-forge
@@ -1409,10 +1409,10 @@ Build Info:
   Official https://julialang.org/ release
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 2 × Intel(R) Xeon(R) Platinum 8272CL CPU @ 2.60GHz
+  CPU: 2 × Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
   WORD_SIZE: 64
   LIBM: libopenlibm
-  LLVM: libLLVM-14.0.6 (ORCJIT, skylake-avx512)
+  LLVM: libLLVM-14.0.6 (ORCJIT, icelake-server)
   Threads: 1 on 2 virtual cores
 Environment:
   JULIA_DEPOT_PATH = /opt/julia

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-09-18T18:27:31Z
+* Build datetime: 2023-09-25T03:15:16Z
 * Docker image: jupyter/minimal-notebook:aa2403a808d3
 * Docker image size: 1.58GB
 * Git commit SHA: [aa2403a808d31222769511bbd9248a32cb230073](https://github.com/jupyter/docker-stacks/commit/aa2403a808d31222769511bbd9248a32cb230073)
@@ -69,7 +69,7 @@ _openmp_mutex             4.5                       2_gnu    conda-forge
 alembic                   1.12.0             pyhd8ed1ab_0    conda-forge
 anyio                     4.0.0              pyhd8ed1ab_0    conda-forge
 argon2-cffi               23.1.0             pyhd8ed1ab_0    conda-forge
-argon2-cffi-bindings      21.2.0          py311hd4cff14_3    conda-forge
+argon2-cffi-bindings      21.2.0          py311h459d7ec_4    conda-forge
 arrow                     1.2.3              pyhd8ed1ab_0    conda-forge
 asttokens                 2.4.0              pyhd8ed1ab_0    conda-forge
 async-lru                 2.0.4              pyhd8ed1ab_0    conda-forge
@@ -91,7 +91,7 @@ cached-property           1.5.2                hd8ed1ab_1    conda-forge
 cached_property           1.5.2              pyha770c72_1    conda-forge
 certifi                   2023.7.22          pyhd8ed1ab_0    conda-forge
 certipy                   0.1.3                      py_0    conda-forge
-cffi                      1.15.1          py311h409f033_3    conda-forge
+cffi                      1.15.1          py311hb3a22ac_5    conda-forge
 charset-normalizer        3.2.0              pyhd8ed1ab_0    conda-forge
 colorama                  0.4.6              pyhd8ed1ab_0    conda-forge
 comm                      0.1.4              pyhd8ed1ab_0    conda-forge
@@ -99,8 +99,8 @@ conda                     23.7.4          py311h38be061_0    conda-forge
 conda-package-handling    2.2.0              pyh38be061_0    conda-forge
 conda-package-streaming   0.9.0              pyhd8ed1ab_0    conda-forge
 configurable-http-proxy   4.5.6                h92b4e83_1    conda-forge
-cryptography              41.0.3          py311h63ff55d_0    conda-forge
-debugpy                   1.8.0           py311hb755f60_0    conda-forge
+cryptography              41.0.4          py311h63ff55d_0    conda-forge
+debugpy                   1.8.0           py311hb755f60_1    conda-forge
 decorator                 5.1.1              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 entrypoints               0.4                pyhd8ed1ab_0    conda-forge
@@ -114,7 +114,7 @@ icu                       73.2                 h59595ed_0    conda-forge
 idna                      3.4                pyhd8ed1ab_0    conda-forge
 importlib-metadata        6.8.0              pyha770c72_0    conda-forge
 importlib_metadata        6.8.0                hd8ed1ab_0    conda-forge
-importlib_resources       6.0.1              pyhd8ed1ab_0    conda-forge
+importlib_resources       6.1.0              pyhd8ed1ab_0    conda-forge
 ipykernel                 6.25.2             pyh2140261_0    conda-forge
 ipython                   8.15.0             pyh0d859eb_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
@@ -122,11 +122,11 @@ isoduration               20.11.0            pyhd8ed1ab_0    conda-forge
 jedi                      0.19.0             pyhd8ed1ab_0    conda-forge
 jinja2                    3.1.2              pyhd8ed1ab_1    conda-forge
 json5                     0.9.14             pyhd8ed1ab_0    conda-forge
-jsonpatch                 1.32               pyhd8ed1ab_0    conda-forge
-jsonpointer               2.4             py311h38be061_2    conda-forge
-jsonschema                4.19.0             pyhd8ed1ab_1    conda-forge
+jsonpatch                 1.33               pyhd8ed1ab_0    conda-forge
+jsonpointer               2.4             py311h38be061_3    conda-forge
+jsonschema                4.19.1             pyhd8ed1ab_0    conda-forge
 jsonschema-specifications 2023.7.1           pyhd8ed1ab_0    conda-forge
-jsonschema-with-format-nongpl 4.19.0             pyhd8ed1ab_1    conda-forge
+jsonschema-with-format-nongpl 4.19.1             pyhd8ed1ab_0    conda-forge
 jupyter-lsp               2.2.0              pyhd8ed1ab_0    conda-forge
 jupyter_client            8.3.1              pyhd8ed1ab_0    conda-forge
 jupyter_core              5.3.1           py311h38be061_0    conda-forge
@@ -148,8 +148,8 @@ libedit                   3.1.20191231         he28a2e2_2    conda-forge
 libev                     4.33                 h516909a_1    conda-forge
 libexpat                  2.5.0                hcb278e6_1    conda-forge
 libffi                    3.4.2                h7f98852_5    conda-forge
-libgcc-ng                 13.2.0               h807b86a_1    conda-forge
-libgomp                   13.2.0               h807b86a_1    conda-forge
+libgcc-ng                 13.2.0               h807b86a_2    conda-forge
+libgomp                   13.2.0               h807b86a_2    conda-forge
 libiconv                  1.17                 h166bdaf_0    conda-forge
 libmamba                  1.5.1                h744094f_0    conda-forge
 libmambapy                1.5.1           py311hf2555c7_0    conda-forge
@@ -159,7 +159,7 @@ libsodium                 1.0.18               h36c2ea0_1    conda-forge
 libsolv                   0.7.24               hfc55251_4    conda-forge
 libsqlite                 3.43.0               h2797004_0    conda-forge
 libssh2                   1.11.0               h0841786_0    conda-forge
-libstdcxx-ng              13.2.0               h7e041cc_1    conda-forge
+libstdcxx-ng              13.2.0               h7e041cc_2    conda-forge
 libuuid                   2.38.1               h0b41bf4_0    conda-forge
 libuv                     1.46.0               hd590300_0    conda-forge
 libxml2                   2.11.5               h232c23b_1    conda-forge
@@ -168,7 +168,7 @@ lz4-c                     1.9.4                hcb278e6_0    conda-forge
 lzo                       2.10              h516909a_1000    conda-forge
 mako                      1.2.4              pyhd8ed1ab_0    conda-forge
 mamba                     1.5.1           py311h3072747_0    conda-forge
-markupsafe                2.1.3           py311h459d7ec_0    conda-forge
+markupsafe                2.1.3           py311h459d7ec_1    conda-forge
 matplotlib-inline         0.1.6              pyhd8ed1ab_0    conda-forge
 mistune                   3.0.1              pyhd8ed1ab_0    conda-forge
 nbclassic                 1.0.0              pyhb4ecaf3_1    conda-forge
@@ -179,11 +179,11 @@ nbconvert-pandoc          7.8.0              pyhd8ed1ab_0    conda-forge
 nbformat                  5.9.2              pyhd8ed1ab_0    conda-forge
 ncurses                   6.4                  hcb278e6_0    conda-forge
 nest-asyncio              1.5.6              pyhd8ed1ab_0    conda-forge
-nodejs                    20.6.1               hb753e55_0    conda-forge
-notebook                  7.0.3              pyhd8ed1ab_0    conda-forge
+nodejs                    20.7.0               hb753e55_0    conda-forge
+notebook                  7.0.4              pyhd8ed1ab_0    conda-forge
 notebook-shim             0.2.3              pyhd8ed1ab_0    conda-forge
 oauthlib                  3.2.2              pyhd8ed1ab_0    conda-forge
-openssl                   3.1.2                hd590300_0    conda-forge
+openssl                   3.1.3                hd590300_0    conda-forge
 overrides                 7.4.0              pyhd8ed1ab_0    conda-forge
 packaging                 23.1               pyhd8ed1ab_0    conda-forge
 pamela                    1.1.0              pyh1a96a4e_0    conda-forge
@@ -199,11 +199,11 @@ pluggy                    1.3.0              pyhd8ed1ab_0    conda-forge
 prometheus_client         0.17.1             pyhd8ed1ab_0    conda-forge
 prompt-toolkit            3.0.39             pyha770c72_0    conda-forge
 prompt_toolkit            3.0.39               hd8ed1ab_0    conda-forge
-psutil                    5.9.5           py311h2582759_0    conda-forge
+psutil                    5.9.5           py311h459d7ec_1    conda-forge
 ptyprocess                0.7.0              pyhd3deb0d_0    conda-forge
 pure_eval                 0.2.2              pyhd8ed1ab_0    conda-forge
 pybind11-abi              4                    hd8ed1ab_3    conda-forge
-pycosat                   0.6.4           py311hd4cff14_1    conda-forge
+pycosat                   0.6.4           py311h459d7ec_2    conda-forge
 pycparser                 2.21               pyhd8ed1ab_0    conda-forge
 pycurl                    7.45.1          py311hae980a4_3    conda-forge
 pygments                  2.16.1             pyhd8ed1ab_0    conda-forge
@@ -214,10 +214,10 @@ python                    3.11.5          hab00c5b_0_cpython    conda-forge
 python-dateutil           2.8.2              pyhd8ed1ab_0    conda-forge
 python-fastjsonschema     2.18.0             pyhd8ed1ab_0    conda-forge
 python-json-logger        2.0.7              pyhd8ed1ab_0    conda-forge
-python_abi                3.11                    3_cp311    conda-forge
+python_abi                3.11                    4_cp311    conda-forge
 pytz                      2023.3.post1       pyhd8ed1ab_0    conda-forge
-pyyaml                    6.0.1           py311h459d7ec_0    conda-forge
-pyzmq                     25.1.1          py311h75c88c4_0    conda-forge
+pyyaml                    6.0.1           py311h459d7ec_1    conda-forge
+pyzmq                     25.1.1          py311h75c88c4_1    conda-forge
 readline                  8.2                  h8228510_1    conda-forge
 referencing               0.30.2             pyhd8ed1ab_0    conda-forge
 reproc                    14.2.4               h0b41bf4_0    conda-forge
@@ -233,14 +233,14 @@ setuptools                68.2.2             pyhd8ed1ab_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 sniffio                   1.3.0              pyhd8ed1ab_0    conda-forge
 soupsieve                 2.5                pyhd8ed1ab_1    conda-forge
-sqlalchemy                2.0.20          py311h459d7ec_0    conda-forge
+sqlalchemy                2.0.21          py311h459d7ec_0    conda-forge
 stack_data                0.6.2              pyhd8ed1ab_0    conda-forge
 terminado                 0.17.1             pyh41d4057_0    conda-forge
 tinycss2                  1.2.1              pyhd8ed1ab_0    conda-forge
-tk                        8.6.12               h27826a3_0    conda-forge
+tk                        8.6.13               h2797004_0    conda-forge
 tomli                     2.0.1              pyhd8ed1ab_0    conda-forge
 toolz                     0.12.0             pyhd8ed1ab_0    conda-forge
-tornado                   6.3.3           py311h459d7ec_0    conda-forge
+tornado                   6.3.3           py311h459d7ec_1    conda-forge
 tqdm                      4.66.1             pyhd8ed1ab_0    conda-forge
 traitlets                 5.10.0             pyhd8ed1ab_0    conda-forge
 typing-extensions         4.8.0                hd8ed1ab_0    conda-forge
@@ -248,7 +248,7 @@ typing_extensions         4.8.0              pyha770c72_0    conda-forge
 typing_utils              0.1.0              pyhd8ed1ab_0    conda-forge
 tzdata                    2023c                h71feb2d_0    conda-forge
 uri-template              1.3.0              pyhd8ed1ab_0    conda-forge
-urllib3                   2.0.4              pyhd8ed1ab_0    conda-forge
+urllib3                   2.0.5              pyhd8ed1ab_0    conda-forge
 wcwidth                   0.2.6              pyhd8ed1ab_0    conda-forge
 webcolors                 1.13               pyhd8ed1ab_0    conda-forge
 webencodings              0.5.1              pyhd8ed1ab_2    conda-forge
@@ -258,9 +258,9 @@ xz                        5.2.6                h166bdaf_0    conda-forge
 yaml                      0.2.5                h7f98852_2    conda-forge
 yaml-cpp                  0.7.0                h27087fc_2    conda-forge
 zeromq                    4.3.4                h9c3ff4c_1    conda-forge
-zipp                      3.16.2             pyhd8ed1ab_0    conda-forge
+zipp                      3.17.0             pyhd8ed1ab_0    conda-forge
 zlib                      1.2.13               hd590300_5    conda-forge
-zstandard                 0.21.0          py311haa97af0_0    conda-forge
+zstandard                 0.21.0          py311haa97af0_1    conda-forge
 zstd                      1.5.5                hfc55251_0    conda-forge
 ```
 

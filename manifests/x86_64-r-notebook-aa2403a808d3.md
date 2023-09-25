@@ -2,9 +2,9 @@
 
 ## Build Info
 
-* Build datetime: 2023-09-18T18:36:16Z
+* Build datetime: 2023-09-25T03:24:11Z
 * Docker image: jupyter/r-notebook:aa2403a808d3
-* Docker image size: 2.83GB
+* Docker image size: 2.82GB
 * Git commit SHA: [aa2403a808d31222769511bbd9248a32cb230073](https://github.com/jupyter/docker-stacks/commit/aa2403a808d31222769511bbd9248a32cb230073)
 * Git commit message:
 ```
@@ -70,7 +70,7 @@ _r-mutex                  1.0.1               anacondar_1    conda-forge
 alembic                   1.12.0             pyhd8ed1ab_0    conda-forge
 anyio                     4.0.0              pyhd8ed1ab_0    conda-forge
 argon2-cffi               23.1.0             pyhd8ed1ab_0    conda-forge
-argon2-cffi-bindings      21.2.0          py311hd4cff14_3    conda-forge
+argon2-cffi-bindings      21.2.0          py311h459d7ec_4    conda-forge
 arrow                     1.2.3              pyhd8ed1ab_0    conda-forge
 asttokens                 2.4.0              pyhd8ed1ab_0    conda-forge
 async-lru                 2.0.4              pyhd8ed1ab_0    conda-forge
@@ -95,7 +95,7 @@ cached_property           1.5.2              pyha770c72_1    conda-forge
 cairo                     1.16.0            h0c91306_1017    conda-forge
 certifi                   2023.7.22          pyhd8ed1ab_0    conda-forge
 certipy                   0.1.3                      py_0    conda-forge
-cffi                      1.15.1          py311h409f033_3    conda-forge
+cffi                      1.15.1          py311hb3a22ac_5    conda-forge
 charset-normalizer        3.2.0              pyhd8ed1ab_0    conda-forge
 colorama                  0.4.6              pyhd8ed1ab_0    conda-forge
 comm                      0.1.4              pyhd8ed1ab_0    conda-forge
@@ -103,9 +103,9 @@ conda                     23.7.4          py311h38be061_0    conda-forge
 conda-package-handling    2.2.0              pyh38be061_0    conda-forge
 conda-package-streaming   0.9.0              pyhd8ed1ab_0    conda-forge
 configurable-http-proxy   4.5.6                h92b4e83_1    conda-forge
-cryptography              41.0.3          py311h63ff55d_0    conda-forge
+cryptography              41.0.4          py311h63ff55d_0    conda-forge
 curl                      8.3.0                hca28451_0    conda-forge
-debugpy                   1.8.0           py311hb755f60_0    conda-forge
+debugpy                   1.8.0           py311hb755f60_1    conda-forge
 decorator                 5.1.1              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 entrypoints               0.4                pyhd8ed1ab_0    conda-forge
@@ -123,20 +123,19 @@ fonts-conda-forge         1                             0    conda-forge
 fqdn                      1.5.1              pyhd8ed1ab_0    conda-forge
 freetype                  2.12.1               h267a509_2    conda-forge
 fribidi                   1.0.10               h36c2ea0_0    conda-forge
-gcc_impl_linux-64         13.2.0               h338b0a0_1    conda-forge
+gcc_impl_linux-64         13.2.0               h338b0a0_2    conda-forge
 gettext                   0.21.1               h27087fc_0    conda-forge
-gfortran_impl_linux-64    13.2.0               h76e1118_1    conda-forge
+gfortran_impl_linux-64    13.2.0               h76e1118_2    conda-forge
 gmp                       6.2.1                h58526e2_0    conda-forge
 graphite2                 1.3.13            h58526e2_1001    conda-forge
 greenlet                  2.0.2           py311hb755f60_1    conda-forge
-gsl                       2.7                  he838d99_0    conda-forge
-gxx_impl_linux-64         13.2.0               h338b0a0_1    conda-forge
-harfbuzz                  8.2.0                h3d44ed6_0    conda-forge
+gxx_impl_linux-64         13.2.0               h338b0a0_2    conda-forge
+harfbuzz                  8.2.1                h3d44ed6_0    conda-forge
 icu                       73.2                 h59595ed_0    conda-forge
 idna                      3.4                pyhd8ed1ab_0    conda-forge
 importlib-metadata        6.8.0              pyha770c72_0    conda-forge
 importlib_metadata        6.8.0                hd8ed1ab_0    conda-forge
-importlib_resources       6.0.1              pyhd8ed1ab_0    conda-forge
+importlib_resources       6.1.0              pyhd8ed1ab_0    conda-forge
 ipykernel                 6.25.2             pyh2140261_0    conda-forge
 ipython                   8.15.0             pyh0d859eb_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
@@ -144,11 +143,11 @@ isoduration               20.11.0            pyhd8ed1ab_0    conda-forge
 jedi                      0.19.0             pyhd8ed1ab_0    conda-forge
 jinja2                    3.1.2              pyhd8ed1ab_1    conda-forge
 json5                     0.9.14             pyhd8ed1ab_0    conda-forge
-jsonpatch                 1.32               pyhd8ed1ab_0    conda-forge
-jsonpointer               2.4             py311h38be061_2    conda-forge
-jsonschema                4.19.0             pyhd8ed1ab_1    conda-forge
+jsonpatch                 1.33               pyhd8ed1ab_0    conda-forge
+jsonpointer               2.4             py311h38be061_3    conda-forge
+jsonschema                4.19.1             pyhd8ed1ab_0    conda-forge
 jsonschema-specifications 2023.7.1           pyhd8ed1ab_0    conda-forge
-jsonschema-with-format-nongpl 4.19.0             pyhd8ed1ab_1    conda-forge
+jsonschema-with-format-nongpl 4.19.1             pyhd8ed1ab_0    conda-forge
 jupyter-lsp               2.2.0              pyhd8ed1ab_0    conda-forge
 jupyter_client            8.3.1              pyhd8ed1ab_0    conda-forge
 jupyter_core              5.3.1           py311h38be061_0    conda-forge
@@ -168,20 +167,19 @@ ld_impl_linux-64          2.40                 h41732ed_0    conda-forge
 lerc                      4.0.0                h27087fc_0    conda-forge
 libarchive                3.6.2                h039dbb9_1    conda-forge
 libblas                   3.9.0           18_linux64_openblas    conda-forge
-libcblas                  3.9.0           18_linux64_openblas    conda-forge
 libcurl                   8.3.0                hca28451_0    conda-forge
 libdeflate                1.19                 hd590300_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
 libev                     4.33                 h516909a_1    conda-forge
 libexpat                  2.5.0                hcb278e6_1    conda-forge
 libffi                    3.4.2                h7f98852_5    conda-forge
-libgcc-devel_linux-64     13.2.0               ha9c7c90_1    conda-forge
-libgcc-ng                 13.2.0               h807b86a_1    conda-forge
-libgfortran-ng            13.2.0               h69a702a_1    conda-forge
-libgfortran5              13.2.0               ha4646dd_1    conda-forge
+libgcc-devel_linux-64     13.2.0               ha9c7c90_2    conda-forge
+libgcc-ng                 13.2.0               h807b86a_2    conda-forge
+libgfortran-ng            13.2.0               h69a702a_2    conda-forge
+libgfortran5              13.2.0               ha4646dd_2    conda-forge
 libgit2                   1.7.1                hca3a8ce_0    conda-forge
 libglib                   2.78.0               hebfc3b9_0    conda-forge
-libgomp                   13.2.0               h807b86a_1    conda-forge
+libgomp                   13.2.0               h807b86a_2    conda-forge
 libiconv                  1.17                 h166bdaf_0    conda-forge
 libjpeg-turbo             2.1.5.1              hd590300_1    conda-forge
 liblapack                 3.9.0           18_linux64_openblas    conda-forge
@@ -191,13 +189,13 @@ libnghttp2                1.52.0               h61bc06f_0    conda-forge
 libnsl                    2.0.0                h7f98852_0    conda-forge
 libopenblas               0.3.24          pthreads_h413a1c8_0    conda-forge
 libpng                    1.6.39               h753d276_0    conda-forge
-libsanitizer              13.2.0               h7e041cc_1    conda-forge
+libsanitizer              13.2.0               h7e041cc_2    conda-forge
 libsodium                 1.0.18               h36c2ea0_1    conda-forge
 libsolv                   0.7.24               hfc55251_4    conda-forge
 libsqlite                 3.43.0               h2797004_0    conda-forge
 libssh2                   1.11.0               h0841786_0    conda-forge
-libstdcxx-devel_linux-64  13.2.0               ha9c7c90_1    conda-forge
-libstdcxx-ng              13.2.0               h7e041cc_1    conda-forge
+libstdcxx-devel_linux-64  13.2.0               ha9c7c90_2    conda-forge
+libstdcxx-ng              13.2.0               h7e041cc_2    conda-forge
 libtiff                   4.6.0                h29866fb_1    conda-forge
 libuuid                   2.38.1               h0b41bf4_0    conda-forge
 libuv                     1.46.0               hd590300_0    conda-forge
@@ -210,7 +208,7 @@ lzo                       2.10              h516909a_1000    conda-forge
 make                      4.3                  hd18ef5c_1    conda-forge
 mako                      1.2.4              pyhd8ed1ab_0    conda-forge
 mamba                     1.5.1           py311h3072747_0    conda-forge
-markupsafe                2.1.3           py311h459d7ec_0    conda-forge
+markupsafe                2.1.3           py311h459d7ec_1    conda-forge
 matplotlib-inline         0.1.6              pyhd8ed1ab_0    conda-forge
 mistune                   3.0.1              pyhd8ed1ab_0    conda-forge
 nbclassic                 1.0.0              pyhb4ecaf3_1    conda-forge
@@ -221,11 +219,11 @@ nbconvert-pandoc          7.8.0              pyhd8ed1ab_0    conda-forge
 nbformat                  5.9.2              pyhd8ed1ab_0    conda-forge
 ncurses                   6.4                  hcb278e6_0    conda-forge
 nest-asyncio              1.5.6              pyhd8ed1ab_0    conda-forge
-nodejs                    20.6.1               hb753e55_0    conda-forge
-notebook                  7.0.3              pyhd8ed1ab_0    conda-forge
+nodejs                    20.7.0               hb753e55_0    conda-forge
+notebook                  7.0.4              pyhd8ed1ab_0    conda-forge
 notebook-shim             0.2.3              pyhd8ed1ab_0    conda-forge
 oauthlib                  3.2.2              pyhd8ed1ab_0    conda-forge
-openssl                   3.1.2                hd590300_0    conda-forge
+openssl                   3.1.3                hd590300_0    conda-forge
 overrides                 7.4.0              pyhd8ed1ab_0    conda-forge
 packaging                 23.1               pyhd8ed1ab_0    conda-forge
 pamela                    1.1.0              pyh1a96a4e_0    conda-forge
@@ -244,12 +242,12 @@ pluggy                    1.3.0              pyhd8ed1ab_0    conda-forge
 prometheus_client         0.17.1             pyhd8ed1ab_0    conda-forge
 prompt-toolkit            3.0.39             pyha770c72_0    conda-forge
 prompt_toolkit            3.0.39               hd8ed1ab_0    conda-forge
-psutil                    5.9.5           py311h2582759_0    conda-forge
+psutil                    5.9.5           py311h459d7ec_1    conda-forge
 pthread-stubs             0.4               h36c2ea0_1001    conda-forge
 ptyprocess                0.7.0              pyhd3deb0d_0    conda-forge
 pure_eval                 0.2.2              pyhd8ed1ab_0    conda-forge
 pybind11-abi              4                    hd8ed1ab_3    conda-forge
-pycosat                   0.6.4           py311hd4cff14_1    conda-forge
+pycosat                   0.6.4           py311h459d7ec_2    conda-forge
 pycparser                 2.21               pyhd8ed1ab_0    conda-forge
 pycurl                    7.45.1          py311hae980a4_3    conda-forge
 pygments                  2.16.1             pyhd8ed1ab_0    conda-forge
@@ -260,14 +258,14 @@ python                    3.11.5          hab00c5b_0_cpython    conda-forge
 python-dateutil           2.8.2              pyhd8ed1ab_0    conda-forge
 python-fastjsonschema     2.18.0             pyhd8ed1ab_0    conda-forge
 python-json-logger        2.0.7              pyhd8ed1ab_0    conda-forge
-python_abi                3.11                    3_cp311    conda-forge
+python_abi                3.11                    4_cp311    conda-forge
 pytz                      2023.3.post1       pyhd8ed1ab_0    conda-forge
-pyyaml                    6.0.1           py311h459d7ec_0    conda-forge
-pyzmq                     25.1.1          py311h75c88c4_0    conda-forge
+pyyaml                    6.0.1           py311h459d7ec_1    conda-forge
+pyzmq                     25.1.1          py311h75c88c4_1    conda-forge
 r-askpass                 1.2.0             r43h57805ef_0    conda-forge
 r-assertthat              0.2.1             r43hc72bb7e_4    conda-forge
 r-backports               1.4.1             r43h57805ef_2    conda-forge
-r-base                    4.3.1                h5cdd412_4    conda-forge
+r-base                    4.3.1                h639d9d3_5    conda-forge
 r-base64enc               0.1_3           r43h57805ef_1006    conda-forge
 r-bit                     4.0.5             r43h57805ef_1    conda-forge
 r-bit64                   4.0.5             r43h57805ef_2    conda-forge
@@ -367,7 +365,7 @@ r-lmtest                  0.9_40            r43h61816a4_2    conda-forge
 r-lubridate               1.9.2             r43h57805ef_2    conda-forge
 r-magrittr                2.0.3             r43h57805ef_2    conda-forge
 r-mass                    7.3_60            r43h57805ef_1    conda-forge
-r-matrix                  1.6_1             r43h316c678_0    conda-forge
+r-matrix                  1.6_1.1           r43h316c678_0    conda-forge
 r-memoise                 2.0.1             r43hc72bb7e_2    conda-forge
 r-mgcv                    1.9_0             r43h316c678_0    conda-forge
 r-mime                    0.12              r43h57805ef_2    conda-forge
@@ -390,11 +388,11 @@ r-pillar                  1.9.0             r43hc72bb7e_1    conda-forge
 r-pkgbuild                1.4.2             r43hc72bb7e_0    conda-forge
 r-pkgconfig               2.0.3             r43hc72bb7e_3    conda-forge
 r-pkgdown                 2.0.7             r43hc72bb7e_1    conda-forge
-r-pkgload                 1.3.2.1           r43hc72bb7e_0    conda-forge
+r-pkgload                 1.3.3             r43hc72bb7e_0    conda-forge
 r-plogr                   0.2.0           r43hc72bb7e_1005    conda-forge
 r-plyr                    1.8.8             r43ha503ecb_1    conda-forge
 r-praise                  1.0.0           r43hc72bb7e_1007    conda-forge
-r-prettyunits             1.1.1             r43hc72bb7e_3    conda-forge
+r-prettyunits             1.2.0             r43hc72bb7e_0    conda-forge
 r-proc                    1.18.4            r43ha503ecb_0    conda-forge
 r-processx                3.8.2             r43h57805ef_0    conda-forge
 r-prodlim                 2023.08.28        r43ha503ecb_0    conda-forge
@@ -503,16 +501,16 @@ setuptools                68.2.2             pyhd8ed1ab_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 sniffio                   1.3.0              pyhd8ed1ab_0    conda-forge
 soupsieve                 2.5                pyhd8ed1ab_1    conda-forge
-sqlalchemy                2.0.20          py311h459d7ec_0    conda-forge
+sqlalchemy                2.0.21          py311h459d7ec_0    conda-forge
 stack_data                0.6.2              pyhd8ed1ab_0    conda-forge
 sysroot_linux-64          2.12                he073ed8_16    conda-forge
 terminado                 0.17.1             pyh41d4057_0    conda-forge
 tinycss2                  1.2.1              pyhd8ed1ab_0    conda-forge
-tk                        8.6.12               h27826a3_0    conda-forge
-tktable                   2.10                 h0c5db8f_3    conda-forge
+tk                        8.6.13               h2797004_0    conda-forge
+tktable                   2.10                 h0c5db8f_4    conda-forge
 tomli                     2.0.1              pyhd8ed1ab_0    conda-forge
 toolz                     0.12.0             pyhd8ed1ab_0    conda-forge
-tornado                   6.3.3           py311h459d7ec_0    conda-forge
+tornado                   6.3.3           py311h459d7ec_1    conda-forge
 tqdm                      4.66.1             pyhd8ed1ab_0    conda-forge
 traitlets                 5.10.0             pyhd8ed1ab_0    conda-forge
 typing-extensions         4.8.0                hd8ed1ab_0    conda-forge
@@ -521,7 +519,7 @@ typing_utils              0.1.0              pyhd8ed1ab_0    conda-forge
 tzdata                    2023c                h71feb2d_0    conda-forge
 unixodbc                  2.3.12               h661eb56_0    conda-forge
 uri-template              1.3.0              pyhd8ed1ab_0    conda-forge
-urllib3                   2.0.4              pyhd8ed1ab_0    conda-forge
+urllib3                   2.0.5              pyhd8ed1ab_0    conda-forge
 wcwidth                   0.2.6              pyhd8ed1ab_0    conda-forge
 webcolors                 1.13               pyhd8ed1ab_0    conda-forge
 webencodings              0.5.1              pyhd8ed1ab_2    conda-forge
@@ -543,9 +541,9 @@ xz                        5.2.6                h166bdaf_0    conda-forge
 yaml                      0.2.5                h7f98852_2    conda-forge
 yaml-cpp                  0.7.0                h27087fc_2    conda-forge
 zeromq                    4.3.4                h9c3ff4c_1    conda-forge
-zipp                      3.16.2             pyhd8ed1ab_0    conda-forge
+zipp                      3.17.0             pyhd8ed1ab_0    conda-forge
 zlib                      1.2.13               hd590300_5    conda-forge
-zstandard                 0.21.0          py311haa97af0_0    conda-forge
+zstandard                 0.21.0          py311haa97af0_1    conda-forge
 zstd                      1.5.5                hfc55251_0    conda-forge
 ```
 
@@ -776,7 +774,7 @@ libxt6/now 1:1.2.1-1 amd64 [installed,local]
 libxxhash0/now 0.8.1-1 amd64 [installed,local]
 libzstd1/now 1.4.8+dfsg-3build1 amd64 [installed,local]
 libzzip-0-13/now 0.13.72+dfsg.1-1.1 amd64 [installed,local]
-linux-libc-dev/now 5.15.0-83.92 amd64 [installed,local]
+linux-libc-dev/now 5.15.0-84.93 amd64 [installed,local]
 locales/now 2.35-0ubuntu3.3 all [installed,local]
 login/now 1:4.8.1-2ubuntu2.1 amd64 [installed,local]
 logsave/now 1.46.5-2ubuntu1.1 amd64 [installed,local]
@@ -970,7 +968,7 @@ lmtest        "lmtest"        "0.9-40"
 lubridate     "lubridate"     "1.9.2"     
 magrittr      "magrittr"      "2.0.3"     
 MASS          "MASS"          "7.3-60"    
-Matrix        "Matrix"        "1.6-1"     
+Matrix        "Matrix"        "1.6-1.1"   
 memoise       "memoise"       "2.0.1"     
 methods       "methods"       "4.3.1"     
 mgcv          "mgcv"          "1.9-0"     
@@ -995,11 +993,11 @@ pillar        "pillar"        "1.9.0"
 pkgbuild      "pkgbuild"      "1.4.2"     
 pkgconfig     "pkgconfig"     "2.0.3"     
 pkgdown       "pkgdown"       "2.0.7"     
-pkgload       "pkgload"       "1.3.2.1"   
+pkgload       "pkgload"       "1.3.3"     
 plogr         "plogr"         "0.2.0"     
 plyr          "plyr"          "1.8.8"     
 praise        "praise"        "1.0.0"     
-prettyunits   "prettyunits"   "1.1.1"     
+prettyunits   "prettyunits"   "1.2.0"     
 pROC          "pROC"          "1.18.4"    
 processx      "processx"      "3.8.2"     
 prodlim       "prodlim"       "2023.08.28"

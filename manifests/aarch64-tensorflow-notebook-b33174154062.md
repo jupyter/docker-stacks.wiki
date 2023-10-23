@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-10-21T19:10:46Z
+* Build datetime: 2023-10-23T04:06:05Z
 * Docker image: `quay.io/jupyter/tensorflow-notebook:b33174154062`
 * Docker image size: 5.09GB
 * Git commit SHA: [b33174154062e33318b9b421b5aada8d46dcdc12](https://github.com/jupyter/docker-stacks/commit/b33174154062e33318b9b421b5aada8d46dcdc12)
@@ -95,7 +95,7 @@ brotli-bin                1.1.0                h31becfc_1    conda-forge
 brotli-python             1.1.0           py311h8715677_1    conda-forge
 brunsli                   0.1                  h01db608_0    conda-forge
 bzip2                     1.0.8                hf897c2e_4    conda-forge
-c-ares                    1.20.1               h31becfc_0    conda-forge
+c-ares                    1.20.1               h31becfc_1    conda-forge
 c-blosc2                  2.10.5               h1a8d543_0    conda-forge
 ca-certificates           2023.7.22            hcefe29a_0    conda-forge
 cached-property           1.5.2                hd8ed1ab_1    conda-forge
@@ -105,7 +105,7 @@ certifi                   2023.7.22          pyhd8ed1ab_0    conda-forge
 certipy                   0.1.3                      py_0    conda-forge
 cffi                      1.16.0          py311h7963103_0    conda-forge
 charls                    2.4.2                h2f0025b_0    conda-forge
-charset-normalizer        3.3.0              pyhd8ed1ab_0    conda-forge
+charset-normalizer        3.3.1              pyhd8ed1ab_0    conda-forge
 click                     8.1.7           unix_pyh707e725_0    conda-forge
 cloudpickle               3.0.0              pyhd8ed1ab_0    conda-forge
 colorama                  0.4.6              pyhd8ed1ab_0    conda-forge
@@ -136,7 +136,7 @@ fmt                       10.1.1               h2a328a1_0    conda-forge
 fonttools                 4.43.1          py311hcd402e7_0    conda-forge
 fqdn                      1.5.1              pyhd8ed1ab_0    conda-forge
 freetype                  2.12.1               hf0a5ef3_2    conda-forge
-fsspec                    2023.9.2           pyh1a96a4e_0    conda-forge
+fsspec                    2023.10.0          pyhca7485f_0    conda-forge
 gast                      0.5.4                    pypi_0    pypi
 gflags                    2.2.2             h54f1f3f_1004    conda-forge
 giflib                    5.2.1                hb4cce97_3    conda-forge
@@ -267,7 +267,7 @@ matplotlib-inline         0.1.6              pyhd8ed1ab_0    conda-forge
 mistune                   3.0.1              pyhd8ed1ab_0    conda-forge
 ml-dtypes                 0.2.0                    pypi_0    pypi
 mpc                       1.3.1                hf4c8f4c_0    conda-forge
-mpfr                      4.2.0                h96f194b_0    conda-forge
+mpfr                      4.2.1                ha2d0fc4_0    conda-forge
 mpmath                    1.3.0              pyhd8ed1ab_0    conda-forge
 msgpack-python            1.0.6           py311h0d5d7b0_0    conda-forge
 munkres                   1.1.4              pyh9f0ad1d_0    conda-forge

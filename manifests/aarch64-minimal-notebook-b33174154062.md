@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-10-21T18:24:08Z
+* Build datetime: 2023-10-23T03:13:58Z
 * Docker image: `quay.io/jupyter/minimal-notebook:b33174154062`
 * Docker image size: 1.45GB
 * Git commit SHA: [b33174154062e33318b9b421b5aada8d46dcdc12](https://github.com/jupyter/docker-stacks/commit/b33174154062e33318b9b421b5aada8d46dcdc12)
@@ -70,14 +70,14 @@ blinker                   1.6.3              pyhd8ed1ab_0    conda-forge
 boltons                   23.0.0             pyhd8ed1ab_0    conda-forge
 brotli-python             1.1.0           py311h8715677_1    conda-forge
 bzip2                     1.0.8                hf897c2e_4    conda-forge
-c-ares                    1.20.1               h31becfc_0    conda-forge
+c-ares                    1.20.1               h31becfc_1    conda-forge
 ca-certificates           2023.7.22            hcefe29a_0    conda-forge
 cached-property           1.5.2                hd8ed1ab_1    conda-forge
 cached_property           1.5.2              pyha770c72_1    conda-forge
 certifi                   2023.7.22          pyhd8ed1ab_0    conda-forge
 certipy                   0.1.3                      py_0    conda-forge
 cffi                      1.16.0          py311h7963103_0    conda-forge
-charset-normalizer        3.3.0              pyhd8ed1ab_0    conda-forge
+charset-normalizer        3.3.1              pyhd8ed1ab_0    conda-forge
 colorama                  0.4.6              pyhd8ed1ab_0    conda-forge
 comm                      0.1.4              pyhd8ed1ab_0    conda-forge
 conda                     23.9.0          py311hec3470c_0    conda-forge

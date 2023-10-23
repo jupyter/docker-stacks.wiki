@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-10-21T18:52:59Z
+* Build datetime: 2023-10-23T03:52:55Z
 * Docker image: `quay.io/jupyter/datascience-notebook:b33174154062`
 * Docker image size: 5.68GB
 * Git commit SHA: [b33174154062e33318b9b421b5aada8d46dcdc12](https://github.com/jupyter/docker-stacks/commit/b33174154062e33318b9b421b5aada8d46dcdc12)
@@ -100,7 +100,7 @@ brotli-python             1.1.0           py311h8715677_1    conda-forge
 brunsli                   0.1                  h01db608_0    conda-forge
 bwidget                   1.9.14               h8af1aa0_1    conda-forge
 bzip2                     1.0.8                hf897c2e_4    conda-forge
-c-ares                    1.20.1               h31becfc_0    conda-forge
+c-ares                    1.20.1               h31becfc_1    conda-forge
 c-blosc2                  2.10.5               h1a8d543_0    conda-forge
 ca-certificates           2023.7.22            hcefe29a_0    conda-forge
 cached-property           1.5.2                hd8ed1ab_1    conda-forge
@@ -110,7 +110,7 @@ certifi                   2023.7.22          pyhd8ed1ab_0    conda-forge
 certipy                   0.1.3                      py_0    conda-forge
 cffi                      1.16.0          py311h7963103_0    conda-forge
 charls                    2.4.2                h2f0025b_0    conda-forge
-charset-normalizer        3.3.0              pyhd8ed1ab_0    conda-forge
+charset-normalizer        3.3.1              pyhd8ed1ab_0    conda-forge
 click                     8.1.7           unix_pyh707e725_0    conda-forge
 cloudpickle               3.0.0              pyhd8ed1ab_0    conda-forge
 colorama                  0.4.6              pyhd8ed1ab_0    conda-forge
@@ -151,7 +151,7 @@ fqdn                      1.5.1              pyhd8ed1ab_0    conda-forge
 freetype                  2.12.1               hf0a5ef3_2    conda-forge
 fribidi                   1.0.10               hb9de7d4_0    conda-forge
 frozenlist                1.4.0           py311hcd402e7_1    conda-forge
-fsspec                    2023.9.2           pyh1a96a4e_0    conda-forge
+fsspec                    2023.10.0          pyhca7485f_0    conda-forge
 gcc_impl_linux-aarch64    13.2.0               h5669b93_2    conda-forge
 gettext                   0.21.1               ha18d298_0    conda-forge
 gflags                    2.2.2             h54f1f3f_1004    conda-forge
@@ -288,7 +288,7 @@ matplotlib-base           3.8.0           py311h1f11223_2    conda-forge
 matplotlib-inline         0.1.6              pyhd8ed1ab_0    conda-forge
 mistune                   3.0.1              pyhd8ed1ab_0    conda-forge
 mpc                       1.3.1                hf4c8f4c_0    conda-forge
-mpfr                      4.2.0                h96f194b_0    conda-forge
+mpfr                      4.2.1                ha2d0fc4_0    conda-forge
 mpmath                    1.3.0              pyhd8ed1ab_0    conda-forge
 msgpack-python            1.0.6           py311h0d5d7b0_0    conda-forge
 multidict                 6.0.4           py311hcd402e7_1    conda-forge
@@ -458,7 +458,7 @@ r-kernsmooth              2.23_22           r43h919c588_0    conda-forge
 r-knitr                   1.44              r43hc72bb7e_0    conda-forge
 r-labeling                0.4.3             r43hc72bb7e_0    conda-forge
 r-later                   1.3.1             r43h93f32a7_1    conda-forge
-r-lattice                 0.21_9            r43h25e906a_0    conda-forge
+r-lattice                 0.22_4            r43h25e906a_0    conda-forge
 r-lava                    1.7.2.1           r43hc72bb7e_1    conda-forge
 r-lhs                     1.1.6             r43ha6e910b_1    conda-forge
 r-lifecycle               1.0.3             r43hc72bb7e_2    conda-forge
@@ -567,7 +567,7 @@ r-tzdb                    0.4.0             r43h93f32a7_1    conda-forge
 r-urca                    1.3_3             r43hd5055e1_1    conda-forge
 r-urlchecker              1.0.1             r43hc72bb7e_2    conda-forge
 r-usethis                 2.2.2             r43hc72bb7e_0    conda-forge
-r-utf8                    1.2.3             r43h25e906a_1    conda-forge
+r-utf8                    1.2.4             r43h25e906a_0    conda-forge
 r-uuid                    1.1_1             r43h25e906a_0    conda-forge
 r-vctrs                   0.6.4             r43h93f32a7_0    conda-forge
 r-viridislite             0.4.2             r43hc72bb7e_1    conda-forge
@@ -641,7 +641,7 @@ typing-extensions         4.8.0                hd8ed1ab_0    conda-forge
 typing_extensions         4.8.0              pyha770c72_0    conda-forge
 typing_utils              0.1.0              pyhd8ed1ab_0    conda-forge
 tzdata                    2023c                h71feb2d_0    conda-forge
-tzlocal                   5.1             py311hec3470c_0    conda-forge
+tzlocal                   5.2             py311hec3470c_0    conda-forge
 ucx                       1.15.0               h1c93fb9_0    conda-forge
 unixodbc                  2.3.12               h7b6a552_0    conda-forge
 uri-template              1.3.0              pyhd8ed1ab_0    conda-forge
@@ -1238,7 +1238,7 @@ KernSmooth    "KernSmooth"    "2.23-22"
 knitr         "knitr"         "1.44"      
 labeling      "labeling"      "0.4.3"     
 later         "later"         "1.3.1"     
-lattice       "lattice"       "0.21-9"    
+lattice       "lattice"       "0.22-4"    
 lava          "lava"          "1.7.2.1"   
 lhs           "lhs"           "1.1.6"     
 lifecycle     "lifecycle"     "1.0.3"     
@@ -1354,7 +1354,7 @@ tzdb          "tzdb"          "0.4.0"
 urca          "urca"          "1.3-3"     
 urlchecker    "urlchecker"    "1.0.1"     
 usethis       "usethis"       "2.2.2"     
-utf8          "utf8"          "1.2.3"     
+utf8          "utf8"          "1.2.4"     
 utils         "utils"         "4.3.1"     
 uuid          "uuid"          "1.1-1"     
 vctrs         "vctrs"         "0.6.4"     
@@ -1403,6 +1403,6 @@ nothing
 Status `/opt/julia/environments/v1.9/Project.toml`
   [f67ccb44] HDF5 v0.17.1
   [7073ff75] IJulia v1.24.2
-  [c3e4b0f8] Pluto v0.19.29
+  [c3e4b0f8] Pluto v0.19.30
 nothing
 ```

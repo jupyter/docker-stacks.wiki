@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-10-21T18:32:08Z
+* Build datetime: 2023-10-23T03:21:43Z
 * Docker image: `quay.io/jupyter/r-notebook:b33174154062`
 * Docker image size: 2.69GB
 * Git commit SHA: [b33174154062e33318b9b421b5aada8d46dcdc12](https://github.com/jupyter/docker-stacks/commit/b33174154062e33318b9b421b5aada8d46dcdc12)
@@ -74,7 +74,7 @@ boltons                   23.0.0             pyhd8ed1ab_0    conda-forge
 brotli-python             1.1.0           py311h8715677_1    conda-forge
 bwidget                   1.9.14               h8af1aa0_1    conda-forge
 bzip2                     1.0.8                hf897c2e_4    conda-forge
-c-ares                    1.20.1               h31becfc_0    conda-forge
+c-ares                    1.20.1               h31becfc_1    conda-forge
 ca-certificates           2023.7.22            hcefe29a_0    conda-forge
 cached-property           1.5.2                hd8ed1ab_1    conda-forge
 cached_property           1.5.2              pyha770c72_1    conda-forge
@@ -82,7 +82,7 @@ cairo                     1.18.0               ha13f110_0    conda-forge
 certifi                   2023.7.22          pyhd8ed1ab_0    conda-forge
 certipy                   0.1.3                      py_0    conda-forge
 cffi                      1.16.0          py311h7963103_0    conda-forge
-charset-normalizer        3.3.0              pyhd8ed1ab_0    conda-forge
+charset-normalizer        3.3.1              pyhd8ed1ab_0    conda-forge
 colorama                  0.4.6              pyhd8ed1ab_0    conda-forge
 comm                      0.1.4              pyhd8ed1ab_0    conda-forge
 conda                     23.9.0          py311hec3470c_0    conda-forge
@@ -341,7 +341,7 @@ r-kernsmooth              2.23_22           r43h919c588_0    conda-forge
 r-knitr                   1.44              r43hc72bb7e_0    conda-forge
 r-labeling                0.4.3             r43hc72bb7e_0    conda-forge
 r-later                   1.3.1             r43h93f32a7_1    conda-forge
-r-lattice                 0.21_9            r43h25e906a_0    conda-forge
+r-lattice                 0.22_4            r43h25e906a_0    conda-forge
 r-lava                    1.7.2.1           r43hc72bb7e_1    conda-forge
 r-lhs                     1.1.6             r43ha6e910b_1    conda-forge
 r-lifecycle               1.0.3             r43hc72bb7e_2    conda-forge
@@ -450,7 +450,7 @@ r-tzdb                    0.4.0             r43h93f32a7_1    conda-forge
 r-urca                    1.3_3             r43hd5055e1_1    conda-forge
 r-urlchecker              1.0.1             r43hc72bb7e_2    conda-forge
 r-usethis                 2.2.2             r43hc72bb7e_0    conda-forge
-r-utf8                    1.2.3             r43h25e906a_1    conda-forge
+r-utf8                    1.2.4             r43h25e906a_0    conda-forge
 r-uuid                    1.1_1             r43h25e906a_0    conda-forge
 r-vctrs                   0.6.4             r43h93f32a7_0    conda-forge
 r-viridislite             0.4.2             r43hc72bb7e_1    conda-forge
@@ -944,7 +944,7 @@ KernSmooth    "KernSmooth"    "2.23-22"
 knitr         "knitr"         "1.44"      
 labeling      "labeling"      "0.4.3"     
 later         "later"         "1.3.1"     
-lattice       "lattice"       "0.21-9"    
+lattice       "lattice"       "0.22-4"    
 lava          "lava"          "1.7.2.1"   
 lhs           "lhs"           "1.1.6"     
 lifecycle     "lifecycle"     "1.0.3"     
@@ -1060,7 +1060,7 @@ tzdb          "tzdb"          "0.4.0"
 urca          "urca"          "1.3-3"     
 urlchecker    "urlchecker"    "1.0.1"     
 usethis       "usethis"       "2.2.2"     
-utf8          "utf8"          "1.2.3"     
+utf8          "utf8"          "1.2.4"     
 utils         "utils"         "4.3.1"     
 uuid          "uuid"          "1.1-1"     
 vctrs         "vctrs"         "0.6.4"     

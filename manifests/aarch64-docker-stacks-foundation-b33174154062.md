@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-10-21T18:13:59Z
+* Build datetime: 2023-10-23T03:03:53Z
 * Docker image: `quay.io/jupyter/docker-stacks-foundation:b33174154062`
 * Docker image size: 347MB
 * Git commit SHA: [b33174154062e33318b9b421b5aada8d46dcdc12](https://github.com/jupyter/docker-stacks/commit/b33174154062e33318b9b421b5aada8d46dcdc12)
@@ -54,11 +54,11 @@ _openmp_mutex             4.5                       2_gnu    conda-forge
 boltons                   23.0.0             pyhd8ed1ab_0    conda-forge
 brotli-python             1.1.0           py311h8715677_1    conda-forge
 bzip2                     1.0.8                hf897c2e_4    conda-forge
-c-ares                    1.20.1               h31becfc_0    conda-forge
+c-ares                    1.20.1               h31becfc_1    conda-forge
 ca-certificates           2023.7.22            hcefe29a_0    conda-forge
 certifi                   2023.7.22          pyhd8ed1ab_0    conda-forge
 cffi                      1.16.0          py311h7963103_0    conda-forge
-charset-normalizer        3.3.0              pyhd8ed1ab_0    conda-forge
+charset-normalizer        3.3.1              pyhd8ed1ab_0    conda-forge
 colorama                  0.4.6              pyhd8ed1ab_0    conda-forge
 conda                     23.9.0          py311hec3470c_0    conda-forge
 conda-package-handling    2.2.0              pyh38be061_0    conda-forge

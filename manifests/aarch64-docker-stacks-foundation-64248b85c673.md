@@ -2,7 +2,7 @@
 
 ## Build Info
 
-* Build datetime: 2023-10-30T11:14:48Z
+* Build datetime: 2023-10-31T10:38:02Z
 * Docker image: `quay.io/jupyter/docker-stacks-foundation:64248b85c673`
 * Docker image size: 354MB
 * Git commit SHA: [64248b85c6734ac7250011a2f7fe7d5ff98a2df5](https://github.com/jupyter/docker-stacks/commit/64248b85c6734ac7250011a2f7fe7d5ff98a2df5)
@@ -19,7 +19,7 @@ Python 3.11.6
 
 ```
 
-          mamba version : 1.5.2
+          mamba version : 1.5.3
      active environment : None
        user config file : /home/jovyan/.condarc
  populated config files : /opt/conda/.condarc
@@ -40,7 +40,7 @@ Python 3.11.6
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-aarch64
-             user-agent : conda/23.9.0 requests/2.31.0 CPython/3.11.6 Linux/6.2.0-1017-gcp ubuntu/22.04.3 glibc/2.35
+             user-agent : conda/23.9.0 requests/2.31.0 CPython/3.11.6 Linux/6.2.0-1018-gcp ubuntu/22.04.3 glibc/2.35
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -70,7 +70,7 @@ icu                       73.2                 h787c7f5_0    conda-forge
 idna                      3.4                pyhd8ed1ab_0    conda-forge
 jsonpatch                 1.33               pyhd8ed1ab_0    conda-forge
 jsonpointer               2.4             py311hec3470c_3    conda-forge
-jupyter_core              5.4.0           py311hec3470c_0    conda-forge
+jupyter_core              5.5.0           py311hec3470c_0    conda-forge
 keyutils                  1.6.1                h4e544f5_0    conda-forge
 krb5                      1.21.2               hc419048_0    conda-forge
 ld_impl_linux-aarch64     2.40                 h2d8c526_0    conda-forge
@@ -83,8 +83,8 @@ libffi                    3.4.2                h3557bc0_5    conda-forge
 libgcc-ng                 13.2.0               hf8544c7_2    conda-forge
 libgomp                   13.2.0               hf8544c7_2    conda-forge
 libiconv                  1.17                 h9cdd2b7_0    conda-forge
-libmamba                  1.5.2                hea3be6c_0    conda-forge
-libmambapy                1.5.2           py311h765b69a_0    conda-forge
+libmamba                  1.5.3                hea3be6c_1    conda-forge
+libmambapy                1.5.3           py311h765b69a_1    conda-forge
 libnghttp2                1.55.1               hb0e430d_0    conda-forge
 libnsl                    2.0.1                h31becfc_0    conda-forge
 libsolv                   0.7.25               hd84c7bf_0    conda-forge
@@ -96,8 +96,8 @@ libxml2                   2.11.5               h3091e33_1    conda-forge
 libzlib                   1.2.13               h31becfc_5    conda-forge
 lz4-c                     1.9.4                hd600fc2_0    conda-forge
 lzo                       2.10              h516909a_1000    conda-forge
-mamba                     1.5.2           py311hb6c5aa6_0    conda-forge
-ncurses                   6.4                  h2e1726e_0    conda-forge
+mamba                     1.5.3           py311hb6c5aa6_1    conda-forge
+ncurses                   6.4                  h0425590_1    conda-forge
 openssl                   3.1.4                h31becfc_0    conda-forge
 packaging                 23.2               pyhd8ed1ab_0    conda-forge
 pip                       23.3.1             pyhd8ed1ab_0    conda-forge
@@ -119,13 +119,13 @@ ruamel.yaml.clib          0.2.7           py311hcd402e7_2    conda-forge
 setuptools                68.2.2             pyhd8ed1ab_0    conda-forge
 tk                        8.6.13               h194ca79_0    conda-forge
 tqdm                      4.66.1             pyhd8ed1ab_0    conda-forge
-traitlets                 5.12.0             pyhd8ed1ab_0    conda-forge
+traitlets                 5.13.0             pyhd8ed1ab_0    conda-forge
 truststore                0.8.0              pyhd8ed1ab_0    conda-forge
 typing-extensions         4.8.0                hd8ed1ab_0    conda-forge
 typing_extensions         4.8.0              pyha770c72_0    conda-forge
 tzdata                    2023c                h71feb2d_0    conda-forge
 urllib3                   2.0.7              pyhd8ed1ab_0    conda-forge
-wheel                     0.41.2             pyhd8ed1ab_0    conda-forge
+wheel                     0.41.3             pyhd8ed1ab_0    conda-forge
 xz                        5.2.6                h9cdd2b7_0    conda-forge
 yaml-cpp                  0.8.0                h2f0025b_0    conda-forge
 zstandard                 0.21.0          py311hb827a26_1    conda-forge

@@ -1,15 +1,11 @@
 <!--
 
-
-
 IMPORTANT: ARE YOU ABOUT TO EDIT THIS FILE VIA GITHUB'S WEB INTERFACE?
 
 Please, do not manually change this page in the web interface,
 it will truncate the content.
 Instead, clone this wiki repository <https://github.com/jupyter/docker-stacks.wiki>
 and use a text editor to change the content.
-
-
 
 -->
 

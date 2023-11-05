@@ -1,14 +1,3 @@
-<!--
-
-IMPORTANT: ARE YOU ABOUT TO EDIT THIS FILE VIA GITHUB'S WEB INTERFACE?
-
-Please, do not manually change this page in the web interface,
-it will truncate the content.
-Instead, clone this wiki repository: `git clone git@github.com:jupyter/docker-stacks.wiki.git`
-and use a text editor to change the content.
-
--->
-
 # Jupyter Docker Stacks build manifests
 
 Welcome!

@@ -16,7 +16,7 @@ If you want to avoid a changing reference to an image, you should use a date tag
 
 |Month|File|
 |-|-|
-|`2023-11`|[`link`](./2023-11.md)|
+|`2023-11`|[`link`](./2023-11)|
 |`2023-10`|[`link`](./2023-10.md)|
 |`2023-09`|[`link`](./2023-09.md)|
 |`2023-08`|[`link`](./2023-08.md)|

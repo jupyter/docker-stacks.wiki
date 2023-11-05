@@ -73,6 +73,3 @@ If you want to avoid a changing reference to an image, you should use a date tag
 | `2019-05` | [`link`](./2019-05) |
 | `2019-04` | [`link`](./2019-04) |
 | `2019-03` | [`link`](./2019-03) |
-
-|Date|Image|Links|
-|-|-|-|

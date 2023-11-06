@@ -10,6 +10,9 @@ This is an auto-generated index of information from the build system.
 In this index, you can find image tags, links to commits, and build manifests that describe the image.
 All the builds are grouped by month.
 
+Note: we only store last 4500 manifest files because of GitHub limits.
+That's why old manifest files might not be available.
+
 | Month |
 | - |
 | [`2023-11`](./2023-11) |

@@ -1,8 +1,8 @@
-* Build datetime: 2020-11-08T15:37:54Z
-* Docker image: jupyter/datascience-notebook:68d2d835fb16
-* Docker image size: 3.95GB
-* Git commit SHA: [68d2d835fb16f8cb1774174adbe070d4900c197b](https://github.com/jupyter/docker-stacks/commit/68d2d835fb16f8cb1774174adbe070d4900c197b)
-* Git commit message:
+- Build datetime: 2020-11-08T15:37:54Z
+- Docker image: jupyter/datascience-notebook:68d2d835fb16
+- Docker image size: 3.95GB
+- Git commit SHA: [68d2d835fb16f8cb1774174adbe070d4900c197b](https://github.com/jupyter/docker-stacks/commit/68d2d835fb16f8cb1774174adbe070d4900c197b)
+- Git commit message:
 ```
 Merge pull request #1185 from romainx/update_2020-11-05
 

@@ -1,8 +1,8 @@
-* Build datetime: 2019-05-05T17:58:17Z
+- Build datetime: 2019-05-05T17:58:17Z
 * DockerHub build code: ba6em4lscsaupxuxllfmqfk
-* Docker image: index.docker.io/jupyter/r-notebook:77a770f9f307
-* Git commit SHA: [77a770f9f307d0dc67f5585051505cc956a93d6f](https://github.com/jupyter/docker-stacks/commit/77a770f9f307d0dc67f5585051505cc956a93d6f)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/r-notebook:77a770f9f307
+- Git commit SHA: [77a770f9f307d0dc67f5585051505cc956a93d6f](https://github.com/jupyter/docker-stacks/commit/77a770f9f307d0dc67f5585051505cc956a93d6f)
+- Git commit message:
 ```
 Fix minor doc wording to test master branch trigger
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-09-13T21:29:00Z
-* Docker image: jupyter/scipy-notebook:2ddf41a430e1
-* Docker image size: 2.54GB
-* Git commit SHA: [2ddf41a430e15238afccbd4476fd8087d3252fb0](https://github.com/jupyter/docker-stacks/commit/2ddf41a430e15238afccbd4476fd8087d3252fb0)
-* Git commit message:
+- Build datetime: 2021-09-13T21:29:00Z
+- Docker image: jupyter/scipy-notebook:2ddf41a430e1
+- Docker image size: 2.54GB
+- Git commit SHA: [2ddf41a430e15238afccbd4476fd8087d3252fb0](https://github.com/jupyter/docker-stacks/commit/2ddf41a430e15238afccbd4476fd8087d3252fb0)
+- Git commit message:
 ```
 Merge pull request #1462 from jupyter/dependabot/github_actions/stefanzweifel/git-auto-commit-action-4.12.0
 

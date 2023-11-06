@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-08-26T14:53:08Z
-* Docker image: jupyter/all-spark-notebook:0d8b4e498766
-* Docker image size: 5.52GB
-* Git commit SHA: [0d8b4e498766fb451e3ba08f9ade9da344db5d83](https://github.com/jupyter/docker-stacks/commit/0d8b4e498766fb451e3ba08f9ade9da344db5d83)
-* Git commit message:
+- Build datetime: 2023-08-26T14:53:08Z
+- Docker image: jupyter/all-spark-notebook:0d8b4e498766
+- Docker image size: 5.52GB
+- Git commit SHA: [0d8b4e498766fb451e3ba08f9ade9da344db5d83](https://github.com/jupyter/docker-stacks/commit/0d8b4e498766fb451e3ba08f9ade9da344db5d83)
+- Git commit message:
 ```
 Replace os with pathlib where paths are used (#1984)
 ```

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-02-13T03:30:02Z
-* Docker image: jupyter/scipy-notebook:db35f7652aee
-* Docker image size: 2.82GB
-* Git commit SHA: [db35f7652aeeb6baf962e964e6d10f2fcb9c10af](https://github.com/jupyter/docker-stacks/commit/db35f7652aeeb6baf962e964e6d10f2fcb9c10af)
-* Git commit message:
+- Build datetime: 2023-02-13T03:30:02Z
+- Docker image: jupyter/scipy-notebook:db35f7652aee
+- Docker image size: 2.82GB
+- Git commit SHA: [db35f7652aeeb6baf962e964e6d10f2fcb9c10af](https://github.com/jupyter/docker-stacks/commit/db35f7652aeeb6baf962e964e6d10f2fcb9c10af)
+- Git commit message:
 ```
 Do not check 127.0.0.1 links
 ```

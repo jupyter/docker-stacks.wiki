@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-08-26T11:48:12Z
-* Docker image: jupyter/tensorflow-notebook:258196c13f38
-* Docker image size: 3.07GB
-* Git commit SHA: [258196c13f38b997fa83f9012331335441ff56a1](https://github.com/jupyter/docker-stacks/commit/258196c13f38b997fa83f9012331335441ff56a1)
-* Git commit message:
+- Build datetime: 2021-08-26T11:48:12Z
+- Docker image: jupyter/tensorflow-notebook:258196c13f38
+- Docker image size: 3.07GB
+- Git commit SHA: [258196c13f38b997fa83f9012331335441ff56a1](https://github.com/jupyter/docker-stacks/commit/258196c13f38b997fa83f9012331335441ff56a1)
+- Git commit message:
 ```
 Merge pull request #1446 from mathbunnyru/asalikhov/many_more_arm_images
 

@@ -1,8 +1,8 @@
-* Build datetime: 2020-01-21T09:25:56Z
+- Build datetime: 2020-01-21T09:25:56Z
 * DockerHub build code: bkhbn7u5aykwwccze9tzd6m
-* Docker image: index.docker.io/jupyter/base-notebook:140e7cc2370a
-* Git commit SHA: [140e7cc2370a0b1ed2211f9a045c4899ff62307e](https://github.com/jupyter/docker-stacks/commit/140e7cc2370a0b1ed2211f9a045c4899ff62307e)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:140e7cc2370a
+- Git commit SHA: [140e7cc2370a0b1ed2211f9a045c4899ff62307e](https://github.com/jupyter/docker-stacks/commit/140e7cc2370a0b1ed2211f9a045c4899ff62307e)
+- Git commit message:
 ```
 Merge pull request #985 from consideRatio/bump-base-notebook-jhub-jlab
 

@@ -1,9 +1,9 @@
-* Build datetime: 2020-07-04T15:00:23Z
+- Build datetime: 2020-07-04T15:00:23Z
 * DockerHub build code: bxtpal5fzw3xewwytnpdexc
-* Docker image: index.docker.io/jupyter/r-notebook:229c7fea9d60
-* Docker image size: 
-* Git commit SHA: [229c7fea9d60ed839ffbae978d3e839830cfb503](https://github.com/jupyter/docker-stacks/commit/229c7fea9d60ed839ffbae978d3e839830cfb503)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/r-notebook:229c7fea9d60
+- Docker image size: 
+- Git commit SHA: [229c7fea9d60ed839ffbae978d3e839830cfb503](https://github.com/jupyter/docker-stacks/commit/229c7fea9d60ed839ffbae978d3e839830cfb503)
+- Git commit message:
 ```
 Merge pull request #1115 from Bidek56/miniconda-py38
 

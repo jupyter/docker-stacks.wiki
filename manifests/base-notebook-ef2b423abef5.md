@@ -1,8 +1,8 @@
-* Build datetime: 2020-01-20T04:39:18Z
+- Build datetime: 2020-01-20T04:39:18Z
 * DockerHub build code: b5h7yty7wwxxkwqwyk6tfti
-* Docker image: index.docker.io/jupyter/base-notebook:ef2b423abef5
-* Git commit SHA: [ef2b423abef5e1c225e16210d8d3308cdada003b](https://github.com/jupyter/docker-stacks/commit/ef2b423abef5e1c225e16210d8d3308cdada003b)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:ef2b423abef5
+- Git commit SHA: [ef2b423abef5e1c225e16210d8d3308cdada003b](https://github.com/jupyter/docker-stacks/commit/ef2b423abef5e1c225e16210d8d3308cdada003b)
+- Git commit message:
 ```
 Merge pull request #980 from kjfergu/master
 

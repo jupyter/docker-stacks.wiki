@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-28T20:09:40Z
+- Build datetime: 2020-02-28T20:09:40Z
 * DockerHub build code: bnqelvqcpkbgcgqvq7nlgzl
-* Docker image: index.docker.io/jupyter/pyspark-notebook:678ada768ab1
-* Git commit SHA: [678ada768ab10733ca41defefbdae19bf36a5b50](https://github.com/jupyter/docker-stacks/commit/678ada768ab10733ca41defefbdae19bf36a5b50)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/pyspark-notebook:678ada768ab1
+- Git commit SHA: [678ada768ab10733ca41defefbdae19bf36a5b50](https://github.com/jupyter/docker-stacks/commit/678ada768ab10733ca41defefbdae19bf36a5b50)
+- Git commit message:
 ```
 Merge pull request #1030 from romainx/scipy_update
 

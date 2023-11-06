@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-07-16T15:35:26Z
-* Docker image: jupyter/minimal-notebook:fc4029073cbc
-* Docker image size: 1.39GB
-* Git commit SHA: [fc4029073cbc90ca7f0731b0603208d074447407](https://github.com/jupyter/docker-stacks/commit/fc4029073cbc90ca7f0731b0603208d074447407)
-* Git commit message:
+- Build datetime: 2021-07-16T15:35:26Z
+- Docker image: jupyter/minimal-notebook:fc4029073cbc
+- Docker image size: 1.39GB
+- Git commit SHA: [fc4029073cbc90ca7f0731b0603208d074447407](https://github.com/jupyter/docker-stacks/commit/fc4029073cbc90ca7f0731b0603208d074447407)
+- Git commit message:
 ```
 Add tag_image docstring
 

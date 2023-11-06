@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-11-01T04:52:36Z
-* Docker image: jupyter/minimal-notebook:061a02b21fea
-* Docker image size: 1.37GB
-* Git commit SHA: [061a02b21feaab353f979f4b0e901dfb63fd4941](https://github.com/jupyter/docker-stacks/commit/061a02b21feaab353f979f4b0e901dfb63fd4941)
-* Git commit message:
+- Build datetime: 2021-11-01T04:52:36Z
+- Docker image: jupyter/minimal-notebook:061a02b21fea
+- Docker image size: 1.37GB
+- Git commit SHA: [061a02b21feaab353f979f4b0e901dfb63fd4941](https://github.com/jupyter/docker-stacks/commit/061a02b21feaab353f979f4b0e901dfb63fd4941)
+- Git commit message:
 ```
 Merge pull request #1503 from ggaaooppeenngg/Add-Conda-Mirror
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-12T13:43:45Z
-* Docker image: jupyter/datascience-notebook:752486cad2ca
-* Docker image size: 3.98GB
-* Git commit SHA: [752486cad2cabf91eec8079d0df38689a5a01d7c](https://github.com/jupyter/docker-stacks/commit/752486cad2cabf91eec8079d0df38689a5a01d7c)
-* Git commit message:
+- Build datetime: 2021-06-12T13:43:45Z
+- Docker image: jupyter/datascience-notebook:752486cad2ca
+- Docker image size: 3.98GB
+- Git commit SHA: [752486cad2cabf91eec8079d0df38689a5a01d7c](https://github.com/jupyter/docker-stacks/commit/752486cad2cabf91eec8079d0df38689a5a01d7c)
+- Git commit message:
 ```
 Merge pull request #1319 from mathbunnyru/asalikhov/update
 

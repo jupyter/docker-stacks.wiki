@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-10-24T22:19:29Z
-* Docker image: jupyter/all-spark-notebook:24e9dc9faaa4
-* Docker image size: 4.81GB
-* Git commit SHA: [24e9dc9faaa44e7c49f4af7409f070108b78dc0f](https://github.com/jupyter/docker-stacks/commit/24e9dc9faaa44e7c49f4af7409f070108b78dc0f)
-* Git commit message:
+- Build datetime: 2022-10-24T22:19:29Z
+- Docker image: jupyter/all-spark-notebook:24e9dc9faaa4
+- Docker image size: 4.81GB
+- Git commit SHA: [24e9dc9faaa44e7c49f4af7409f070108b78dc0f](https://github.com/jupyter/docker-stacks/commit/24e9dc9faaa44e7c49f4af7409f070108b78dc0f)
+- Git commit message:
 ```
 Bump stefanzweifel/git-auto-commit-action from 4.15.1 to 4.15.2 (#1811)
 

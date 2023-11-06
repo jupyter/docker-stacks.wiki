@@ -1,8 +1,8 @@
-* Build datetime: 2019-05-09T15:24:18Z
+- Build datetime: 2019-05-09T15:24:18Z
 * DockerHub build code: bqh7halpgjkzcf3ar7n5tve
-* Docker image: index.docker.io/jupyter/tensorflow-notebook:4d7dd95017ed
-* Git commit SHA: [4d7dd95017edde59e13d695c218b7ecd9da0ca21](https://github.com/jupyter/docker-stacks/commit/4d7dd95017edde59e13d695c218b7ecd9da0ca21)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/tensorflow-notebook:4d7dd95017ed
+- Git commit SHA: [4d7dd95017edde59e13d695c218b7ecd9da0ca21](https://github.com/jupyter/docker-stacks/commit/4d7dd95017edde59e13d695c218b7ecd9da0ca21)
+- Git commit message:
 ```
 Merge pull request #867 from echowhisky/issue-861
 

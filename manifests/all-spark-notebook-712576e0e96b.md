@@ -1,8 +1,8 @@
-* Build datetime: 2020-11-07T07:14:48Z
-* Docker image: jupyter/all-spark-notebook:712576e0e96b
-* Docker image size: 4.06GB
-* Git commit SHA: [712576e0e96b15be0ef61d43a38123bce21429a2](https://github.com/jupyter/docker-stacks/commit/712576e0e96b15be0ef61d43a38123bce21429a2)
-* Git commit message:
+- Build datetime: 2020-11-07T07:14:48Z
+- Docker image: jupyter/all-spark-notebook:712576e0e96b
+- Docker image size: 4.06GB
+- Git commit SHA: [712576e0e96b15be0ef61d43a38123bce21429a2](https://github.com/jupyter/docker-stacks/commit/712576e0e96b15be0ef61d43a38123bce21429a2)
+- Git commit message:
 ```
 Merge pull request #1184 from Weihrauch/patch-1
 

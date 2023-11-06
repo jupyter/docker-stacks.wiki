@@ -1,8 +1,8 @@
-* Build datetime: 2019-07-04T15:25:40Z
+- Build datetime: 2019-07-04T15:25:40Z
 * DockerHub build code: bhnyxwbi2qbms7gx2ma8mjq
-* Docker image: index.docker.io/jupyter/tensorflow-notebook:6c3390a9292e
-* Git commit SHA: [6c3390a9292e8475d18026eb60f8d712b5b901db](https://github.com/jupyter/docker-stacks/commit/6c3390a9292e8475d18026eb60f8d712b5b901db)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/tensorflow-notebook:6c3390a9292e
+- Git commit SHA: [6c3390a9292e8475d18026eb60f8d712b5b901db](https://github.com/jupyter/docker-stacks/commit/6c3390a9292e8475d18026eb60f8d712b5b901db)
+- Git commit message:
 ```
 Merge pull request #893 from jamesdbrock/haskell-learn-binder
 

@@ -1,8 +1,8 @@
-* Build datetime: 2019-11-09T23:29:07Z
+- Build datetime: 2019-11-09T23:29:07Z
 * DockerHub build code: bhnjd3dtux5fjebsa87demu
-* Docker image: index.docker.io/jupyter/base-notebook:3163904f1abb
-* Git commit SHA: [3163904f1abba8aa332397055e2aeb95cf027223](https://github.com/jupyter/docker-stacks/commit/3163904f1abba8aa332397055e2aeb95cf027223)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:3163904f1abb
+- Git commit SHA: [3163904f1abba8aa332397055e2aeb95cf027223](https://github.com/jupyter/docker-stacks/commit/3163904f1abba8aa332397055e2aeb95cf027223)
+- Git commit message:
 ```
 Merge pull request #942 from ilveroluca/pr/fix-perms
 

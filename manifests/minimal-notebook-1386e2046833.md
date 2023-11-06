@@ -1,8 +1,8 @@
-* Build datetime: 2019-09-11T12:43:26Z
+- Build datetime: 2019-09-11T12:43:26Z
 * DockerHub build code: brfys9vs6xczrqjmjertzzs
-* Docker image: index.docker.io/jupyter/minimal-notebook:1386e2046833
-* Git commit SHA: [1386e20468332f32a028c6224bbd8439eb406ee4](https://github.com/jupyter/docker-stacks/commit/1386e20468332f32a028c6224bbd8439eb406ee4)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/minimal-notebook:1386e2046833
+- Git commit SHA: [1386e20468332f32a028c6224bbd8439eb406ee4](https://github.com/jupyter/docker-stacks/commit/1386e20468332f32a028c6224bbd8439eb406ee4)
+- Git commit message:
 ```
 Merge pull request #937 from playermanny2/upgrade-to-jupyterlab-1.1.3
 

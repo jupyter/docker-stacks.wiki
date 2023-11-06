@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-01-02T03:14:53Z
-* Docker image: jupyter/minimal-notebook:c9ac681f8f93
-* Docker image size: 1.47GB
-* Git commit SHA: [c9ac681f8f93de226952c784acd591c8e3296a61](https://github.com/jupyter/docker-stacks/commit/c9ac681f8f93de226952c784acd591c8e3296a61)
-* Git commit message:
+- Build datetime: 2023-01-02T03:14:53Z
+- Docker image: jupyter/minimal-notebook:c9ac681f8f93
+- Docker image size: 1.47GB
+- Git commit SHA: [c9ac681f8f93de226952c784acd591c8e3296a61](https://github.com/jupyter/docker-stacks/commit/c9ac681f8f93de226952c784acd591c8e3296a61)
+- Git commit message:
 ```
 Increase sleep for healthcheck
 ```

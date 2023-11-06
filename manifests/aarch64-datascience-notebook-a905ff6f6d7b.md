@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-01-09T03:41:49Z
-* Docker image: jupyter/datascience-notebook:a905ff6f6d7b
-* Docker image size: 4.42GB
-* Git commit SHA: [a905ff6f6d7b5e89e75ba603c9b4802a15b7d88f](https://github.com/jupyter/docker-stacks/commit/a905ff6f6d7b5e89e75ba603c9b4802a15b7d88f)
-* Git commit message:
+- Build datetime: 2023-01-09T03:41:49Z
+- Docker image: jupyter/datascience-notebook:a905ff6f6d7b
+- Docker image size: 4.42GB
+- Git commit SHA: [a905ff6f6d7b5e89e75ba603c9b4802a15b7d88f](https://github.com/jupyter/docker-stacks/commit/a905ff6f6d7b5e89e75ba603c9b4802a15b7d88f)
+- Git commit message:
 ```
 Check healthcheck in all jupyter applications (#1854)
 

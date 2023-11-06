@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-02-04T15:20:57Z
-* Docker image: jupyter/scipy-notebook:9cdc6051074b
-* Docker image size: 3.03GB
-* Git commit SHA: [9cdc6051074b92c7d11f6d30566541311edb5093](https://github.com/jupyter/docker-stacks/commit/9cdc6051074b92c7d11f6d30566541311edb5093)
-* Git commit message:
+- Build datetime: 2022-02-04T15:20:57Z
+- Docker image: jupyter/scipy-notebook:9cdc6051074b
+- Docker image size: 3.03GB
+- Git commit SHA: [9cdc6051074b92c7d11f6d30566541311edb5093](https://github.com/jupyter/docker-stacks/commit/9cdc6051074b92c7d11f6d30566541311edb5093)
+- Git commit message:
 ```
 Merge pull request #1601 from mathbunnyru/asalikhov/cleanup_minimal_system_packages
 

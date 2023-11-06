@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-10-25T05:05:41Z
-* Docker image: jupyter/pyspark-notebook:82ce73789ba4
-* Docker image size: 3.3GB
-* Git commit SHA: [82ce73789ba4ae47c49110f326da501fdbb91bf5](https://github.com/jupyter/docker-stacks/commit/82ce73789ba4ae47c49110f326da501fdbb91bf5)
-* Git commit message:
+- Build datetime: 2021-10-25T05:05:41Z
+- Docker image: jupyter/pyspark-notebook:82ce73789ba4
+- Docker image size: 3.3GB
+- Git commit SHA: [82ce73789ba4ae47c49110f326da501fdbb91bf5](https://github.com/jupyter/docker-stacks/commit/82ce73789ba4ae47c49110f326da501fdbb91bf5)
+- Git commit message:
 ```
 Fail hub-overview to show that dockerhub page should be updated
 ```

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-05-12T14:33:52Z
-* Docker image: jupyter/base-notebook:0345f3598097
-* Docker image size: 831MB
-* Git commit SHA: [0345f35980977c14a557bad755252fd1e6e47baf](https://github.com/jupyter/docker-stacks/commit/0345f35980977c14a557bad755252fd1e6e47baf)
-* Git commit message:
+- Build datetime: 2022-05-12T14:33:52Z
+- Docker image: jupyter/base-notebook:0345f3598097
+- Docker image size: 831MB
+- Git commit SHA: [0345f35980977c14a557bad755252fd1e6e47baf](https://github.com/jupyter/docker-stacks/commit/0345f35980977c14a557bad755252fd1e6e47baf)
+- Git commit message:
 ```
 Unify style
 ```

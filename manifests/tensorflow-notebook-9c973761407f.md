@@ -1,8 +1,8 @@
-* Build datetime: 2020-09-26T04:16:28Z
-* Docker image: jupyter/tensorflow-notebook:9c973761407f
-* Docker image size: 3.71GB
-* Git commit SHA: [9c973761407f3886567c7bb99a766187de067102](https://github.com/jupyter/docker-stacks/commit/9c973761407f3886567c7bb99a766187de067102)
-* Git commit message:
+- Build datetime: 2020-09-26T04:16:28Z
+- Docker image: jupyter/tensorflow-notebook:9c973761407f
+- Docker image size: 3.71GB
+- Git commit SHA: [9c973761407f3886567c7bb99a766187de067102](https://github.com/jupyter/docker-stacks/commit/9c973761407f3886567c7bb99a766187de067102)
+- Git commit message:
 ```
 Merge pull request #1159 from romainx/stack_update
 

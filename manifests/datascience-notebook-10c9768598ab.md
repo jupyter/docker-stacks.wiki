@@ -1,9 +1,9 @@
-* Build datetime: 2020-05-27T04:24:31Z
+- Build datetime: 2020-05-27T04:24:31Z
 * DockerHub build code: bn5q6wa9dvfl3mkdmecez28
-* Docker image: index.docker.io/jupyter/datascience-notebook:10c9768598ab
-* Docker image size: 
-* Git commit SHA: [10c9768598ab71936a324ff59415dca28dc97b4b](https://github.com/jupyter/docker-stacks/commit/10c9768598ab71936a324ff59415dca28dc97b4b)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:10c9768598ab
+- Docker image size: 
+- Git commit SHA: [10c9768598ab71936a324ff59415dca28dc97b4b](https://github.com/jupyter/docker-stacks/commit/10c9768598ab71936a324ff59415dca28dc97b4b)
+- Git commit message:
 ```
 Merge pull request #1091 from mathbunnyru/asalikhov/add_size_print
 

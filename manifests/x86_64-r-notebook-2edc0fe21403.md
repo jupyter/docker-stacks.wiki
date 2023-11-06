@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-07-05T18:30:25Z
-* Docker image: jupyter/r-notebook:2edc0fe21403
-* Docker image size: 2.97GB
-* Git commit SHA: [2edc0fe21403ea9ba87038bf79a51799533daaa7](https://github.com/jupyter/docker-stacks/commit/2edc0fe21403ea9ba87038bf79a51799533daaa7)
-* Git commit message:
+- Build datetime: 2023-07-05T18:30:25Z
+- Docker image: jupyter/r-notebook:2edc0fe21403
+- Docker image size: 2.97GB
+- Git commit SHA: [2edc0fe21403ea9ba87038bf79a51799533daaa7](https://github.com/jupyter/docker-stacks/commit/2edc0fe21403ea9ba87038bf79a51799533daaa7)
+- Git commit message:
 ```
 Put pluto test in one common file (#1934)
 ```

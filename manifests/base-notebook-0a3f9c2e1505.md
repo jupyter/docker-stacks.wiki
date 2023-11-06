@@ -1,8 +1,8 @@
-* Build datetime: 2020-05-21T03:26:02Z
+- Build datetime: 2020-05-21T03:26:02Z
 * DockerHub build code: bbcicauhpzssitiwc4yn5if
-* Docker image: index.docker.io/jupyter/base-notebook:0a3f9c2e1505
-* Git commit SHA: [0a3f9c2e15054bf85a60f4142f88950819342a27](https://github.com/jupyter/docker-stacks/commit/0a3f9c2e15054bf85a60f4142f88950819342a27)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:0a3f9c2e1505
+- Git commit SHA: [0a3f9c2e15054bf85a60f4142f88950819342a27](https://github.com/jupyter/docker-stacks/commit/0a3f9c2e15054bf85a60f4142f88950819342a27)
+- Git commit message:
 ```
 Merge pull request #1068 from iancoffey/auto_sklearn
 

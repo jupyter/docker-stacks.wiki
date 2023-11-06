@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-02-14T15:44:57Z
-* Docker image: jupyter/r-notebook:2e39b9952258
-* Docker image size: 2.62GB
-* Git commit SHA: [2e39b9952258bf428635e9ca98cdb2f732c44ed2](https://github.com/jupyter/docker-stacks/commit/2e39b9952258bf428635e9ca98cdb2f732c44ed2)
-* Git commit message:
+- Build datetime: 2022-02-14T15:44:57Z
+- Docker image: jupyter/r-notebook:2e39b9952258
+- Docker image size: 2.62GB
+- Git commit SHA: [2e39b9952258bf428635e9ca98cdb2f732c44ed2](https://github.com/jupyter/docker-stacks/commit/2e39b9952258bf428635e9ca98cdb2f732c44ed2)
+- Git commit message:
 ```
 Merge pull request #1623 from mathbunnyru/asalikhov/random_port_binding
 

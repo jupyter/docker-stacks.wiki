@@ -1,8 +1,8 @@
-* Build datetime: 2019-03-26T00:27:09Z
+- Build datetime: 2019-03-26T00:27:09Z
 * DockerHub build code: bbqqptiaf5c6xevduxm3np5
-* Docker image: index.docker.io/jupyter/tensorflow-notebook:59b402ce701d
-* Git commit SHA: [59b402ce701dbf759387325abd18cafd0fb546e7](https://github.com/jupyter/docker-stacks/commit/59b402ce701dbf759387325abd18cafd0fb546e7)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/tensorflow-notebook:59b402ce701d
+- Git commit SHA: [59b402ce701dbf759387325abd18cafd0fb546e7](https://github.com/jupyter/docker-stacks/commit/59b402ce701dbf759387325abd18cafd0fb546e7)
+- Git commit message:
 ```
 Merge pull request #835 from InfuseAI/tzdata-in-minimal
 

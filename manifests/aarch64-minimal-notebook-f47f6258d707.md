@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-10-08T17:57:40Z
-* Docker image: jupyter/minimal-notebook:f47f6258d707
-* Docker image size: 1.32GB
-* Git commit SHA: [f47f6258d707d404a4657fdb6f9df32016795e17](https://github.com/jupyter/docker-stacks/commit/f47f6258d707d404a4657fdb6f9df32016795e17)
-* Git commit message:
+- Build datetime: 2022-10-08T17:57:40Z
+- Docker image: jupyter/minimal-notebook:f47f6258d707
+- Docker image size: 1.32GB
+- Git commit SHA: [f47f6258d707d404a4657fdb6f9df32016795e17](https://github.com/jupyter/docker-stacks/commit/f47f6258d707d404a4657fdb6f9df32016795e17)
+- Git commit message:
 ```
 Install xclip to support clipboard functionality (#1799)
 ```

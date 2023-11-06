@@ -1,8 +1,8 @@
-* Build datetime: 2019-08-11T00:40:22Z
+- Build datetime: 2019-08-11T00:40:22Z
 * DockerHub build code: bb7ahvrkqfw6fuphzfgvfib
-* Docker image: index.docker.io/jupyter/scipy-notebook:2ce7c06a61a1
-* Git commit SHA: [2ce7c06a61a1efc8d3d88bdd9ea718ee645ea78d](https://github.com/jupyter/docker-stacks/commit/2ce7c06a61a1efc8d3d88bdd9ea718ee645ea78d)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/scipy-notebook:2ce7c06a61a1
+- Git commit SHA: [2ce7c06a61a1efc8d3d88bdd9ea718ee645ea78d](https://github.com/jupyter/docker-stacks/commit/2ce7c06a61a1efc8d3d88bdd9ea718ee645ea78d)
+- Git commit message:
 ```
 Merge pull request #920 from rkdarst/sort-installs
 

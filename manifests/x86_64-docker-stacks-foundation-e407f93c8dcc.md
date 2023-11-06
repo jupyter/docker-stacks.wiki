@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-02-28T13:07:45Z
-* Docker image: jupyter/docker-stacks-foundation:e407f93c8dcc
-* Docker image size: 356MB
-* Git commit SHA: [e407f93c8dccbeca5919eedfa6d5330f563f226f](https://github.com/jupyter/docker-stacks/commit/e407f93c8dccbeca5919eedfa6d5330f563f226f)
-* Git commit message:
+- Build datetime: 2023-02-28T13:07:45Z
+- Docker image: jupyter/docker-stacks-foundation:e407f93c8dcc
+- Docker image size: 356MB
+- Git commit SHA: [e407f93c8dccbeca5919eedfa6d5330f563f226f](https://github.com/jupyter/docker-stacks/commit/e407f93c8dccbeca5919eedfa6d5330f563f226f)
+- Git commit message:
 ```
 Remove extra space
 ```

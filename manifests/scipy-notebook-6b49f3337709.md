@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-03-28T05:09:25Z
-* Docker image: jupyter/scipy-notebook:6b49f3337709
-* Docker image size: 3.05GB
-* Git commit SHA: [6b49f33377096b720629f89b5848b415d69e891f](https://github.com/jupyter/docker-stacks/commit/6b49f33377096b720629f89b5848b415d69e891f)
-* Git commit message:
+- Build datetime: 2022-03-28T05:09:25Z
+- Docker image: jupyter/scipy-notebook:6b49f3337709
+- Docker image size: 3.05GB
+- Git commit SHA: [6b49f33377096b720629f89b5848b415d69e891f](https://github.com/jupyter/docker-stacks/commit/6b49f33377096b720629f89b5848b415d69e891f)
+- Git commit message:
 ```
 Switch to release version of sphinx-book-theme
 ```

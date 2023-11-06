@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-02-28T22:05:15Z
-* Docker image: jupyter/minimal-notebook:83e2ba06bb86
-* Docker image size: 1.47GB
-* Git commit SHA: [83e2ba06bb86870fb19c02a4b1c3f054cb907a58](https://github.com/jupyter/docker-stacks/commit/83e2ba06bb86870fb19c02a4b1c3f054cb907a58)
-* Git commit message:
+- Build datetime: 2022-02-28T22:05:15Z
+- Docker image: jupyter/minimal-notebook:83e2ba06bb86
+- Docker image size: 1.47GB
+- Git commit SHA: [83e2ba06bb86870fb19c02a4b1c3f054cb907a58](https://github.com/jupyter/docker-stacks/commit/83e2ba06bb86870fb19c02a4b1c3f054cb907a58)
+- Git commit message:
 ```
 Merge pull request #1639 from jupyter/dependabot/github_actions/actions/setup-python-3
 

@@ -1,8 +1,8 @@
-* Build datetime: 2019-08-03T06:57:15Z
+- Build datetime: 2019-08-03T06:57:15Z
 * DockerHub build code: bqejqgtmenwytefzubnbdpf
-* Docker image: index.docker.io/jupyter/tensorflow-notebook:822f02b8ce23
-* Git commit SHA: [822f02b8ce23d48799e4296fe1ca4592ec66ddf9](https://github.com/jupyter/docker-stacks/commit/822f02b8ce23d48799e4296fe1ca4592ec66ddf9)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/tensorflow-notebook:822f02b8ce23
+- Git commit SHA: [822f02b8ce23d48799e4296fe1ca4592ec66ddf9](https://github.com/jupyter/docker-stacks/commit/822f02b8ce23d48799e4296fe1ca4592ec66ddf9)
+- Git commit message:
 ```
 [ci skip] Update en source strings (build: 1175.1)
 

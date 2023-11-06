@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-04-18T05:17:42Z
-* Docker image: jupyter/datascience-notebook:821cd7deda22
-* Docker image size: 4.41GB
-* Git commit SHA: [821cd7deda22779458fd1d60f33dbada881e30d4](https://github.com/jupyter/docker-stacks/commit/821cd7deda22779458fd1d60f33dbada881e30d4)
-* Git commit message:
+- Build datetime: 2022-04-18T05:17:42Z
+- Docker image: jupyter/datascience-notebook:821cd7deda22
+- Docker image size: 4.41GB
+- Git commit SHA: [821cd7deda22779458fd1d60f33dbada881e30d4](https://github.com/jupyter/docker-stacks/commit/821cd7deda22779458fd1d60f33dbada881e30d4)
+- Git commit message:
 ```
 Merge pull request #1683 from turrisxyz/naveen/feat/set-perms-actions
 

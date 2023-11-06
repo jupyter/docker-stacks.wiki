@@ -1,8 +1,8 @@
-* Build datetime: 2019-08-03T03:35:10Z
+- Build datetime: 2019-08-03T03:35:10Z
 * DockerHub build code: bcp6e7ehs5exd3vd8ckpyv5
-* Docker image: index.docker.io/jupyter/base-notebook:ac7df72a0aa4
-* Git commit SHA: [ac7df72a0aa4dee579e4ddf9ffd5786a17b26d22](https://github.com/jupyter/docker-stacks/commit/ac7df72a0aa4dee579e4ddf9ffd5786a17b26d22)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:ac7df72a0aa4
+- Git commit SHA: [ac7df72a0aa4dee579e4ddf9ffd5786a17b26d22](https://github.com/jupyter/docker-stacks/commit/ac7df72a0aa4dee579e4ddf9ffd5786a17b26d22)
+- Git commit message:
 ```
 Merge pull request #917 from jeffyjefflabs/restartable
 

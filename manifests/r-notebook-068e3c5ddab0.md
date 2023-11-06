@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-04-05T19:47:00Z
-* Docker image: jupyter/r-notebook:068e3c5ddab0
-* Docker image size: 2.64GB
-* Git commit SHA: [068e3c5ddab03730e7e7738a606748d1c8a87a6f](https://github.com/jupyter/docker-stacks/commit/068e3c5ddab03730e7e7738a606748d1c8a87a6f)
-* Git commit message:
+- Build datetime: 2022-04-05T19:47:00Z
+- Docker image: jupyter/r-notebook:068e3c5ddab0
+- Docker image size: 2.64GB
+- Git commit SHA: [068e3c5ddab03730e7e7738a606748d1c8a87a6f](https://github.com/jupyter/docker-stacks/commit/068e3c5ddab03730e7e7738a606748d1c8a87a6f)
+- Git commit message:
 ```
 Merge pull request #1672 from mathbunnyru/asalikhov/remove_warning
 

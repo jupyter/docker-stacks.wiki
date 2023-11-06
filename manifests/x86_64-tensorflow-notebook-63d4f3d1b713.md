@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-06-05T21:43:35Z
-* Docker image: jupyter/tensorflow-notebook:63d4f3d1b713
-* Docker image size: 5.7GB
-* Git commit SHA: [63d4f3d1b713b08767d09a34665808b3083f029c](https://github.com/jupyter/docker-stacks/commit/63d4f3d1b713b08767d09a34665808b3083f029c)
-* Git commit message:
+- Build datetime: 2023-06-05T21:43:35Z
+- Docker image: jupyter/tensorflow-notebook:63d4f3d1b713
+- Docker image size: 5.7GB
+- Git commit SHA: [63d4f3d1b713b08767d09a34665808b3083f029c](https://github.com/jupyter/docker-stacks/commit/63d4f3d1b713b08767d09a34665808b3083f029c)
+- Git commit message:
 ```
 Bump Julia version to 1.9 (#1917)
 ```

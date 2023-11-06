@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-11-15T05:03:08Z
-* Docker image: jupyter/minimal-notebook:8dfdbfd3a337
-* Docker image size: 1.37GB
-* Git commit SHA: [8dfdbfd3a3370ec138a7b85ae42422de8da3ca1b](https://github.com/jupyter/docker-stacks/commit/8dfdbfd3a3370ec138a7b85ae42422de8da3ca1b)
-* Git commit message:
+- Build datetime: 2021-11-15T05:03:08Z
+- Docker image: jupyter/minimal-notebook:8dfdbfd3a337
+- Docker image size: 1.37GB
+- Git commit SHA: [8dfdbfd3a3370ec138a7b85ae42422de8da3ca1b](https://github.com/jupyter/docker-stacks/commit/8dfdbfd3a3370ec138a7b85ae42422de8da3ca1b)
+- Git commit message:
 ```
 Merge pull request #1522 from mathbunnyru/asalikhov/remove_xdg_cache_home
 

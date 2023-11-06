@@ -1,8 +1,8 @@
-* Build datetime: 2019-04-25T17:51:42Z
+- Build datetime: 2019-04-25T17:51:42Z
 * DockerHub build code: bjrpwqslyeca2yvmel3q8fg
-* Docker image: index.docker.io/jupyter/minimal-notebook:57f8546c0386
-* Git commit SHA: [57f8546c03866b763ea3738d17f9b6182b709499](https://github.com/jupyter/docker-stacks/commit/57f8546c03866b763ea3738d17f9b6182b709499)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/minimal-notebook:57f8546c0386
+- Git commit SHA: [57f8546c03866b763ea3738d17f9b6182b709499](https://github.com/jupyter/docker-stacks/commit/57f8546c03866b763ea3738d17f9b6182b709499)
+- Git commit message:
 ```
 Merge pull request #853 from InfuseAI/jupyterlab-0.35.5
 

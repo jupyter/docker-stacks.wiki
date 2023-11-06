@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-05-30T05:41:32Z
-* Docker image: jupyter/r-notebook:872b0256f345
-* Docker image size: 2.68GB
-* Git commit SHA: [872b0256f345fa8abb623488ab632af2ed59b0a8](https://github.com/jupyter/docker-stacks/commit/872b0256f345fa8abb623488ab632af2ed59b0a8)
-* Git commit message:
+- Build datetime: 2022-05-30T05:41:32Z
+- Docker image: jupyter/r-notebook:872b0256f345
+- Docker image size: 2.68GB
+- Git commit SHA: [872b0256f345fa8abb623488ab632af2ed59b0a8](https://github.com/jupyter/docker-stacks/commit/872b0256f345fa8abb623488ab632af2ed59b0a8)
+- Git commit message:
 ```
 Merge pull request #1711 from maresb/patch-2
 

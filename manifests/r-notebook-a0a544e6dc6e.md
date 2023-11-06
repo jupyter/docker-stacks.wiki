@@ -1,8 +1,8 @@
-* Build datetime: 2020-12-20T06:19:41Z
-* Docker image: jupyter/r-notebook:a0a544e6dc6e
-* Docker image size: 2.61GB
-* Git commit SHA: [a0a544e6dc6e7d8a441db3df38af3a136b52d366](https://github.com/jupyter/docker-stacks/commit/a0a544e6dc6e7d8a441db3df38af3a136b52d366)
-* Git commit message:
+- Build datetime: 2020-12-20T06:19:41Z
+- Docker image: jupyter/r-notebook:a0a544e6dc6e
+- Docker image size: 2.61GB
+- Git commit SHA: [a0a544e6dc6e7d8a441db3df38af3a136b52d366](https://github.com/jupyter/docker-stacks/commit/a0a544e6dc6e7d8a441db3df38af3a136b52d366)
+- Git commit message:
 ```
 Merge pull request #1201 from romainx/fix_dockerignore
 

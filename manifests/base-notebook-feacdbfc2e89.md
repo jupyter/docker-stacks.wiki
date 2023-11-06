@@ -1,8 +1,8 @@
-* Build datetime: 2020-10-12T12:44:51Z
-* Docker image: jupyter/base-notebook:feacdbfc2e89
-* Docker image size: 594MB
-* Git commit SHA: [feacdbfc2e899864275086222cc16a49ec76aaf8](https://github.com/jupyter/docker-stacks/commit/feacdbfc2e899864275086222cc16a49ec76aaf8)
-* Git commit message:
+- Build datetime: 2020-10-12T12:44:51Z
+- Docker image: jupyter/base-notebook:feacdbfc2e89
+- Docker image size: 594MB
+- Git commit SHA: [feacdbfc2e899864275086222cc16a49ec76aaf8](https://github.com/jupyter/docker-stacks/commit/feacdbfc2e899864275086222cc16a49ec76aaf8)
+- Git commit message:
 ```
 Merge pull request #1176 from mathbunnyru/asalikhov/pre_commit
 

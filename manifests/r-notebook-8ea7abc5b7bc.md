@@ -1,8 +1,8 @@
-* Build datetime: 2020-11-29T16:17:55Z
-* Docker image: jupyter/r-notebook:8ea7abc5b7bc
-* Docker image size: 2.6GB
-* Git commit SHA: [8ea7abc5b7bc99aaae410a8557a7c5ed155d5ff8](https://github.com/jupyter/docker-stacks/commit/8ea7abc5b7bc99aaae410a8557a7c5ed155d5ff8)
-* Git commit message:
+- Build datetime: 2020-11-29T16:17:55Z
+- Docker image: jupyter/r-notebook:8ea7abc5b7bc
+- Docker image size: 2.6GB
+- Git commit SHA: [8ea7abc5b7bc99aaae410a8557a7c5ed155d5ff8](https://github.com/jupyter/docker-stacks/commit/8ea7abc5b7bc99aaae410a8557a7c5ed155d5ff8)
+- Git commit message:
 ```
 Merge pull request #1188 from mathbunnyru/asalikhov/remove_emacs_jed
 

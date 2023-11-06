@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-01-21T00:48:42Z
-* Docker image: jupyter/datascience-notebook:b418b67c225b
-* Docker image size: 4.28GB
-* Git commit SHA: [b418b67c225be7c539c701ade1ec0422c1494022](https://github.com/jupyter/docker-stacks/commit/b418b67c225be7c539c701ade1ec0422c1494022)
-* Git commit message:
+- Build datetime: 2022-01-21T00:48:42Z
+- Docker image: jupyter/datascience-notebook:b418b67c225b
+- Docker image size: 4.28GB
+- Git commit SHA: [b418b67c225be7c539c701ade1ec0422c1494022](https://github.com/jupyter/docker-stacks/commit/b418b67c225be7c539c701ade1ec0422c1494022)
+- Git commit message:
 ```
 Merge pull request #1575 from romainx/fix-1217-1
 

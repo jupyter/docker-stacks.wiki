@@ -1,8 +1,8 @@
-* Build datetime: 2020-11-08T16:59:29Z
-* Docker image: jupyter/base-notebook:42f4c82a07ff
-* Docker image size: 596MB
-* Git commit SHA: [42f4c82a07ff63af0f14492293e331eafa7691a9](https://github.com/jupyter/docker-stacks/commit/42f4c82a07ff63af0f14492293e331eafa7691a9)
-* Git commit message:
+- Build datetime: 2020-11-08T16:59:29Z
+- Docker image: jupyter/base-notebook:42f4c82a07ff
+- Docker image size: 596MB
+- Git commit SHA: [42f4c82a07ff63af0f14492293e331eafa7691a9](https://github.com/jupyter/docker-stacks/commit/42f4c82a07ff63af0f14492293e331eafa7691a9)
+- Git commit message:
 ```
 Merge pull request #1126 from mathbunnyru/asalikhov/remove_py2
 

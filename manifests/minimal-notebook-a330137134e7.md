@@ -1,8 +1,8 @@
-* Build datetime: 2019-03-17T02:57:36Z
+- Build datetime: 2019-03-17T02:57:36Z
 * DockerHub build code: bs2bxyw8l54x2jpqznqgpqe
-* Docker image: index.docker.io/jupyter/minimal-notebook:a330137134e7
-* Git commit SHA: [a330137134e7eadd6915ea9e5ed74a2a679f3081](https://github.com/jupyter/docker-stacks/commit/a330137134e7eadd6915ea9e5ed74a2a679f3081)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/minimal-notebook:a330137134e7
+- Git commit SHA: [a330137134e7eadd6915ea9e5ed74a2a679f3081](https://github.com/jupyter/docker-stacks/commit/a330137134e7eadd6915ea9e5ed74a2a679f3081)
+- Git commit message:
 ```
 Merge pull request #829 from parente/image-manifests
 

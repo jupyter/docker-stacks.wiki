@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-03-16T09:40:39Z
-* Docker image: jupyter/base-notebook:25add573f96b
-* Docker image size: 807MB
-* Git commit SHA: [25add573f96b36b07de778dfbef7db6c6eeff14d](https://github.com/jupyter/docker-stacks/commit/25add573f96b36b07de778dfbef7db6c6eeff14d)
-* Git commit message:
+- Build datetime: 2022-03-16T09:40:39Z
+- Docker image: jupyter/base-notebook:25add573f96b
+- Docker image size: 807MB
+- Git commit SHA: [25add573f96b36b07de778dfbef7db6c6eeff14d](https://github.com/jupyter/docker-stacks/commit/25add573f96b36b07de778dfbef7db6c6eeff14d)
+- Git commit message:
 ```
 Merge pull request #1654 from mathbunnyru/asalikhov/pre_commit_notebooks
 

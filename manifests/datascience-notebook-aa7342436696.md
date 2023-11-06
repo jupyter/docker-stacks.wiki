@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-09-02T15:12:28Z
-* Docker image: jupyter/datascience-notebook:aa7342436696
-* Docker image size: 4.03GB
-* Git commit SHA: [aa73424366967d4b797330425e46f53f2cb1f524](https://github.com/jupyter/docker-stacks/commit/aa73424366967d4b797330425e46f53f2cb1f524)
-* Git commit message:
+- Build datetime: 2021-09-02T15:12:28Z
+- Docker image: jupyter/datascience-notebook:aa7342436696
+- Docker image size: 4.03GB
+- Git commit SHA: [aa73424366967d4b797330425e46f53f2cb1f524](https://github.com/jupyter/docker-stacks/commit/aa73424366967d4b797330425e46f53f2cb1f524)
+- Git commit message:
 ```
 Merge pull request #1453 from mathbunnyru/asalikhov/unpin_docker_version
 

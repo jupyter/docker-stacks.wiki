@@ -1,8 +1,8 @@
-* Build datetime: 2019-03-21T01:42:51Z
+- Build datetime: 2019-03-21T01:42:51Z
 * DockerHub build code: bzgjjctan4xnhmxn3tjsyy
-* Docker image: index.docker.io/jupyter/base-notebook:fa9ee3692919
-* Git commit SHA: [fa9ee3692919d2f0acb539ea74e12e7b02923f58](https://github.com/jupyter/docker-stacks/commit/fa9ee3692919d2f0acb539ea74e12e7b02923f58)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:fa9ee3692919
+- Git commit SHA: [fa9ee3692919d2f0acb539ea74e12e7b02923f58](https://github.com/jupyter/docker-stacks/commit/fa9ee3692919d2f0acb539ea74e12e7b02923f58)
+- Git commit message:
 ```
 Swap Google Group badge for Discourse
 ```

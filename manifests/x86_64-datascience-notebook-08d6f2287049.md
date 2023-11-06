@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-12-12T03:44:15Z
-* Docker image: jupyter/datascience-notebook:08d6f2287049
-* Docker image size: 4.56GB
-* Git commit SHA: [08d6f2287049fd3a03b127682fd4a4a31fc6ea4c](https://github.com/jupyter/docker-stacks/commit/08d6f2287049fd3a03b127682fd4a4a31fc6ea4c)
-* Git commit message:
+- Build datetime: 2022-12-12T03:44:15Z
+- Docker image: jupyter/datascience-notebook:08d6f2287049
+- Docker image size: 4.56GB
+- Git commit SHA: [08d6f2287049fd3a03b127682fd4a4a31fc6ea4c](https://github.com/jupyter/docker-stacks/commit/08d6f2287049fd3a03b127682fd4a4a31fc6ea4c)
+- Git commit message:
 ```
 Do not update hub-overview in forks
 ```

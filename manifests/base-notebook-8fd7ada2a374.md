@@ -1,8 +1,8 @@
-* Build datetime: 2020-04-27T12:06:12Z
+- Build datetime: 2020-04-27T12:06:12Z
 * DockerHub build code: bz3xqlntuv7vagemq27om6h
-* Docker image: index.docker.io/jupyter/base-notebook:8fd7ada2a374
-* Git commit SHA: [8fd7ada2a374b93e085b7c6e98a093c9e1a9e00e](https://github.com/jupyter/docker-stacks/commit/8fd7ada2a374b93e085b7c6e98a093c9e1a9e00e)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:8fd7ada2a374
+- Git commit SHA: [8fd7ada2a374b93e085b7c6e98a093c9e1a9e00e](https://github.com/jupyter/docker-stacks/commit/8fd7ada2a374b93e085b7c6e98a093c9e1a9e00e)
+- Git commit message:
 ```
 Merge pull request #1074 from jamesdbrock/patch-1
 

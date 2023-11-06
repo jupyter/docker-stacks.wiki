@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-07-04T11:26:44Z
-* Docker image: jupyter/r-notebook:5583aba3421c
-* Docker image size: 2.66GB
-* Git commit SHA: [5583aba3421cb48ca5b2b086cf16b1b7b63f6225](https://github.com/jupyter/docker-stacks/commit/5583aba3421cb48ca5b2b086cf16b1b7b63f6225)
-* Git commit message:
+- Build datetime: 2022-07-04T11:26:44Z
+- Docker image: jupyter/r-notebook:5583aba3421c
+- Docker image size: 2.66GB
+- Git commit SHA: [5583aba3421cb48ca5b2b086cf16b1b7b63f6225](https://github.com/jupyter/docker-stacks/commit/5583aba3421cb48ca5b2b086cf16b1b7b63f6225)
+- Git commit message:
 ```
 Update pre-commit hooks
 ```

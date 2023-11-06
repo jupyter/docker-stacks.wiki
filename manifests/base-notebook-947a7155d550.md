@@ -1,9 +1,9 @@
-* Build datetime: 2020-06-15T12:46:43Z
+- Build datetime: 2020-06-15T12:46:43Z
 * DockerHub build code: b6yrii8tq5kajezpw6n5sjb
-* Docker image: index.docker.io/jupyter/base-notebook:947a7155d550
-* Docker image size: 
-* Git commit SHA: [947a7155d5504272fc9591356c33f888de230176](https://github.com/jupyter/docker-stacks/commit/947a7155d5504272fc9591356c33f888de230176)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:947a7155d550
+- Docker image size: 
+- Git commit SHA: [947a7155d5504272fc9591356c33f888de230176](https://github.com/jupyter/docker-stacks/commit/947a7155d5504272fc9591356c33f888de230176)
+- Git commit message:
 ```
 Merge pull request #1108 from mathbunnyru/asalikhov/fix_yaml_codestyle
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-22T13:00:53Z
-* Docker image: jupyter/tensorflow-notebook:33add21fab64
-* Docker image size: 3.17GB
-* Git commit SHA: [33add21fab6426ced42f52a48f898537f0324064](https://github.com/jupyter/docker-stacks/commit/33add21fab6426ced42f52a48f898537f0324064)
-* Git commit message:
+- Build datetime: 2021-05-22T13:00:53Z
+- Docker image: jupyter/tensorflow-notebook:33add21fab64
+- Docker image size: 3.17GB
+- Git commit SHA: [33add21fab6426ced42f52a48f898537f0324064](https://github.com/jupyter/docker-stacks/commit/33add21fab6426ced42f52a48f898537f0324064)
+- Git commit message:
 ```
 Merge pull request #1320 from mathbunnyru/asalikhov/bash_codestyle
 

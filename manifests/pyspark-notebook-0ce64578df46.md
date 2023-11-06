@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-27T22:05:49Z
+- Build datetime: 2020-02-27T22:05:49Z
 * DockerHub build code: byexz85v2kynk9evtfbgxh4
-* Docker image: index.docker.io/jupyter/pyspark-notebook:0ce64578df46
-* Git commit SHA: [0ce64578df467c58c989581a61c12ccc56725c1e](https://github.com/jupyter/docker-stacks/commit/0ce64578df467c58c989581a61c12ccc56725c1e)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/pyspark-notebook:0ce64578df46
+- Git commit SHA: [0ce64578df467c58c989581a61c12ccc56725c1e](https://github.com/jupyter/docker-stacks/commit/0ce64578df467c58c989581a61c12ccc56725c1e)
+- Git commit message:
 ```
 Merge pull request #1021 from romainx/channel_priority
 

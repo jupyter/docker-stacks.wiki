@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-02-08T11:51:58Z
-* Docker image: jupyter/minimal-notebook:c26bf69c148d
-* Docker image size: 1.47GB
-* Git commit SHA: [c26bf69c148d35cc6efb0e56ce41cdaca31cc6af](https://github.com/jupyter/docker-stacks/commit/c26bf69c148d35cc6efb0e56ce41cdaca31cc6af)
-* Git commit message:
+- Build datetime: 2022-02-08T11:51:58Z
+- Docker image: jupyter/minimal-notebook:c26bf69c148d
+- Docker image size: 1.47GB
+- Git commit SHA: [c26bf69c148d35cc6efb0e56ce41cdaca31cc6af](https://github.com/jupyter/docker-stacks/commit/c26bf69c148d35cc6efb0e56ce41cdaca31cc6af)
+- Git commit message:
 ```
 Merge pull request #1615 from tomyun/julia-1.7.2
 

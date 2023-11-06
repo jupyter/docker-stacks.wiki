@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-07-27T19:58:11Z
-* Docker image: jupyter/tensorflow-notebook:1533087aaf76
-* Docker image size: 3.76GB
-* Git commit SHA: [1533087aaf76f8eb23603ecb8e322fc0656dcfea](https://github.com/jupyter/docker-stacks/commit/1533087aaf76f8eb23603ecb8e322fc0656dcfea)
-* Git commit message:
+- Build datetime: 2022-07-27T19:58:11Z
+- Docker image: jupyter/tensorflow-notebook:1533087aaf76
+- Docker image size: 3.76GB
+- Git commit SHA: [1533087aaf76f8eb23603ecb8e322fc0656dcfea](https://github.com/jupyter/docker-stacks/commit/1533087aaf76f8eb23603ecb8e322fc0656dcfea)
+- Git commit message:
 ```
 Add Scala as `--build-arg` (#1757)
 

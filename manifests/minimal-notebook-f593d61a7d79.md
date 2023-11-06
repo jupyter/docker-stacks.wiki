@@ -1,9 +1,9 @@
-* Build datetime: 2020-05-28T00:54:09Z
+- Build datetime: 2020-05-28T00:54:09Z
 * DockerHub build code: bktujs9ynekkkgfrbhn332f
-* Docker image: index.docker.io/jupyter/minimal-notebook:f593d61a7d79
-* Docker image size: 
-* Git commit SHA: [f593d61a7d79cc7237c7d75b309b6265fefa65d3](https://github.com/jupyter/docker-stacks/commit/f593d61a7d79cc7237c7d75b309b6265fefa65d3)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/minimal-notebook:f593d61a7d79
+- Docker image size: 
+- Git commit SHA: [f593d61a7d79cc7237c7d75b309b6265fefa65d3](https://github.com/jupyter/docker-stacks/commit/f593d61a7d79cc7237c7d75b309b6265fefa65d3)
+- Git commit message:
 ```
 Merge pull request #1095 from NickVeld/patch-2
 

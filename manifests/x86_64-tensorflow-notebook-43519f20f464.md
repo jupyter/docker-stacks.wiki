@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-06-03T21:11:22Z
-* Docker image: jupyter/tensorflow-notebook:43519f20f464
-* Docker image size: 5.7GB
-* Git commit SHA: [43519f20f4648e159b6bd3c874ca635e62fe69ee](https://github.com/jupyter/docker-stacks/commit/43519f20f4648e159b6bd3c874ca635e62fe69ee)
-* Git commit message:
+- Build datetime: 2023-06-03T21:11:22Z
+- Docker image: jupyter/tensorflow-notebook:43519f20f464
+- Docker image size: 5.7GB
+- Git commit SHA: [43519f20f4648e159b6bd3c874ca635e62fe69ee](https://github.com/jupyter/docker-stacks/commit/43519f20f4648e159b6bd3c874ca635e62fe69ee)
+- Git commit message:
 ```
 Do not pin nodejs version (#1914)
 ```

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-09-27T04:53:41Z
-* Docker image: jupyter/minimal-notebook:e6970b22a504
-* Docker image size: 1.36GB
-* Git commit SHA: [e6970b22a50484dbf44b14ea69010c40bdedb507](https://github.com/jupyter/docker-stacks/commit/e6970b22a50484dbf44b14ea69010c40bdedb507)
-* Git commit message:
+- Build datetime: 2021-09-27T04:53:41Z
+- Docker image: jupyter/minimal-notebook:e6970b22a504
+- Docker image size: 1.36GB
+- Git commit SHA: [e6970b22a50484dbf44b14ea69010c40bdedb507](https://github.com/jupyter/docker-stacks/commit/e6970b22a50484dbf44b14ea69010c40bdedb507)
+- Git commit message:
 ```
 Merge pull request #1470 from jupyter/pre-commit-ci-update-config
 

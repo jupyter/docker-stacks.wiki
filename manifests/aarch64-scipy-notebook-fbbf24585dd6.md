@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-10-09T03:25:32Z
-* Docker image: jupyter/scipy-notebook:fbbf24585dd6
-* Docker image size: 3.92GB
-* Git commit SHA: [fbbf24585dd63f0d6a6709aed1640f03782bf21f](https://github.com/jupyter/docker-stacks/commit/fbbf24585dd63f0d6a6709aed1640f03782bf21f)
-* Git commit message:
+- Build datetime: 2023-10-09T03:25:32Z
+- Docker image: jupyter/scipy-notebook:fbbf24585dd6
+- Docker image size: 3.92GB
+- Git commit SHA: [fbbf24585dd63f0d6a6709aed1640f03782bf21f](https://github.com/jupyter/docker-stacks/commit/fbbf24585dd63f0d6a6709aed1640f03782bf21f)
+- Git commit message:
 ```
 Fix PyCQA repo
 ```

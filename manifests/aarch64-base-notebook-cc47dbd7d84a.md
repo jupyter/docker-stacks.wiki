@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-08-25T09:53:32Z
-* Docker image: jupyter/base-notebook:cc47dbd7d84a
-* Docker image size: 973MB
-* Git commit SHA: [cc47dbd7d84a86ebfad3bd4cd8d73047d60e2f71](https://github.com/jupyter/docker-stacks/commit/cc47dbd7d84a86ebfad3bd4cd8d73047d60e2f71)
-* Git commit message:
+- Build datetime: 2023-08-25T09:53:32Z
+- Docker image: jupyter/base-notebook:cc47dbd7d84a
+- Docker image size: 973MB
+- Git commit SHA: [cc47dbd7d84a86ebfad3bd4cd8d73047d60e2f71](https://github.com/jupyter/docker-stacks/commit/cc47dbd7d84a86ebfad3bd4cd8d73047d60e2f71)
+- Git commit message:
 ```
 Preserve LD_LIBRARY_PATH in start.sh (#1981)
 ```

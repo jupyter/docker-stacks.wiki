@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-19T11:30:31Z
-* Docker image: jupyter/r-notebook:e0ad6e12d4a7
-* Docker image size: 2.57GB
-* Git commit SHA: [e0ad6e12d4a7d9f0142b2f1a94c1d36e8ee316fb](https://github.com/jupyter/docker-stacks/commit/e0ad6e12d4a7d9f0142b2f1a94c1d36e8ee316fb)
-* Git commit message:
+- Build datetime: 2021-05-19T11:30:31Z
+- Docker image: jupyter/r-notebook:e0ad6e12d4a7
+- Docker image size: 2.57GB
+- Git commit SHA: [e0ad6e12d4a7d9f0142b2f1a94c1d36e8ee316fb](https://github.com/jupyter/docker-stacks/commit/e0ad6e12d4a7d9f0142b2f1a94c1d36e8ee316fb)
+- Git commit message:
 ```
 Merge pull request #1294 from mathbunnyru/asalikhov/make_markdown_prettier
 

@@ -1,8 +1,8 @@
-* Build datetime: 2019-11-10T00:53:15Z
+- Build datetime: 2019-11-10T00:53:15Z
 * DockerHub build code: bfsv5qmuhqapepmqzifxkgi
-* Docker image: index.docker.io/jupyter/base-notebook:894628699c53
-* Git commit SHA: [894628699c53df4160ac3c0dde097370924bb7e8](https://github.com/jupyter/docker-stacks/commit/894628699c53df4160ac3c0dde097370924bb7e8)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:894628699c53
+- Git commit SHA: [894628699c53df4160ac3c0dde097370924bb7e8](https://github.com/jupyter/docker-stacks/commit/894628699c53df4160ac3c0dde097370924bb7e8)
+- Git commit message:
 ```
 Merge pull request #950 from maresb/master
 

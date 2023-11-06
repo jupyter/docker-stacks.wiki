@@ -1,8 +1,8 @@
-* Build datetime: 2020-03-03T05:02:06Z
+- Build datetime: 2020-03-03T05:02:06Z
 * DockerHub build code: b5bqrrqomdywpbeo2qcgctu
-* Docker image: index.docker.io/jupyter/datascience-notebook:5438a605eba8
-* Git commit SHA: [5438a605eba8492383d9b8cccacdde356f4857e8](https://github.com/jupyter/docker-stacks/commit/5438a605eba8492383d9b8cccacdde356f4857e8)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:5438a605eba8
+- Git commit SHA: [5438a605eba8492383d9b8cccacdde356f4857e8](https://github.com/jupyter/docker-stacks/commit/5438a605eba8492383d9b8cccacdde356f4857e8)
+- Git commit message:
 ```
 Merge pull request #1020 from rscohn2/fix-fix-permissions
 

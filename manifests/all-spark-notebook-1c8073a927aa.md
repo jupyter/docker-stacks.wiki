@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-09T23:32:59Z
+- Build datetime: 2020-02-09T23:32:59Z
 * DockerHub build code: buwp4wdyhxvrv99iotls3um
-* Docker image: index.docker.io/jupyter/all-spark-notebook:1c8073a927aa
-* Git commit SHA: [1c8073a927aa69f4f1f7a9fd2b7a761f7736370f](https://github.com/jupyter/docker-stacks/commit/1c8073a927aa69f4f1f7a9fd2b7a761f7736370f)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/all-spark-notebook:1c8073a927aa
+- Git commit SHA: [1c8073a927aa69f4f1f7a9fd2b7a761f7736370f](https://github.com/jupyter/docker-stacks/commit/1c8073a927aa69f4f1f7a9fd2b7a761f7736370f)
+- Git commit message:
 ```
 Merge pull request #1005 from jupyter/translations_index-po--master_pt_BR
 

@@ -1,8 +1,8 @@
-* Build datetime: 2020-01-21T14:35:13Z
+- Build datetime: 2020-01-21T14:35:13Z
 * DockerHub build code: bpkv3grtnwb969nkhaigdcj
-* Docker image: index.docker.io/jupyter/base-notebook:75519a57515a
-* Git commit SHA: [75519a57515ae04e8f66d22f26f9511c1fdb5591](https://github.com/jupyter/docker-stacks/commit/75519a57515ae04e8f66d22f26f9511c1fdb5591)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:75519a57515a
+- Git commit SHA: [75519a57515ae04e8f66d22f26f9511c1fdb5591](https://github.com/jupyter/docker-stacks/commit/75519a57515ae04e8f66d22f26f9511c1fdb5591)
+- Git commit message:
 ```
 Merge pull request #981 from flixr/update-bokeh
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-01-24T05:20:11Z
-* Docker image: jupyter/all-spark-notebook:013a42fff3df
-* Docker image size: 4.48GB
-* Git commit SHA: [013a42fff3dfa10541c57287a03ebcab20bd0ec9](https://github.com/jupyter/docker-stacks/commit/013a42fff3dfa10541c57287a03ebcab20bd0ec9)
-* Git commit message:
+- Build datetime: 2022-01-24T05:20:11Z
+- Docker image: jupyter/all-spark-notebook:013a42fff3df
+- Docker image size: 4.48GB
+- Git commit SHA: [013a42fff3dfa10541c57287a03ebcab20bd0ec9](https://github.com/jupyter/docker-stacks/commit/013a42fff3dfa10541c57287a03ebcab20bd0ec9)
+- Git commit message:
 ```
 Merge pull request #1578 from mathbunnyru/asalikhov/unify_docker_usage
 

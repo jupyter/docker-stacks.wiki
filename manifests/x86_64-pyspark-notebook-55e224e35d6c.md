@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-02-16T08:16:33Z
-* Docker image: jupyter/pyspark-notebook:55e224e35d6c
-* Docker image size: 6.38GB
-* Git commit SHA: [55e224e35d6c044f7472883f337d8465c5dea2b7](https://github.com/jupyter/docker-stacks/commit/55e224e35d6c044f7472883f337d8465c5dea2b7)
-* Git commit message:
+- Build datetime: 2023-02-16T08:16:33Z
+- Docker image: jupyter/pyspark-notebook:55e224e35d6c
+- Docker image size: 6.38GB
+- Git commit SHA: [55e224e35d6c044f7472883f337d8465c5dea2b7](https://github.com/jupyter/docker-stacks/commit/55e224e35d6c044f7472883f337d8465c5dea2b7)
+- Git commit message:
 ```
 Change spark download url to https://dlcdn.apache.org (#1876)
 ```

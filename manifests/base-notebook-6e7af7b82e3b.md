@@ -1,8 +1,8 @@
-* Build datetime: 2020-11-29T15:17:45Z
-* Docker image: jupyter/base-notebook:6e7af7b82e3b
-* Docker image size: 639MB
-* Git commit SHA: [6e7af7b82e3b81a587ca4e86ae47566d36a642a7](https://github.com/jupyter/docker-stacks/commit/6e7af7b82e3b81a587ca4e86ae47566d36a642a7)
-* Git commit message:
+- Build datetime: 2020-11-29T15:17:45Z
+- Docker image: jupyter/base-notebook:6e7af7b82e3b
+- Docker image size: 639MB
+- Git commit SHA: [6e7af7b82e3b81a587ca4e86ae47566d36a642a7](https://github.com/jupyter/docker-stacks/commit/6e7af7b82e3b81a587ca4e86ae47566d36a642a7)
+- Git commit message:
 ```
 Merge pull request #1186 from stevenstetzler/master
 

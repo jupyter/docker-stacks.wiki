@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-16T08:10:23Z
+- Build datetime: 2020-02-16T08:10:23Z
 * DockerHub build code: bbn5r5sumuvvnw9qxq5g3rd
-* Docker image: index.docker.io/jupyter/all-spark-notebook:31b807ec9e83
-* Git commit SHA: [31b807ec9e83473681ba548c06247d3d9c86bb01](https://github.com/jupyter/docker-stacks/commit/31b807ec9e83473681ba548c06247d3d9c86bb01)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/all-spark-notebook:31b807ec9e83
+- Git commit SHA: [31b807ec9e83473681ba548c06247d3d9c86bb01](https://github.com/jupyter/docker-stacks/commit/31b807ec9e83473681ba548c06247d3d9c86bb01)
+- Git commit message:
 ```
 Merge pull request #1017 from parente/fix-pyspark
 

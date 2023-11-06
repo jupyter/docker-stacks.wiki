@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-08-25T14:56:37Z
-* Docker image: jupyter/datascience-notebook:5acbd48ab348
-* Docker image size: 4.02GB
-* Git commit SHA: [5acbd48ab3481dc8d92849c06e99651005d9e222](https://github.com/jupyter/docker-stacks/commit/5acbd48ab3481dc8d92849c06e99651005d9e222)
-* Git commit message:
+- Build datetime: 2021-08-25T14:56:37Z
+- Docker image: jupyter/datascience-notebook:5acbd48ab348
+- Docker image size: 4.02GB
+- Git commit SHA: [5acbd48ab3481dc8d92849c06e99651005d9e222](https://github.com/jupyter/docker-stacks/commit/5acbd48ab3481dc8d92849c06e99651005d9e222)
+- Git commit message:
 ```
 Merge pull request #1443 from jupyter/mathbunnyru-patch-3
 

@@ -1,8 +1,8 @@
-* Build datetime: 2019-11-16T23:13:33Z
+- Build datetime: 2019-11-16T23:13:33Z
 * DockerHub build code: bj3gsc6yrjg2nnn433gcigm
-* Docker image: index.docker.io/jupyter/datascience-notebook:ad3574d3c5c7
-* Git commit SHA: [ad3574d3c5c7de4d81401070cff8e2f1a8e6bc89](https://github.com/jupyter/docker-stacks/commit/ad3574d3c5c7de4d81401070cff8e2f1a8e6bc89)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:ad3574d3c5c7
+- Git commit SHA: [ad3574d3c5c7de4d81401070cff8e2f1a8e6bc89](https://github.com/jupyter/docker-stacks/commit/ad3574d3c5c7de4d81401070cff8e2f1a8e6bc89)
+- Git commit message:
 ```
 [ci skip] Update en source strings (build: 1321.1)
 

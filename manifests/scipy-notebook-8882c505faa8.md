@@ -1,8 +1,8 @@
-* Build datetime: 2020-03-11T19:56:00Z
+- Build datetime: 2020-03-11T19:56:00Z
 * DockerHub build code: buwftingifsqqgqbiemwgtf
-* Docker image: index.docker.io/jupyter/scipy-notebook:8882c505faa8
-* Git commit SHA: [8882c505faa80e1f4dcfb5bbacdbc618a5e1b8ec](https://github.com/jupyter/docker-stacks/commit/8882c505faa80e1f4dcfb5bbacdbc618a5e1b8ec)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/scipy-notebook:8882c505faa8
+- Git commit SHA: [8882c505faa80e1f4dcfb5bbacdbc618a5e1b8ec](https://github.com/jupyter/docker-stacks/commit/8882c505faa80e1f4dcfb5bbacdbc618a5e1b8ec)
+- Git commit message:
 ```
 Merge pull request #1039 from mpmdean/master
 

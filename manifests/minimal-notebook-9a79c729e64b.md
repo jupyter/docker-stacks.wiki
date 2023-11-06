@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-07T08:41:46Z
-* Docker image: jupyter/minimal-notebook:9a79c729e64b
-* Docker image size: 1.53GB
-* Git commit SHA: [9a79c729e64ba283d5c2971e77f3a1b8db8b9045](https://github.com/jupyter/docker-stacks/commit/9a79c729e64ba283d5c2971e77f3a1b8db8b9045)
-* Git commit message:
+- Build datetime: 2021-06-07T08:41:46Z
+- Docker image: jupyter/minimal-notebook:9a79c729e64b
+- Docker image size: 1.53GB
+- Git commit SHA: [9a79c729e64ba283d5c2971e77f3a1b8db8b9045](https://github.com/jupyter/docker-stacks/commit/9a79c729e64ba283d5c2971e77f3a1b8db8b9045)
+- Git commit message:
 ```
 Merge pull request #1359 from mathbunnyru/asalikhov/replace_password_with_token
 

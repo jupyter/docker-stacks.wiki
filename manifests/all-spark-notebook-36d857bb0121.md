@@ -1,8 +1,8 @@
-* Build datetime: 2020-09-30T19:52:28Z
-* Docker image: jupyter/all-spark-notebook:36d857bb0121
-* Docker image size: 3.91GB
-* Git commit SHA: [36d857bb01215cd6ebf67e631092b4c1e81c75f0](https://github.com/jupyter/docker-stacks/commit/36d857bb01215cd6ebf67e631092b4c1e81c75f0)
-* Git commit message:
+- Build datetime: 2020-09-30T19:52:28Z
+- Docker image: jupyter/all-spark-notebook:36d857bb0121
+- Docker image size: 3.91GB
+- Git commit SHA: [36d857bb01215cd6ebf67e631092b4c1e81c75f0](https://github.com/jupyter/docker-stacks/commit/36d857bb01215cd6ebf67e631092b4c1e81c75f0)
+- Git commit message:
 ```
 Merge pull request #1173 from mathbunnyru/asalikhov/fix_bashate
 

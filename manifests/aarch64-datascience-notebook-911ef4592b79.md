@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-08-08T04:45:10Z
-* Docker image: jupyter/datascience-notebook:911ef4592b79
-* Docker image size: 4.37GB
-* Git commit SHA: [911ef4592b79f6601b20332dbfad602baf83c8b7](https://github.com/jupyter/docker-stacks/commit/911ef4592b79f6601b20332dbfad602baf83c8b7)
-* Git commit message:
+- Build datetime: 2022-08-08T04:45:10Z
+- Docker image: jupyter/datascience-notebook:911ef4592b79
+- Docker image size: 4.37GB
+- Git commit SHA: [911ef4592b79f6601b20332dbfad602baf83c8b7](https://github.com/jupyter/docker-stacks/commit/911ef4592b79f6601b20332dbfad602baf83c8b7)
+- Git commit message:
 ```
 Merge pull request #1764 from mathbunnyru/asalikhov/better_doc_for_tags
 

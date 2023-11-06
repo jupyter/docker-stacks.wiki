@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-10-28T15:36:50Z
-* Docker image: jupyter/base-notebook:822290e75a6b
-* Docker image size: 675MB
-* Git commit SHA: [822290e75a6b009e4fa5d4f62bb674e3a4f7db13](https://github.com/jupyter/docker-stacks/commit/822290e75a6b009e4fa5d4f62bb674e3a4f7db13)
-* Git commit message:
+- Build datetime: 2021-10-28T15:36:50Z
+- Docker image: jupyter/base-notebook:822290e75a6b
+- Docker image size: 675MB
+- Git commit SHA: [822290e75a6b009e4fa5d4f62bb674e3a4f7db13](https://github.com/jupyter/docker-stacks/commit/822290e75a6b009e4fa5d4f62bb674e3a4f7db13)
+- Git commit message:
 ```
 Merge pull request #1504 from mathbunnyru/asalikhov/remove_tensorflow_hotfix
 

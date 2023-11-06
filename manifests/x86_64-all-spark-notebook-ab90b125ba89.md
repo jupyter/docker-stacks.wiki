@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-09-04T17:03:37Z
-* Docker image: jupyter/all-spark-notebook:ab90b125ba89
-* Docker image size: 5.72GB
-* Git commit SHA: [ab90b125ba892e0a87d3d280bcc9e39de2261768](https://github.com/jupyter/docker-stacks/commit/ab90b125ba892e0a87d3d280bcc9e39de2261768)
-* Git commit message:
+- Build datetime: 2023-09-04T17:03:37Z
+- Docker image: jupyter/all-spark-notebook:ab90b125ba89
+- Docker image size: 5.72GB
+- Git commit SHA: [ab90b125ba892e0a87d3d280bcc9e39de2261768](https://github.com/jupyter/docker-stacks/commit/ab90b125ba892e0a87d3d280bcc9e39de2261768)
+- Git commit message:
 ```
 Bump actions/checkout from 3 to 4 (#1988)
 

@@ -1,9 +1,9 @@
-* Build datetime: 2020-05-29T13:11:56Z
+- Build datetime: 2020-05-29T13:11:56Z
 * DockerHub build code: bksgd65w2ptqpf74docyxvj
-* Docker image: index.docker.io/jupyter/base-notebook:8d4bff60782d
-* Docker image size: 
-* Git commit SHA: [8d4bff60782da30fe16e96462b5b11b9de4a6894](https://github.com/jupyter/docker-stacks/commit/8d4bff60782da30fe16e96462b5b11b9de4a6894)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:8d4bff60782d
+- Docker image size: 
+- Git commit SHA: [8d4bff60782da30fe16e96462b5b11b9de4a6894](https://github.com/jupyter/docker-stacks/commit/8d4bff60782da30fe16e96462b5b11b9de4a6894)
+- Git commit message:
 ```
 Merge pull request #1098 from romainx/spark_doc
 

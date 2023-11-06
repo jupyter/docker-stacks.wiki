@@ -1,8 +1,8 @@
-* Build datetime: 2019-04-01T14:09:47Z
+- Build datetime: 2019-04-01T14:09:47Z
 * DockerHub build code: bwozo4xotioadiewbazixay
-* Docker image: index.docker.io/jupyter/base-notebook:e1432bef95bc
-* Git commit SHA: [e1432bef95bc17f6af76ea40e11fa62272220074](https://github.com/jupyter/docker-stacks/commit/e1432bef95bc17f6af76ea40e11fa62272220074)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:e1432bef95bc
+- Git commit SHA: [e1432bef95bc17f6af76ea40e11fa62272220074](https://github.com/jupyter/docker-stacks/commit/e1432bef95bc17f6af76ea40e11fa62272220074)
+- Git commit message:
 ```
 Merge pull request #839 from minrk/bumps
 

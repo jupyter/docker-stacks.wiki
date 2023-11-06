@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-07-28T15:35:50Z
-* Docker image: jupyter/datascience-notebook:5e381019fdf9
-* Docker image size: 5.71GB
-* Git commit SHA: [5e381019fdf981a9f3eb66b8eed8ed3358a8b2bd](https://github.com/jupyter/docker-stacks/commit/5e381019fdf981a9f3eb66b8eed8ed3358a8b2bd)
-* Git commit message:
+- Build datetime: 2023-07-28T15:35:50Z
+- Docker image: jupyter/datascience-notebook:5e381019fdf9
+- Docker image size: 5.71GB
+- Git commit SHA: [5e381019fdf981a9f3eb66b8eed8ed3358a8b2bd](https://github.com/jupyter/docker-stacks/commit/5e381019fdf981a9f3eb66b8eed8ed3358a8b2bd)
+- Git commit message:
 ```
 Move recipe Dockerfiles to separate files (#1953)
 ```

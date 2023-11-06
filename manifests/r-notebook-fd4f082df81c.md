@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-03-07T05:07:33Z
-* Docker image: jupyter/r-notebook:fd4f082df81c
-* Docker image size: 2.61GB
-* Git commit SHA: [fd4f082df81cec8862757894c11951b57b97feaa](https://github.com/jupyter/docker-stacks/commit/fd4f082df81cec8862757894c11951b57b97feaa)
-* Git commit message:
+- Build datetime: 2022-03-07T05:07:33Z
+- Docker image: jupyter/r-notebook:fd4f082df81c
+- Docker image size: 2.61GB
+- Git commit SHA: [fd4f082df81cec8862757894c11951b57b97feaa](https://github.com/jupyter/docker-stacks/commit/fd4f082df81cec8862757894c11951b57b97feaa)
+- Git commit message:
 ```
 Merge pull request #1644 from mathbunnyru/asalikhov/refactor_package_helper
 

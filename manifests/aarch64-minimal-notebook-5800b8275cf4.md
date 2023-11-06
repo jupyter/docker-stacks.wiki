@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-05-26T11:13:41Z
-* Docker image: jupyter/minimal-notebook:5800b8275cf4
-* Docker image size: 1.38GB
-* Git commit SHA: [5800b8275cf46d3307a36e790794931262d0308b](https://github.com/jupyter/docker-stacks/commit/5800b8275cf46d3307a36e790794931262d0308b)
-* Git commit message:
+- Build datetime: 2023-05-26T11:13:41Z
+- Docker image: jupyter/minimal-notebook:5800b8275cf4
+- Docker image size: 1.38GB
+- Git commit SHA: [5800b8275cf46d3307a36e790794931262d0308b](https://github.com/jupyter/docker-stacks/commit/5800b8275cf46d3307a36e790794931262d0308b)
+- Git commit message:
 ```
 Pin nodejs version (#1906)
 ```

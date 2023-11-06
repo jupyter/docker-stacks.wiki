@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-19T10:12:32Z
-* Docker image: jupyter/pyspark-notebook:855a3b9aa2dc
-* Docker image size: 3.39GB
-* Git commit SHA: [855a3b9aa2dcdb446ccb3a2cabb22a92b3f22aad](https://github.com/jupyter/docker-stacks/commit/855a3b9aa2dcdb446ccb3a2cabb22a92b3f22aad)
-* Git commit message:
+- Build datetime: 2021-05-19T10:12:32Z
+- Docker image: jupyter/pyspark-notebook:855a3b9aa2dc
+- Docker image size: 3.39GB
+- Git commit SHA: [855a3b9aa2dcdb446ccb3a2cabb22a92b3f22aad](https://github.com/jupyter/docker-stacks/commit/855a3b9aa2dcdb446ccb3a2cabb22a92b3f22aad)
+- Git commit message:
 ```
 Merge pull request #1308 from romainx/iss-1306
 

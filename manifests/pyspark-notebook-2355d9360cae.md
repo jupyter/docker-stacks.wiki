@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-07-25T17:14:49Z
-* Docker image: jupyter/pyspark-notebook:2355d9360cae
-* Docker image size: 3.19GB
-* Git commit SHA: [2355d9360cae33ebcd7eedafd3d2f5f8e37b6853](https://github.com/jupyter/docker-stacks/commit/2355d9360cae33ebcd7eedafd3d2f5f8e37b6853)
-* Git commit message:
+- Build datetime: 2021-07-25T17:14:49Z
+- Docker image: jupyter/pyspark-notebook:2355d9360cae
+- Docker image size: 3.19GB
+- Git commit SHA: [2355d9360cae33ebcd7eedafd3d2f5f8e37b6853](https://github.com/jupyter/docker-stacks/commit/2355d9360cae33ebcd7eedafd3d2f5f8e37b6853)
+- Git commit message:
 ```
 Merge pull request #1416 from mathbunnyru/asalikhov/up_miniforge_4.10.3-2
 

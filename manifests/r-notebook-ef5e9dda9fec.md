@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-10-16T21:10:30Z
-* Docker image: jupyter/r-notebook:ef5e9dda9fec
-* Docker image size: 2.52GB
-* Git commit SHA: [ef5e9dda9fecfee4687e5b2fb0aecf81dc4bd1a7](https://github.com/jupyter/docker-stacks/commit/ef5e9dda9fecfee4687e5b2fb0aecf81dc4bd1a7)
-* Git commit message:
+- Build datetime: 2021-10-16T21:10:30Z
+- Docker image: jupyter/r-notebook:ef5e9dda9fec
+- Docker image size: 2.52GB
+- Git commit SHA: [ef5e9dda9fecfee4687e5b2fb0aecf81dc4bd1a7](https://github.com/jupyter/docker-stacks/commit/ef5e9dda9fecfee4687e5b2fb0aecf81dc4bd1a7)
+- Git commit message:
 ```
 Merge pull request #1485 from mathbunnyru/asalikhov/fix_tensorflow
 

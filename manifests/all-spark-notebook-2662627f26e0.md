@@ -1,8 +1,8 @@
-* Build datetime: 2019-05-06T13:37:31Z
+- Build datetime: 2019-05-06T13:37:31Z
 * DockerHub build code: bkyfyxktmauvwggwc5fdvwf
-* Docker image: index.docker.io/jupyter/all-spark-notebook:2662627f26e0
-* Git commit SHA: [2662627f26e03115d64fa10afeb86a5a1683d87e](https://github.com/jupyter/docker-stacks/commit/2662627f26e03115d64fa10afeb86a5a1683d87e)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/all-spark-notebook:2662627f26e0
+- Git commit SHA: [2662627f26e03115d64fa10afeb86a5a1683d87e](https://github.com/jupyter/docker-stacks/commit/2662627f26e03115d64fa10afeb86a5a1683d87e)
+- Git commit message:
 ```
 Merge pull request #866 from parente/fix-en-po
 

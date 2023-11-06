@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-03-17T19:40:44Z
-* Docker image: jupyter/tensorflow-notebook:090bf5d9f64d
-* Docker image size: 7.57GB
-* Git commit SHA: [090bf5d9f64dff9cc12fffc4cc61ae753bb5bb48](https://github.com/jupyter/docker-stacks/commit/090bf5d9f64dff9cc12fffc4cc61ae753bb5bb48)
-* Git commit message:
+- Build datetime: 2022-03-17T19:40:44Z
+- Docker image: jupyter/tensorflow-notebook:090bf5d9f64d
+- Docker image size: 7.57GB
+- Git commit SHA: [090bf5d9f64dff9cc12fffc4cc61ae753bb5bb48](https://github.com/jupyter/docker-stacks/commit/090bf5d9f64dff9cc12fffc4cc61ae753bb5bb48)
+- Git commit message:
 ```
 Merge pull request #1655 from mathbunnyru/asalikhov/pre_commit_isort_reqs
 

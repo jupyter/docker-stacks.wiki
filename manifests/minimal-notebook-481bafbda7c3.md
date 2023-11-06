@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-07-08T14:35:24Z
-* Docker image: jupyter/minimal-notebook:481bafbda7c3
-* Docker image size: 1.39GB
-* Git commit SHA: [481bafbda7c3a81b16a1c64d813ad51412ac78aa](https://github.com/jupyter/docker-stacks/commit/481bafbda7c3a81b16a1c64d813ad51412ac78aa)
-* Git commit message:
+- Build datetime: 2021-07-08T14:35:24Z
+- Docker image: jupyter/minimal-notebook:481bafbda7c3
+- Docker image size: 1.39GB
+- Git commit SHA: [481bafbda7c3a81b16a1c64d813ad51412ac78aa](https://github.com/jupyter/docker-stacks/commit/481bafbda7c3a81b16a1c64d813ad51412ac78aa)
+- Git commit message:
 ```
 Make the base & minimal notebook containers not amd specific (e.g. support building for arm64) (#1368)
 

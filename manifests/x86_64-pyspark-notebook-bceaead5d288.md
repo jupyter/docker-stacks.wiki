@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-10-17T13:42:31Z
-* Docker image: jupyter/pyspark-notebook:bceaead5d288
-* Docker image size: 4.86GB
-* Git commit SHA: [bceaead5d288faf8b6da09d94829041b62bf34e4](https://github.com/jupyter/docker-stacks/commit/bceaead5d288faf8b6da09d94829041b62bf34e4)
-* Git commit message:
+- Build datetime: 2023-10-17T13:42:31Z
+- Docker image: jupyter/pyspark-notebook:bceaead5d288
+- Docker image size: 4.86GB
+- Git commit SHA: [bceaead5d288faf8b6da09d94829041b62bf34e4](https://github.com/jupyter/docker-stacks/commit/bceaead5d288faf8b6da09d94829041b62bf34e4)
+- Git commit message:
 ```
 Migrate start-notebook & start-singleuser to python (#2006)
 

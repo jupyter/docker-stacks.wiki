@@ -1,9 +1,9 @@
-* Build datetime: 2020-07-04T22:41:18Z
+- Build datetime: 2020-07-04T22:41:18Z
 * DockerHub build code: b7uqgzkfufrh6wck3cydew3
-* Docker image: index.docker.io/jupyter/all-spark-notebook:5197709e9f23
-* Docker image size: 
-* Git commit SHA: [5197709e9f23dd437f0960baa34393685f004a50](https://github.com/jupyter/docker-stacks/commit/5197709e9f23dd437f0960baa34393685f004a50)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/all-spark-notebook:5197709e9f23
+- Docker image size: 
+- Git commit SHA: [5197709e9f23dd437f0960baa34393685f004a50](https://github.com/jupyter/docker-stacks/commit/5197709e9f23dd437f0960baa34393685f004a50)
+- Git commit message:
 ```
 Merge pull request #1117 from chrisgorgo/master
 

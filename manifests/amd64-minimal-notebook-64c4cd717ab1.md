@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-08-15T04:50:02Z
-* Docker image: jupyter/minimal-notebook:64c4cd717ab1
-* Docker image size: 1.59GB
-* Git commit SHA: [64c4cd717ab13e4aa31327f64398cc038cdcf43b](https://github.com/jupyter/docker-stacks/commit/64c4cd717ab13e4aa31327f64398cc038cdcf43b)
-* Git commit message:
+- Build datetime: 2022-08-15T04:50:02Z
+- Docker image: jupyter/minimal-notebook:64c4cd717ab1
+- Docker image size: 1.59GB
+- Git commit SHA: [64c4cd717ab13e4aa31327f64398cc038cdcf43b](https://github.com/jupyter/docker-stacks/commit/64c4cd717ab13e4aa31327f64398cc038cdcf43b)
+- Git commit message:
 ```
 Do not hardcode owner of the image (#1769)
 

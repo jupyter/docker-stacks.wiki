@@ -1,8 +1,8 @@
-* Build datetime: 2021-04-18T06:34:20Z
-* Docker image: jupyter/base-notebook:584f43f06586
-* Docker image size: 668MB
-* Git commit SHA: [584f43f06586786766c39b889ee8322cca68c7cc](https://github.com/jupyter/docker-stacks/commit/584f43f06586786766c39b889ee8322cca68c7cc)
-* Git commit message:
+- Build datetime: 2021-04-18T06:34:20Z
+- Docker image: jupyter/base-notebook:584f43f06586
+- Docker image size: 668MB
+- Git commit SHA: [584f43f06586786766c39b889ee8322cca68c7cc](https://github.com/jupyter/docker-stacks/commit/584f43f06586786766c39b889ee8322cca68c7cc)
+- Git commit message:
 ```
 Merge pull request #1269 from mathbunnyru/asalikhov/small_updates
 

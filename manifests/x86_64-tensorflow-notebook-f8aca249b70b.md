@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-12-19T03:37:06Z
-* Docker image: jupyter/tensorflow-notebook:f8aca249b70b
-* Docker image size: 4.03GB
-* Git commit SHA: [f8aca249b70bf8d29087edfad641dc5385ea58b7](https://github.com/jupyter/docker-stacks/commit/f8aca249b70bf8d29087edfad641dc5385ea58b7)
-* Git commit message:
+- Build datetime: 2022-12-19T03:37:06Z
+- Docker image: jupyter/tensorflow-notebook:f8aca249b70b
+- Docker image size: 4.03GB
+- Git commit SHA: [f8aca249b70bf8d29087edfad641dc5385ea58b7](https://github.com/jupyter/docker-stacks/commit/f8aca249b70bf8d29087edfad641dc5385ea58b7)
+- Git commit message:
 ```
 Recipe for Microsoft SQL Server (#1847)
 

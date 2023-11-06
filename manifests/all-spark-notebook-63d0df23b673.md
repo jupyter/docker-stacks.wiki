@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-19T15:24:01Z
+- Build datetime: 2020-02-19T15:24:01Z
 * DockerHub build code: bj3u7utzt98e8gsmqvdgxt8
-* Docker image: index.docker.io/jupyter/all-spark-notebook:63d0df23b673
-* Git commit SHA: [63d0df23b673f57a622ff78d29e8660e32d08850](https://github.com/jupyter/docker-stacks/commit/63d0df23b673f57a622ff78d29e8660e32d08850)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/all-spark-notebook:63d0df23b673
+- Git commit SHA: [63d0df23b673f57a622ff78d29e8660e32d08850](https://github.com/jupyter/docker-stacks/commit/63d0df23b673f57a622ff78d29e8660e32d08850)
+- Git commit message:
 ```
 Merge pull request #1013 from romainx/pandoc
 

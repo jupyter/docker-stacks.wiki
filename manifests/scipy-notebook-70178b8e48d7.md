@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-08-23T03:53:21Z
-* Docker image: jupyter/scipy-notebook:70178b8e48d7
-* Docker image size: 2.55GB
-* Git commit SHA: [70178b8e48d7825ceade6e2decf374bc3e792d90](https://github.com/jupyter/docker-stacks/commit/70178b8e48d7825ceade6e2decf374bc3e792d90)
-* Git commit message:
+- Build datetime: 2021-08-23T03:53:21Z
+- Docker image: jupyter/scipy-notebook:70178b8e48d7
+- Docker image size: 2.55GB
+- Git commit SHA: [70178b8e48d7825ceade6e2decf374bc3e792d90](https://github.com/jupyter/docker-stacks/commit/70178b8e48d7825ceade6e2decf374bc3e792d90)
+- Git commit message:
 ```
 Merge pull request #1431 from fortierq/patch-1
 

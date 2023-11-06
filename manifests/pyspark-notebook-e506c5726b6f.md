@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-10-16T23:30:56Z
-* Docker image: jupyter/pyspark-notebook:e506c5726b6f
-* Docker image size: 3.21GB
-* Git commit SHA: [e506c5726b6fd39326185fa51c1b9044e243af10](https://github.com/jupyter/docker-stacks/commit/e506c5726b6fd39326185fa51c1b9044e243af10)
-* Git commit message:
+- Build datetime: 2021-10-16T23:30:56Z
+- Docker image: jupyter/pyspark-notebook:e506c5726b6f
+- Docker image size: 3.21GB
+- Git commit SHA: [e506c5726b6fd39326185fa51c1b9044e243af10](https://github.com/jupyter/docker-stacks/commit/e506c5726b6fd39326185fa51c1b9044e243af10)
+- Git commit message:
 ```
 Merge pull request #1491 from mathbunnyru/asalikhov/trigger_work
 

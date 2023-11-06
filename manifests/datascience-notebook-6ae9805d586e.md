@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-08-25T19:05:38Z
-* Docker image: jupyter/datascience-notebook:6ae9805d586e
-* Docker image size: 4.02GB
-* Git commit SHA: [6ae9805d586ef353947b2dafb4a838826aa0a42d](https://github.com/jupyter/docker-stacks/commit/6ae9805d586ef353947b2dafb4a838826aa0a42d)
-* Git commit message:
+- Build datetime: 2021-08-25T19:05:38Z
+- Docker image: jupyter/datascience-notebook:6ae9805d586e
+- Docker image size: 4.02GB
+- Git commit SHA: [6ae9805d586ef353947b2dafb4a838826aa0a42d](https://github.com/jupyter/docker-stacks/commit/6ae9805d586ef353947b2dafb4a838826aa0a42d)
+- Git commit message:
 ```
 Merge pull request #1444 from mathbunnyru/asalikhov/more_arm_images
 

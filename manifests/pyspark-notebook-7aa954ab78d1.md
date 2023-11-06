@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-11-08T05:06:58Z
-* Docker image: jupyter/pyspark-notebook:7aa954ab78d1
-* Docker image size: 3.32GB
-* Git commit SHA: [7aa954ab78d1fbaad4566ff67c316a33366760e9](https://github.com/jupyter/docker-stacks/commit/7aa954ab78d1fbaad4566ff67c316a33366760e9)
-* Git commit message:
+- Build datetime: 2021-11-08T05:06:58Z
+- Docker image: jupyter/pyspark-notebook:7aa954ab78d1
+- Docker image size: 3.32GB
+- Git commit SHA: [7aa954ab78d1fbaad4566ff67c316a33366760e9](https://github.com/jupyter/docker-stacks/commit/7aa954ab78d1fbaad4566ff67c316a33366760e9)
+- Git commit message:
 ```
 Merge pull request #1510 from mathbunnyru/asalikhov/refactor_github_workflows
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-01-10T05:10:19Z
-* Docker image: jupyter/base-notebook:cfc62597b072
-* Docker image size: 683MB
-* Git commit SHA: [cfc62597b072ed7fbf92870d00704363e0653779](https://github.com/jupyter/docker-stacks/commit/cfc62597b072ed7fbf92870d00704363e0653779)
-* Git commit message:
+- Build datetime: 2022-01-10T05:10:19Z
+- Docker image: jupyter/base-notebook:cfc62597b072
+- Docker image size: 683MB
+- Git commit SHA: [cfc62597b072ed7fbf92870d00704363e0653779](https://github.com/jupyter/docker-stacks/commit/cfc62597b072ed7fbf92870d00704363e0653779)
+- Git commit message:
 ```
 Merge pull request #1565 from mathbunnyru/asalikhov/remove_transifex
 

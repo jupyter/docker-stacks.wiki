@@ -1,8 +1,8 @@
-* Build datetime: 2019-05-05T22:03:06Z
+- Build datetime: 2019-05-05T22:03:06Z
 * DockerHub build code: b2zkejhd4fk9zqdhhgbippg
-* Docker image: index.docker.io/jupyter/base-notebook:63359c864113
-* Git commit SHA: [63359c864113b918a8f2d8e26304fff665aefc8a](https://github.com/jupyter/docker-stacks/commit/63359c864113b918a8f2d8e26304fff665aefc8a)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:63359c864113
+- Git commit SHA: [63359c864113b918a8f2d8e26304fff665aefc8a](https://github.com/jupyter/docker-stacks/commit/63359c864113b918a8f2d8e26304fff665aefc8a)
+- Git commit message:
 ```
 Fix docs/locale update ping-pong
 

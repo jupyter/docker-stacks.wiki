@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-08-25T20:51:15Z
-* Docker image: jupyter/datascience-notebook:7eebed745627
-* Docker image size: 4.02GB
-* Git commit SHA: [7eebed745627cab84438d29de1f1ed6348925693](https://github.com/jupyter/docker-stacks/commit/7eebed745627cab84438d29de1f1ed6348925693)
-* Git commit message:
+- Build datetime: 2021-08-25T20:51:15Z
+- Docker image: jupyter/datascience-notebook:7eebed745627
+- Docker image size: 4.02GB
+- Git commit SHA: [7eebed745627cab84438d29de1f1ed6348925693](https://github.com/jupyter/docker-stacks/commit/7eebed745627cab84438d29de1f1ed6348925693)
+- Git commit message:
 ```
 Merge pull request #1445 from mathbunnyru/asalikhov/remove_julia_arch
 

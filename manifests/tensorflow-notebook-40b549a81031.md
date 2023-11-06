@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-07-17T00:14:58Z
-* Docker image: jupyter/tensorflow-notebook:40b549a81031
-* Docker image size: 3.08GB
-* Git commit SHA: [40b549a81031775852be3c86da9deeb7a0ab92bc](https://github.com/jupyter/docker-stacks/commit/40b549a81031775852be3c86da9deeb7a0ab92bc)
-* Git commit message:
+- Build datetime: 2021-07-17T00:14:58Z
+- Docker image: jupyter/tensorflow-notebook:40b549a81031
+- Docker image size: 3.08GB
+- Git commit SHA: [40b549a81031775852be3c86da9deeb7a0ab92bc](https://github.com/jupyter/docker-stacks/commit/40b549a81031775852be3c86da9deeb7a0ab92bc)
+- Git commit message:
 ```
 Merge pull request #1409 from consideRatio/pr/fix-mistake-in-arm-pr-2
 

@@ -1,9 +1,9 @@
-* Build datetime: 2020-07-04T21:53:17Z
+- Build datetime: 2020-07-04T21:53:17Z
 * DockerHub build code: bmbywkkz7evzfjetacl96se
-* Docker image: index.docker.io/jupyter/r-notebook:5197709e9f23
-* Docker image size: 
-* Git commit SHA: [5197709e9f23dd437f0960baa34393685f004a50](https://github.com/jupyter/docker-stacks/commit/5197709e9f23dd437f0960baa34393685f004a50)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/r-notebook:5197709e9f23
+- Docker image size: 
+- Git commit SHA: [5197709e9f23dd437f0960baa34393685f004a50](https://github.com/jupyter/docker-stacks/commit/5197709e9f23dd437f0960baa34393685f004a50)
+- Git commit message:
 ```
 Merge pull request #1117 from chrisgorgo/master
 

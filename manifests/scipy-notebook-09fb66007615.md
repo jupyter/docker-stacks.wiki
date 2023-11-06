@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-06T19:29:50Z
-* Docker image: jupyter/scipy-notebook:09fb66007615
-* Docker image size: 2.65GB
-* Git commit SHA: [09fb66007615ea68d9bce8f8e1a2cf9402f1e432](https://github.com/jupyter/docker-stacks/commit/09fb66007615ea68d9bce8f8e1a2cf9402f1e432)
-* Git commit message:
+- Build datetime: 2021-05-06T19:29:50Z
+- Docker image: jupyter/scipy-notebook:09fb66007615
+- Docker image size: 2.65GB
+- Git commit SHA: [09fb66007615ea68d9bce8f8e1a2cf9402f1e432](https://github.com/jupyter/docker-stacks/commit/09fb66007615ea68d9bce8f8e1a2cf9402f1e432)
+- Git commit message:
 ```
 Merge pull request #1289 from mathbunnyru/asalikhov/miniforge_4_10_1
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-05-13T17:18:04Z
-* Docker image: jupyter/base-notebook:44fe185f9495
-* Docker image size: 831MB
-* Git commit SHA: [44fe185f94959cb81045fe320df4fbe0c649b46a](https://github.com/jupyter/docker-stacks/commit/44fe185f94959cb81045fe320df4fbe0c649b46a)
-* Git commit message:
+- Build datetime: 2022-05-13T17:18:04Z
+- Docker image: jupyter/base-notebook:44fe185f9495
+- Docker image size: 831MB
+- Git commit SHA: [44fe185f94959cb81045fe320df4fbe0c649b46a](https://github.com/jupyter/docker-stacks/commit/44fe185f94959cb81045fe320df4fbe0c649b46a)
+- Git commit message:
 ```
 Merge pull request #1704 from mathbunnyru/asalikhov/fix_health_with_cert
 

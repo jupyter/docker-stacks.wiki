@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-03-14T18:56:24Z
-* Docker image: jupyter/datascience-notebook:845d8ab3cd9d
-* Docker image size: 4.48GB
-* Git commit SHA: [845d8ab3cd9dac8d871b140c8075f06298aefa74](https://github.com/jupyter/docker-stacks/commit/845d8ab3cd9dac8d871b140c8075f06298aefa74)
-* Git commit message:
+- Build datetime: 2022-03-14T18:56:24Z
+- Docker image: jupyter/datascience-notebook:845d8ab3cd9d
+- Docker image size: 4.48GB
+- Git commit SHA: [845d8ab3cd9dac8d871b140c8075f06298aefa74](https://github.com/jupyter/docker-stacks/commit/845d8ab3cd9dac8d871b140c8075f06298aefa74)
+- Git commit message:
 ```
 Merge pull request #1651 from mathbunnyru/asalikhov/better_pre_commit
 

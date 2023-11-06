@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-04-03T04:15:42Z
-* Docker image: jupyter/all-spark-notebook:c77245e2acbc
-* Docker image size: 5.27GB
-* Git commit SHA: [c77245e2acbced7585a59986fa2237dc6dd39091](https://github.com/jupyter/docker-stacks/commit/c77245e2acbced7585a59986fa2237dc6dd39091)
-* Git commit message:
+- Build datetime: 2023-04-03T04:15:42Z
+- Docker image: jupyter/all-spark-notebook:c77245e2acbc
+- Docker image size: 5.27GB
+- Git commit SHA: [c77245e2acbced7585a59986fa2237dc6dd39091](https://github.com/jupyter/docker-stacks/commit/c77245e2acbced7585a59986fa2237dc6dd39091)
+- Git commit message:
 ```
 Add more info about `jovyan`
 ```

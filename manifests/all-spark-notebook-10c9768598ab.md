@@ -1,9 +1,9 @@
-* Build datetime: 2020-05-27T04:57:18Z
+- Build datetime: 2020-05-27T04:57:18Z
 * DockerHub build code: bgpkjhwxcgsnd5rs8yqrzfd
-* Docker image: index.docker.io/jupyter/all-spark-notebook:10c9768598ab
-* Docker image size: 
-* Git commit SHA: [10c9768598ab71936a324ff59415dca28dc97b4b](https://github.com/jupyter/docker-stacks/commit/10c9768598ab71936a324ff59415dca28dc97b4b)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/all-spark-notebook:10c9768598ab
+- Docker image size: 
+- Git commit SHA: [10c9768598ab71936a324ff59415dca28dc97b4b](https://github.com/jupyter/docker-stacks/commit/10c9768598ab71936a324ff59415dca28dc97b4b)
+- Git commit message:
 ```
 Merge pull request #1091 from mathbunnyru/asalikhov/add_size_print
 

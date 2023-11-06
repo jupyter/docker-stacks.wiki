@@ -1,9 +1,9 @@
-* Build datetime: 2020-07-04T21:28:38Z
+- Build datetime: 2020-07-04T21:28:38Z
 * DockerHub build code: byq2hkicoveptmbw7s5pezg
-* Docker image: index.docker.io/jupyter/base-notebook:5197709e9f23
-* Docker image size: 
-* Git commit SHA: [5197709e9f23dd437f0960baa34393685f004a50](https://github.com/jupyter/docker-stacks/commit/5197709e9f23dd437f0960baa34393685f004a50)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:5197709e9f23
+- Docker image size: 
+- Git commit SHA: [5197709e9f23dd437f0960baa34393685f004a50](https://github.com/jupyter/docker-stacks/commit/5197709e9f23dd437f0960baa34393685f004a50)
+- Git commit message:
 ```
 Merge pull request #1117 from chrisgorgo/master
 

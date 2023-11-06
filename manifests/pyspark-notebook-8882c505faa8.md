@@ -1,8 +1,8 @@
-* Build datetime: 2020-03-11T21:05:56Z
+- Build datetime: 2020-03-11T21:05:56Z
 * DockerHub build code: beess8qw6imzkn84gdvsris
-* Docker image: index.docker.io/jupyter/pyspark-notebook:8882c505faa8
-* Git commit SHA: [8882c505faa80e1f4dcfb5bbacdbc618a5e1b8ec](https://github.com/jupyter/docker-stacks/commit/8882c505faa80e1f4dcfb5bbacdbc618a5e1b8ec)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/pyspark-notebook:8882c505faa8
+- Git commit SHA: [8882c505faa80e1f4dcfb5bbacdbc618a5e1b8ec](https://github.com/jupyter/docker-stacks/commit/8882c505faa80e1f4dcfb5bbacdbc618a5e1b8ec)
+- Git commit message:
 ```
 Merge pull request #1039 from mpmdean/master
 

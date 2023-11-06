@@ -1,8 +1,8 @@
-* Build datetime: 2020-04-26T19:38:57Z
+- Build datetime: 2020-04-26T19:38:57Z
 * DockerHub build code: bmyl8gygipvuqxpznyycxaq
-* Docker image: index.docker.io/jupyter/base-notebook:06c5cf64ef48
-* Git commit SHA: [06c5cf64ef48fdd21c47d00264dab112781e61c9](https://github.com/jupyter/docker-stacks/commit/06c5cf64ef48fdd21c47d00264dab112781e61c9)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:06c5cf64ef48
+- Git commit SHA: [06c5cf64ef48fdd21c47d00264dab112781e61c9](https://github.com/jupyter/docker-stacks/commit/06c5cf64ef48fdd21c47d00264dab112781e61c9)
+- Git commit message:
 ```
 Merge pull request #1069 from mpmdean/add_pytables_bottleneck
 

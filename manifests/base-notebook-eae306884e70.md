@@ -1,8 +1,8 @@
-* Build datetime: 2019-05-04T22:09:14Z
+- Build datetime: 2019-05-04T22:09:14Z
 * DockerHub build code: bvzymxong4rrxy3kxnkbrkj
-* Docker image: index.docker.io/jupyter/base-notebook:eae306884e70
-* Git commit SHA: [eae306884e706bafa39abfafd6742fa734b982de](https://github.com/jupyter/docker-stacks/commit/eae306884e706bafa39abfafd6742fa734b982de)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:eae306884e70
+- Git commit SHA: [eae306884e706bafa39abfafd6742fa734b982de](https://github.com/jupyter/docker-stacks/commit/eae306884e706bafa39abfafd6742fa734b982de)
+- Git commit message:
 ```
 Merge pull request #857 from parente/smarter-builds
 

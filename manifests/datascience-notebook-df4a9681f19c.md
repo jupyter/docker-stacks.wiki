@@ -1,8 +1,8 @@
-* Build datetime: 2019-05-12T02:30:03Z
+- Build datetime: 2019-05-12T02:30:03Z
 * DockerHub build code: b7ebvz96k3to8nicupwaqr4
-* Docker image: index.docker.io/jupyter/datascience-notebook:df4a9681f19c
-* Git commit SHA: [df4a9681f19c31dfe07b46e35473bb167e9afa02](https://github.com/jupyter/docker-stacks/commit/df4a9681f19c31dfe07b46e35473bb167e9afa02)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:df4a9681f19c
+- Git commit SHA: [df4a9681f19c31dfe07b46e35473bb167e9afa02](https://github.com/jupyter/docker-stacks/commit/df4a9681f19c31dfe07b46e35473bb167e9afa02)
+- Git commit message:
 ```
 Merge pull request #871 from parente/spark-2.4.3
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-07-08T23:39:58Z
-* Docker image: jupyter/pyspark-notebook:350928623d27
-* Docker image size: 3.18GB
-* Git commit SHA: [350928623d27fc3cf733533f779a6dee5dac6d58](https://github.com/jupyter/docker-stacks/commit/350928623d27fc3cf733533f779a6dee5dac6d58)
-* Git commit message:
+- Build datetime: 2021-07-08T23:39:58Z
+- Docker image: jupyter/pyspark-notebook:350928623d27
+- Docker image size: 3.18GB
+- Git commit SHA: [350928623d27fc3cf733533f779a6dee5dac6d58](https://github.com/jupyter/docker-stacks/commit/350928623d27fc3cf733533f779a6dee5dac6d58)
+- Git commit message:
 ```
 Merge pull request #1398 from mathbunnyru/asalikhov/introduce_owner
 

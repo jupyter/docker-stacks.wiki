@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-08-01T04:56:18Z
-* Docker image: jupyter/all-spark-notebook:180033e2e6cf
-* Docker image size: 4.44GB
-* Git commit SHA: [180033e2e6cf35c501624359d06bf19f6230fb08](https://github.com/jupyter/docker-stacks/commit/180033e2e6cf35c501624359d06bf19f6230fb08)
-* Git commit message:
+- Build datetime: 2022-08-01T04:56:18Z
+- Docker image: jupyter/all-spark-notebook:180033e2e6cf
+- Docker image size: 4.44GB
+- Git commit SHA: [180033e2e6cf35c501624359d06bf19f6230fb08](https://github.com/jupyter/docker-stacks/commit/180033e2e6cf35c501624359d06bf19f6230fb08)
+- Git commit message:
 ```
 Add an easy way to build all aarch64 notebooks
 ```

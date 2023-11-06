@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-11-12T21:59:57Z
-* Docker image: jupyter/docker-stacks-foundation:85f615d5cafa
-* Docker image size: 312MB
-* Git commit SHA: [85f615d5cafae00ebfa240702de0e2b5fabac486](https://github.com/jupyter/docker-stacks/commit/85f615d5cafae00ebfa240702de0e2b5fabac486)
-* Git commit message:
+- Build datetime: 2022-11-12T21:59:57Z
+- Docker image: jupyter/docker-stacks-foundation:85f615d5cafa
+- Docker image size: 312MB
+- Git commit SHA: [85f615d5cafae00ebfa240702de0e2b5fabac486](https://github.com/jupyter/docker-stacks/commit/85f615d5cafae00ebfa240702de0e2b5fabac486)
+- Git commit message:
 ```
 Update README.md header for docker-stacks-foundation
 ```

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-02-09T11:40:45Z
-* Docker image: jupyter/datascience-notebook:7ea428dfd041
-* Docker image size: 4.58GB
-* Git commit SHA: [7ea428dfd04116fa82e95f259d3adc4901a03503](https://github.com/jupyter/docker-stacks/commit/7ea428dfd04116fa82e95f259d3adc4901a03503)
-* Git commit message:
+- Build datetime: 2023-02-09T11:40:45Z
+- Docker image: jupyter/datascience-notebook:7ea428dfd041
+- Docker image size: 4.58GB
+- Git commit SHA: [7ea428dfd04116fa82e95f259d3adc4901a03503](https://github.com/jupyter/docker-stacks/commit/7ea428dfd04116fa82e95f259d3adc4901a03503)
+- Git commit message:
 ```
 Update tagging/README.md
 ```

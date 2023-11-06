@@ -1,8 +1,8 @@
-* Build datetime: 2021-01-16T09:18:30Z
-* Docker image: jupyter/all-spark-notebook:d979fa1b8c4a
-* Docker image size: 4.12GB
-* Git commit SHA: [d979fa1b8c4affdcb44f1955a983e41129d1f3b2](https://github.com/jupyter/docker-stacks/commit/d979fa1b8c4affdcb44f1955a983e41129d1f3b2)
-* Git commit message:
+- Build datetime: 2021-01-16T09:18:30Z
+- Docker image: jupyter/all-spark-notebook:d979fa1b8c4a
+- Docker image size: 4.12GB
+- Git commit SHA: [d979fa1b8c4affdcb44f1955a983e41129d1f3b2](https://github.com/jupyter/docker-stacks/commit/d979fa1b8c4affdcb44f1955a983e41129d1f3b2)
+- Git commit message:
 ```
 Merge pull request #1212 from romainx/feat-buildkit
 

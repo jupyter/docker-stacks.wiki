@@ -1,8 +1,8 @@
-* Build datetime: 2020-03-17T11:54:17Z
+- Build datetime: 2020-03-17T11:54:17Z
 * DockerHub build code: buwth7uhilget668nxhmau7
-* Docker image: index.docker.io/jupyter/base-notebook:3c174153a3c0
-* Git commit SHA: [3c174153a3c02f1f58937a25520d42ddb3b54a3f](https://github.com/jupyter/docker-stacks/commit/3c174153a3c02f1f58937a25520d42ddb3b54a3f)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:3c174153a3c0
+- Git commit SHA: [3c174153a3c02f1f58937a25520d42ddb3b54a3f](https://github.com/jupyter/docker-stacks/commit/3c174153a3c02f1f58937a25520d42ddb3b54a3f)
+- Git commit message:
 ```
 Merge pull request #1045 from raybellwaves/recipe-dask
 

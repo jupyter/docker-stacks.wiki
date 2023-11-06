@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-02-22T15:02:07Z
-* Docker image: jupyter/scipy-notebook:69ddfa810e50
-* Docker image size: 3.04GB
-* Git commit SHA: [69ddfa810e503342713cd5fac76fbc767ebb5c8b](https://github.com/jupyter/docker-stacks/commit/69ddfa810e503342713cd5fac76fbc767ebb5c8b)
-* Git commit message:
+- Build datetime: 2022-02-22T15:02:07Z
+- Docker image: jupyter/scipy-notebook:69ddfa810e50
+- Docker image size: 3.04GB
+- Git commit SHA: [69ddfa810e503342713cd5fac76fbc767ebb5c8b](https://github.com/jupyter/docker-stacks/commit/69ddfa810e503342713cd5fac76fbc767ebb5c8b)
+- Git commit message:
 ```
 Revert "Skip test to be able to build and push new image"
 

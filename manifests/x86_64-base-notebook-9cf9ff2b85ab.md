@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-07-29T08:24:02Z
-* Docker image: jupyter/base-notebook:9cf9ff2b85ab
-* Docker image size: 1.05GB
-* Git commit SHA: [9cf9ff2b85abd64d5c9bb46deafd9ab6000ceb62](https://github.com/jupyter/docker-stacks/commit/9cf9ff2b85abd64d5c9bb46deafd9ab6000ceb62)
-* Git commit message:
+- Build datetime: 2023-07-29T08:24:02Z
+- Docker image: jupyter/base-notebook:9cf9ff2b85ab
+- Docker image size: 1.05GB
+- Git commit SHA: [9cf9ff2b85abd64d5c9bb46deafd9ab6000ceb62](https://github.com/jupyter/docker-stacks/commit/9cf9ff2b85abd64d5c9bb46deafd9ab6000ceb62)
+- Git commit message:
 ```
 Call contributed-recipes check after docker build
 ```

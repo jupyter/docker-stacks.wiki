@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-07-31T03:09:32Z
-* Docker image: jupyter/base-notebook:d31f784b4305
-* Docker image size: 1.05GB
-* Git commit SHA: [d31f784b4305b2af02157f94fc1e9122f1f996cb](https://github.com/jupyter/docker-stacks/commit/d31f784b4305b2af02157f94fc1e9122f1f996cb)
-* Git commit message:
+- Build datetime: 2023-07-31T03:09:32Z
+- Docker image: jupyter/base-notebook:d31f784b4305
+- Docker image size: 1.05GB
+- Git commit SHA: [d31f784b4305b2af02157f94fc1e9122f1f996cb](https://github.com/jupyter/docker-stacks/commit/d31f784b4305b2af02157f94fc1e9122f1f996cb)
+- Git commit message:
 ```
 Fix some typos
 ```

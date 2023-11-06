@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-02-28T22:42:28Z
-* Docker image: jupyter/pyspark-notebook:69277bbcce69
-* Docker image size: 3.82GB
-* Git commit SHA: [69277bbcce69aa2f549612a65cdfdefafbd28994](https://github.com/jupyter/docker-stacks/commit/69277bbcce69aa2f549612a65cdfdefafbd28994)
-* Git commit message:
+- Build datetime: 2022-02-28T22:42:28Z
+- Docker image: jupyter/pyspark-notebook:69277bbcce69
+- Docker image size: 3.82GB
+- Git commit SHA: [69277bbcce69aa2f549612a65cdfdefafbd28994](https://github.com/jupyter/docker-stacks/commit/69277bbcce69aa2f549612a65cdfdefafbd28994)
+- Git commit message:
 ```
 Merge pull request #1641 from trallard/trallard/actions-concurrency
 

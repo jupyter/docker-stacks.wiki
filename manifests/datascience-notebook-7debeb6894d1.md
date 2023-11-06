@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-03-21T19:24:03Z
-* Docker image: jupyter/datascience-notebook:7debeb6894d1
-* Docker image size: 4.47GB
-* Git commit SHA: [7debeb6894d168abf036d619fddb00049c31a43a](https://github.com/jupyter/docker-stacks/commit/7debeb6894d168abf036d619fddb00049c31a43a)
-* Git commit message:
+- Build datetime: 2022-03-21T19:24:03Z
+- Docker image: jupyter/datascience-notebook:7debeb6894d1
+- Docker image size: 4.47GB
+- Git commit SHA: [7debeb6894d168abf036d619fddb00049c31a43a](https://github.com/jupyter/docker-stacks/commit/7debeb6894d168abf036d619fddb00049c31a43a)
+- Git commit message:
 ```
 Merge pull request #1665 from jupyter/dependabot/github_actions/stefanzweifel/git-auto-commit-action-4.14.0
 

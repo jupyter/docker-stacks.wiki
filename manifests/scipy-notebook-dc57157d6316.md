@@ -1,8 +1,8 @@
-* Build datetime: 2020-05-25T18:50:18Z
+- Build datetime: 2020-05-25T18:50:18Z
 * DockerHub build code: bkpsrfv2aytfvqtmjsnqwdu
-* Docker image: index.docker.io/jupyter/scipy-notebook:dc57157d6316
-* Git commit SHA: [dc57157d63163eca120183f51d06d19927a095e8](https://github.com/jupyter/docker-stacks/commit/dc57157d63163eca120183f51d06d19927a095e8)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/scipy-notebook:dc57157d6316
+- Git commit SHA: [dc57157d63163eca120183f51d06d19927a095e8](https://github.com/jupyter/docker-stacks/commit/dc57157d63163eca120183f51d06d19927a095e8)
+- Git commit message:
 ```
 Merge pull request #1088 from oskrdt/ppc64le
 

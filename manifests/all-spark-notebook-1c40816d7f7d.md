@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-05-27T18:25:26Z
-* Docker image: jupyter/all-spark-notebook:1c40816d7f7d
-* Docker image size: 4.52GB
-* Git commit SHA: [1c40816d7f7dcb71cb2018771f092689639753fe](https://github.com/jupyter/docker-stacks/commit/1c40816d7f7dcb71cb2018771f092689639753fe)
-* Git commit message:
+- Build datetime: 2022-05-27T18:25:26Z
+- Docker image: jupyter/all-spark-notebook:1c40816d7f7d
+- Docker image size: 4.52GB
+- Git commit SHA: [1c40816d7f7dcb71cb2018771f092689639753fe](https://github.com/jupyter/docker-stacks/commit/1c40816d7f7dcb71cb2018771f092689639753fe)
+- Git commit message:
 ```
 Merge pull request #1712 from tomyun/julia-1.7.3
 

@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-09T23:57:35Z
+- Build datetime: 2020-02-09T23:57:35Z
 * DockerHub build code: bm6jeuiuuvjzbck9qljxcdz
-* Docker image: index.docker.io/jupyter/base-notebook:9f4983c5d1f3
-* Git commit SHA: [9f4983c5d1f3998a2b3b24583cd03dad4aa5f749](https://github.com/jupyter/docker-stacks/commit/9f4983c5d1f3998a2b3b24583cd03dad4aa5f749)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:9f4983c5d1f3
+- Git commit SHA: [9f4983c5d1f3998a2b3b24583cd03dad4aa5f749](https://github.com/jupyter/docker-stacks/commit/9f4983c5d1f3998a2b3b24583cd03dad4aa5f749)
+- Git commit message:
 ```
 Fix == in bash script
 

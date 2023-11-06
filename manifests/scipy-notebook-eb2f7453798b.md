@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-01T15:15:25Z
-* Docker image: jupyter/scipy-notebook:eb2f7453798b
-* Docker image size: 2.66GB
-* Git commit SHA: [eb2f7453798bb676f6b696d81205437e242fd8ec](https://github.com/jupyter/docker-stacks/commit/eb2f7453798bb676f6b696d81205437e242fd8ec)
-* Git commit message:
+- Build datetime: 2021-06-01T15:15:25Z
+- Docker image: jupyter/scipy-notebook:eb2f7453798b
+- Docker image size: 2.66GB
+- Git commit SHA: [eb2f7453798bb676f6b696d81205437e242fd8ec](https://github.com/jupyter/docker-stacks/commit/eb2f7453798bb676f6b696d81205437e242fd8ec)
+- Git commit message:
 ```
 Merge pull request #1348 from mathbunnyru/asalikhov/update_notebook_lab
 

@@ -1,8 +1,8 @@
-* Build datetime: 2020-01-30T03:50:34Z
+- Build datetime: 2020-01-30T03:50:34Z
 * DockerHub build code: bwwvxpettuvdwqdqznrdyzi
-* Docker image: index.docker.io/jupyter/base-notebook:414b5d749704
-* Git commit SHA: [414b5d749704fc5abf15b5703551f0acb18e189a](https://github.com/jupyter/docker-stacks/commit/414b5d749704fc5abf15b5703551f0acb18e189a)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:414b5d749704
+- Git commit SHA: [414b5d749704fc5abf15b5703551f0acb18e189a](https://github.com/jupyter/docker-stacks/commit/414b5d749704fc5abf15b5703551f0acb18e189a)
+- Git commit message:
 ```
 Merge pull request #991 from jgwerner/update-dockerfile
 

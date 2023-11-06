@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-06-04T08:28:41Z
-* Docker image: jupyter/minimal-notebook:88392974b86d
-* Docker image size: 1.37GB
-* Git commit SHA: [88392974b86d5ce6779f1a21d7749d8a60f26342](https://github.com/jupyter/docker-stacks/commit/88392974b86d5ce6779f1a21d7749d8a60f26342)
-* Git commit message:
+- Build datetime: 2023-06-04T08:28:41Z
+- Docker image: jupyter/minimal-notebook:88392974b86d
+- Docker image size: 1.37GB
+- Git commit SHA: [88392974b86d5ce6779f1a21d7749d8a60f26342](https://github.com/jupyter/docker-stacks/commit/88392974b86d5ce6779f1a21d7749d8a60f26342)
+- Git commit message:
 ```
 Remove nodejs exception in tests
 ```

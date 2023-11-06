@@ -1,8 +1,8 @@
-* Build datetime: 2019-07-29T13:48:51Z
+- Build datetime: 2019-07-29T13:48:51Z
 * DockerHub build code: bqz6wgnkqfnnjby3mpq2gdn
-* Docker image: index.docker.io/jupyter/datascience-notebook:307ad2bb5fce
-* Git commit SHA: [307ad2bb5fcef03ac2863f9acf40d1bdc4cf9b0b](https://github.com/jupyter/docker-stacks/commit/307ad2bb5fcef03ac2863f9acf40d1bdc4cf9b0b)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:307ad2bb5fce
+- Git commit SHA: [307ad2bb5fcef03ac2863f9acf40d1bdc4cf9b0b](https://github.com/jupyter/docker-stacks/commit/307ad2bb5fcef03ac2863f9acf40d1bdc4cf9b0b)
+- Git commit message:
 ```
 Merge pull request #913 from maresb/official
 

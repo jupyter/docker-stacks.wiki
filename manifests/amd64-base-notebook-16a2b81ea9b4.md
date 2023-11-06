@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-07-05T15:50:50Z
-* Docker image: jupyter/base-notebook:16a2b81ea9b4
-* Docker image size: 826MB
-* Git commit SHA: [16a2b81ea9b4e320b8e61eab8b18b97e519c3d67](https://github.com/jupyter/docker-stacks/commit/16a2b81ea9b4e320b8e61eab8b18b97e519c3d67)
-* Git commit message:
+- Build datetime: 2022-07-05T15:50:50Z
+- Docker image: jupyter/base-notebook:16a2b81ea9b4
+- Docker image size: 826MB
+- Git commit SHA: [16a2b81ea9b4e320b8e61eab8b18b97e519c3d67](https://github.com/jupyter/docker-stacks/commit/16a2b81ea9b4e320b8e61eab8b18b97e519c3d67)
+- Git commit message:
 ```
 Improve artifacts handling and writing manifest
 ```

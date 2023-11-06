@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-10-31T16:25:09Z
-* Docker image: `quay.io/jupyter/r-notebook:65618ec1a190`
-* Docker image size: 2.7GB
-* Git commit SHA: [65618ec1a190bcb4a134e12df09c87843db8cda4](https://github.com/jupyter/docker-stacks/commit/65618ec1a190bcb4a134e12df09c87843db8cda4)
-* Git commit message:
+- Build datetime: 2023-10-31T16:25:09Z
+- Docker image: `quay.io/jupyter/r-notebook:65618ec1a190`
+- Docker image size: 2.7GB
+- Git commit SHA: [65618ec1a190bcb4a134e12df09c87843db8cda4](https://github.com/jupyter/docker-stacks/commit/65618ec1a190bcb4a134e12df09c87843db8cda4)
+- Git commit message:
 ```
 Add missing condition on running aarch64-tensorflow build
 ```

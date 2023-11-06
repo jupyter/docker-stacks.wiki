@@ -1,9 +1,9 @@
-* Build datetime: 2020-07-30T13:18:18Z
+- Build datetime: 2020-07-30T13:18:18Z
 * DockerHub build code: buzwzkwp5e5egofkajp6g9e
-* Docker image: index.docker.io/jupyter/pyspark-notebook:acb539921413
-* Docker image size: 
-* Git commit SHA: [acb539921413e49dbe65e8cefdbd59d4bffe5be5](https://github.com/jupyter/docker-stacks/commit/acb539921413e49dbe65e8cefdbd59d4bffe5be5)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/pyspark-notebook:acb539921413
+- Docker image size: 
+- Git commit SHA: [acb539921413e49dbe65e8cefdbd59d4bffe5be5](https://github.com/jupyter/docker-stacks/commit/acb539921413e49dbe65e8cefdbd59d4bffe5be5)
+- Git commit message:
 ```
 Merge pull request #1127 from mathbunnyru/asalikhov/update_packages
 

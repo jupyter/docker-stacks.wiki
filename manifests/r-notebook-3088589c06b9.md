@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-02-21T18:12:23Z
-* Docker image: jupyter/r-notebook:3088589c06b9
-* Docker image size: 2.62GB
-* Git commit SHA: [3088589c06b9572d343c1422161e74aca0a7e013](https://github.com/jupyter/docker-stacks/commit/3088589c06b9572d343c1422161e74aca0a7e013)
-* Git commit message:
+- Build datetime: 2022-02-21T18:12:23Z
+- Docker image: jupyter/r-notebook:3088589c06b9
+- Docker image size: 2.62GB
+- Git commit SHA: [3088589c06b9572d343c1422161e74aca0a7e013](https://github.com/jupyter/docker-stacks/commit/3088589c06b9572d343c1422161e74aca0a7e013)
+- Git commit message:
 ```
 Move matplotlib tests to specific folder
 ```

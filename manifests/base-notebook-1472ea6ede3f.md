@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-11T12:42:17Z
-* Docker image: jupyter/base-notebook:1472ea6ede3f
-* Docker image size: 672MB
-* Git commit SHA: [1472ea6ede3fa8f321449c8ab857ca24e8ec5e76](https://github.com/jupyter/docker-stacks/commit/1472ea6ede3fa8f321449c8ab857ca24e8ec5e76)
-* Git commit message:
+- Build datetime: 2021-05-11T12:42:17Z
+- Docker image: jupyter/base-notebook:1472ea6ede3f
+- Docker image size: 672MB
+- Git commit SHA: [1472ea6ede3fa8f321449c8ab857ca24e8ec5e76](https://github.com/jupyter/docker-stacks/commit/1472ea6ede3fa8f321449c8ab857ca24e8ec5e76)
+- Git commit message:
 ```
 Merge pull request #1296 from mathbunnyru/asalikhov/remove_hooks_dockerignore
 

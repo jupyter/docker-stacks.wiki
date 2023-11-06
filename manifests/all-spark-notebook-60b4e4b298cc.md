@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-05-09T05:35:26Z
-* Docker image: jupyter/all-spark-notebook:60b4e4b298cc
-* Docker image size: 4.56GB
-* Git commit SHA: [60b4e4b298ccccf1da88fb030a8f48778e3d40a7](https://github.com/jupyter/docker-stacks/commit/60b4e4b298ccccf1da88fb030a8f48778e3d40a7)
-* Git commit message:
+- Build datetime: 2022-05-09T05:35:26Z
+- Docker image: jupyter/all-spark-notebook:60b4e4b298cc
+- Docker image size: 4.56GB
+- Git commit SHA: [60b4e4b298ccccf1da88fb030a8f48778e3d40a7](https://github.com/jupyter/docker-stacks/commit/60b4e4b298ccccf1da88fb030a8f48778e3d40a7)
+- Git commit message:
 ```
 Update pre-commit hooks
 ```

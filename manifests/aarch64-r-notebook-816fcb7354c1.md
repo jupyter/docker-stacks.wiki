@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-04-10T03:24:31Z
-* Docker image: jupyter/r-notebook:816fcb7354c1
-* Docker image size: 2.67GB
-* Git commit SHA: [816fcb7354c125d0d1e725575c30d43864fa7009](https://github.com/jupyter/docker-stacks/commit/816fcb7354c125d0d1e725575c30d43864fa7009)
-* Git commit message:
+- Build datetime: 2023-04-10T03:24:31Z
+- Docker image: jupyter/r-notebook:816fcb7354c1
+- Docker image size: 2.67GB
+- Git commit SHA: [816fcb7354c125d0d1e725575c30d43864fa7009](https://github.com/jupyter/docker-stacks/commit/816fcb7354c125d0d1e725575c30d43864fa7009)
+- Git commit message:
 ```
 [pre-commit.ci] pre-commit autoupdate (#1893)
 

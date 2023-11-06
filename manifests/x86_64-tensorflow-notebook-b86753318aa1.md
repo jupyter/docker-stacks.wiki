@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-10-09T15:41:08Z
-* Docker image: jupyter/tensorflow-notebook:b86753318aa1
-* Docker image size: 7.4GB
-* Git commit SHA: [b86753318aa151f50511dcbad8bf9f4263cb1eb1](https://github.com/jupyter/docker-stacks/commit/b86753318aa151f50511dcbad8bf9f4263cb1eb1)
-* Git commit message:
+- Build datetime: 2022-10-09T15:41:08Z
+- Docker image: jupyter/tensorflow-notebook:b86753318aa1
+- Docker image size: 7.4GB
+- Git commit SHA: [b86753318aa151f50511dcbad8bf9f4263cb1eb1](https://github.com/jupyter/docker-stacks/commit/b86753318aa151f50511dcbad8bf9f4263cb1eb1)
+- Git commit message:
 ```
 Build images with ubuntu-22.04 and python-3.7
 ```

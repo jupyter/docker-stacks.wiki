@@ -1,8 +1,8 @@
-* Build datetime: 2021-03-27T06:54:07Z
-* Docker image: jupyter/scipy-notebook:4d9c9bd9ced0
-* Docker image size: 2.65GB
-* Git commit SHA: [4d9c9bd9ced0bf246fd9b5719a2f7ebe307eff92](https://github.com/jupyter/docker-stacks/commit/4d9c9bd9ced0bf246fd9b5719a2f7ebe307eff92)
-* Git commit message:
+- Build datetime: 2021-03-27T06:54:07Z
+- Docker image: jupyter/scipy-notebook:4d9c9bd9ced0
+- Docker image size: 2.65GB
+- Git commit SHA: [4d9c9bd9ced0bf246fd9b5719a2f7ebe307eff92](https://github.com/jupyter/docker-stacks/commit/4d9c9bd9ced0bf246fd9b5719a2f7ebe307eff92)
+- Git commit message:
 ```
 Merge pull request #1261 from moschlar/patch-1
 

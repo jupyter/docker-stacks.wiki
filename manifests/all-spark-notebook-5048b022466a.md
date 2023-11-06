@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-07-04T07:54:57Z
-* Docker image: jupyter/all-spark-notebook:5048b022466a
-* Docker image size: 4.52GB
-* Git commit SHA: [5048b022466a8c7d4ecff149396e6bf35babb9c8](https://github.com/jupyter/docker-stacks/commit/5048b022466a8c7d4ecff149396e6bf35babb9c8)
-* Git commit message:
+- Build datetime: 2022-07-04T07:54:57Z
+- Docker image: jupyter/all-spark-notebook:5048b022466a
+- Docker image size: 4.52GB
+- Git commit SHA: [5048b022466a8c7d4ecff149396e6bf35babb9c8](https://github.com/jupyter/docker-stacks/commit/5048b022466a8c7d4ecff149396e6bf35babb9c8)
+- Git commit message:
 ```
 Remove spylon-kernel from all images. (#1729)
 

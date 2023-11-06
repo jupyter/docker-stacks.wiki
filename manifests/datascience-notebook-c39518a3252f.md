@@ -1,8 +1,8 @@
-* Build datetime: 2019-05-06T09:50:20Z
+- Build datetime: 2019-05-06T09:50:20Z
 * DockerHub build code: bditahpcsc7ppeah8rppagv
-* Docker image: index.docker.io/jupyter/datascience-notebook:c39518a3252f
-* Git commit SHA: [c39518a3252f6f79d208f9d9fea2efb028a3fa6d](https://github.com/jupyter/docker-stacks/commit/c39518a3252f6f79d208f9d9fea2efb028a3fa6d)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:c39518a3252f
+- Git commit SHA: [c39518a3252f6f79d208f9d9fea2efb028a3fa6d](https://github.com/jupyter/docker-stacks/commit/c39518a3252f6f79d208f9d9fea2efb028a3fa6d)
+- Git commit message:
 ```
 Update en source strings for 02a3f6b09546d761893c5e8bc9585d6aa966638a
 

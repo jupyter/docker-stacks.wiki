@@ -1,8 +1,8 @@
-* Build datetime: 2020-03-07T18:11:47Z
+- Build datetime: 2020-03-07T18:11:47Z
 * DockerHub build code: bsdngteuwevtaaezyhbawax
-* Docker image: index.docker.io/jupyter/datascience-notebook:e255f1aa00b2
-* Git commit SHA: [e255f1aa00b2465be7e7d034aa8acdd482a67ddd](https://github.com/jupyter/docker-stacks/commit/e255f1aa00b2465be7e7d034aa8acdd482a67ddd)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:e255f1aa00b2
+- Git commit SHA: [e255f1aa00b2465be7e7d034aa8acdd482a67ddd](https://github.com/jupyter/docker-stacks/commit/e255f1aa00b2465be7e7d034aa8acdd482a67ddd)
+- Git commit message:
 ```
 Merge pull request #1033 from romainx/bump_ubuntu
 

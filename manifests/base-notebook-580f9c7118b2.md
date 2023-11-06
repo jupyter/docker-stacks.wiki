@@ -1,8 +1,8 @@
-* Build datetime: 2019-03-21T01:29:15Z
+- Build datetime: 2019-03-21T01:29:15Z
 * DockerHub build code: bzcl5hhbdwbbfghup8bfcsd
-* Docker image: index.docker.io/jupyter/base-notebook:580f9c7118b2
-* Git commit SHA: [580f9c7118b27ec2c01b5b3ac1cfbf18f4e5c4f0](https://github.com/jupyter/docker-stacks/commit/580f9c7118b27ec2c01b5b3ac1cfbf18f4e5c4f0)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:580f9c7118b2
+- Git commit SHA: [580f9c7118b27ec2c01b5b3ac1cfbf18f4e5c4f0](https://github.com/jupyter/docker-stacks/commit/580f9c7118b27ec2c01b5b3ac1cfbf18f4e5c4f0)
+- Git commit message:
 ```
 Update issue_template.md
 

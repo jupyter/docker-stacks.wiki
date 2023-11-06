@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-11-01T00:11:28Z
-* Docker image: `quay.io/jupyter/all-spark-notebook:af37e9ced2e2`
-* Docker image size: 5.68GB
-* Git commit SHA: [af37e9ced2e2fde227274e4e3b10965528f043d3](https://github.com/jupyter/docker-stacks/commit/af37e9ced2e2fde227274e4e3b10965528f043d3)
-* Git commit message:
+- Build datetime: 2023-11-01T00:11:28Z
+- Docker image: `quay.io/jupyter/all-spark-notebook:af37e9ced2e2`
+- Docker image size: 5.68GB
+- Git commit SHA: [af37e9ced2e2fde227274e4e3b10965528f043d3](https://github.com/jupyter/docker-stacks/commit/af37e9ced2e2fde227274e4e3b10965528f043d3)
+- Git commit message:
 ```
 Compare env variable with string 'true' value
 ```

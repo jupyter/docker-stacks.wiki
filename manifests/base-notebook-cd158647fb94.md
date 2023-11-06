@@ -1,8 +1,8 @@
-* Build datetime: 2019-12-09T13:53:10Z
+- Build datetime: 2019-12-09T13:53:10Z
 * DockerHub build code: bbbbdfw7ymy3gmp4qetfc9y
-* Docker image: index.docker.io/jupyter/base-notebook:cd158647fb94
-* Git commit SHA: [cd158647fb94f83a6e13cb0207c2ec1516453f89](https://github.com/jupyter/docker-stacks/commit/cd158647fb94f83a6e13cb0207c2ec1516453f89)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:cd158647fb94
+- Git commit SHA: [cd158647fb94f83a6e13cb0207c2ec1516453f89](https://github.com/jupyter/docker-stacks/commit/cd158647fb94f83a6e13cb0207c2ec1516453f89)
+- Git commit message:
 ```
 Merge pull request #971 from AllOtherUserNamesTaken/update-to-ubuntu-18.04-(bionic)-from-2019-10-29
 

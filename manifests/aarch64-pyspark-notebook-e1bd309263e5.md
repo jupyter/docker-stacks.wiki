@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-08-03T12:35:28Z
-* Docker image: jupyter/pyspark-notebook:e1bd309263e5
-* Docker image size: 4.52GB
-* Git commit SHA: [e1bd309263e542f68187a5d89c73c09fa599faa3](https://github.com/jupyter/docker-stacks/commit/e1bd309263e542f68187a5d89c73c09fa599faa3)
-* Git commit message:
+- Build datetime: 2023-08-03T12:35:28Z
+- Docker image: jupyter/pyspark-notebook:e1bd309263e5
+- Docker image size: 4.52GB
+- Git commit SHA: [e1bd309263e542f68187a5d89c73c09fa599faa3](https://github.com/jupyter/docker-stacks/commit/e1bd309263e542f68187a5d89c73c09fa599faa3)
+- Git commit message:
 ```
 Use curl instead of wget for Spark and Julia downloads (#1950)
 

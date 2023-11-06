@@ -1,9 +1,9 @@
-* Build datetime: 2020-08-02T04:36:41Z
+- Build datetime: 2020-08-02T04:36:41Z
 * DockerHub build code: bddeumg9bcadhgda2xjuejf
-* Docker image: index.docker.io/jupyter/r-notebook:1a66dd36ff82
-* Docker image size: 
-* Git commit SHA: [1a66dd36ff821bcef814afe86dbc3dba8cd2198d](https://github.com/jupyter/docker-stacks/commit/1a66dd36ff821bcef814afe86dbc3dba8cd2198d)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/r-notebook:1a66dd36ff82
+- Docker image size: 
+- Git commit SHA: [1a66dd36ff821bcef814afe86dbc3dba8cd2198d](https://github.com/jupyter/docker-stacks/commit/1a66dd36ff821bcef814afe86dbc3dba8cd2198d)
+- Git commit message:
 ```
 Merge pull request #1130 from FASTGenomics/master
 

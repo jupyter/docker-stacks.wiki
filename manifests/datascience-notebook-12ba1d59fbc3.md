@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-08-09T22:49:43Z
-* Docker image: jupyter/datascience-notebook:12ba1d59fbc3
-* Docker image size: 4.01GB
-* Git commit SHA: [12ba1d59fbc3f56e26768f2deb365f62e85c53d0](https://github.com/jupyter/docker-stacks/commit/12ba1d59fbc3f56e26768f2deb365f62e85c53d0)
-* Git commit message:
+- Build datetime: 2021-08-09T22:49:43Z
+- Docker image: jupyter/datascience-notebook:12ba1d59fbc3
+- Docker image size: 4.01GB
+- Git commit SHA: [12ba1d59fbc3f56e26768f2deb365f62e85c53d0](https://github.com/jupyter/docker-stacks/commit/12ba1d59fbc3f56e26768f2deb365f62e85c53d0)
+- Git commit message:
 ```
 Merge pull request #1427 from consideRatio/pr/fix-tagging-issue
 

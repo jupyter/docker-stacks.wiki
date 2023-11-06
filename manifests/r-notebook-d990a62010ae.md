@@ -1,8 +1,8 @@
-* Build datetime: 2021-03-04T21:01:31Z
-* Docker image: jupyter/r-notebook:d990a62010ae
-* Docker image size: 2.6GB
-* Git commit SHA: [d990a62010aededcda836196c4b04efece7f838f](https://github.com/jupyter/docker-stacks/commit/d990a62010aededcda836196c4b04efece7f838f)
-* Git commit message:
+- Build datetime: 2021-03-04T21:01:31Z
+- Docker image: jupyter/r-notebook:d990a62010ae
+- Docker image size: 2.6GB
+- Git commit SHA: [d990a62010aededcda836196c4b04efece7f838f](https://github.com/jupyter/docker-stacks/commit/d990a62010aededcda836196c4b04efece7f838f)
+- Git commit message:
 ```
 Merge pull request #1249 from bjornandre/patch-1
 

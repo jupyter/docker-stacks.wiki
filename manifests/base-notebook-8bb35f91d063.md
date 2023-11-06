@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-03-21T04:55:23Z
-* Docker image: jupyter/base-notebook:8bb35f91d063
-* Docker image size: 806MB
-* Git commit SHA: [8bb35f91d063d79e8b474965c04f230d7439ce05](https://github.com/jupyter/docker-stacks/commit/8bb35f91d063d79e8b474965c04f230d7439ce05)
-* Git commit message:
+- Build datetime: 2022-03-21T04:55:23Z
+- Docker image: jupyter/base-notebook:8bb35f91d063
+- Docker image size: 806MB
+- Git commit SHA: [8bb35f91d063d79e8b474965c04f230d7439ce05](https://github.com/jupyter/docker-stacks/commit/8bb35f91d063d79e8b474965c04f230d7439ce05)
+- Git commit message:
 ```
 Merge pull request #1663 from mathbunnyru/asalikhov/polish_pycharm
 

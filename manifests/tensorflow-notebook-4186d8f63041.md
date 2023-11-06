@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-01T13:40:04Z
-* Docker image: jupyter/tensorflow-notebook:4186d8f63041
-* Docker image size: 3.19GB
-* Git commit SHA: [4186d8f63041a52b54467cb26375f2a87050807f](https://github.com/jupyter/docker-stacks/commit/4186d8f63041a52b54467cb26375f2a87050807f)
-* Git commit message:
+- Build datetime: 2021-06-01T13:40:04Z
+- Docker image: jupyter/tensorflow-notebook:4186d8f63041
+- Docker image size: 3.19GB
+- Git commit SHA: [4186d8f63041a52b54467cb26375f2a87050807f](https://github.com/jupyter/docker-stacks/commit/4186d8f63041a52b54467cb26375f2a87050807f)
+- Git commit message:
 ```
 Merge pull request #1343 from mathbunnyru/asalikhov/fast_docs_lock
 

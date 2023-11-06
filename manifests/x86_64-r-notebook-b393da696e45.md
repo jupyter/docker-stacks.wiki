@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-10-17T06:00:56Z
-* Docker image: jupyter/r-notebook:b393da696e45
-* Docker image size: 2.58GB
-* Git commit SHA: [b393da696e45bd3b43956a74b65cb35c3a447974](https://github.com/jupyter/docker-stacks/commit/b393da696e45bd3b43956a74b65cb35c3a447974)
-* Git commit message:
+- Build datetime: 2022-10-17T06:00:56Z
+- Docker image: jupyter/r-notebook:b393da696e45
+- Docker image size: 2.58GB
+- Git commit SHA: [b393da696e45bd3b43956a74b65cb35c3a447974](https://github.com/jupyter/docker-stacks/commit/b393da696e45bd3b43956a74b65cb35c3a447974)
+- Git commit message:
 ```
 Bump docker/login-action from 2.0.0 to 2.1.0 (#1807)
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-02-08T10:15:54Z
-* Docker image: jupyter/minimal-notebook:566e2d29a0ce
-* Docker image size: 1.33GB
-* Git commit SHA: [566e2d29a0cefbeb40fbf1b88b151309d36f0a9a](https://github.com/jupyter/docker-stacks/commit/566e2d29a0cefbeb40fbf1b88b151309d36f0a9a)
-* Git commit message:
+- Build datetime: 2023-02-08T10:15:54Z
+- Docker image: jupyter/minimal-notebook:566e2d29a0ce
+- Docker image size: 1.33GB
+- Git commit SHA: [566e2d29a0cefbeb40fbf1b88b151309d36f0a9a](https://github.com/jupyter/docker-stacks/commit/566e2d29a0cefbeb40fbf1b88b151309d36f0a9a)
+- Git commit message:
 ```
 [pre-commit.ci] pre-commit autoupdate (#1870)
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-09-05T05:13:19Z
-* Docker image: jupyter/pyspark-notebook:83a5335f7132
-* Docker image size: 3.57GB
-* Git commit SHA: [83a5335f71328b20ce84b48c65abe423e56349ac](https://github.com/jupyter/docker-stacks/commit/83a5335f71328b20ce84b48c65abe423e56349ac)
-* Git commit message:
+- Build datetime: 2022-09-05T05:13:19Z
+- Docker image: jupyter/pyspark-notebook:83a5335f7132
+- Docker image size: 3.57GB
+- Git commit SHA: [83a5335f71328b20ce84b48c65abe423e56349ac](https://github.com/jupyter/docker-stacks/commit/83a5335f71328b20ce84b48c65abe423e56349ac)
+- Git commit message:
 ```
 Improve performance of fix-permissions script (#1776)
 ```

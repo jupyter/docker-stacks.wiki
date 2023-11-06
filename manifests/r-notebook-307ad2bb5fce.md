@@ -1,8 +1,8 @@
-* Build datetime: 2019-07-29T12:39:31Z
+- Build datetime: 2019-07-29T12:39:31Z
 * DockerHub build code: beqp2isqpbjbt9xgnnwtmdh
-* Docker image: index.docker.io/jupyter/r-notebook:307ad2bb5fce
-* Git commit SHA: [307ad2bb5fcef03ac2863f9acf40d1bdc4cf9b0b](https://github.com/jupyter/docker-stacks/commit/307ad2bb5fcef03ac2863f9acf40d1bdc4cf9b0b)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/r-notebook:307ad2bb5fce
+- Git commit SHA: [307ad2bb5fcef03ac2863f9acf40d1bdc4cf9b0b](https://github.com/jupyter/docker-stacks/commit/307ad2bb5fcef03ac2863f9acf40d1bdc4cf9b0b)
+- Git commit message:
 ```
 Merge pull request #913 from maresb/official
 

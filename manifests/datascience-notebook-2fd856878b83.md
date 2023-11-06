@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-12T19:44:10Z
+- Build datetime: 2020-02-12T19:44:10Z
 * DockerHub build code: bhl8xg9xbrgeg2xu2cvgog5
-* Docker image: index.docker.io/jupyter/datascience-notebook:2fd856878b83
-* Git commit SHA: [2fd856878b834114a6008be76165eaee90feac6f](https://github.com/jupyter/docker-stacks/commit/2fd856878b834114a6008be76165eaee90feac6f)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:2fd856878b83
+- Git commit SHA: [2fd856878b834114a6008be76165eaee90feac6f](https://github.com/jupyter/docker-stacks/commit/2fd856878b834114a6008be76165eaee90feac6f)
+- Git commit message:
 ```
 Merge pull request #1007 from romainx/master
 

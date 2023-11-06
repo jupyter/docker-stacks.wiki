@@ -1,8 +1,8 @@
-* Build datetime: 2020-09-19T18:23:29Z
-* Docker image: jupyter/all-spark-notebook:612aa5710bf9
-* Docker image size: 3.87GB
-* Git commit SHA: [612aa5710bf9f9394a6b108cda6cbbc88f41f924](https://github.com/jupyter/docker-stacks/commit/612aa5710bf9f9394a6b108cda6cbbc88f41f924)
-* Git commit message:
+- Build datetime: 2020-09-19T18:23:29Z
+- Docker image: jupyter/all-spark-notebook:612aa5710bf9
+- Docker image size: 3.87GB
+- Git commit SHA: [612aa5710bf9f9394a6b108cda6cbbc88f41f924](https://github.com/jupyter/docker-stacks/commit/612aa5710bf9f9394a6b108cda6cbbc88f41f924)
+- Git commit message:
 ```
 Merge pull request #1165 from dmpe/patch-2
 

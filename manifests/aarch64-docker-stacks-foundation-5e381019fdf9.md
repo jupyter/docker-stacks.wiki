@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-07-28T14:27:24Z
-* Docker image: jupyter/docker-stacks-foundation:5e381019fdf9
-* Docker image size: 346MB
-* Git commit SHA: [5e381019fdf981a9f3eb66b8eed8ed3358a8b2bd](https://github.com/jupyter/docker-stacks/commit/5e381019fdf981a9f3eb66b8eed8ed3358a8b2bd)
-* Git commit message:
+- Build datetime: 2023-07-28T14:27:24Z
+- Docker image: jupyter/docker-stacks-foundation:5e381019fdf9
+- Docker image size: 346MB
+- Git commit SHA: [5e381019fdf981a9f3eb66b8eed8ed3358a8b2bd](https://github.com/jupyter/docker-stacks/commit/5e381019fdf981a9f3eb66b8eed8ed3358a8b2bd)
+- Git commit message:
 ```
 Move recipe Dockerfiles to separate files (#1953)
 ```

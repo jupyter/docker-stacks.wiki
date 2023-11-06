@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-05-26T12:21:15Z
-* Docker image: jupyter/all-spark-notebook:5800b8275cf4
-* Docker image size: 5.34GB
-* Git commit SHA: [5800b8275cf46d3307a36e790794931262d0308b](https://github.com/jupyter/docker-stacks/commit/5800b8275cf46d3307a36e790794931262d0308b)
-* Git commit message:
+- Build datetime: 2023-05-26T12:21:15Z
+- Docker image: jupyter/all-spark-notebook:5800b8275cf4
+- Docker image size: 5.34GB
+- Git commit SHA: [5800b8275cf46d3307a36e790794931262d0308b](https://github.com/jupyter/docker-stacks/commit/5800b8275cf46d3307a36e790794931262d0308b)
+- Git commit message:
 ```
 Pin nodejs version (#1906)
 ```

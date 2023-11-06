@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-29T15:09:02Z
-* Docker image: jupyter/datascience-notebook:d0bfe4b38f78
-* Docker image size: 3.97GB
-* Git commit SHA: [d0bfe4b38f78e861c3b15b48f693694ca8bca405](https://github.com/jupyter/docker-stacks/commit/d0bfe4b38f78e861c3b15b48f693694ca8bca405)
-* Git commit message:
+- Build datetime: 2021-05-29T15:09:02Z
+- Docker image: jupyter/datascience-notebook:d0bfe4b38f78
+- Docker image size: 3.97GB
+- Git commit SHA: [d0bfe4b38f78e861c3b15b48f693694ca8bca405](https://github.com/jupyter/docker-stacks/commit/d0bfe4b38f78e861c3b15b48f693694ca8bca405)
+- Git commit message:
 ```
 Merge pull request #1338 from mathbunnyru/asalikhov/setup_pre_commit_ci
 

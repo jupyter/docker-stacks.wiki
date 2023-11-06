@@ -1,8 +1,8 @@
-* Build datetime: 2020-03-17T13:04:16Z
+- Build datetime: 2020-03-17T13:04:16Z
 * DockerHub build code: bx7gcb4sbec6fadohemrgba
-* Docker image: index.docker.io/jupyter/datascience-notebook:862de146632b
-* Git commit SHA: [862de146632bcdb4d63abb06f8560f1c4321f3a8](https://github.com/jupyter/docker-stacks/commit/862de146632bcdb4d63abb06f8560f1c4321f3a8)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:862de146632b
+- Git commit SHA: [862de146632bcdb4d63abb06f8560f1c4321f3a8](https://github.com/jupyter/docker-stacks/commit/862de146632bcdb4d63abb06f8560f1c4321f3a8)
+- Git commit message:
 ```
 [ci skip] Update en source strings (build: 1605.1)
 

@@ -1,8 +1,8 @@
-* Build datetime: 2021-02-11T20:10:55Z
-* Docker image: jupyter/scipy-notebook:c3d5df67c8b1
-* Docker image size: 2.67GB
-* Git commit SHA: [c3d5df67c8b158b0aded401a647ea97ada1dd085](https://github.com/jupyter/docker-stacks/commit/c3d5df67c8b158b0aded401a647ea97ada1dd085)
-* Git commit message:
+- Build datetime: 2021-02-11T20:10:55Z
+- Docker image: jupyter/scipy-notebook:c3d5df67c8b1
+- Docker image size: 2.67GB
+- Git commit SHA: [c3d5df67c8b158b0aded401a647ea97ada1dd085](https://github.com/jupyter/docker-stacks/commit/c3d5df67c8b158b0aded401a647ea97ada1dd085)
+- Git commit message:
 ```
 Merge pull request #1236 from romainx/update_2021-02-11
 

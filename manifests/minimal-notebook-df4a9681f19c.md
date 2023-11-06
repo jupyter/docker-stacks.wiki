@@ -1,8 +1,8 @@
-* Build datetime: 2019-05-12T01:09:50Z
+- Build datetime: 2019-05-12T01:09:50Z
 * DockerHub build code: bhbanfckpuwkj3bxicbgsg
-* Docker image: index.docker.io/jupyter/minimal-notebook:df4a9681f19c
-* Git commit SHA: [df4a9681f19c31dfe07b46e35473bb167e9afa02](https://github.com/jupyter/docker-stacks/commit/df4a9681f19c31dfe07b46e35473bb167e9afa02)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/minimal-notebook:df4a9681f19c
+- Git commit SHA: [df4a9681f19c31dfe07b46e35473bb167e9afa02](https://github.com/jupyter/docker-stacks/commit/df4a9681f19c31dfe07b46e35473bb167e9afa02)
+- Git commit message:
 ```
 Merge pull request #871 from parente/spark-2.4.3
 

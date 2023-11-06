@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-09-05T04:59:34Z
-* Docker image: jupyter/minimal-notebook:83a5335f7132
-* Docker image size: 1.39GB
-* Git commit SHA: [83a5335f71328b20ce84b48c65abe423e56349ac](https://github.com/jupyter/docker-stacks/commit/83a5335f71328b20ce84b48c65abe423e56349ac)
-* Git commit message:
+- Build datetime: 2022-09-05T04:59:34Z
+- Docker image: jupyter/minimal-notebook:83a5335f7132
+- Docker image size: 1.39GB
+- Git commit SHA: [83a5335f71328b20ce84b48c65abe423e56349ac](https://github.com/jupyter/docker-stacks/commit/83a5335f71328b20ce84b48c65abe423e56349ac)
+- Git commit message:
 ```
 Improve performance of fix-permissions script (#1776)
 ```

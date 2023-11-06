@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-09-21T06:01:23Z
-* Docker image: jupyter/base-notebook:a85bfad8ca54
-* Docker image size: 860MB
-* Git commit SHA: [a85bfad8ca54981cd7462f9f79c00fc35fe621bf](https://github.com/jupyter/docker-stacks/commit/a85bfad8ca54981cd7462f9f79c00fc35fe621bf)
-* Git commit message:
+- Build datetime: 2022-09-21T06:01:23Z
+- Docker image: jupyter/base-notebook:a85bfad8ca54
+- Docker image size: 860MB
+- Git commit SHA: [a85bfad8ca54981cd7462f9f79c00fc35fe621bf](https://github.com/jupyter/docker-stacks/commit/a85bfad8ca54981cd7462f9f79c00fc35fe621bf)
+- Git commit message:
 ```
 Merge tags and create multi-platform images (#1789)
 

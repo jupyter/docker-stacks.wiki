@@ -1,8 +1,8 @@
-* Build datetime: 2019-06-02T00:22:18Z
+- Build datetime: 2019-06-02T00:22:18Z
 * DockerHub build code: bo6exqapso9ygzntqyzdsew
-* Docker image: index.docker.io/jupyter/base-notebook:38f518466042
-* Git commit SHA: [38f518466042796d4c015e47778a7b6c94ad6905](https://github.com/jupyter/docker-stacks/commit/38f518466042796d4c015e47778a7b6c94ad6905)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:38f518466042
+- Git commit SHA: [38f518466042796d4c015e47778a7b6c94ad6905](https://github.com/jupyter/docker-stacks/commit/38f518466042796d4c015e47778a7b6c94ad6905)
+- Git commit message:
 ```
 Merge pull request #876 from eromoe/patch-1
 

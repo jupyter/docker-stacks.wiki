@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-10-23T03:47:55Z
-* Docker image: `quay.io/jupyter/pyspark-notebook:b33174154062`
-* Docker image size: 4.86GB
-* Git commit SHA: [b33174154062e33318b9b421b5aada8d46dcdc12](https://github.com/jupyter/docker-stacks/commit/b33174154062e33318b9b421b5aada8d46dcdc12)
-* Git commit message:
+- Build datetime: 2023-10-23T03:47:55Z
+- Docker image: `quay.io/jupyter/pyspark-notebook:b33174154062`
+- Docker image size: 4.86GB
+- Git commit SHA: [b33174154062e33318b9b421b5aada8d46dcdc12](https://github.com/jupyter/docker-stacks/commit/b33174154062e33318b9b421b5aada8d46dcdc12)
+- Git commit message:
 ```
 Start new sentences on a new line in markdown
 ```

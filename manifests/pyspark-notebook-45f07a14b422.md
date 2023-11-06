@@ -1,8 +1,8 @@
-* Build datetime: 2019-11-12T04:08:28Z
+- Build datetime: 2019-11-12T04:08:28Z
 * DockerHub build code: brt47yx7g4h72hnrffrbyq5
-* Docker image: index.docker.io/jupyter/pyspark-notebook:45f07a14b422
-* Git commit SHA: [45f07a14b422cf40857ce85e5f3653ac1d810413](https://github.com/jupyter/docker-stacks/commit/45f07a14b422cf40857ce85e5f3653ac1d810413)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/pyspark-notebook:45f07a14b422
+- Git commit SHA: [45f07a14b422cf40857ce85e5f3653ac1d810413](https://github.com/jupyter/docker-stacks/commit/45f07a14b422cf40857ce85e5f3653ac1d810413)
+- Git commit message:
 ```
 Merge pull request #954 from gokgozf/master
 

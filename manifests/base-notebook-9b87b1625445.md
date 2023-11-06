@@ -1,8 +1,8 @@
-* Build datetime: 2020-08-09T17:19:55Z
-* Docker image: jupyter/base-notebook:9b87b1625445
-* Docker image size: 716MB
-* Git commit SHA: [9b87b16254455fdff2eb7884a424eb19f5aba496](https://github.com/jupyter/docker-stacks/commit/9b87b16254455fdff2eb7884a424eb19f5aba496)
-* Git commit message:
+- Build datetime: 2020-08-09T17:19:55Z
+- Docker image: jupyter/base-notebook:9b87b1625445
+- Docker image size: 716MB
+- Git commit SHA: [9b87b16254455fdff2eb7884a424eb19f5aba496](https://github.com/jupyter/docker-stacks/commit/9b87b16254455fdff2eb7884a424eb19f5aba496)
+- Git commit message:
 ```
 Merge pull request #1144 from parente/debug-wiki-push
 

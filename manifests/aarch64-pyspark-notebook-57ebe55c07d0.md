@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-07-18T04:52:19Z
-* Docker image: jupyter/pyspark-notebook:57ebe55c07d0
-* Docker image size: 3.67GB
-* Git commit SHA: [57ebe55c07d06df70f6fa1166bc5d8ce22b6da34](https://github.com/jupyter/docker-stacks/commit/57ebe55c07d06df70f6fa1166bc5d8ce22b6da34)
-* Git commit message:
+- Build datetime: 2022-07-18T04:52:19Z
+- Docker image: jupyter/pyspark-notebook:57ebe55c07d0
+- Docker image size: 3.67GB
+- Git commit SHA: [57ebe55c07d06df70f6fa1166bc5d8ce22b6da34](https://github.com/jupyter/docker-stacks/commit/57ebe55c07d06df70f6fa1166bc5d8ce22b6da34)
+- Git commit message:
 ```
 Merge pull request #1751 from mathbunnyru/fix_docs_deault_branch
 

@@ -1,8 +1,8 @@
-* Build datetime: 2019-05-05T17:30:10Z
+- Build datetime: 2019-05-05T17:30:10Z
 * DockerHub build code: b2ptgya866srzpyx4mfqdhd
-* Docker image: index.docker.io/jupyter/base-notebook:12c9b8b26841
-* Git commit SHA: [12c9b8b26841b463e4f6ad09ccc091eedfeee300](https://github.com/jupyter/docker-stacks/commit/12c9b8b26841b463e4f6ad09ccc091eedfeee300)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:12c9b8b26841
+- Git commit SHA: [12c9b8b26841b463e4f6ad09ccc091eedfeee300](https://github.com/jupyter/docker-stacks/commit/12c9b8b26841b463e4f6ad09ccc091eedfeee300)
+- Git commit message:
 ```
 Fix diff comparison for master merge
 

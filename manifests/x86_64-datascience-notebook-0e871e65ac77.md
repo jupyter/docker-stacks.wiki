@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-01-16T03:42:25Z
-* Docker image: jupyter/datascience-notebook:0e871e65ac77
-* Docker image size: 4.53GB
-* Git commit SHA: [0e871e65ac775df40fd38b032ae7b76bd81fccd7](https://github.com/jupyter/docker-stacks/commit/0e871e65ac775df40fd38b032ae7b76bd81fccd7)
-* Git commit message:
+- Build datetime: 2023-01-16T03:42:25Z
+- Docker image: jupyter/datascience-notebook:0e871e65ac77
+- Docker image size: 4.53GB
+- Git commit SHA: [0e871e65ac775df40fd38b032ae7b76bd81fccd7](https://github.com/jupyter/docker-stacks/commit/0e871e65ac775df40fd38b032ae7b76bd81fccd7)
+- Git commit message:
 ```
 Improve issue template (#1857)
 ```

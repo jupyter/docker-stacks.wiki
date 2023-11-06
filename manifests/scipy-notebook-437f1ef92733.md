@@ -1,8 +1,8 @@
-* Build datetime: 2020-01-28T16:17:31Z
+- Build datetime: 2020-01-28T16:17:31Z
 * DockerHub build code: byoduhk93nttk7mz5dxg5ju
-* Docker image: index.docker.io/jupyter/scipy-notebook:437f1ef92733
-* Git commit SHA: [437f1ef92733ecdb34814a28af38484acc02cd1a](https://github.com/jupyter/docker-stacks/commit/437f1ef92733ecdb34814a28af38484acc02cd1a)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/scipy-notebook:437f1ef92733
+- Git commit SHA: [437f1ef92733ecdb34814a28af38484acc02cd1a](https://github.com/jupyter/docker-stacks/commit/437f1ef92733ecdb34814a28af38484acc02cd1a)
+- Git commit message:
 ```
 Merge pull request #994 from maresb/patch-1
 

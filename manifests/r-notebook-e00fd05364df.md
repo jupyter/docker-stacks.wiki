@@ -1,8 +1,8 @@
-* Build datetime: 2020-01-28T01:14:35Z
+- Build datetime: 2020-01-28T01:14:35Z
 * DockerHub build code: bg4fxdxg5ssgoa4y2htptn8
-* Docker image: index.docker.io/jupyter/r-notebook:e00fd05364df
-* Git commit SHA: [e00fd05364dffa4f0547498afe16d9a35f7f0eef](https://github.com/jupyter/docker-stacks/commit/e00fd05364dffa4f0547498afe16d9a35f7f0eef)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/r-notebook:e00fd05364df
+- Git commit SHA: [e00fd05364dffa4f0547498afe16d9a35f7f0eef](https://github.com/jupyter/docker-stacks/commit/e00fd05364dffa4f0547498afe16d9a35f7f0eef)
+- Git commit message:
 ```
 install pip explicitly (#989)
 

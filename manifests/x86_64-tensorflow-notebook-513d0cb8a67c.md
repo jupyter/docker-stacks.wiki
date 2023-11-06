@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-05-15T03:44:56Z
-* Docker image: jupyter/tensorflow-notebook:513d0cb8a67c
-* Docker image size: 5.13GB
-* Git commit SHA: [513d0cb8a67cd1060f60e0d74f90e37187cd952e](https://github.com/jupyter/docker-stacks/commit/513d0cb8a67cd1060f60e0d74f90e37187cd952e)
-* Git commit message:
+- Build datetime: 2023-05-15T03:44:56Z
+- Docker image: jupyter/tensorflow-notebook:513d0cb8a67c
+- Docker image size: 5.13GB
+- Git commit SHA: [513d0cb8a67cd1060f60e0d74f90e37187cd952e](https://github.com/jupyter/docker-stacks/commit/513d0cb8a67cd1060f60e0d74f90e37187cd952e)
+- Git commit message:
 ```
 Update pre-commit hooks
 ```

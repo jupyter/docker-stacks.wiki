@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-18T15:01:48Z
-* Docker image: jupyter/scipy-notebook:04ec7b772984
-* Docker image size: 2.67GB
-* Git commit SHA: [04ec7b772984792fa6e5e00b2255d7329d75313f](https://github.com/jupyter/docker-stacks/commit/04ec7b772984792fa6e5e00b2255d7329d75313f)
-* Git commit message:
+- Build datetime: 2021-06-18T15:01:48Z
+- Docker image: jupyter/scipy-notebook:04ec7b772984
+- Docker image size: 2.67GB
+- Git commit SHA: [04ec7b772984792fa6e5e00b2255d7329d75313f](https://github.com/jupyter/docker-stacks/commit/04ec7b772984792fa6e5e00b2255d7329d75313f)
+- Git commit message:
 ```
 Merge pull request #1370 from mathbunnyru/asalikhov/update_ubuntu
 

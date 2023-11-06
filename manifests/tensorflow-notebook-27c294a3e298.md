@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-02-02T20:17:24Z
-* Docker image: jupyter/tensorflow-notebook:27c294a3e298
-* Docker image size: 7.56GB
-* Git commit SHA: [27c294a3e298a80c2f56a2d0107bada218c8bdfd](https://github.com/jupyter/docker-stacks/commit/27c294a3e298a80c2f56a2d0107bada218c8bdfd)
-* Git commit message:
+- Build datetime: 2022-02-02T20:17:24Z
+- Docker image: jupyter/tensorflow-notebook:27c294a3e298
+- Docker image size: 7.56GB
+- Git commit SHA: [27c294a3e298a80c2f56a2d0107bada218c8bdfd](https://github.com/jupyter/docker-stacks/commit/27c294a3e298a80c2f56a2d0107bada218c8bdfd)
+- Git commit message:
 ```
 Merge pull request #1593 from maresb/patch-1
 

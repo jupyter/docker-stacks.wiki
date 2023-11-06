@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-07-17T03:26:02Z
-* Docker image: jupyter/minimal-notebook:141d72d9e602
-* Docker image size: 1.43GB
-* Git commit SHA: [141d72d9e602647584f8241c112a549a66cf3fa4](https://github.com/jupyter/docker-stacks/commit/141d72d9e602647584f8241c112a549a66cf3fa4)
-* Git commit message:
+- Build datetime: 2023-07-17T03:26:02Z
+- Docker image: jupyter/minimal-notebook:141d72d9e602
+- Docker image size: 1.43GB
+- Git commit SHA: [141d72d9e602647584f8241c112a549a66cf3fa4](https://github.com/jupyter/docker-stacks/commit/141d72d9e602647584f8241c112a549a66cf3fa4)
+- Git commit message:
 ```
 Run link checker twice to get less GitHub fails
 ```

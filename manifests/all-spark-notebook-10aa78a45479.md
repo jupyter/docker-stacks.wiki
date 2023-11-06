@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-04T13:41:58Z
-* Docker image: jupyter/all-spark-notebook:10aa78a45479
-* Docker image size: 3.99GB
-* Git commit SHA: [10aa78a45479ef0328acb20886ac5709e4a9589f](https://github.com/jupyter/docker-stacks/commit/10aa78a45479ef0328acb20886ac5709e4a9589f)
-* Git commit message:
+- Build datetime: 2021-05-04T13:41:58Z
+- Docker image: jupyter/all-spark-notebook:10aa78a45479
+- Docker image size: 3.99GB
+- Git commit SHA: [10aa78a45479ef0328acb20886ac5709e4a9589f](https://github.com/jupyter/docker-stacks/commit/10aa78a45479ef0328acb20886ac5709e4a9589f)
+- Git commit message:
 ```
 Merge pull request #1283 from jakob-keller/ubuntu_focal_20210416
 

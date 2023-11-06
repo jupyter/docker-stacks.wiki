@@ -1,8 +1,8 @@
-* Build datetime: 2020-09-28T18:15:03Z
-* Docker image: jupyter/scipy-notebook:150731d32f85
-* Docker image size: 2.67GB
-* Git commit SHA: [150731d32f85febfb0442043e76d26ac03f7d751](https://github.com/jupyter/docker-stacks/commit/150731d32f85febfb0442043e76d26ac03f7d751)
-* Git commit message:
+- Build datetime: 2020-09-28T18:15:03Z
+- Docker image: jupyter/scipy-notebook:150731d32f85
+- Docker image size: 2.67GB
+- Git commit SHA: [150731d32f85febfb0442043e76d26ac03f7d751](https://github.com/jupyter/docker-stacks/commit/150731d32f85febfb0442043e76d26ac03f7d751)
+- Git commit message:
 ```
 Merge pull request #1118 from mathbunnyru/asalikhov/py_codestyle
 

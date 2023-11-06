@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-09-13T04:38:51Z
-* Docker image: jupyter/datascience-notebook:310edebfdcff
-* Docker image size: 4.04GB
-* Git commit SHA: [310edebfdcff1ed58444b88fc0f7c513751e30bd](https://github.com/jupyter/docker-stacks/commit/310edebfdcff1ed58444b88fc0f7c513751e30bd)
-* Git commit message:
+- Build datetime: 2021-09-13T04:38:51Z
+- Docker image: jupyter/datascience-notebook:310edebfdcff
+- Docker image size: 4.04GB
+- Git commit SHA: [310edebfdcff1ed58444b88fc0f7c513751e30bd](https://github.com/jupyter/docker-stacks/commit/310edebfdcff1ed58444b88fc0f7c513751e30bd)
+- Git commit message:
 ```
 [ci skip] Automated publish for db380d15c35d38430c655c5442351ca922b934a3
 ```

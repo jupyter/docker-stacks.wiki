@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-12T09:23:38Z
-* Docker image: jupyter/minimal-notebook:f4c0193bbc96
-* Docker image size: 1.53GB
-* Git commit SHA: [f4c0193bbc96705b2afc7881f2865bc430f42031](https://github.com/jupyter/docker-stacks/commit/f4c0193bbc96705b2afc7881f2865bc430f42031)
-* Git commit message:
+- Build datetime: 2021-05-12T09:23:38Z
+- Docker image: jupyter/minimal-notebook:f4c0193bbc96
+- Docker image size: 1.53GB
+- Git commit SHA: [f4c0193bbc96705b2afc7881f2865bc430f42031](https://github.com/jupyter/docker-stacks/commit/f4c0193bbc96705b2afc7881f2865bc430f42031)
+- Git commit message:
 ```
 Merge pull request #1292 from mathbunnyru/asalikhov/css_json_yaml_style
 

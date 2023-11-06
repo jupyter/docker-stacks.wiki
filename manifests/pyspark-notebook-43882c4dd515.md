@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-01-09T11:11:55Z
-* Docker image: jupyter/pyspark-notebook:43882c4dd515
-* Docker image size: 3.4GB
-* Git commit SHA: [43882c4dd5159d5986cff58e62a06790752dceb9](https://github.com/jupyter/docker-stacks/commit/43882c4dd5159d5986cff58e62a06790752dceb9)
-* Git commit message:
+- Build datetime: 2022-01-09T11:11:55Z
+- Docker image: jupyter/pyspark-notebook:43882c4dd515
+- Docker image size: 3.4GB
+- Git commit SHA: [43882c4dd5159d5986cff58e62a06790752dceb9](https://github.com/jupyter/docker-stacks/commit/43882c4dd5159d5986cff58e62a06790752dceb9)
+- Git commit message:
 ```
 Merge pull request #1562 from romainx/fix-1423
 

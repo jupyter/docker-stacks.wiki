@@ -1,8 +1,8 @@
-* Build datetime: 2019-04-22T14:01:56Z
+- Build datetime: 2019-04-22T14:01:56Z
 * DockerHub build code: brsdv3td5recwghnngv9qea
-* Docker image: index.docker.io/jupyter/base-notebook:58e2a02d75f5
-* Git commit SHA: [58e2a02d75f592f831d4816084bac691c1294e28](https://github.com/jupyter/docker-stacks/commit/58e2a02d75f592f831d4816084bac691c1294e28)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:58e2a02d75f5
+- Git commit SHA: [58e2a02d75f592f831d4816084bac691c1294e28](https://github.com/jupyter/docker-stacks/commit/58e2a02d75f592f831d4816084bac691c1294e28)
+- Git commit message:
 ```
 Merge pull request #778 from alasdairtran/upgrade-python-in-scipy-notebook-to-3.7
 

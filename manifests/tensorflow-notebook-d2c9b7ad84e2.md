@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-08T19:20:13Z
+- Build datetime: 2020-02-08T19:20:13Z
 * DockerHub build code: bhvcb9252joy2htlexvadoj
-* Docker image: index.docker.io/jupyter/tensorflow-notebook:d2c9b7ad84e2
-* Git commit SHA: [d2c9b7ad84e2c942e5c41b0bbe79db67797bfea7](https://github.com/jupyter/docker-stacks/commit/d2c9b7ad84e2c942e5c41b0bbe79db67797bfea7)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/tensorflow-notebook:d2c9b7ad84e2
+- Git commit SHA: [d2c9b7ad84e2c942e5c41b0bbe79db67797bfea7](https://github.com/jupyter/docker-stacks/commit/d2c9b7ad84e2c942e5c41b0bbe79db67797bfea7)
+- Git commit message:
 ```
 Merge pull request #998 from Nosferican/docker-hub-tags
 

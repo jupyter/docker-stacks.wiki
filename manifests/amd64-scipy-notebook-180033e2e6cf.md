@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-08-01T04:50:21Z
-* Docker image: jupyter/scipy-notebook:180033e2e6cf
-* Docker image size: 3GB
-* Git commit SHA: [180033e2e6cf35c501624359d06bf19f6230fb08](https://github.com/jupyter/docker-stacks/commit/180033e2e6cf35c501624359d06bf19f6230fb08)
-* Git commit message:
+- Build datetime: 2022-08-01T04:50:21Z
+- Docker image: jupyter/scipy-notebook:180033e2e6cf
+- Docker image size: 3GB
+- Git commit SHA: [180033e2e6cf35c501624359d06bf19f6230fb08](https://github.com/jupyter/docker-stacks/commit/180033e2e6cf35c501624359d06bf19f6230fb08)
+- Git commit message:
 ```
 Add an easy way to build all aarch64 notebooks
 ```

@@ -1,9 +1,9 @@
-* Build datetime: 2020-06-18T03:11:18Z
+- Build datetime: 2020-06-18T03:11:18Z
 * DockerHub build code: bdaf43nkwunrxfozlfud7ic
-* Docker image: index.docker.io/jupyter/base-notebook:ba76e28ba5cf
-* Docker image size: 
-* Git commit SHA: [ba76e28ba5cfa4593cbb288f0ed10ab38e96ce18](https://github.com/jupyter/docker-stacks/commit/ba76e28ba5cfa4593cbb288f0ed10ab38e96ce18)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:ba76e28ba5cf
+- Docker image size: 
+- Git commit SHA: [ba76e28ba5cfa4593cbb288f0ed10ab38e96ce18](https://github.com/jupyter/docker-stacks/commit/ba76e28ba5cfa4593cbb288f0ed10ab38e96ce18)
+- Git commit message:
 ```
 Merge pull request #1096 from mathbunnyru/asalikhov/ubuntu_focal
 

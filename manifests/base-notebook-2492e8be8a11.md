@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-04T22:37:39Z
-* Docker image: jupyter/base-notebook:2492e8be8a11
-* Docker image size: 671MB
-* Git commit SHA: [2492e8be8a11374d673ba6ba7365876495706e76](https://github.com/jupyter/docker-stacks/commit/2492e8be8a11374d673ba6ba7365876495706e76)
-* Git commit message:
+- Build datetime: 2021-06-04T22:37:39Z
+- Docker image: jupyter/base-notebook:2492e8be8a11
+- Docker image size: 671MB
+- Git commit SHA: [2492e8be8a11374d673ba6ba7365876495706e76](https://github.com/jupyter/docker-stacks/commit/2492e8be8a11374d673ba6ba7365876495706e76)
+- Git commit message:
 ```
 Merge pull request #1358 from Bidek56/master
 

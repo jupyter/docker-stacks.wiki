@@ -1,8 +1,8 @@
-* Build datetime: 2019-11-12T04:24:50Z
+- Build datetime: 2019-11-12T04:24:50Z
 * DockerHub build code: bgveznpfcrndauslfy8fxvc
-* Docker image: index.docker.io/jupyter/datascience-notebook:45f07a14b422
-* Git commit SHA: [45f07a14b422cf40857ce85e5f3653ac1d810413](https://github.com/jupyter/docker-stacks/commit/45f07a14b422cf40857ce85e5f3653ac1d810413)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:45f07a14b422
+- Git commit SHA: [45f07a14b422cf40857ce85e5f3653ac1d810413](https://github.com/jupyter/docker-stacks/commit/45f07a14b422cf40857ce85e5f3653ac1d810413)
+- Git commit message:
 ```
 Merge pull request #954 from gokgozf/master
 

@@ -1,8 +1,8 @@
-* Build datetime: 2019-07-27T13:07:41Z
+- Build datetime: 2019-07-27T13:07:41Z
 * DockerHub build code: bks3xgfhifx6ylgs48pqtan
-* Docker image: index.docker.io/jupyter/pyspark-notebook:87c5183850b8
-* Git commit SHA: [87c5183850b8acb51d079585f9c1fe352678d21f](https://github.com/jupyter/docker-stacks/commit/87c5183850b8acb51d079585f9c1fe352678d21f)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/pyspark-notebook:87c5183850b8
+- Git commit SHA: [87c5183850b8acb51d079585f9c1fe352678d21f](https://github.com/jupyter/docker-stacks/commit/87c5183850b8acb51d079585f9c1fe352678d21f)
+- Git commit message:
 ```
 Merge pull request #903 from jbindinga/master
 

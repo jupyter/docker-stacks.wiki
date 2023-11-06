@@ -1,8 +1,8 @@
-* Build datetime: 2020-01-20T04:43:40Z
+- Build datetime: 2020-01-20T04:43:40Z
 * DockerHub build code: bvqnwqhew55djqphgfqtbjk
-* Docker image: index.docker.io/jupyter/base-notebook:4011ed54844a
-* Git commit SHA: [4011ed54844acd2d5c5b6d627e943dbcfe078378](https://github.com/jupyter/docker-stacks/commit/4011ed54844acd2d5c5b6d627e943dbcfe078378)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:4011ed54844a
+- Git commit SHA: [4011ed54844acd2d5c5b6d627e943dbcfe078378](https://github.com/jupyter/docker-stacks/commit/4011ed54844acd2d5c5b6d627e943dbcfe078378)
+- Git commit message:
 ```
 Merge pull request #970 from mathbunnyru/asalikhov/fix_issue_template_typo
 

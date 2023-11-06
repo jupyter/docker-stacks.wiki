@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-10-16T03:21:53Z
-* Docker image: jupyter/r-notebook:4c0c0aa1715f
-* Docker image size: 2.69GB
-* Git commit SHA: [4c0c0aa1715f8f5f964192462228a84bb540ed69](https://github.com/jupyter/docker-stacks/commit/4c0c0aa1715f8f5f964192462228a84bb540ed69)
-* Git commit message:
+- Build datetime: 2023-10-16T03:21:53Z
+- Docker image: jupyter/r-notebook:4c0c0aa1715f
+- Docker image size: 2.69GB
+- Git commit SHA: [4c0c0aa1715f8f5f964192462228a84bb540ed69](https://github.com/jupyter/docker-stacks/commit/4c0c0aa1715f8f5f964192462228a84bb540ed69)
+- Git commit message:
 ```
 Bump stefanzweifel/git-auto-commit-action from 4.16.0 to 5.0.0 (#2005)
 

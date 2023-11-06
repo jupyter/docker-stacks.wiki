@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-09-03T12:00:17Z
-* Docker image: jupyter/tensorflow-notebook:aa574accbd6d
-* Docker image size: 3.1GB
-* Git commit SHA: [aa574accbd6d163c37daff49e77cf3a879d031f3](https://github.com/jupyter/docker-stacks/commit/aa574accbd6d163c37daff49e77cf3a879d031f3)
-* Git commit message:
+- Build datetime: 2021-09-03T12:00:17Z
+- Docker image: jupyter/tensorflow-notebook:aa574accbd6d
+- Docker image size: 3.1GB
+- Git commit SHA: [aa574accbd6d163c37daff49e77cf3a879d031f3](https://github.com/jupyter/docker-stacks/commit/aa574accbd6d163c37daff49e77cf3a879d031f3)
+- Git commit message:
 ```
 Merge pull request #1456 from mathbunnyru/asalikhov/simplify_makefile
 

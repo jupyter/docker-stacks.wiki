@@ -1,8 +1,8 @@
-* Build datetime: 2019-04-01T15:56:23Z
+- Build datetime: 2019-04-01T15:56:23Z
 * DockerHub build code: bhzsayvn7uqlsnd8cc3h4sn
-* Docker image: index.docker.io/jupyter/base-notebook:65761486d5d3
-* Git commit SHA: [65761486d5d3875b6090e49e8a9a7fb208a50d75](https://github.com/jupyter/docker-stacks/commit/65761486d5d3875b6090e49e8a9a7fb208a50d75)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:65761486d5d3
+- Git commit SHA: [65761486d5d3875b6090e49e8a9a7fb208a50d75](https://github.com/jupyter/docker-stacks/commit/65761486d5d3875b6090e49e8a9a7fb208a50d75)
+- Git commit message:
 ```
 Merge pull request #836 from ying-w/master
 

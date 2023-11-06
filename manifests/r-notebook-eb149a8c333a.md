@@ -1,8 +1,8 @@
-* Build datetime: 2019-03-15T20:57:58Z
+- Build datetime: 2019-03-15T20:57:58Z
 * DockerHub build code: bkbknkphjae8tke4o2hqdm
-* Docker image: index.docker.io/jupyter/r-notebook:eb149a8c333a
-* Git commit SHA: [eb149a8c333a27fb326ff98de841f4084c3f5577](https://github.com/jupyter/docker-stacks/commit/eb149a8c333a27fb326ff98de841f4084c3f5577)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/r-notebook:eb149a8c333a
+- Git commit SHA: [eb149a8c333a27fb326ff98de841f4084c3f5577](https://github.com/jupyter/docker-stacks/commit/eb149a8c333a27fb326ff98de841f4084c3f5577)
+- Git commit message:
 ```
 Merge pull request #828 from parente/image-manifests
 

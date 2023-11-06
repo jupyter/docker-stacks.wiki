@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-07T20:49:04Z
-* Docker image: jupyter/pyspark-notebook:396024a4ddc1
-* Docker image size: 3.41GB
-* Git commit SHA: [396024a4ddc1021cc8fbf2452f070cb09cbcb53b](https://github.com/jupyter/docker-stacks/commit/396024a4ddc1021cc8fbf2452f070cb09cbcb53b)
-* Git commit message:
+- Build datetime: 2021-06-07T20:49:04Z
+- Docker image: jupyter/pyspark-notebook:396024a4ddc1
+- Docker image size: 3.41GB
+- Git commit SHA: [396024a4ddc1021cc8fbf2452f070cb09cbcb53b](https://github.com/jupyter/docker-stacks/commit/396024a4ddc1021cc8fbf2452f070cb09cbcb53b)
+- Git commit message:
 ```
 Merge pull request #1335 from mathbunnyru/asalikhov/unify_bash_variables
 

@@ -1,8 +1,8 @@
-* Build datetime: 2020-04-19T22:38:10Z
+- Build datetime: 2020-04-19T22:38:10Z
 * DockerHub build code: bjnjzvgv9ekajfd5qfn8syg
-* Docker image: index.docker.io/jupyter/base-notebook:edeb4ee7f24d
-* Git commit SHA: [edeb4ee7f24d8c22272bd45bf573f1e1b1eba612](https://github.com/jupyter/docker-stacks/commit/edeb4ee7f24d8c22272bd45bf573f1e1b1eba612)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:edeb4ee7f24d
+- Git commit SHA: [edeb4ee7f24d8c22272bd45bf573f1e1b1eba612](https://github.com/jupyter/docker-stacks/commit/edeb4ee7f24d8c22272bd45bf573f1e1b1eba612)
+- Git commit message:
 ```
 Merge pull request #1059 from peterprescott/add-vim
 

@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-27T23:49:05Z
+- Build datetime: 2020-02-27T23:49:05Z
 * DockerHub build code: b7bwasxdn6a7t7hjbhpagfz
-* Docker image: index.docker.io/jupyter/all-spark-notebook:0ce64578df46
-* Git commit SHA: [0ce64578df467c58c989581a61c12ccc56725c1e](https://github.com/jupyter/docker-stacks/commit/0ce64578df467c58c989581a61c12ccc56725c1e)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/all-spark-notebook:0ce64578df46
+- Git commit SHA: [0ce64578df467c58c989581a61c12ccc56725c1e](https://github.com/jupyter/docker-stacks/commit/0ce64578df467c58c989581a61c12ccc56725c1e)
+- Git commit message:
 ```
 Merge pull request #1021 from romainx/channel_priority
 

@@ -1,8 +1,8 @@
-* Build datetime: 2019-04-15T16:44:29Z
+- Build datetime: 2019-04-15T16:44:29Z
 * DockerHub build code: bqsl7y2kyyz3mkpzg2fgrky
-* Docker image: index.docker.io/jupyter/all-spark-notebook:7d427e7a4dde
-* Git commit SHA: [7d427e7a4ddefd4b7e297afa937a88ad8c485847](https://github.com/jupyter/docker-stacks/commit/7d427e7a4ddefd4b7e297afa937a88ad8c485847)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/all-spark-notebook:7d427e7a4dde
+- Git commit SHA: [7d427e7a4ddefd4b7e297afa937a88ad8c485847](https://github.com/jupyter/docker-stacks/commit/7d427e7a4ddefd4b7e297afa937a88ad8c485847)
+- Git commit message:
 ```
 Merge pull request #849 from parente/vuln-reporting
 

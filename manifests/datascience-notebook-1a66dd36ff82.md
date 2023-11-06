@@ -1,9 +1,9 @@
-* Build datetime: 2020-08-02T05:06:15Z
+- Build datetime: 2020-08-02T05:06:15Z
 * DockerHub build code: bw74evypafdys5glmgkaeoe
-* Docker image: index.docker.io/jupyter/datascience-notebook:1a66dd36ff82
-* Docker image size: 
-* Git commit SHA: [1a66dd36ff821bcef814afe86dbc3dba8cd2198d](https://github.com/jupyter/docker-stacks/commit/1a66dd36ff821bcef814afe86dbc3dba8cd2198d)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:1a66dd36ff82
+- Docker image size: 
+- Git commit SHA: [1a66dd36ff821bcef814afe86dbc3dba8cd2198d](https://github.com/jupyter/docker-stacks/commit/1a66dd36ff821bcef814afe86dbc3dba8cd2198d)
+- Git commit message:
 ```
 Merge pull request #1130 from FASTGenomics/master
 

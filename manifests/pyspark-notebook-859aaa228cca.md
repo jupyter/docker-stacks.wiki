@@ -1,8 +1,8 @@
-* Build datetime: 2020-04-19T20:29:50Z
+- Build datetime: 2020-04-19T20:29:50Z
 * DockerHub build code: bxbugxcdprdbbatunn8idod
-* Docker image: index.docker.io/jupyter/pyspark-notebook:859aaa228cca
-* Git commit SHA: [859aaa228cca7a1eb5c48c832eb2c1277edfdd34](https://github.com/jupyter/docker-stacks/commit/859aaa228cca7a1eb5c48c832eb2c1277edfdd34)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/pyspark-notebook:859aaa228cca
+- Git commit SHA: [859aaa228cca7a1eb5c48c832eb2c1277edfdd34](https://github.com/jupyter/docker-stacks/commit/859aaa228cca7a1eb5c48c832eb2c1277edfdd34)
+- Git commit message:
 ```
 [ci skip] Update en source strings (build: 1667.1)
 

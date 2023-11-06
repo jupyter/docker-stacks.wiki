@@ -1,8 +1,8 @@
-* Build datetime: 2019-05-04T22:49:26Z
+- Build datetime: 2019-05-04T22:49:26Z
 * DockerHub build code: bquwfjckkawelfrgdmbgq8t
-* Docker image: index.docker.io/jupyter/base-notebook:f8c3e3d6c0ef
-* Git commit SHA: [f8c3e3d6c0efc0738c415cc017a801e7b04655a7](https://github.com/jupyter/docker-stacks/commit/f8c3e3d6c0efc0738c415cc017a801e7b04655a7)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:f8c3e3d6c0ef
+- Git commit SHA: [f8c3e3d6c0efc0738c415cc017a801e7b04655a7](https://github.com/jupyter/docker-stacks/commit/f8c3e3d6c0efc0738c415cc017a801e7b04655a7)
+- Git commit message:
 ```
 Try locale/en update
 

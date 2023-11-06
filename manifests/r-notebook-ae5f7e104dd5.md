@@ -1,8 +1,8 @@
-* Build datetime: 2019-04-26T15:43:36Z
+- Build datetime: 2019-04-26T15:43:36Z
 * DockerHub build code: bjqdspwjvtcwbnssqenby6d
-* Docker image: index.docker.io/jupyter/r-notebook:ae5f7e104dd5
-* Git commit SHA: [ae5f7e104dd57bb2e321f5f6729bc1793817d183](https://github.com/jupyter/docker-stacks/commit/ae5f7e104dd57bb2e321f5f6729bc1793817d183)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/r-notebook:ae5f7e104dd5
+- Git commit SHA: [ae5f7e104dd57bb2e321f5f6729bc1793817d183](https://github.com/jupyter/docker-stacks/commit/ae5f7e104dd57bb2e321f5f6729bc1793817d183)
+- Git commit message:
 ```
 Merge pull request #854 from parente/update-txs
 

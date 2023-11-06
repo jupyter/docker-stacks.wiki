@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-02-28T22:22:43Z
-* Docker image: jupyter/pyspark-notebook:99ffb81363c5
-* Docker image size: 3.82GB
-* Git commit SHA: [99ffb81363c50f33cabbe8cbfe67d2bb2acd7c08](https://github.com/jupyter/docker-stacks/commit/99ffb81363c50f33cabbe8cbfe67d2bb2acd7c08)
-* Git commit message:
+- Build datetime: 2022-02-28T22:22:43Z
+- Docker image: jupyter/pyspark-notebook:99ffb81363c5
+- Docker image size: 3.82GB
+- Git commit SHA: [99ffb81363c50f33cabbe8cbfe67d2bb2acd7c08](https://github.com/jupyter/docker-stacks/commit/99ffb81363c50f33cabbe8cbfe67d2bb2acd7c08)
+- Git commit message:
 ```
 Merge pull request #1640 from jupyter/dependabot/github_actions/docker/login-action-1.14.0
 

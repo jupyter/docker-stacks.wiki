@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-20T07:10:35Z
-* Docker image: jupyter/tensorflow-notebook:e20274919903
-* Docker image size: 3.22GB
-* Git commit SHA: [e2027491990322abdd29615c088ba29bcd8e6641](https://github.com/jupyter/docker-stacks/commit/e2027491990322abdd29615c088ba29bcd8e6641)
-* Git commit message:
+- Build datetime: 2021-06-20T07:10:35Z
+- Docker image: jupyter/tensorflow-notebook:e20274919903
+- Docker image size: 3.22GB
+- Git commit SHA: [e2027491990322abdd29615c088ba29bcd8e6641](https://github.com/jupyter/docker-stacks/commit/e2027491990322abdd29615c088ba29bcd8e6641)
+- Git commit message:
 ```
 Merge pull request #1373 from weisdd/feature/openssh-client
 

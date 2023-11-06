@@ -1,8 +1,8 @@
-* Build datetime: 2019-07-27T12:51:52Z
+- Build datetime: 2019-07-27T12:51:52Z
 * DockerHub build code: bkccpbfuagb4pwgp2rwjbqe
-* Docker image: index.docker.io/jupyter/scipy-notebook:87c5183850b8
-* Git commit SHA: [87c5183850b8acb51d079585f9c1fe352678d21f](https://github.com/jupyter/docker-stacks/commit/87c5183850b8acb51d079585f9c1fe352678d21f)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/scipy-notebook:87c5183850b8
+- Git commit SHA: [87c5183850b8acb51d079585f9c1fe352678d21f](https://github.com/jupyter/docker-stacks/commit/87c5183850b8acb51d079585f9c1fe352678d21f)
+- Git commit message:
 ```
 Merge pull request #903 from jbindinga/master
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-12-15T16:08:52Z
-* Docker image: jupyter/scipy-notebook:9ed3b8de5de1
-* Docker image size: 2.71GB
-* Git commit SHA: [9ed3b8de5de1985329028bf238b6bcae41d76e43](https://github.com/jupyter/docker-stacks/commit/9ed3b8de5de1985329028bf238b6bcae41d76e43)
-* Git commit message:
+- Build datetime: 2021-12-15T16:08:52Z
+- Docker image: jupyter/scipy-notebook:9ed3b8de5de1
+- Docker image size: 2.71GB
+- Git commit SHA: [9ed3b8de5de1985329028bf238b6bcae41d76e43](https://github.com/jupyter/docker-stacks/commit/9ed3b8de5de1985329028bf238b6bcae41d76e43)
+- Git commit message:
 ```
 Merge pull request #1547 from IMOKURI/fix-variable-in-log
 

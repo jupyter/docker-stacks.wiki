@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-02-14T05:11:16Z
-* Docker image: jupyter/base-notebook:1ef883888b17
-* Docker image size: 815MB
-* Git commit SHA: [1ef883888b177d7c2f1c4b1e8c8f58c4fa2626cd](https://github.com/jupyter/docker-stacks/commit/1ef883888b177d7c2f1c4b1e8c8f58c4fa2626cd)
-* Git commit message:
+- Build datetime: 2022-02-14T05:11:16Z
+- Docker image: jupyter/base-notebook:1ef883888b17
+- Docker image size: 815MB
+- Git commit SHA: [1ef883888b177d7c2f1c4b1e8c8f58c4fa2626cd](https://github.com/jupyter/docker-stacks/commit/1ef883888b177d7c2f1c4b1e8c8f58c4fa2626cd)
+- Git commit message:
 ```
 Merge pull request #1619 from romainx/feat-1217-1
 

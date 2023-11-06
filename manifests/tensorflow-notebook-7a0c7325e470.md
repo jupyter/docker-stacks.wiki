@@ -1,8 +1,8 @@
-* Build datetime: 2019-12-02T15:48:38Z
+- Build datetime: 2019-12-02T15:48:38Z
 * DockerHub build code: bu7qjcqpwdortnxtxyjml2k
-* Docker image: index.docker.io/jupyter/tensorflow-notebook:7a0c7325e470
-* Git commit SHA: [7a0c7325e470b6d9aea05d2baedfc690e858bcba](https://github.com/jupyter/docker-stacks/commit/7a0c7325e470b6d9aea05d2baedfc690e858bcba)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/tensorflow-notebook:7a0c7325e470
+- Git commit SHA: [7a0c7325e470b6d9aea05d2baedfc690e858bcba](https://github.com/jupyter/docker-stacks/commit/7a0c7325e470b6d9aea05d2baedfc690e858bcba)
+- Git commit message:
 ```
 Merge pull request #959 from jjangsangy/master
 

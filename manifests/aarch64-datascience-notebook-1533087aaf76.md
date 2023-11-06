@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-07-27T20:50:56Z
-* Docker image: jupyter/datascience-notebook:1533087aaf76
-* Docker image size: 4.31GB
-* Git commit SHA: [1533087aaf76f8eb23603ecb8e322fc0656dcfea](https://github.com/jupyter/docker-stacks/commit/1533087aaf76f8eb23603ecb8e322fc0656dcfea)
-* Git commit message:
+- Build datetime: 2022-07-27T20:50:56Z
+- Docker image: jupyter/datascience-notebook:1533087aaf76
+- Docker image size: 4.31GB
+- Git commit SHA: [1533087aaf76f8eb23603ecb8e322fc0656dcfea](https://github.com/jupyter/docker-stacks/commit/1533087aaf76f8eb23603ecb8e322fc0656dcfea)
+- Git commit message:
 ```
 Add Scala as `--build-arg` (#1757)
 

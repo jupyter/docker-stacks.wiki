@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-07-11T10:19:18Z
-* Docker image: jupyter/base-notebook:67029f17f03c
-* Docker image size: 1.04GB
-* Git commit SHA: [67029f17f03c54b600ec9d1100bfb730cc00fea4](https://github.com/jupyter/docker-stacks/commit/67029f17f03c54b600ec9d1100bfb730cc00fea4)
-* Git commit message:
+- Build datetime: 2023-07-11T10:19:18Z
+- Docker image: jupyter/base-notebook:67029f17f03c
+- Docker image size: 1.04GB
+- Git commit SHA: [67029f17f03c54b600ec9d1100bfb730cc00fea4](https://github.com/jupyter/docker-stacks/commit/67029f17f03c54b600ec9d1100bfb730cc00fea4)
+- Git commit message:
 ```
 Always pull ubuntu:22.04 (#1940)
 ```

@@ -1,8 +1,8 @@
-* Build datetime: 2019-05-05T01:30:24Z
+- Build datetime: 2019-05-05T01:30:24Z
 * DockerHub build code: bk5wdrymgv3jpknrpv2egny
-* Docker image: index.docker.io/jupyter/pyspark-notebook:af17bdf6853a
-* Git commit SHA: [af17bdf6853adea655f6a5df21361fe6ca077e95](https://github.com/jupyter/docker-stacks/commit/af17bdf6853adea655f6a5df21361fe6ca077e95)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/pyspark-notebook:af17bdf6853a
+- Git commit SHA: [af17bdf6853adea655f6a5df21361fe6ca077e95](https://github.com/jupyter/docker-stacks/commit/af17bdf6853adea655f6a5df21361fe6ca077e95)
+- Git commit message:
 ```
 Merge pull request #859 from marcraminv/doc/replace-spark-init-line
 

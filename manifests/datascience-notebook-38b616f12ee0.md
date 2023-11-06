@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-14T13:00:16Z
-* Docker image: jupyter/datascience-notebook:38b616f12ee0
-* Docker image size: 3.99GB
-* Git commit SHA: [38b616f12ee07e3548b37c4bb8088c7c2efc50c6](https://github.com/jupyter/docker-stacks/commit/38b616f12ee07e3548b37c4bb8088c7c2efc50c6)
-* Git commit message:
+- Build datetime: 2021-06-14T13:00:16Z
+- Docker image: jupyter/datascience-notebook:38b616f12ee0
+- Docker image size: 3.99GB
+- Git commit SHA: [38b616f12ee07e3548b37c4bb8088c7c2efc50c6](https://github.com/jupyter/docker-stacks/commit/38b616f12ee07e3548b37c4bb8088c7c2efc50c6)
+- Git commit message:
 ```
 Merge pull request #1328 from mathbunnyru/asalikhov/modern_issue_template
 

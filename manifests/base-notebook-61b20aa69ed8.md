@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-07-04T16:59:52Z
-* Docker image: jupyter/base-notebook:61b20aa69ed8
-* Docker image size: 826MB
-* Git commit SHA: [61b20aa69ed8c726194a9865232ef71924fb47d3](https://github.com/jupyter/docker-stacks/commit/61b20aa69ed8c726194a9865232ef71924fb47d3)
-* Git commit message:
+- Build datetime: 2022-07-04T16:59:52Z
+- Docker image: jupyter/base-notebook:61b20aa69ed8
+- Docker image size: 826MB
+- Git commit SHA: [61b20aa69ed8c726194a9865232ef71924fb47d3](https://github.com/jupyter/docker-stacks/commit/61b20aa69ed8c726194a9865232ef71924fb47d3)
+- Git commit message:
 ```
 Run pytest as a module
 ```

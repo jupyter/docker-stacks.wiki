@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-06-29T05:18:23Z
-* Docker image: jupyter/base-notebook:b07eb7a640bb
-* Docker image size: 948MB
-* Git commit SHA: [b07eb7a640bbfbccffa296a2350b03522a21d1af](https://github.com/jupyter/docker-stacks/commit/b07eb7a640bbfbccffa296a2350b03522a21d1af)
-* Git commit message:
+- Build datetime: 2023-06-29T05:18:23Z
+- Docker image: jupyter/base-notebook:b07eb7a640bb
+- Docker image size: 948MB
+- Git commit SHA: [b07eb7a640bbfbccffa296a2350b03522a21d1af](https://github.com/jupyter/docker-stacks/commit/b07eb7a640bbfbccffa296a2350b03522a21d1af)
+- Git commit message:
 ```
 Add a setup script to install Julia + IJulia (#1927)
 ```

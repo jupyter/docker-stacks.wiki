@@ -1,8 +1,8 @@
-* Build datetime: 2019-03-20T11:20:04Z
+- Build datetime: 2019-03-20T11:20:04Z
 * DockerHub build code: bscoq4rsunruas83yjekhxm
-* Docker image: index.docker.io/jupyter/base-notebook:185a9f74b296
-* Git commit SHA: [185a9f74b2965ba65ef18f46b5d8494fad445439](https://github.com/jupyter/docker-stacks/commit/185a9f74b2965ba65ef18f46b5d8494fad445439)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:185a9f74b296
+- Git commit SHA: [185a9f74b2965ba65ef18f46b5d8494fad445439](https://github.com/jupyter/docker-stacks/commit/185a9f74b2965ba65ef18f46b5d8494fad445439)
+- Git commit message:
 ```
 Merge pull request #833 from javabrett/chown-logging-and-tests
 

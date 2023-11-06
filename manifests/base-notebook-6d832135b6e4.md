@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-19T02:17:18Z
-* Docker image: jupyter/base-notebook:6d832135b6e4
-* Docker image size: 662MB
-* Git commit SHA: [6d832135b6e46d03012d8fbe297e1dec045f4e19](https://github.com/jupyter/docker-stacks/commit/6d832135b6e46d03012d8fbe297e1dec045f4e19)
-* Git commit message:
+- Build datetime: 2021-05-19T02:17:18Z
+- Docker image: jupyter/base-notebook:6d832135b6e4
+- Docker image size: 662MB
+- Git commit SHA: [6d832135b6e46d03012d8fbe297e1dec045f4e19](https://github.com/jupyter/docker-stacks/commit/6d832135b6e46d03012d8fbe297e1dec045f4e19)
+- Git commit message:
 ```
 Merge pull request #1293 from mathbunnyru/asalikhov/remove_unused_file
 

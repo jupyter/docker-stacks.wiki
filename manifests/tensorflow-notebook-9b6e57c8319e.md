@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-08-09T16:58:22Z
-* Docker image: jupyter/tensorflow-notebook:9b6e57c8319e
-* Docker image size: 3.08GB
-* Git commit SHA: [9b6e57c8319e8149005f8246e0bad189f3dfab66](https://github.com/jupyter/docker-stacks/commit/9b6e57c8319e8149005f8246e0bad189f3dfab66)
-* Git commit message:
+- Build datetime: 2021-08-09T16:58:22Z
+- Docker image: jupyter/tensorflow-notebook:9b6e57c8319e
+- Docker image size: 3.08GB
+- Git commit SHA: [9b6e57c8319e8149005f8246e0bad189f3dfab66](https://github.com/jupyter/docker-stacks/commit/9b6e57c8319e8149005f8246e0bad189f3dfab66)
+- Git commit message:
 ```
 Merge pull request #1424 from consideRatio/pr/add-datetagger
 

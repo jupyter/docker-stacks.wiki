@@ -1,8 +1,8 @@
-* Build datetime: 2019-11-09T23:12:40Z
+- Build datetime: 2019-11-09T23:12:40Z
 * DockerHub build code: ban6ejgcd94cesjwms4zk4m
-* Docker image: index.docker.io/jupyter/minimal-notebook:605529603889
-* Git commit SHA: [6055296038897635d91ecc0b07dd85c361d718fc](https://github.com/jupyter/docker-stacks/commit/6055296038897635d91ecc0b07dd85c361d718fc)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/minimal-notebook:605529603889
+- Git commit SHA: [6055296038897635d91ecc0b07dd85c361d718fc](https://github.com/jupyter/docker-stacks/commit/6055296038897635d91ecc0b07dd85c361d718fc)
+- Git commit message:
 ```
 Merge pull request #953 from vadimkerr/patch-1
 

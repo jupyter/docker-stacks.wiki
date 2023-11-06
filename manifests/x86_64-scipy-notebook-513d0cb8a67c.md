@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-05-15T03:28:26Z
-* Docker image: jupyter/scipy-notebook:513d0cb8a67c
-* Docker image size: 3.79GB
-* Git commit SHA: [513d0cb8a67cd1060f60e0d74f90e37187cd952e](https://github.com/jupyter/docker-stacks/commit/513d0cb8a67cd1060f60e0d74f90e37187cd952e)
-* Git commit message:
+- Build datetime: 2023-05-15T03:28:26Z
+- Docker image: jupyter/scipy-notebook:513d0cb8a67c
+- Docker image size: 3.79GB
+- Git commit SHA: [513d0cb8a67cd1060f60e0d74f90e37187cd952e](https://github.com/jupyter/docker-stacks/commit/513d0cb8a67cd1060f60e0d74f90e37187cd952e)
+- Git commit message:
 ```
 Update pre-commit hooks
 ```

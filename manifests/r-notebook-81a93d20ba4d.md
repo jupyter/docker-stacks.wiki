@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-05-01T20:14:13Z
-* Docker image: jupyter/r-notebook:81a93d20ba4d
-* Docker image size: 2.64GB
-* Git commit SHA: [81a93d20ba4d7bb66b0ae9ac6eb5d97d51f212f9](https://github.com/jupyter/docker-stacks/commit/81a93d20ba4d7bb66b0ae9ac6eb5d97d51f212f9)
-* Git commit message:
+- Build datetime: 2022-05-01T20:14:13Z
+- Docker image: jupyter/r-notebook:81a93d20ba4d
+- Docker image size: 2.64GB
+- Git commit SHA: [81a93d20ba4d7bb66b0ae9ac6eb5d97d51f212f9](https://github.com/jupyter/docker-stacks/commit/81a93d20ba4d7bb66b0ae9ac6eb5d97d51f212f9)
+- Git commit message:
 ```
 Merge pull request #1673 from mathbunnyru/asalikhov/modules
 

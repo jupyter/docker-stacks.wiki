@@ -1,8 +1,8 @@
-* Build datetime: 2020-03-11T21:43:29Z
+- Build datetime: 2020-03-11T21:43:29Z
 * DockerHub build code: bvjx54gcevhncklfv6zft
-* Docker image: index.docker.io/jupyter/datascience-notebook:8882c505faa8
-* Git commit SHA: [8882c505faa80e1f4dcfb5bbacdbc618a5e1b8ec](https://github.com/jupyter/docker-stacks/commit/8882c505faa80e1f4dcfb5bbacdbc618a5e1b8ec)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:8882c505faa8
+- Git commit SHA: [8882c505faa80e1f4dcfb5bbacdbc618a5e1b8ec](https://github.com/jupyter/docker-stacks/commit/8882c505faa80e1f4dcfb5bbacdbc618a5e1b8ec)
+- Git commit message:
 ```
 Merge pull request #1039 from mpmdean/master
 

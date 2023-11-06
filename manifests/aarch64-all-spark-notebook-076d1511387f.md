@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-07-25T22:25:00Z
-* Docker image: jupyter/all-spark-notebook:076d1511387f
-* Docker image size: 5.48GB
-* Git commit SHA: [076d1511387fe506f93e8b48a0ebb61ca5693fb8](https://github.com/jupyter/docker-stacks/commit/076d1511387fe506f93e8b48a0ebb61ca5693fb8)
-* Git commit message:
+- Build datetime: 2023-07-25T22:25:00Z
+- Docker image: jupyter/all-spark-notebook:076d1511387f
+- Docker image size: 5.48GB
+- Git commit SHA: [076d1511387fe506f93e8b48a0ebb61ca5693fb8](https://github.com/jupyter/docker-stacks/commit/076d1511387fe506f93e8b48a0ebb61ca5693fb8)
+- Git commit message:
 ```
 Add missing julia images needs
 ```

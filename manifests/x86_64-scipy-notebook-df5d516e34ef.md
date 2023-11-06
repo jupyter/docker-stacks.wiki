@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-06-27T12:09:54Z
-* Docker image: jupyter/scipy-notebook:df5d516e34ef
-* Docker image size: 4.05GB
-* Git commit SHA: [df5d516e34efafc699783008c007cfcc691b164c](https://github.com/jupyter/docker-stacks/commit/df5d516e34efafc699783008c007cfcc691b164c)
-* Git commit message:
+- Build datetime: 2023-06-27T12:09:54Z
+- Docker image: jupyter/scipy-notebook:df5d516e34ef
+- Docker image size: 4.05GB
+- Git commit SHA: [df5d516e34efafc699783008c007cfcc691b164c](https://github.com/jupyter/docker-stacks/commit/df5d516e34efafc699783008c007cfcc691b164c)
+- Git commit message:
 ```
 Pin `pandas` to version 1.5.3 to all spark images (#1925)
 

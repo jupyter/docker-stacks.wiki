@@ -1,8 +1,8 @@
-* Build datetime: 2020-04-23T11:13:49Z
+- Build datetime: 2020-04-23T11:13:49Z
 * DockerHub build code: b4fgbmf3twxfsnabosznfdt
-* Docker image: index.docker.io/jupyter/base-notebook:4e0fdb183911
-* Git commit SHA: [4e0fdb183911368dca53b491fe7d1e260ec5fab5](https://github.com/jupyter/docker-stacks/commit/4e0fdb183911368dca53b491fe7d1e260ec5fab5)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:4e0fdb183911
+- Git commit SHA: [4e0fdb183911368dca53b491fe7d1e260ec5fab5](https://github.com/jupyter/docker-stacks/commit/4e0fdb183911368dca53b491fe7d1e260ec5fab5)
+- Git commit message:
 ```
 Merge pull request #1070 from romainx/image_doc_fix
 

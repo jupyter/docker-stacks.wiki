@@ -1,8 +1,8 @@
-* Build datetime: 2020-12-26T17:10:39Z
-* Docker image: jupyter/base-notebook:d113a601dbb8
-* Docker image size: 640MB
-* Git commit SHA: [d113a601dbb83dca72f0bc73c7e5f223426cc112](https://github.com/jupyter/docker-stacks/commit/d113a601dbb83dca72f0bc73c7e5f223426cc112)
-* Git commit message:
+- Build datetime: 2020-12-26T17:10:39Z
+- Docker image: jupyter/base-notebook:d113a601dbb8
+- Docker image size: 640MB
+- Git commit SHA: [d113a601dbb83dca72f0bc73c7e5f223426cc112](https://github.com/jupyter/docker-stacks/commit/d113a601dbb83dca72f0bc73c7e5f223426cc112)
+- Git commit message:
 ```
 Merge pull request #1198 from romainx/fix_spark_java11
 

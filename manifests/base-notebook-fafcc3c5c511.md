@@ -1,8 +1,8 @@
-* Build datetime: 2019-07-27T14:34:53Z
+- Build datetime: 2019-07-27T14:34:53Z
 * DockerHub build code: bmjcy3jrrjz9j8nhygikxcn
-* Docker image: index.docker.io/jupyter/base-notebook:fafcc3c5c511
-* Git commit SHA: [fafcc3c5c511aabd6cd1b9a2ef22bd720d97b06e](https://github.com/jupyter/docker-stacks/commit/fafcc3c5c511aabd6cd1b9a2ef22bd720d97b06e)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:fafcc3c5c511
+- Git commit SHA: [fafcc3c5c511aabd6cd1b9a2ef22bd720d97b06e](https://github.com/jupyter/docker-stacks/commit/fafcc3c5c511aabd6cd1b9a2ef22bd720d97b06e)
+- Git commit message:
 ```
 Merge pull request #909 from parente/fix-tx-en-haskell
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-06T18:21:09Z
-* Docker image: jupyter/all-spark-notebook:59c973d16bca
-* Docker image size: 4.01GB
-* Git commit SHA: [59c973d16bcaf097800eb3f5541a5c2d874b42ae](https://github.com/jupyter/docker-stacks/commit/59c973d16bcaf097800eb3f5541a5c2d874b42ae)
-* Git commit message:
+- Build datetime: 2021-05-06T18:21:09Z
+- Docker image: jupyter/all-spark-notebook:59c973d16bca
+- Docker image size: 4.01GB
+- Git commit SHA: [59c973d16bcaf097800eb3f5541a5c2d874b42ae](https://github.com/jupyter/docker-stacks/commit/59c973d16bcaf097800eb3f5541a5c2d874b42ae)
+- Git commit message:
 ```
 Merge pull request #1277 from mathbunnyru/asalikhov/fix_markdown
 

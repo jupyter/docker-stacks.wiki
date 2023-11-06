@@ -1,8 +1,8 @@
-* Build datetime: 2020-12-03T22:15:53Z
-* Docker image: jupyter/minimal-notebook:399cbb986c6b
-* Docker image size: 1.49GB
-* Git commit SHA: [399cbb986c6bde361a5755c89a5544f23c2fa814](https://github.com/jupyter/docker-stacks/commit/399cbb986c6bde361a5755c89a5544f23c2fa814)
-* Git commit message:
+- Build datetime: 2020-12-03T22:15:53Z
+- Docker image: jupyter/minimal-notebook:399cbb986c6b
+- Docker image size: 1.49GB
+- Git commit SHA: [399cbb986c6bde361a5755c89a5544f23c2fa814](https://github.com/jupyter/docker-stacks/commit/399cbb986c6bde361a5755c89a5544f23c2fa814)
+- Git commit message:
 ```
 Merge pull request #1194 from romainx/update_2020-12-01
 

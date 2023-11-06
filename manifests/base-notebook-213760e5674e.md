@@ -1,8 +1,8 @@
-* Build datetime: 2019-11-16T22:06:00Z
+- Build datetime: 2019-11-16T22:06:00Z
 * DockerHub build code: bcu3hqy7tarpipcqxnictmq
-* Docker image: index.docker.io/jupyter/base-notebook:213760e5674e
-* Git commit SHA: [213760e5674e11a4cedfdebc392a3a8d263b1425](https://github.com/jupyter/docker-stacks/commit/213760e5674e11a4cedfdebc392a3a8d263b1425)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:213760e5674e
+- Git commit SHA: [213760e5674e11a4cedfdebc392a3a8d263b1425](https://github.com/jupyter/docker-stacks/commit/213760e5674e11a4cedfdebc392a3a8d263b1425)
+- Git commit message:
 ```
 Merge pull request #961 from parente/sudo-recipe
 

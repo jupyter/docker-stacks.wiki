@@ -1,8 +1,8 @@
-* Build datetime: 2019-09-02T01:31:33Z
+- Build datetime: 2019-09-02T01:31:33Z
 * DockerHub build code: bpjuvqnjtwny9utrquq6mnr
-* Docker image: index.docker.io/jupyter/base-notebook:d5d50848a633
-* Git commit SHA: [d5d50848a633bf1875d9de4e8b1c339181b2073f](https://github.com/jupyter/docker-stacks/commit/d5d50848a633bf1875d9de4e8b1c339181b2073f)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:d5d50848a633
+- Git commit SHA: [d5d50848a633bf1875d9de4e8b1c339181b2073f](https://github.com/jupyter/docker-stacks/commit/d5d50848a633bf1875d9de4e8b1c339181b2073f)
+- Git commit message:
 ```
 Merge pull request #930 from arnavs/master
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-04T14:40:50Z
-* Docker image: jupyter/base-notebook:28817a61f490
-* Docker image size: 668MB
-* Git commit SHA: [28817a61f490d97fcad71fb2a9f72355611ba6f5](https://github.com/jupyter/docker-stacks/commit/28817a61f490d97fcad71fb2a9f72355611ba6f5)
-* Git commit message:
+- Build datetime: 2021-05-04T14:40:50Z
+- Docker image: jupyter/base-notebook:28817a61f490
+- Docker image size: 668MB
+- Git commit SHA: [28817a61f490d97fcad71fb2a9f72355611ba6f5](https://github.com/jupyter/docker-stacks/commit/28817a61f490d97fcad71fb2a9f72355611ba6f5)
+- Git commit message:
 ```
 Merge pull request #1285 from jakob-keller/jupyterhub_1.4.0
 

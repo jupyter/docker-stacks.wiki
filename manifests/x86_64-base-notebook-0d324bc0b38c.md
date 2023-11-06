@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-01-24T07:26:15Z
-* Docker image: jupyter/base-notebook:0d324bc0b38c
-* Docker image size: 978MB
-* Git commit SHA: [0d324bc0b38ccd9feac269d521abcf6476324e42](https://github.com/jupyter/docker-stacks/commit/0d324bc0b38ccd9feac269d521abcf6476324e42)
-* Git commit message:
+- Build datetime: 2023-01-24T07:26:15Z
+- Docker image: jupyter/base-notebook:0d324bc0b38c
+- Docker image size: 978MB
+- Git commit SHA: [0d324bc0b38ccd9feac269d521abcf6476324e42](https://github.com/jupyter/docker-stacks/commit/0d324bc0b38ccd9feac269d521abcf6476324e42)
+- Git commit message:
 ```
 Parameterize healthcheck by internal port (#1859)
 

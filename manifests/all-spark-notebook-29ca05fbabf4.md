@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-04T05:32:12Z
-* Docker image: jupyter/all-spark-notebook:29ca05fbabf4
-* Docker image size: 3.99GB
-* Git commit SHA: [29ca05fbabf4ff3c5d7831a7cbe8c11c0c55fd9d](https://github.com/jupyter/docker-stacks/commit/29ca05fbabf4ff3c5d7831a7cbe8c11c0c55fd9d)
-* Git commit message:
+- Build datetime: 2021-05-04T05:32:12Z
+- Docker image: jupyter/all-spark-notebook:29ca05fbabf4
+- Docker image size: 3.99GB
+- Git commit SHA: [29ca05fbabf4ff3c5d7831a7cbe8c11c0c55fd9d](https://github.com/jupyter/docker-stacks/commit/29ca05fbabf4ff3c5d7831a7cbe8c11c0c55fd9d)
+- Git commit message:
 ```
 Merge pull request #1284 from mathbunnyru/asalikhov/add_missing_comma_wiki
 

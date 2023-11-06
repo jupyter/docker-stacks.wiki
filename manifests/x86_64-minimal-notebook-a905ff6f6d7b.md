@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-01-09T03:14:47Z
-* Docker image: jupyter/minimal-notebook:a905ff6f6d7b
-* Docker image size: 1.47GB
-* Git commit SHA: [a905ff6f6d7b5e89e75ba603c9b4802a15b7d88f](https://github.com/jupyter/docker-stacks/commit/a905ff6f6d7b5e89e75ba603c9b4802a15b7d88f)
-* Git commit message:
+- Build datetime: 2023-01-09T03:14:47Z
+- Docker image: jupyter/minimal-notebook:a905ff6f6d7b
+- Docker image size: 1.47GB
+- Git commit SHA: [a905ff6f6d7b5e89e75ba603c9b4802a15b7d88f](https://github.com/jupyter/docker-stacks/commit/a905ff6f6d7b5e89e75ba603c9b4802a15b7d88f)
+- Git commit message:
 ```
 Check healthcheck in all jupyter applications (#1854)
 

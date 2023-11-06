@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-08T18:47:22Z
+- Build datetime: 2020-02-08T18:47:22Z
 * DockerHub build code: bnpwlqfpr5c9qjrt8ix4zu7
-* Docker image: index.docker.io/jupyter/pyspark-notebook:d2c9b7ad84e2
-* Git commit SHA: [d2c9b7ad84e2c942e5c41b0bbe79db67797bfea7](https://github.com/jupyter/docker-stacks/commit/d2c9b7ad84e2c942e5c41b0bbe79db67797bfea7)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/pyspark-notebook:d2c9b7ad84e2
+- Git commit SHA: [d2c9b7ad84e2c942e5c41b0bbe79db67797bfea7](https://github.com/jupyter/docker-stacks/commit/d2c9b7ad84e2c942e5c41b0bbe79db67797bfea7)
+- Git commit message:
 ```
 Merge pull request #998 from Nosferican/docker-hub-tags
 

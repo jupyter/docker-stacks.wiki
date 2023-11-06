@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-16T04:19:01Z
+- Build datetime: 2020-02-16T04:19:01Z
 * DockerHub build code: bbphsphdgp6brieq72lz4en
-* Docker image: index.docker.io/jupyter/base-notebook:89711dba753f
-* Git commit SHA: [89711dba753f5e47c011df903a304018bbed6af5](https://github.com/jupyter/docker-stacks/commit/89711dba753f5e47c011df903a304018bbed6af5)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:89711dba753f
+- Git commit SHA: [89711dba753f5e47c011df903a304018bbed6af5](https://github.com/jupyter/docker-stacks/commit/89711dba753f5e47c011df903a304018bbed6af5)
+- Git commit message:
 ```
 Merge pull request #1001 from guoquan/patch-2
 

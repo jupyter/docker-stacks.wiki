@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-10-17T04:30:29Z
-* Docker image: jupyter/datascience-notebook:a061d10bc9c2
-* Docker image size: 4.24GB
-* Git commit SHA: [a061d10bc9c2b87728a83aace5f116108ee00be9](https://github.com/jupyter/docker-stacks/commit/a061d10bc9c2b87728a83aace5f116108ee00be9)
-* Git commit message:
+- Build datetime: 2022-10-17T04:30:29Z
+- Docker image: jupyter/datascience-notebook:a061d10bc9c2
+- Docker image size: 4.24GB
+- Git commit SHA: [a061d10bc9c2b87728a83aace5f116108ee00be9](https://github.com/jupyter/docker-stacks/commit/a061d10bc9c2b87728a83aace5f116108ee00be9)
+- Git commit message:
 ```
 Document how to enable pandas.read_clipboard() (#1801)
 ```

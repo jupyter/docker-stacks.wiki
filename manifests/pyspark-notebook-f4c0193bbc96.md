@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-12T09:24:34Z
-* Docker image: jupyter/pyspark-notebook:f4c0193bbc96
-* Docker image size: 3.4GB
-* Git commit SHA: [f4c0193bbc96705b2afc7881f2865bc430f42031](https://github.com/jupyter/docker-stacks/commit/f4c0193bbc96705b2afc7881f2865bc430f42031)
-* Git commit message:
+- Build datetime: 2021-05-12T09:24:34Z
+- Docker image: jupyter/pyspark-notebook:f4c0193bbc96
+- Docker image size: 3.4GB
+- Git commit SHA: [f4c0193bbc96705b2afc7881f2865bc430f42031](https://github.com/jupyter/docker-stacks/commit/f4c0193bbc96705b2afc7881f2865bc430f42031)
+- Git commit message:
 ```
 Merge pull request #1292 from mathbunnyru/asalikhov/css_json_yaml_style
 

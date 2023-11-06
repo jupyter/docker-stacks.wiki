@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-07-26T19:13:31Z
-* Docker image: jupyter/pyspark-notebook:b9f6ce795cfc
-* Docker image size: 3.17GB
-* Git commit SHA: [b9f6ce795cfc0f033eff27fdec8fe0ec2ab1413c](https://github.com/jupyter/docker-stacks/commit/b9f6ce795cfc0f033eff27fdec8fe0ec2ab1413c)
-* Git commit message:
+- Build datetime: 2021-07-26T19:13:31Z
+- Docker image: jupyter/pyspark-notebook:b9f6ce795cfc
+- Docker image size: 3.17GB
+- Git commit SHA: [b9f6ce795cfc0f033eff27fdec8fe0ec2ab1413c](https://github.com/jupyter/docker-stacks/commit/b9f6ce795cfc0f033eff27fdec8fe0ec2ab1413c)
+- Git commit message:
 ```
 Up viniforge 4.10.3-3 (#1417)
 ```

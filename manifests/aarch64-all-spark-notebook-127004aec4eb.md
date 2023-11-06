@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-07-04T17:46:57Z
-* Docker image: jupyter/all-spark-notebook:127004aec4eb
-* Docker image size: 5.46GB
-* Git commit SHA: [127004aec4eb4c5675576544dd85589a5c042772](https://github.com/jupyter/docker-stacks/commit/127004aec4eb4c5675576544dd85589a5c042772)
-* Git commit message:
+- Build datetime: 2023-07-04T17:46:57Z
+- Docker image: jupyter/all-spark-notebook:127004aec4eb
+- Docker image size: 5.46GB
+- Git commit SHA: [127004aec4eb4c5675576544dd85589a5c042772](https://github.com/jupyter/docker-stacks/commit/127004aec4eb4c5675576544dd85589a5c042772)
+- Git commit message:
 ```
 Add an example of adding a new image
 ```

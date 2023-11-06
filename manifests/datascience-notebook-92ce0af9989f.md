@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-11-16T18:51:41Z
-* Docker image: jupyter/datascience-notebook:92ce0af9989f
-* Docker image size: 4.14GB
-* Git commit SHA: [92ce0af9989fb5ca8997f744c0718ba20dc70cd8](https://github.com/jupyter/docker-stacks/commit/92ce0af9989fb5ca8997f744c0718ba20dc70cd8)
-* Git commit message:
+- Build datetime: 2021-11-16T18:51:41Z
+- Docker image: jupyter/datascience-notebook:92ce0af9989f
+- Docker image size: 4.14GB
+- Git commit SHA: [92ce0af9989fb5ca8997f744c0718ba20dc70cd8](https://github.com/jupyter/docker-stacks/commit/92ce0af9989fb5ca8997f744c0718ba20dc70cd8)
+- Git commit message:
 ```
 Merge pull request #1535 from mathbunnyru/asalikhov/workflow_dispatch
 

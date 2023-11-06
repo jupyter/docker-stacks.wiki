@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-01-30T04:03:27Z
-* Docker image: jupyter/all-spark-notebook:1ffe43816ba9
-* Docker image size: 4.69GB
-* Git commit SHA: [1ffe43816ba93015b0837327e9cfca36cce389a0](https://github.com/jupyter/docker-stacks/commit/1ffe43816ba93015b0837327e9cfca36cce389a0)
-* Git commit message:
+- Build datetime: 2023-01-30T04:03:27Z
+- Docker image: jupyter/all-spark-notebook:1ffe43816ba9
+- Docker image size: 4.69GB
+- Git commit SHA: [1ffe43816ba93015b0837327e9cfca36cce389a0](https://github.com/jupyter/docker-stacks/commit/1ffe43816ba93015b0837327e9cfca36cce389a0)
+- Git commit message:
 ```
 Update isort
 ```

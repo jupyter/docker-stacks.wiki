@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-27T21:26:16Z
+- Build datetime: 2020-02-27T21:26:16Z
 * DockerHub build code: bq8kjgtuuw5spajvucq94lo
-* Docker image: index.docker.io/jupyter/r-notebook:0ce64578df46
-* Git commit SHA: [0ce64578df467c58c989581a61c12ccc56725c1e](https://github.com/jupyter/docker-stacks/commit/0ce64578df467c58c989581a61c12ccc56725c1e)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/r-notebook:0ce64578df46
+- Git commit SHA: [0ce64578df467c58c989581a61c12ccc56725c1e](https://github.com/jupyter/docker-stacks/commit/0ce64578df467c58c989581a61c12ccc56725c1e)
+- Git commit message:
 ```
 Merge pull request #1021 from romainx/channel_priority
 

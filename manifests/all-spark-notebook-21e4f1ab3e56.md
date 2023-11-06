@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-02-04T11:10:26Z
-* Docker image: jupyter/all-spark-notebook:21e4f1ab3e56
-* Docker image size: 4.63GB
-* Git commit SHA: [21e4f1ab3e563b75e0f40b8d789225daf3919d51](https://github.com/jupyter/docker-stacks/commit/21e4f1ab3e563b75e0f40b8d789225daf3919d51)
-* Git commit message:
+- Build datetime: 2022-02-04T11:10:26Z
+- Docker image: jupyter/all-spark-notebook:21e4f1ab3e56
+- Docker image size: 4.63GB
+- Git commit SHA: [21e4f1ab3e563b75e0f40b8d789225daf3919d51](https://github.com/jupyter/docker-stacks/commit/21e4f1ab3e563b75e0f40b8d789225daf3919d51)
+- Git commit message:
 ```
 Revert "Remove mamba pin for aarch64"
 

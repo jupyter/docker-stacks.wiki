@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-07-25T20:19:17Z
-* Docker image: jupyter/base-notebook:076d1511387f
-* Docker image size: 962MB
-* Git commit SHA: [076d1511387fe506f93e8b48a0ebb61ca5693fb8](https://github.com/jupyter/docker-stacks/commit/076d1511387fe506f93e8b48a0ebb61ca5693fb8)
-* Git commit message:
+- Build datetime: 2023-07-25T20:19:17Z
+- Docker image: jupyter/base-notebook:076d1511387f
+- Docker image size: 962MB
+- Git commit SHA: [076d1511387fe506f93e8b48a0ebb61ca5693fb8](https://github.com/jupyter/docker-stacks/commit/076d1511387fe506f93e8b48a0ebb61ca5693fb8)
+- Git commit message:
 ```
 Add missing julia images needs
 ```

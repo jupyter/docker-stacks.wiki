@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-09T22:27:34Z
+- Build datetime: 2020-02-09T22:27:34Z
 * DockerHub build code: bbttepcqhftlzhw6nc2vwiu
-* Docker image: index.docker.io/jupyter/r-notebook:1c8073a927aa
-* Git commit SHA: [1c8073a927aa69f4f1f7a9fd2b7a761f7736370f](https://github.com/jupyter/docker-stacks/commit/1c8073a927aa69f4f1f7a9fd2b7a761f7736370f)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/r-notebook:1c8073a927aa
+- Git commit SHA: [1c8073a927aa69f4f1f7a9fd2b7a761f7736370f](https://github.com/jupyter/docker-stacks/commit/1c8073a927aa69f4f1f7a9fd2b7a761f7736370f)
+- Git commit message:
 ```
 Merge pull request #1005 from jupyter/translations_index-po--master_pt_BR
 

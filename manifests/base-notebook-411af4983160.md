@@ -1,8 +1,8 @@
-* Build datetime: 2020-01-21T14:30:08Z
+- Build datetime: 2020-01-21T14:30:08Z
 * DockerHub build code: bikouvbhuxm7wcohjmhat69
-* Docker image: index.docker.io/jupyter/base-notebook:411af4983160
-* Git commit SHA: [411af4983160c126adda51158b6499a7028eb8f6](https://github.com/jupyter/docker-stacks/commit/411af4983160c126adda51158b6499a7028eb8f6)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:411af4983160
+- Git commit SHA: [411af4983160c126adda51158b6499a7028eb8f6](https://github.com/jupyter/docker-stacks/commit/411af4983160c126adda51158b6499a7028eb8f6)
+- Git commit message:
 ```
 Merge pull request #986 from consideRatio/maintenance-bump-of-ubuntu
 

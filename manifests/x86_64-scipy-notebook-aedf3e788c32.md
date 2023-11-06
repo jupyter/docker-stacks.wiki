@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-07-26T08:59:32Z
-* Docker image: jupyter/scipy-notebook:aedf3e788c32
-* Docker image size: 4.07GB
-* Git commit SHA: [aedf3e788c32671c80abab22d53a4942039f8caf](https://github.com/jupyter/docker-stacks/commit/aedf3e788c32671c80abab22d53a4942039f8caf)
-* Git commit message:
+- Build datetime: 2023-07-26T08:59:32Z
+- Docker image: jupyter/scipy-notebook:aedf3e788c32
+- Docker image size: 4.07GB
+- Git commit SHA: [aedf3e788c32671c80abab22d53a4942039f8caf](https://github.com/jupyter/docker-stacks/commit/aedf3e788c32671c80abab22d53a4942039f8caf)
+- Git commit message:
 ```
 Remove jupyter_notebook_config.py (#1945)
 

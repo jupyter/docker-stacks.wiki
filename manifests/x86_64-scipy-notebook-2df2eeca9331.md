@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-07-03T13:47:37Z
-* Docker image: jupyter/scipy-notebook:2df2eeca9331
-* Docker image size: 4.05GB
-* Git commit SHA: [2df2eeca933121d6153d9dd299c6d879a52f184f](https://github.com/jupyter/docker-stacks/commit/2df2eeca933121d6153d9dd299c6d879a52f184f)
-* Git commit message:
+- Build datetime: 2023-07-03T13:47:37Z
+- Docker image: jupyter/scipy-notebook:2df2eeca9331
+- Docker image size: 4.05GB
+- Git commit SHA: [2df2eeca933121d6153d9dd299c6d879a52f184f](https://github.com/jupyter/docker-stacks/commit/2df2eeca933121d6153d9dd299c6d879a52f184f)
+- Git commit message:
 ```
 Compress images to improve download/upload speed (#1932)
 ```

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-04-03T03:24:33Z
-* Docker image: jupyter/r-notebook:c77245e2acbc
-* Docker image size: 2.66GB
-* Git commit SHA: [c77245e2acbced7585a59986fa2237dc6dd39091](https://github.com/jupyter/docker-stacks/commit/c77245e2acbced7585a59986fa2237dc6dd39091)
-* Git commit message:
+- Build datetime: 2023-04-03T03:24:33Z
+- Docker image: jupyter/r-notebook:c77245e2acbc
+- Docker image size: 2.66GB
+- Git commit SHA: [c77245e2acbced7585a59986fa2237dc6dd39091](https://github.com/jupyter/docker-stacks/commit/c77245e2acbced7585a59986fa2237dc6dd39091)
+- Git commit message:
 ```
 Add more info about `jovyan`
 ```

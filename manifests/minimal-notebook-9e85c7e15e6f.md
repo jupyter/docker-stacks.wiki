@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-10-16T20:57:45Z
-* Docker image: jupyter/minimal-notebook:9e85c7e15e6f
-* Docker image size: 1.37GB
-* Git commit SHA: [9e85c7e15e6f60381221cdad9ebe3aabb9035a8a](https://github.com/jupyter/docker-stacks/commit/9e85c7e15e6f60381221cdad9ebe3aabb9035a8a)
-* Git commit message:
+- Build datetime: 2021-10-16T20:57:45Z
+- Docker image: jupyter/minimal-notebook:9e85c7e15e6f
+- Docker image size: 1.37GB
+- Git commit SHA: [9e85c7e15e6f60381221cdad9ebe3aabb9035a8a](https://github.com/jupyter/docker-stacks/commit/9e85c7e15e6f60381221cdad9ebe3aabb9035a8a)
+- Git commit message:
 ```
 Merge pull request #1486 from mathbunnyru/asalikhov/fix_mamba_search
 

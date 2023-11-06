@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-07-05T14:55:31Z
-* Docker image: jupyter/base-notebook:39582f7099f4
-* Docker image size: 1.04GB
-* Git commit SHA: [39582f7099f439832235d81af4282f6fea8fe87a](https://github.com/jupyter/docker-stacks/commit/39582f7099f439832235d81af4282f6fea8fe87a)
-* Git commit message:
+- Build datetime: 2023-07-05T14:55:31Z
+- Docker image: jupyter/base-notebook:39582f7099f4
+- Docker image size: 1.04GB
+- Git commit SHA: [39582f7099f439832235d81af4282f6fea8fe87a](https://github.com/jupyter/docker-stacks/commit/39582f7099f439832235d81af4282f6fea8fe87a)
+- Git commit message:
 ```
 Install Pluto.jl and jupyter-pluto-proxy (#1929)
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-05-09T19:45:19Z
-* Docker image: jupyter/datascience-notebook:7abd8a6877f3
-* Docker image size: 4.42GB
-* Git commit SHA: [7abd8a6877f37b5924229cfd93bc0c432777f733](https://github.com/jupyter/docker-stacks/commit/7abd8a6877f37b5924229cfd93bc0c432777f733)
-* Git commit message:
+- Build datetime: 2022-05-09T19:45:19Z
+- Docker image: jupyter/datascience-notebook:7abd8a6877f3
+- Docker image size: 4.42GB
+- Git commit SHA: [7abd8a6877f37b5924229cfd93bc0c432777f733](https://github.com/jupyter/docker-stacks/commit/7abd8a6877f37b5924229cfd93bc0c432777f733)
+- Git commit message:
 ```
 Merge pull request #1699 from jupyter/dependabot/github_actions/docker/setup-buildx-action-2
 

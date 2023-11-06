@@ -1,8 +1,8 @@
-* Build datetime: 2020-03-14T00:39:28Z
+- Build datetime: 2020-03-14T00:39:28Z
 * DockerHub build code: bywsp5nwgfou3jfypmfvask
-* Docker image: index.docker.io/jupyter/tensorflow-notebook:4609df0afbf3
-* Git commit SHA: [4609df0afbf33a7ee05057a78b9858bc5aa4cc6a](https://github.com/jupyter/docker-stacks/commit/4609df0afbf33a7ee05057a78b9858bc5aa4cc6a)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/tensorflow-notebook:4609df0afbf3
+- Git commit SHA: [4609df0afbf33a7ee05057a78b9858bc5aa4cc6a](https://github.com/jupyter/docker-stacks/commit/4609df0afbf33a7ee05057a78b9858bc5aa4cc6a)
+- Git commit message:
 ```
 Merge pull request #1042 from twalcari/patch-2
 

@@ -1,8 +1,8 @@
-* Build datetime: 2019-05-09T11:56:48Z
+- Build datetime: 2019-05-09T11:56:48Z
 * DockerHub build code: b5gtezqyftygmyt7zekoebf
-* Docker image: index.docker.io/jupyter/base-notebook:4d7dd95017ed
-* Git commit SHA: [4d7dd95017edde59e13d695c218b7ecd9da0ca21](https://github.com/jupyter/docker-stacks/commit/4d7dd95017edde59e13d695c218b7ecd9da0ca21)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:4d7dd95017ed
+- Git commit SHA: [4d7dd95017edde59e13d695c218b7ecd9da0ca21](https://github.com/jupyter/docker-stacks/commit/4d7dd95017edde59e13d695c218b7ecd9da0ca21)
+- Git commit message:
 ```
 Merge pull request #867 from echowhisky/issue-861
 

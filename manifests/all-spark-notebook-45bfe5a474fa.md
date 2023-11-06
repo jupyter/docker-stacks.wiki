@@ -1,8 +1,8 @@
-* Build datetime: 2020-10-21T07:50:39Z
-* Docker image: jupyter/all-spark-notebook:45bfe5a474fa
-* Docker image size: 4.06GB
-* Git commit SHA: [45bfe5a474fad30f63fd12f8f2d6f16cd4543e72](https://github.com/jupyter/docker-stacks/commit/45bfe5a474fad30f63fd12f8f2d6f16cd4543e72)
-* Git commit message:
+- Build datetime: 2020-10-21T07:50:39Z
+- Docker image: jupyter/all-spark-notebook:45bfe5a474fa
+- Docker image size: 4.06GB
+- Git commit SHA: [45bfe5a474fad30f63fd12f8f2d6f16cd4543e72](https://github.com/jupyter/docker-stacks/commit/45bfe5a474fad30f63fd12f8f2d6f16cd4543e72)
+- Git commit message:
 ```
 Merge pull request #1181 from romainx/update_2020-11-20
 

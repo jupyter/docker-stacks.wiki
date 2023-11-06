@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-07-19T18:12:21Z
-* Docker image: jupyter/minimal-notebook:d39fb37995ce
-* Docker image size: 1.39GB
-* Git commit SHA: [d39fb37995ce909374e08a8d9762d58e83816bf8](https://github.com/jupyter/docker-stacks/commit/d39fb37995ce909374e08a8d9762d58e83816bf8)
-* Git commit message:
+- Build datetime: 2021-07-19T18:12:21Z
+- Docker image: jupyter/minimal-notebook:d39fb37995ce
+- Docker image size: 1.39GB
+- Git commit SHA: [d39fb37995ce909374e08a8d9762d58e83816bf8](https://github.com/jupyter/docker-stacks/commit/d39fb37995ce909374e08a8d9762d58e83816bf8)
+- Git commit message:
 ```
 Merge pull request #1414 from jupyter/dependabot/github_actions/docker/setup-buildx-action-1.5.1
 

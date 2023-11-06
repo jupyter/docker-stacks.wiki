@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-02-17T18:41:45Z
-* Docker image: jupyter/minimal-notebook:9ff295e5aeb6
-* Docker image size: 1.47GB
-* Git commit SHA: [9ff295e5aeb6a88aaa8e9054fc718b9a21c92fa5](https://github.com/jupyter/docker-stacks/commit/9ff295e5aeb6a88aaa8e9054fc718b9a21c92fa5)
-* Git commit message:
+- Build datetime: 2022-02-17T18:41:45Z
+- Docker image: jupyter/minimal-notebook:9ff295e5aeb6
+- Docker image size: 1.47GB
+- Git commit SHA: [9ff295e5aeb6a88aaa8e9054fc718b9a21c92fa5](https://github.com/jupyter/docker-stacks/commit/9ff295e5aeb6a88aaa8e9054fc718b9a21c92fa5)
+- Git commit message:
 ```
 Merge pull request #1633 from jupyter/dependabot/github_actions/docker/login-action-1.13.0
 

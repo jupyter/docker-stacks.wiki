@@ -1,8 +1,8 @@
-* Build datetime: 2019-08-11T01:39:36Z
+- Build datetime: 2019-08-11T01:39:36Z
 * DockerHub build code: bb65klwaswmjfzteuvvyeau
-* Docker image: index.docker.io/jupyter/pyspark-notebook:2ce7c06a61a1
-* Git commit SHA: [2ce7c06a61a1efc8d3d88bdd9ea718ee645ea78d](https://github.com/jupyter/docker-stacks/commit/2ce7c06a61a1efc8d3d88bdd9ea718ee645ea78d)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/pyspark-notebook:2ce7c06a61a1
+- Git commit SHA: [2ce7c06a61a1efc8d3d88bdd9ea718ee645ea78d](https://github.com/jupyter/docker-stacks/commit/2ce7c06a61a1efc8d3d88bdd9ea718ee645ea78d)
+- Git commit message:
 ```
 Merge pull request #920 from rkdarst/sort-installs
 

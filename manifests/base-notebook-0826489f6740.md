@@ -1,8 +1,8 @@
-* Build datetime: 2019-11-09T20:47:18Z
+- Build datetime: 2019-11-09T20:47:18Z
 * DockerHub build code: byjwkxxbbgyggbp4ncam9r5
-* Docker image: index.docker.io/jupyter/base-notebook:0826489f6740
-* Git commit SHA: [0826489f67407c63098ebaf020cfc8e210345c6b](https://github.com/jupyter/docker-stacks/commit/0826489f67407c63098ebaf020cfc8e210345c6b)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:0826489f6740
+- Git commit SHA: [0826489f67407c63098ebaf020cfc8e210345c6b](https://github.com/jupyter/docker-stacks/commit/0826489f67407c63098ebaf020cfc8e210345c6b)
+- Git commit message:
 ```
 Merge pull request #938 from edurenye/conda-4-7-12
 

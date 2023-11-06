@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-08-13T14:54:14Z
-* Docker image: jupyter/pyspark-notebook:4f74f9a934b3
-* Docker image size: 4.52GB
-* Git commit SHA: [4f74f9a934b3fbaa17f99a49a3d67f1d5e3bedd0](https://github.com/jupyter/docker-stacks/commit/4f74f9a934b3fbaa17f99a49a3d67f1d5e3bedd0)
-* Git commit message:
+- Build datetime: 2023-08-13T14:54:14Z
+- Docker image: jupyter/pyspark-notebook:4f74f9a934b3
+- Docker image size: 4.52GB
+- Git commit SHA: [4f74f9a934b3fbaa17f99a49a3d67f1d5e3bedd0](https://github.com/jupyter/docker-stacks/commit/4f74f9a934b3fbaa17f99a49a3d67f1d5e3bedd0)
+- Git commit message:
 ```
 Fix typo
 ```

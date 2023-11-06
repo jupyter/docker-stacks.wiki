@@ -1,8 +1,8 @@
-* Build datetime: 2020-05-21T03:41:01Z
+- Build datetime: 2020-05-21T03:41:01Z
 * DockerHub build code: bndpw6zgv6kzlhwe5jbhmex
-* Docker image: index.docker.io/jupyter/scipy-notebook:c76996e26e48
-* Git commit SHA: [c76996e26e48ab51848bc9aed709b18ed56827a8](https://github.com/jupyter/docker-stacks/commit/c76996e26e48ab51848bc9aed709b18ed56827a8)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/scipy-notebook:c76996e26e48
+- Git commit SHA: [c76996e26e48ab51848bc9aed709b18ed56827a8](https://github.com/jupyter/docker-stacks/commit/c76996e26e48ab51848bc9aed709b18ed56827a8)
+- Git commit message:
 ```
 Merge pull request #1082 from mathbunnyru/asalikhov/del_tensorflow_pip_cache
 

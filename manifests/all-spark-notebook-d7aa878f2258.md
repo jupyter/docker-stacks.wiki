@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-09-03T10:40:09Z
-* Docker image: jupyter/all-spark-notebook:d7aa878f2258
-* Docker image size: 4.05GB
-* Git commit SHA: [d7aa878f2258f676d4a1987a5674dde22b2bf47d](https://github.com/jupyter/docker-stacks/commit/d7aa878f2258f676d4a1987a5674dde22b2bf47d)
-* Git commit message:
+- Build datetime: 2021-09-03T10:40:09Z
+- Docker image: jupyter/all-spark-notebook:d7aa878f2258
+- Docker image size: 4.05GB
+- Git commit SHA: [d7aa878f2258f676d4a1987a5674dde22b2bf47d](https://github.com/jupyter/docker-stacks/commit/d7aa878f2258f676d4a1987a5674dde22b2bf47d)
+- Git commit message:
 ```
 Merge pull request #1454 from mathbunnyru/asalikhov/fix_r_installation
 

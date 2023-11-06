@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-19T11:56:35Z
+- Build datetime: 2020-02-19T11:56:35Z
 * DockerHub build code: bguu2fgtlxjc7umscyyimq8
-* Docker image: index.docker.io/jupyter/minimal-notebook:63d0df23b673
-* Git commit SHA: [63d0df23b673f57a622ff78d29e8660e32d08850](https://github.com/jupyter/docker-stacks/commit/63d0df23b673f57a622ff78d29e8660e32d08850)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/minimal-notebook:63d0df23b673
+- Git commit SHA: [63d0df23b673f57a622ff78d29e8660e32d08850](https://github.com/jupyter/docker-stacks/commit/63d0df23b673f57a622ff78d29e8660e32d08850)
+- Git commit message:
 ```
 Merge pull request #1013 from romainx/pandoc
 

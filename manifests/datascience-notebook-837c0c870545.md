@@ -1,8 +1,8 @@
-* Build datetime: 2021-01-27T06:42:17Z
-* Docker image: jupyter/datascience-notebook:837c0c870545
-* Docker image size: 3.91GB
-* Git commit SHA: [837c0c870545738382b6be0819addc4ba34d95e9](https://github.com/jupyter/docker-stacks/commit/837c0c870545738382b6be0819addc4ba34d95e9)
-* Git commit message:
+- Build datetime: 2021-01-27T06:42:17Z
+- Docker image: jupyter/datascience-notebook:837c0c870545
+- Docker image size: 3.91GB
+- Git commit SHA: [837c0c870545738382b6be0819addc4ba34d95e9](https://github.com/jupyter/docker-stacks/commit/837c0c870545738382b6be0819addc4ba34d95e9)
+- Git commit message:
 ```
 Merge pull request #1222 from romainx/feat-1207-2
 

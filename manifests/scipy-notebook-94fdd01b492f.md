@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-28T02:49:09Z
+- Build datetime: 2020-02-28T02:49:09Z
 * DockerHub build code: b5ge23eepk5qffvmykikszg
-* Docker image: index.docker.io/jupyter/scipy-notebook:94fdd01b492f
-* Git commit SHA: [94fdd01b492f80dc0faa0f3576007932b76882de](https://github.com/jupyter/docker-stacks/commit/94fdd01b492f80dc0faa0f3576007932b76882de)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/scipy-notebook:94fdd01b492f
+- Git commit SHA: [94fdd01b492f80dc0faa0f3576007932b76882de](https://github.com/jupyter/docker-stacks/commit/94fdd01b492f80dc0faa0f3576007932b76882de)
+- Git commit message:
 ```
 [ci skip] Update en source strings (build: 1536.1)
 

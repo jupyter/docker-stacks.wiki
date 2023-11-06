@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-02-06T13:29:17Z
-* Docker image: jupyter/r-notebook:e9f59816c14b
-* Docker image size: 2.62GB
-* Git commit SHA: [e9f59816c14b34c7ad0472fd07cf449da2423b71](https://github.com/jupyter/docker-stacks/commit/e9f59816c14b34c7ad0472fd07cf449da2423b71)
-* Git commit message:
+- Build datetime: 2022-02-06T13:29:17Z
+- Docker image: jupyter/r-notebook:e9f59816c14b
+- Docker image size: 2.62GB
+- Git commit SHA: [e9f59816c14b34c7ad0472fd07cf449da2423b71](https://github.com/jupyter/docker-stacks/commit/e9f59816c14b34c7ad0472fd07cf449da2423b71)
+- Git commit message:
 ```
 Merge pull request #1608 from mathbunnyru/asalikhov/fail_on_docs_warnings
 

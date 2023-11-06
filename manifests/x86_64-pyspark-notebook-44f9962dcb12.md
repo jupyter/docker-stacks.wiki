@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-08-25T08:08:21Z
-* Docker image: jupyter/pyspark-notebook:44f9962dcb12
-* Docker image size: 4.79GB
-* Git commit SHA: [44f9962dcb12025cf08a02d88afe645b7e03d460](https://github.com/jupyter/docker-stacks/commit/44f9962dcb12025cf08a02d88afe645b7e03d460)
-* Git commit message:
+- Build datetime: 2023-08-25T08:08:21Z
+- Docker image: jupyter/pyspark-notebook:44f9962dcb12
+- Docker image size: 4.79GB
+- Git commit SHA: [44f9962dcb12025cf08a02d88afe645b7e03d460](https://github.com/jupyter/docker-stacks/commit/44f9962dcb12025cf08a02d88afe645b7e03d460)
+- Git commit message:
 ```
 Specify /bin/bash shell in useradd (#1980)
 ```

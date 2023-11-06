@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-05-05T13:40:46Z
-* Docker image: jupyter/r-notebook:d8ebb0d1d552
-* Docker image size: 2.65GB
-* Git commit SHA: [d8ebb0d1d55253ed87af6e59ec5546299ad76469](https://github.com/jupyter/docker-stacks/commit/d8ebb0d1d55253ed87af6e59ec5546299ad76469)
-* Git commit message:
+- Build datetime: 2022-05-05T13:40:46Z
+- Docker image: jupyter/r-notebook:d8ebb0d1d552
+- Docker image size: 2.65GB
+- Git commit SHA: [d8ebb0d1d55253ed87af6e59ec5546299ad76469](https://github.com/jupyter/docker-stacks/commit/d8ebb0d1d55253ed87af6e59ec5546299ad76469)
+- Git commit message:
 ```
 Merge pull request #1693 from jupyter/dependabot/github_actions/docker/setup-buildx-action-1.7.0
 

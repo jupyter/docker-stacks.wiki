@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-07-17T11:54:52Z
-* Docker image: jupyter/pyspark-notebook:9b3c3b183ae1
-* Docker image size: 3.79GB
-* Git commit SHA: [9b3c3b183ae1852391b94a6af9a8967f474d38ae](https://github.com/jupyter/docker-stacks/commit/9b3c3b183ae1852391b94a6af9a8967f474d38ae)
-* Git commit message:
+- Build datetime: 2022-07-17T11:54:52Z
+- Docker image: jupyter/pyspark-notebook:9b3c3b183ae1
+- Docker image size: 3.79GB
+- Git commit SHA: [9b3c3b183ae1852391b94a6af9a8967f474d38ae](https://github.com/jupyter/docker-stacks/commit/9b3c3b183ae1852391b94a6af9a8967f474d38ae)
+- Git commit message:
 ```
 Merge pull request #1750 from mathbunnyru/asalikhov/reduce_timeouts
 

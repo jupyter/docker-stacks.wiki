@@ -1,8 +1,8 @@
-* Build datetime: 2019-11-09T21:53:01Z
+- Build datetime: 2019-11-09T21:53:01Z
 * DockerHub build code: byrqsryvjibazezhutiqgxm
-* Docker image: index.docker.io/jupyter/base-notebook:fe64133b9c39
-* Git commit SHA: [fe64133b9c39fe0de9bac4aa036232fcdd143ffb](https://github.com/jupyter/docker-stacks/commit/fe64133b9c39fe0de9bac4aa036232fcdd143ffb)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:fe64133b9c39
+- Git commit SHA: [fe64133b9c39fe0de9bac4aa036232fcdd143ffb](https://github.com/jupyter/docker-stacks/commit/fe64133b9c39fe0de9bac4aa036232fcdd143ffb)
+- Git commit message:
 ```
 Merge pull request #940 from ilveroluca/dont_upgrade
 

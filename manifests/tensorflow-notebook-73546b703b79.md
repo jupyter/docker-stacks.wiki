@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-29T12:53:55Z
-* Docker image: jupyter/tensorflow-notebook:73546b703b79
-* Docker image size: 3.06GB
-* Git commit SHA: [73546b703b79a07c44b0f173dbc1602e586d015d](https://github.com/jupyter/docker-stacks/commit/73546b703b79a07c44b0f173dbc1602e586d015d)
-* Git commit message:
+- Build datetime: 2021-06-29T12:53:55Z
+- Docker image: jupyter/tensorflow-notebook:73546b703b79
+- Docker image size: 3.06GB
+- Git commit SHA: [73546b703b79a07c44b0f173dbc1602e586d015d](https://github.com/jupyter/docker-stacks/commit/73546b703b79a07c44b0f173dbc1602e586d015d)
+- Git commit message:
 ```
 Merge pull request #1393 from mathbunnyru/asalikhov/remove_microbadge
 

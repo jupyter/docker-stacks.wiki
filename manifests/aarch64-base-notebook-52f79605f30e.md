@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-10-21T00:34:37Z
-* Docker image: `quay.io/jupyter/base-notebook:52f79605f30e`
-* Docker image size: 977MB
-* Git commit SHA: [52f79605f30e126e610ea8fa8032e517e1a4a419](https://github.com/jupyter/docker-stacks/commit/52f79605f30e126e610ea8fa8032e517e1a4a419)
-* Git commit message:
+- Build datetime: 2023-10-21T00:34:37Z
+- Docker image: `quay.io/jupyter/base-notebook:52f79605f30e`
+- Docker image size: 977MB
+- Git commit SHA: [52f79605f30e126e610ea8fa8032e517e1a4a419](https://github.com/jupyter/docker-stacks/commit/52f79605f30e126e610ea8fa8032e517e1a4a419)
+- Git commit message:
 ```
 Update example date
 ```

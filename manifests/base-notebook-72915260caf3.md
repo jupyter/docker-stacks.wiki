@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-12T10:15:28Z
-* Docker image: jupyter/base-notebook:72915260caf3
-* Docker image size: 671MB
-* Git commit SHA: [72915260caf3e85dd8efcc2521b65699a545e791](https://github.com/jupyter/docker-stacks/commit/72915260caf3e85dd8efcc2521b65699a545e791)
-* Git commit message:
+- Build datetime: 2021-06-12T10:15:28Z
+- Docker image: jupyter/base-notebook:72915260caf3
+- Docker image size: 671MB
+- Git commit SHA: [72915260caf3e85dd8efcc2521b65699a545e791](https://github.com/jupyter/docker-stacks/commit/72915260caf3e85dd8efcc2521b65699a545e791)
+- Git commit message:
 ```
 Merge pull request #1351 from mathbunnyru/asalikhov/use_mamba
 

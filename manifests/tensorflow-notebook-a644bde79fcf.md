@@ -1,8 +1,8 @@
-* Build datetime: 2020-03-16T20:45:28Z
+- Build datetime: 2020-03-16T20:45:28Z
 * DockerHub build code: bpc8pzp2lz7glqx3lmz8dhn
-* Docker image: index.docker.io/jupyter/tensorflow-notebook:a644bde79fcf
-* Git commit SHA: [a644bde79fcf481f3a04652413761d1480f664ee](https://github.com/jupyter/docker-stacks/commit/a644bde79fcf481f3a04652413761d1480f664ee)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/tensorflow-notebook:a644bde79fcf
+- Git commit SHA: [a644bde79fcf481f3a04652413761d1480f664ee](https://github.com/jupyter/docker-stacks/commit/a644bde79fcf481f3a04652413761d1480f664ee)
+- Git commit message:
 ```
 Merge pull request #1044 from mpmdean/master
 

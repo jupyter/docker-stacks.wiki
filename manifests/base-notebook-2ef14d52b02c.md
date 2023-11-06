@@ -1,9 +1,9 @@
-* Build datetime: 2020-07-12T19:42:44Z
+- Build datetime: 2020-07-12T19:42:44Z
 * DockerHub build code: b4byksdfuffvprssndsbshj
-* Docker image: index.docker.io/jupyter/base-notebook:2ef14d52b02c
-* Docker image size: 
-* Git commit SHA: [2ef14d52b02c8d811d8af3a0e855b7ce6add0aa9](https://github.com/jupyter/docker-stacks/commit/2ef14d52b02c8d811d8af3a0e855b7ce6add0aa9)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:2ef14d52b02c
+- Docker image size: 
+- Git commit SHA: [2ef14d52b02c8d811d8af3a0e855b7ce6add0aa9](https://github.com/jupyter/docker-stacks/commit/2ef14d52b02c8d811d8af3a0e855b7ce6add0aa9)
+- Git commit message:
 ```
 Merge pull request #1122 from HarryWeppner/no-such-user
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-08-28T03:49:39Z
-* Docker image: jupyter/tensorflow-notebook:c7ce00b9fda9
-* Docker image size: 5.71GB
-* Git commit SHA: [c7ce00b9fda91915468dc3ed668f6247ea7ab8a4](https://github.com/jupyter/docker-stacks/commit/c7ce00b9fda91915468dc3ed668f6247ea7ab8a4)
-* Git commit message:
+- Build datetime: 2023-08-28T03:49:39Z
+- Docker image: jupyter/tensorflow-notebook:c7ce00b9fda9
+- Docker image size: 5.71GB
+- Git commit SHA: [c7ce00b9fda91915468dc3ed668f6247ea7ab8a4](https://github.com/jupyter/docker-stacks/commit/c7ce00b9fda91915468dc3ed668f6247ea7ab8a4)
+- Git commit message:
 ```
 Add info about pyspark recipe
 ```

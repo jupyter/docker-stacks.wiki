@@ -1,8 +1,8 @@
-* Build datetime: 2019-08-08T19:42:50Z
+- Build datetime: 2019-08-08T19:42:50Z
 * DockerHub build code: bvy4bs7se9qfh7dqqzugesm
-* Docker image: index.docker.io/jupyter/scipy-notebook:66c99628f4b8
-* Git commit SHA: [66c99628f4b81810b681d07d68828b91a8b82bf8](https://github.com/jupyter/docker-stacks/commit/66c99628f4b81810b681d07d68828b91a8b82bf8)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/scipy-notebook:66c99628f4b8
+- Git commit SHA: [66c99628f4b81810b681d07d68828b91a8b82bf8](https://github.com/jupyter/docker-stacks/commit/66c99628f4b81810b681d07d68828b91a8b82bf8)
+- Git commit message:
 ```
 Merge pull request #916 from arnavs/master
 

@@ -1,8 +1,8 @@
-* Build datetime: 2020-05-25T19:10:31Z
+- Build datetime: 2020-05-25T19:10:31Z
 * DockerHub build code: b6np4rn2qpa6pszzounqh8y
-* Docker image: index.docker.io/jupyter/tensorflow-notebook:dc57157d6316
-* Git commit SHA: [dc57157d63163eca120183f51d06d19927a095e8](https://github.com/jupyter/docker-stacks/commit/dc57157d63163eca120183f51d06d19927a095e8)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/tensorflow-notebook:dc57157d6316
+- Git commit SHA: [dc57157d63163eca120183f51d06d19927a095e8](https://github.com/jupyter/docker-stacks/commit/dc57157d63163eca120183f51d06d19927a095e8)
+- Git commit message:
 ```
 Merge pull request #1088 from oskrdt/ppc64le
 

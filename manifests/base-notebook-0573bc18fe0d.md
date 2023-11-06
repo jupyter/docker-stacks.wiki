@@ -1,8 +1,8 @@
-* Build datetime: 2020-01-20T04:48:32Z
+- Build datetime: 2020-01-20T04:48:32Z
 * DockerHub build code: bkgjzpsabxxztpsnjaqt7pe
-* Docker image: index.docker.io/jupyter/base-notebook:0573bc18fe0d
-* Git commit SHA: [0573bc18fe0dba8a12d41558b00f338fa34b6e05](https://github.com/jupyter/docker-stacks/commit/0573bc18fe0dba8a12d41558b00f338fa34b6e05)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:0573bc18fe0d
+- Git commit SHA: [0573bc18fe0dba8a12d41558b00f338fa34b6e05](https://github.com/jupyter/docker-stacks/commit/0573bc18fe0dba8a12d41558b00f338fa34b6e05)
+- Git commit message:
 ```
 Merge pull request #982 from flixr/update-dask
 

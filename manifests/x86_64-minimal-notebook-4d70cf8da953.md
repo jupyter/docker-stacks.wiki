@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-05-30T12:06:41Z
-* Docker image: jupyter/minimal-notebook:4d70cf8da953
-* Docker image size: 1.47GB
-* Git commit SHA: [4d70cf8da953fafd3be2fb77dce4aa9a01f76e58](https://github.com/jupyter/docker-stacks/commit/4d70cf8da953fafd3be2fb77dce4aa9a01f76e58)
-* Git commit message:
+- Build datetime: 2023-05-30T12:06:41Z
+- Docker image: jupyter/minimal-notebook:4d70cf8da953
+- Docker image size: 1.47GB
+- Git commit SHA: [4d70cf8da953fafd3be2fb77dce4aa9a01f76e58](https://github.com/jupyter/docker-stacks/commit/4d70cf8da953fafd3be2fb77dce4aa9a01f76e58)
+- Git commit message:
 ```
 Revert "Temporarily pin flatbuffers version (#1907)"
 

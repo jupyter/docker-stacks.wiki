@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-23T20:02:37Z
-* Docker image: jupyter/scipy-notebook:40eea14955b7
-* Docker image size: 2.64GB
-* Git commit SHA: [40eea14955b747537e25be6a4413d61a017663bc](https://github.com/jupyter/docker-stacks/commit/40eea14955b747537e25be6a4413d61a017663bc)
-* Git commit message:
+- Build datetime: 2021-05-23T20:02:37Z
+- Docker image: jupyter/scipy-notebook:40eea14955b7
+- Docker image size: 2.64GB
+- Git commit SHA: [40eea14955b747537e25be6a4413d61a017663bc](https://github.com/jupyter/docker-stacks/commit/40eea14955b747537e25be6a4413d61a017663bc)
+- Git commit message:
 ```
 Merge pull request #1326 from mathbunnyru/asalikhov/fix_docs
 

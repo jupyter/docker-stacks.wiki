@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-08-25T11:37:07Z
-* Docker image: jupyter/pyspark-notebook:044762949b61
-* Docker image size: 3.18GB
-* Git commit SHA: [044762949b6161f01074ca1c06308816c32aed3e](https://github.com/jupyter/docker-stacks/commit/044762949b6161f01074ca1c06308816c32aed3e)
-* Git commit message:
+- Build datetime: 2021-08-25T11:37:07Z
+- Docker image: jupyter/pyspark-notebook:044762949b61
+- Docker image size: 3.18GB
+- Git commit SHA: [044762949b6161f01074ca1c06308816c32aed3e](https://github.com/jupyter/docker-stacks/commit/044762949b6161f01074ca1c06308816c32aed3e)
+- Git commit message:
 ```
 Merge pull request #1441 from mathbunnyru/asalikhov/use_mamba_everywhere
 

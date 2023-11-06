@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-08-20T15:08:26Z
-* Docker image: jupyter/docker-stacks-foundation:cf9a8b662458
-* Docker image size: 350MB
-* Git commit SHA: [cf9a8b6624588b5e1f5955aacaecabf61be061c7](https://github.com/jupyter/docker-stacks/commit/cf9a8b6624588b5e1f5955aacaecabf61be061c7)
-* Git commit message:
+- Build datetime: 2023-08-20T15:08:26Z
+- Docker image: jupyter/docker-stacks-foundation:cf9a8b662458
+- Docker image size: 350MB
+- Git commit SHA: [cf9a8b6624588b5e1f5955aacaecabf61be061c7](https://github.com/jupyter/docker-stacks/commit/cf9a8b6624588b5e1f5955aacaecabf61be061c7)
+- Git commit message:
 ```
 Small improvements to startup hooks (#1976)
 

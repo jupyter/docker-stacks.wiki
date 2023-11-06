@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-12-15T09:45:34Z
-* Docker image: jupyter/base-notebook:b7bdec6b1134
-* Docker image size: 837MB
-* Git commit SHA: [b7bdec6b11343801c7a91927abae3ead2770d910](https://github.com/jupyter/docker-stacks/commit/b7bdec6b11343801c7a91927abae3ead2770d910)
-* Git commit message:
+- Build datetime: 2022-12-15T09:45:34Z
+- Docker image: jupyter/base-notebook:b7bdec6b1134
+- Docker image size: 837MB
+- Git commit SHA: [b7bdec6b11343801c7a91927abae3ead2770d910](https://github.com/jupyter/docker-stacks/commit/b7bdec6b11343801c7a91927abae3ead2770d910)
+- Git commit message:
 ```
 Update workflow descriptions
 ```

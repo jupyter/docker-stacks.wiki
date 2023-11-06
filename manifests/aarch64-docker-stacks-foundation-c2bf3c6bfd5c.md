@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-08-24T11:50:17Z
-* Docker image: jupyter/docker-stacks-foundation:c2bf3c6bfd5c
-* Docker image size: 350MB
-* Git commit SHA: [c2bf3c6bfd5ca26b1ef069d7d8d8722101cb1006](https://github.com/jupyter/docker-stacks/commit/c2bf3c6bfd5ca26b1ef069d7d8d8722101cb1006)
-* Git commit message:
+- Build datetime: 2023-08-24T11:50:17Z
+- Docker image: jupyter/docker-stacks-foundation:c2bf3c6bfd5c
+- Docker image size: 350MB
+- Git commit SHA: [c2bf3c6bfd5ca26b1ef069d7d8d8722101cb1006](https://github.com/jupyter/docker-stacks/commit/c2bf3c6bfd5ca26b1ef069d7d8d8722101cb1006)
+- Git commit message:
 ```
 Revert "Temporarily disable tests using conda --json output"
 

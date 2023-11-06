@@ -1,8 +1,8 @@
-* Build datetime: 2020-03-16T21:16:08Z
+- Build datetime: 2020-03-16T21:16:08Z
 * DockerHub build code: b5tpdnqy3bummbt36cbhjwn
-* Docker image: index.docker.io/jupyter/all-spark-notebook:a644bde79fcf
-* Git commit SHA: [a644bde79fcf481f3a04652413761d1480f664ee](https://github.com/jupyter/docker-stacks/commit/a644bde79fcf481f3a04652413761d1480f664ee)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/all-spark-notebook:a644bde79fcf
+- Git commit SHA: [a644bde79fcf481f3a04652413761d1480f664ee](https://github.com/jupyter/docker-stacks/commit/a644bde79fcf481f3a04652413761d1480f664ee)
+- Git commit message:
 ```
 Merge pull request #1044 from mpmdean/master
 

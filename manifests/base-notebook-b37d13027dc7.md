@@ -1,8 +1,8 @@
-* Build datetime: 2019-09-02T01:46:06Z
+- Build datetime: 2019-09-02T01:46:06Z
 * DockerHub build code: bouhvyc6nyviqfhxssdy88j
-* Docker image: index.docker.io/jupyter/base-notebook:b37d13027dc7
-* Git commit SHA: [b37d13027dc7d188baab7fca77165fdb279f6c7b](https://github.com/jupyter/docker-stacks/commit/b37d13027dc7d188baab7fca77165fdb279f6c7b)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:b37d13027dc7
+- Git commit SHA: [b37d13027dc7d188baab7fca77165fdb279f6c7b](https://github.com/jupyter/docker-stacks/commit/b37d13027dc7d188baab7fca77165fdb279f6c7b)
+- Git commit message:
 ```
 Merge pull request #926 from sharpTrick/patch-1
 

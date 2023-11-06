@@ -1,8 +1,8 @@
-* Build datetime: 2019-07-16T15:11:44Z
+- Build datetime: 2019-07-16T15:11:44Z
 * DockerHub build code: bgkgsnph7veqmyihhzgs3w7
-* Docker image: index.docker.io/jupyter/base-notebook:7a3e968dd212
-* Git commit SHA: [7a3e968dd21268c4b7a6746458ac34e5c3fc17b9](https://github.com/jupyter/docker-stacks/commit/7a3e968dd21268c4b7a6746458ac34e5c3fc17b9)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:7a3e968dd212
+- Git commit SHA: [7a3e968dd21268c4b7a6746458ac34e5c3fc17b9](https://github.com/jupyter/docker-stacks/commit/7a3e968dd21268c4b7a6746458ac34e5c3fc17b9)
+- Git commit message:
 ```
 Merge pull request #890 from ttimbers/r-notebook-patch
 

@@ -1,8 +1,8 @@
-* Build datetime: 2019-07-16T12:44:45Z
+- Build datetime: 2019-07-16T12:44:45Z
 * DockerHub build code: bnnhzxfqmhydhh5byglhrrr
-* Docker image: index.docker.io/jupyter/base-notebook:f298609f78da
-* Git commit SHA: [f298609f78da68ff32501ee78865cf1d6b9c74ec](https://github.com/jupyter/docker-stacks/commit/f298609f78da68ff32501ee78865cf1d6b9c74ec)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:f298609f78da
+- Git commit SHA: [f298609f78da68ff32501ee78865cf1d6b9c74ec](https://github.com/jupyter/docker-stacks/commit/f298609f78da68ff32501ee78865cf1d6b9c74ec)
+- Git commit message:
 ```
 Merge pull request #901 from jamesdbrock/jupyterlab_bokeh-1.0.0
 

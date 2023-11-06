@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-09-21T08:04:35Z
-* Docker image: jupyter/r-notebook:f9ee71b53a91
-* Docker image size: 2.55GB
-* Git commit SHA: [f9ee71b53a9153a73296097e912072d992ee49bd](https://github.com/jupyter/docker-stacks/commit/f9ee71b53a9153a73296097e912072d992ee49bd)
-* Git commit message:
+- Build datetime: 2022-09-21T08:04:35Z
+- Docker image: jupyter/r-notebook:f9ee71b53a91
+- Docker image size: 2.55GB
+- Git commit SHA: [f9ee71b53a9153a73296097e912072d992ee49bd](https://github.com/jupyter/docker-stacks/commit/f9ee71b53a9153a73296097e912072d992ee49bd)
+- Git commit message:
 ```
 Try to restart docker before pulling images
 ```

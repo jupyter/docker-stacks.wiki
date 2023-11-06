@@ -1,8 +1,8 @@
-* Build datetime: 2021-01-28T17:11:01Z
-* Docker image: jupyter/datascience-notebook:5cb007f03275
-* Docker image size: 3.91GB
-* Git commit SHA: [5cb007f032755b61eb6b3c6d4581a5260ba6b8e5](https://github.com/jupyter/docker-stacks/commit/5cb007f032755b61eb6b3c6d4581a5260ba6b8e5)
-* Git commit message:
+- Build datetime: 2021-01-28T17:11:01Z
+- Docker image: jupyter/datascience-notebook:5cb007f03275
+- Docker image size: 3.91GB
+- Git commit SHA: [5cb007f032755b61eb6b3c6d4581a5260ba6b8e5](https://github.com/jupyter/docker-stacks/commit/5cb007f032755b61eb6b3c6d4581a5260ba6b8e5)
+- Git commit message:
 ```
 Merge pull request #1225 from romainx/iss-1215-1
 

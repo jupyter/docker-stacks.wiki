@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-01T14:34:33Z
-* Docker image: jupyter/r-notebook:4063ff87e997
-* Docker image size: 2.5GB
-* Git commit SHA: [4063ff87e997f9da7d709190afa3384138f0b939](https://github.com/jupyter/docker-stacks/commit/4063ff87e997f9da7d709190afa3384138f0b939)
-* Git commit message:
+- Build datetime: 2021-06-01T14:34:33Z
+- Docker image: jupyter/r-notebook:4063ff87e997
+- Docker image size: 2.5GB
+- Git commit SHA: [4063ff87e997f9da7d709190afa3384138f0b939](https://github.com/jupyter/docker-stacks/commit/4063ff87e997f9da7d709190afa3384138f0b939)
+- Git commit message:
 ```
 Merge pull request #1346 from mathbunnyru/asalikhov/use_login_action
 

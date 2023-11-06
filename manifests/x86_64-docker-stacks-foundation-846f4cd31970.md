@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-06-26T03:18:07Z
-* Docker image: jupyter/docker-stacks-foundation:846f4cd31970
-* Docker image size: 390MB
-* Git commit SHA: [846f4cd3197051ba4963fabc4b7561e70043266e](https://github.com/jupyter/docker-stacks/commit/846f4cd3197051ba4963fabc4b7561e70043266e)
-* Git commit message:
+- Build datetime: 2023-06-26T03:18:07Z
+- Docker image: jupyter/docker-stacks-foundation:846f4cd31970
+- Docker image size: 390MB
+- Git commit SHA: [846f4cd3197051ba4963fabc4b7561e70043266e](https://github.com/jupyter/docker-stacks/commit/846f4cd3197051ba4963fabc4b7561e70043266e)
+- Git commit message:
 ```
 Upgrade `Apache Spark` to 3.4.1 (#1922)
 

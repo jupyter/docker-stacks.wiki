@@ -1,8 +1,8 @@
-* Build datetime: 2019-08-04T01:44:23Z
+- Build datetime: 2019-08-04T01:44:23Z
 * DockerHub build code: bchbfyunnbndjv2g3kk28cf
-* Docker image: index.docker.io/jupyter/base-notebook:58169ec3cfd3
-* Git commit SHA: [58169ec3cfd3966456b2cdf566ff0c6ff2f56042](https://github.com/jupyter/docker-stacks/commit/58169ec3cfd3966456b2cdf566ff0c6ff2f56042)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:58169ec3cfd3
+- Git commit SHA: [58169ec3cfd3966456b2cdf566ff0c6ff2f56042](https://github.com/jupyter/docker-stacks/commit/58169ec3cfd3966456b2cdf566ff0c6ff2f56042)
+- Git commit message:
 ```
 Merge pull request #918 from rkdarst/scipy-version-updates
 

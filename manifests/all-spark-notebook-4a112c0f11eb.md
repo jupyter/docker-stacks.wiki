@@ -1,8 +1,8 @@
-* Build datetime: 2020-10-05T05:08:38Z
-* Docker image: jupyter/all-spark-notebook:4a112c0f11eb
-* Docker image size: 3.91GB
-* Git commit SHA: [4a112c0f11eb0b0c0349752fe30753bb39790f8e](https://github.com/jupyter/docker-stacks/commit/4a112c0f11eb0b0c0349752fe30753bb39790f8e)
-* Git commit message:
+- Build datetime: 2020-10-05T05:08:38Z
+- Docker image: jupyter/all-spark-notebook:4a112c0f11eb
+- Docker image size: 3.91GB
+- Git commit SHA: [4a112c0f11eb0b0c0349752fe30753bb39790f8e](https://github.com/jupyter/docker-stacks/commit/4a112c0f11eb0b0c0349752fe30753bb39790f8e)
+- Git commit message:
 ```
 Merge pull request #1172 from romainx/nano-tiny
 

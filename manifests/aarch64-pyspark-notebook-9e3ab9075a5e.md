@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-06-12T03:48:27Z
-* Docker image: jupyter/pyspark-notebook:9e3ab9075a5e
-* Docker image size: 4.36GB
-* Git commit SHA: [9e3ab9075a5e8de49de9b46b810d5d3a016980c2](https://github.com/jupyter/docker-stacks/commit/9e3ab9075a5e8de49de9b46b810d5d3a016980c2)
-* Git commit message:
+- Build datetime: 2023-06-12T03:48:27Z
+- Docker image: jupyter/pyspark-notebook:9e3ab9075a5e
+- Docker image size: 4.36GB
+- Git commit SHA: [9e3ab9075a5e8de49de9b46b810d5d3a016980c2](https://github.com/jupyter/docker-stacks/commit/9e3ab9075a5e8de49de9b46b810d5d3a016980c2)
+- Git commit message:
 ```
 Add local_sparklyr test (#1916)
 ```

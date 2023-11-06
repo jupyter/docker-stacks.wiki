@@ -1,8 +1,8 @@
-* Build datetime: 2020-05-05T01:56:22Z
+- Build datetime: 2020-05-05T01:56:22Z
 * DockerHub build code: bct3x2kb5g6vxgwcvlbacqs
-* Docker image: index.docker.io/jupyter/base-notebook:3b1f4f5e6cc1
-* Git commit SHA: [3b1f4f5e6cc1fd81a14bd57e805fbb25daa3063c](https://github.com/jupyter/docker-stacks/commit/3b1f4f5e6cc1fd81a14bd57e805fbb25daa3063c)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:3b1f4f5e6cc1
+- Git commit SHA: [3b1f4f5e6cc1fd81a14bd57e805fbb25daa3063c](https://github.com/jupyter/docker-stacks/commit/3b1f4f5e6cc1fd81a14bd57e805fbb25daa3063c)
+- Git commit message:
 ```
 Merge pull request #1065 from carstenpohllhind/regexp-centos-friendly
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-07-11T04:42:28Z
-* Docker image: jupyter/all-spark-notebook:18b10e7f732d
-* Docker image size: 4.4GB
-* Git commit SHA: [18b10e7f732d041f464202c1c024970cea6098f6](https://github.com/jupyter/docker-stacks/commit/18b10e7f732d041f464202c1c024970cea6098f6)
-* Git commit message:
+- Build datetime: 2022-07-11T04:42:28Z
+- Docker image: jupyter/all-spark-notebook:18b10e7f732d
+- Docker image size: 4.4GB
+- Git commit SHA: [18b10e7f732d041f464202c1c024970cea6098f6](https://github.com/jupyter/docker-stacks/commit/18b10e7f732d041f464202c1c024970cea6098f6)
+- Git commit message:
 ```
 Update conda->mamba in binder
 ```

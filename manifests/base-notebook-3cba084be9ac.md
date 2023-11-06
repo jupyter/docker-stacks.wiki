@@ -1,8 +1,8 @@
-* Build datetime: 2020-04-19T15:47:51Z
+- Build datetime: 2020-04-19T15:47:51Z
 * DockerHub build code: bpq6djlcg4jfsbqug5dnrid
-* Docker image: index.docker.io/jupyter/base-notebook:3cba084be9ac
-* Git commit SHA: [3cba084be9acbd74fc856fa1149c0457bb9c6e89](https://github.com/jupyter/docker-stacks/commit/3cba084be9acbd74fc856fa1149c0457bb9c6e89)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:3cba084be9ac
+- Git commit SHA: [3cba084be9acbd74fc856fa1149c0457bb9c6e89](https://github.com/jupyter/docker-stacks/commit/3cba084be9acbd74fc856fa1149c0457bb9c6e89)
+- Git commit message:
 ```
 Merge pull request #1061 from romainx/recipes_fix
 

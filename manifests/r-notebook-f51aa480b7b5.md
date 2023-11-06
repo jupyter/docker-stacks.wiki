@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-01-12T14:37:15Z
-* Docker image: jupyter/r-notebook:f51aa480b7b5
-* Docker image size: 2.54GB
-* Git commit SHA: [f51aa480b7b58cd582dae755545263db804f4179](https://github.com/jupyter/docker-stacks/commit/f51aa480b7b58cd582dae755545263db804f4179)
-* Git commit message:
+- Build datetime: 2022-01-12T14:37:15Z
+- Docker image: jupyter/r-notebook:f51aa480b7b5
+- Docker image size: 2.54GB
+- Git commit SHA: [f51aa480b7b58cd582dae755545263db804f4179](https://github.com/jupyter/docker-stacks/commit/f51aa480b7b58cd582dae755545263db804f4179)
+- Git commit message:
 ```
 Merge pull request #1568 from mathbunnyru/asalikhov/simplify_requirements
 

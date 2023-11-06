@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-28T09:29:29Z
-* Docker image: jupyter/scipy-notebook:1f5dd3140791
-* Docker image size: 2.52GB
-* Git commit SHA: [1f5dd31407912feb4a1205acd95a27fa5701934a](https://github.com/jupyter/docker-stacks/commit/1f5dd31407912feb4a1205acd95a27fa5701934a)
-* Git commit message:
+- Build datetime: 2021-06-28T09:29:29Z
+- Docker image: jupyter/scipy-notebook:1f5dd3140791
+- Docker image size: 2.52GB
+- Git commit SHA: [1f5dd31407912feb4a1205acd95a27fa5701934a](https://github.com/jupyter/docker-stacks/commit/1f5dd31407912feb4a1205acd95a27fa5701934a)
+- Git commit message:
 ```
 Merge pull request #1391 from mathbunnyru/asalikhov/pin_docker_action_tag
 

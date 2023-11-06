@@ -1,8 +1,8 @@
-* Build datetime: 2021-04-17T07:56:33Z
-* Docker image: jupyter/datascience-notebook:e28c630dfc4f
-* Docker image size: 3.93GB
-* Git commit SHA: [e28c630dfc4f556461de946a2a9a6b48ec13405b](https://github.com/jupyter/docker-stacks/commit/e28c630dfc4f556461de946a2a9a6b48ec13405b)
-* Git commit message:
+- Build datetime: 2021-04-17T07:56:33Z
+- Docker image: jupyter/datascience-notebook:e28c630dfc4f
+- Docker image size: 3.93GB
+- Git commit SHA: [e28c630dfc4f556461de946a2a9a6b48ec13405b](https://github.com/jupyter/docker-stacks/commit/e28c630dfc4f556461de946a2a9a6b48ec13405b)
+- Git commit message:
 ```
 Merge pull request #1267 from alexander-manley/patch-1
 

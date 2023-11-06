@@ -1,8 +1,8 @@
-* Build datetime: 2020-08-26T19:44:15Z
-* Docker image: jupyter/all-spark-notebook:6d42503c684f
-* Docker image size: 3.88GB
-* Git commit SHA: [6d42503c684f3de9b17ce92a6b0c952ef2d1ecd8](https://github.com/jupyter/docker-stacks/commit/6d42503c684f3de9b17ce92a6b0c952ef2d1ecd8)
-* Git commit message:
+- Build datetime: 2020-08-26T19:44:15Z
+- Docker image: jupyter/all-spark-notebook:6d42503c684f
+- Docker image size: 3.88GB
+- Git commit SHA: [6d42503c684f3de9b17ce92a6b0c952ef2d1ecd8](https://github.com/jupyter/docker-stacks/commit/6d42503c684f3de9b17ce92a6b0c952ef2d1ecd8)
+- Git commit message:
 ```
 Merge pull request #1152 from jgwerner/fix/update-start-gid
 

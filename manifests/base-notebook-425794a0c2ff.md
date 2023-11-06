@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-11-10T14:28:48Z
-* Docker image: jupyter/base-notebook:425794a0c2ff
-* Docker image size: 676MB
-* Git commit SHA: [425794a0c2ffb0553a8c21e8eb97fbe94680c0ee](https://github.com/jupyter/docker-stacks/commit/425794a0c2ffb0553a8c21e8eb97fbe94680c0ee)
-* Git commit message:
+- Build datetime: 2021-11-10T14:28:48Z
+- Docker image: jupyter/base-notebook:425794a0c2ff
+- Docker image size: 676MB
+- Git commit SHA: [425794a0c2ffb0553a8c21e8eb97fbe94680c0ee](https://github.com/jupyter/docker-stacks/commit/425794a0c2ffb0553a8c21e8eb97fbe94680c0ee)
+- Git commit message:
 ```
 Merge pull request #1521 from maresb/quick-fix-uid
 

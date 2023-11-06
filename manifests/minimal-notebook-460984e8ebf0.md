@@ -1,8 +1,8 @@
-* Build datetime: 2020-03-05T12:50:38Z
+- Build datetime: 2020-03-05T12:50:38Z
 * DockerHub build code: bztubacsfdmdgk4wvytynqf
-* Docker image: index.docker.io/jupyter/minimal-notebook:460984e8ebf0
-* Git commit SHA: [460984e8ebf088f524324fdcffe28f7162c48bd6](https://github.com/jupyter/docker-stacks/commit/460984e8ebf088f524324fdcffe28f7162c48bd6)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/minimal-notebook:460984e8ebf0
+- Git commit SHA: [460984e8ebf088f524324fdcffe28f7162c48bd6](https://github.com/jupyter/docker-stacks/commit/460984e8ebf088f524324fdcffe28f7162c48bd6)
+- Git commit message:
 ```
 [ci skip] Update en source strings (build: 1558.1)
 

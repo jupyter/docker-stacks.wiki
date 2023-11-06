@@ -1,8 +1,8 @@
-* Build datetime: 2020-11-29T19:34:25Z
-* Docker image: jupyter/r-notebook:5cfa60996e84
-* Docker image size: 2.6GB
-* Git commit SHA: [5cfa60996e84d85f7b062ce9886ef66e2e470725](https://github.com/jupyter/docker-stacks/commit/5cfa60996e84d85f7b062ce9886ef66e2e470725)
-* Git commit message:
+- Build datetime: 2020-11-29T19:34:25Z
+- Docker image: jupyter/r-notebook:5cfa60996e84
+- Docker image size: 2.6GB
+- Git commit SHA: [5cfa60996e84d85f7b062ce9886ef66e2e470725](https://github.com/jupyter/docker-stacks/commit/5cfa60996e84d85f7b062ce9886ef66e2e470725)
+- Git commit message:
 ```
 Merge pull request #1192 from romainx/feat_spark_install
 

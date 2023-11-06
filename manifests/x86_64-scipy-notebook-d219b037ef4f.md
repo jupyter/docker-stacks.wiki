@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-11-01T09:49:48Z
-* Docker image: jupyter/scipy-notebook:d219b037ef4f
-* Docker image size: 3.03GB
-* Git commit SHA: [d219b037ef4f884f2227b20c4791c902ee4b70a9](https://github.com/jupyter/docker-stacks/commit/d219b037ef4f884f2227b20c4791c902ee4b70a9)
-* Git commit message:
+- Build datetime: 2022-11-01T09:49:48Z
+- Docker image: jupyter/scipy-notebook:d219b037ef4f
+- Docker image size: 3.03GB
+- Git commit SHA: [d219b037ef4f884f2227b20c4791c902ee4b70a9](https://github.com/jupyter/docker-stacks/commit/d219b037ef4f884f2227b20c4791c902ee4b70a9)
+- Git commit message:
 ```
 Show tags for third-party github actions (#1821)
 ```

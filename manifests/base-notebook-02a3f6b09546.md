@@ -1,8 +1,8 @@
-* Build datetime: 2019-05-06T03:50:28Z
+- Build datetime: 2019-05-06T03:50:28Z
 * DockerHub build code: bxfqksnesdjfksbe2qmn9lc
-* Docker image: index.docker.io/jupyter/base-notebook:02a3f6b09546
-* Git commit SHA: [02a3f6b09546d761893c5e8bc9585d6aa966638a](https://github.com/jupyter/docker-stacks/commit/02a3f6b09546d761893c5e8bc9585d6aa966638a)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:02a3f6b09546
+- Git commit SHA: [02a3f6b09546d761893c5e8bc9585d6aa966638a](https://github.com/jupyter/docker-stacks/commit/02a3f6b09546d761893c5e8bc9585d6aa966638a)
+- Git commit message:
 ```
 Fix doc typo
 

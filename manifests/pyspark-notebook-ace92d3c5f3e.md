@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-12-20T05:07:11Z
-* Docker image: jupyter/pyspark-notebook:ace92d3c5f3e
-* Docker image size: 3.44GB
-* Git commit SHA: [ace92d3c5f3e619b4d9c33add1d745ba324ae72c](https://github.com/jupyter/docker-stacks/commit/ace92d3c5f3e619b4d9c33add1d745ba324ae72c)
-* Git commit message:
+- Build datetime: 2021-12-20T05:07:11Z
+- Docker image: jupyter/pyspark-notebook:ace92d3c5f3e
+- Docker image size: 3.44GB
+- Git commit SHA: [ace92d3c5f3e619b4d9c33add1d745ba324ae72c](https://github.com/jupyter/docker-stacks/commit/ace92d3c5f3e619b4d9c33add1d745ba324ae72c)
+- Git commit message:
 ```
 Merge pull request #1550 from consideRatio/pr/apt-get-upgrade
 

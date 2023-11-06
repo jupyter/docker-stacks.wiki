@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-03-14T04:46:30Z
-* Docker image: jupyter/tensorflow-notebook:8f0a73e76d17
-* Docker image size: 7.57GB
-* Git commit SHA: [8f0a73e76d17ce318681dad27ffa1cb6509c3e19](https://github.com/jupyter/docker-stacks/commit/8f0a73e76d17ce318681dad27ffa1cb6509c3e19)
-* Git commit message:
+- Build datetime: 2022-03-14T04:46:30Z
+- Docker image: jupyter/tensorflow-notebook:8f0a73e76d17
+- Docker image size: 7.57GB
+- Git commit SHA: [8f0a73e76d17ce318681dad27ffa1cb6509c3e19](https://github.com/jupyter/docker-stacks/commit/8f0a73e76d17ce318681dad27ffa1cb6509c3e19)
+- Git commit message:
 ```
 Merge pull request #1646 from mathbunnyru/asalikhov/update_mypy_config
 

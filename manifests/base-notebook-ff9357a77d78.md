@@ -1,8 +1,8 @@
-* Build datetime: 2019-05-19T17:40:32Z
+- Build datetime: 2019-05-19T17:40:32Z
 * DockerHub build code: bp7933fq2dt74senxygujaj
-* Docker image: index.docker.io/jupyter/base-notebook:ff9357a77d78
-* Git commit SHA: [ff9357a77d7857f1f4a354bbb31ee5c480bff029](https://github.com/jupyter/docker-stacks/commit/ff9357a77d7857f1f4a354bbb31ee5c480bff029)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:ff9357a77d78
+- Git commit SHA: [ff9357a77d7857f1f4a354bbb31ee5c480bff029](https://github.com/jupyter/docker-stacks/commit/ff9357a77d7857f1f4a354bbb31ee5c480bff029)
+- Git commit message:
 ```
 Merge pull request #873 from parente/version-tags
 

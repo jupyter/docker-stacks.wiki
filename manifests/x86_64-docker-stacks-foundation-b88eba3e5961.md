@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-08-21T03:04:37Z
-* Docker image: jupyter/docker-stacks-foundation:b88eba3e5961
-* Docker image size: 394MB
-* Git commit SHA: [b88eba3e59612d80fc333086d01db7a366c6e082](https://github.com/jupyter/docker-stacks/commit/b88eba3e59612d80fc333086d01db7a366c6e082)
-* Git commit message:
+- Build datetime: 2023-08-21T03:04:37Z
+- Docker image: jupyter/docker-stacks-foundation:b88eba3e5961
+- Docker image size: 394MB
+- Git commit SHA: [b88eba3e59612d80fc333086d01db7a366c6e082](https://github.com/jupyter/docker-stacks/commit/b88eba3e59612d80fc333086d01db7a366c6e082)
+- Git commit message:
 ```
 Update the custom env recipe to correctly activate it by default (#1975)
 

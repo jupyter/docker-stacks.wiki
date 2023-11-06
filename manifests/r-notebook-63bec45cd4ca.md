@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-16T00:37:45Z
+- Build datetime: 2020-02-16T00:37:45Z
 * DockerHub build code: bypshqncdxss4ysgutxp5pw
-* Docker image: index.docker.io/jupyter/r-notebook:63bec45cd4ca
-* Git commit SHA: [63bec45cd4caff56a46cb87ce4f173d08965b68a](https://github.com/jupyter/docker-stacks/commit/63bec45cd4caff56a46cb87ce4f173d08965b68a)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/r-notebook:63bec45cd4ca
+- Git commit SHA: [63bec45cd4caff56a46cb87ce4f173d08965b68a](https://github.com/jupyter/docker-stacks/commit/63bec45cd4caff56a46cb87ce4f173d08965b68a)
+- Git commit message:
 ```
 Merge pull request #1009 from romainx/spark_mirror
 

@@ -1,8 +1,8 @@
-* Build datetime: 2020-03-07T15:26:01Z
+- Build datetime: 2020-03-07T15:26:01Z
 * DockerHub build code: bpddah9ewabxyov27qrqhah
-* Docker image: index.docker.io/jupyter/base-notebook:e255f1aa00b2
-* Git commit SHA: [e255f1aa00b2465be7e7d034aa8acdd482a67ddd](https://github.com/jupyter/docker-stacks/commit/e255f1aa00b2465be7e7d034aa8acdd482a67ddd)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:e255f1aa00b2
+- Git commit SHA: [e255f1aa00b2465be7e7d034aa8acdd482a67ddd](https://github.com/jupyter/docker-stacks/commit/e255f1aa00b2465be7e7d034aa8acdd482a67ddd)
+- Git commit message:
 ```
 Merge pull request #1033 from romainx/bump_ubuntu
 

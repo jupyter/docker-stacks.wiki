@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-09-12T05:05:12Z
-* Docker image: jupyter/scipy-notebook:bbe3bbcfa4c2
-* Docker image size: 2.95GB
-* Git commit SHA: [bbe3bbcfa4c249e7aa8d153eccce694633303858](https://github.com/jupyter/docker-stacks/commit/bbe3bbcfa4c249e7aa8d153eccce694633303858)
-* Git commit message:
+- Build datetime: 2022-09-12T05:05:12Z
+- Docker image: jupyter/scipy-notebook:bbe3bbcfa4c2
+- Docker image size: 2.95GB
+- Git commit SHA: [bbe3bbcfa4c249e7aa8d153eccce694633303858](https://github.com/jupyter/docker-stacks/commit/bbe3bbcfa4c249e7aa8d153eccce694633303858)
+- Git commit message:
 ```
 Add EXPOSE port 4040 for pyspark image (#1783)
 

@@ -1,8 +1,8 @@
-* Build datetime: 2019-07-27T22:12:58Z
+- Build datetime: 2019-07-27T22:12:58Z
 * DockerHub build code: b7uxcmezmsstrxuxuf5ajr
-* Docker image: index.docker.io/jupyter/tensorflow-notebook:64c893e91c60
-* Git commit SHA: [64c893e91c60f60f9adb2a1e1acc934673a3388c](https://github.com/jupyter/docker-stacks/commit/64c893e91c60f60f9adb2a1e1acc934673a3388c)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/tensorflow-notebook:64c893e91c60
+- Git commit SHA: [64c893e91c60f60f9adb2a1e1acc934673a3388c](https://github.com/jupyter/docker-stacks/commit/64c893e91c60f60f9adb2a1e1acc934673a3388c)
+- Git commit message:
 ```
 Merge pull request #910 from parente/clkao-patch-2
 

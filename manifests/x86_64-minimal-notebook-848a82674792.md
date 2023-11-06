@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-10-20T01:59:15Z
-* Docker image: `docker.io/jupyter/minimal-notebook:848a82674792`
-* Docker image size: 1.56GB
-* Git commit SHA: [848a8267479239ab1b7e5b6d1e762d63e1b15da8](https://github.com/jupyter/docker-stacks/commit/848a8267479239ab1b7e5b6d1e762d63e1b15da8)
-* Git commit message:
+- Build datetime: 2023-10-20T01:59:15Z
+- Docker image: `docker.io/jupyter/minimal-notebook:848a82674792`
+- Docker image size: 1.56GB
+- Git commit SHA: [848a8267479239ab1b7e5b6d1e762d63e1b15da8](https://github.com/jupyter/docker-stacks/commit/848a8267479239ab1b7e5b6d1e762d63e1b15da8)
+- Git commit message:
 ```
 Fix build manifest image size and improve name
 ```

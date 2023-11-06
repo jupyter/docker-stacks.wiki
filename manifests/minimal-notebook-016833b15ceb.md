@@ -1,8 +1,8 @@
-* Build datetime: 2021-02-08T06:56:02Z
-* Docker image: jupyter/minimal-notebook:016833b15ceb
-* Docker image size: 1.54GB
-* Git commit SHA: [016833b15cebc54b9c1a7147dc578d2453762194](https://github.com/jupyter/docker-stacks/commit/016833b15cebc54b9c1a7147dc578d2453762194)
-* Git commit message:
+- Build datetime: 2021-02-08T06:56:02Z
+- Docker image: jupyter/minimal-notebook:016833b15ceb
+- Docker image size: 1.54GB
+- Git commit SHA: [016833b15cebc54b9c1a7147dc578d2453762194](https://github.com/jupyter/docker-stacks/commit/016833b15cebc54b9c1a7147dc578d2453762194)
+- Git commit message:
 ```
 Merge pull request #1232 from s-rog/patch-2
 

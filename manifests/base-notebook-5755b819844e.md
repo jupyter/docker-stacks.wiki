@@ -1,8 +1,8 @@
-* Build datetime: 2019-05-05T19:51:53Z
+- Build datetime: 2019-05-05T19:51:53Z
 * DockerHub build code: bqrjmswwg4mhus8hnuezzcn
-* Docker image: index.docker.io/jupyter/base-notebook:5755b819844e
-* Git commit SHA: [5755b819844e694f0b6ede6d096f1156fbaeeabf](https://github.com/jupyter/docker-stacks/commit/5755b819844e694f0b6ede6d096f1156fbaeeabf)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:5755b819844e
+- Git commit SHA: [5755b819844e694f0b6ede6d096f1156fbaeeabf](https://github.com/jupyter/docker-stacks/commit/5755b819844e694f0b6ede6d096f1156fbaeeabf)
+- Git commit message:
 ```
 Debug make tx-en
 

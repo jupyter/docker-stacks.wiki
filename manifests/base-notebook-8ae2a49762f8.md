@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-02-07T22:19:52Z
-* Docker image: jupyter/base-notebook:8ae2a49762f8
-* Docker image size: 812MB
-* Git commit SHA: [8ae2a49762f8d1befbc48b8a9561a7e28dc62943](https://github.com/jupyter/docker-stacks/commit/8ae2a49762f8d1befbc48b8a9561a7e28dc62943)
-* Git commit message:
+- Build datetime: 2022-02-07T22:19:52Z
+- Docker image: jupyter/base-notebook:8ae2a49762f8
+- Docker image size: 812MB
+- Git commit SHA: [8ae2a49762f8d1befbc48b8a9561a7e28dc62943](https://github.com/jupyter/docker-stacks/commit/8ae2a49762f8d1befbc48b8a9561a7e28dc62943)
+- Git commit message:
 ```
 Merge pull request #1613 from mathbunnyru/asalikhov/check_ci_links
 

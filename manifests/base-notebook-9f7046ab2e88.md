@@ -1,8 +1,8 @@
-* Build datetime: 2019-05-05T17:14:26Z
+- Build datetime: 2019-05-05T17:14:26Z
 * DockerHub build code: bshtbvsqvn54f6tchiytirf
-* Docker image: index.docker.io/jupyter/base-notebook:9f7046ab2e88
-* Git commit SHA: [9f7046ab2e88f5ad22927586c52f15aab230cffe](https://github.com/jupyter/docker-stacks/commit/9f7046ab2e88f5ad22927586c52f15aab230cffe)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:9f7046ab2e88
+- Git commit SHA: [9f7046ab2e88f5ad22927586c52f15aab230cffe](https://github.com/jupyter/docker-stacks/commit/9f7046ab2e88f5ad22927586c52f15aab230cffe)
+- Git commit message:
 ```
 Merge pull request #864 from parente/tx-howto
 

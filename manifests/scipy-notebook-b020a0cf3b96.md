@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-01-24T18:03:59Z
-* Docker image: jupyter/scipy-notebook:b020a0cf3b96
-* Docker image size: 2.99GB
-* Git commit SHA: [b020a0cf3b9616666b5ea286c3ed8af56e89c99e](https://github.com/jupyter/docker-stacks/commit/b020a0cf3b9616666b5ea286c3ed8af56e89c99e)
-* Git commit message:
+- Build datetime: 2022-01-24T18:03:59Z
+- Docker image: jupyter/scipy-notebook:b020a0cf3b96
+- Docker image size: 2.99GB
+- Git commit SHA: [b020a0cf3b9616666b5ea286c3ed8af56e89c99e](https://github.com/jupyter/docker-stacks/commit/b020a0cf3b9616666b5ea286c3ed8af56e89c99e)
+- Git commit message:
 ```
 Merge pull request #1580 from mathbunnyru/asalikhov/fix_typing
 

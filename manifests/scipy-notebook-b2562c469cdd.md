@@ -1,8 +1,8 @@
-* Build datetime: 2020-08-20T18:51:17Z
-* Docker image: jupyter/scipy-notebook:b2562c469cdd
-* Docker image size: 2.67GB
-* Git commit SHA: [b2562c469cdd0df136c48e7be5eb5afe0016badd](https://github.com/jupyter/docker-stacks/commit/b2562c469cdd0df136c48e7be5eb5afe0016badd)
-* Git commit message:
+- Build datetime: 2020-08-20T18:51:17Z
+- Docker image: jupyter/scipy-notebook:b2562c469cdd
+- Docker image size: 2.67GB
+- Git commit SHA: [b2562c469cdd0df136c48e7be5eb5afe0016badd](https://github.com/jupyter/docker-stacks/commit/b2562c469cdd0df136c48e7be5eb5afe0016badd)
+- Git commit message:
 ```
 Merge pull request #1151 from chancez/update_notebook_version
 

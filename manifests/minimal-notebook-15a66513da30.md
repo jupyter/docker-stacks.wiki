@@ -1,8 +1,8 @@
-* Build datetime: 2020-03-16T21:30:58Z
+- Build datetime: 2020-03-16T21:30:58Z
 * DockerHub build code: b5b5rdhzobfadhwfezcj9cf
-* Docker image: index.docker.io/jupyter/minimal-notebook:15a66513da30
-* Git commit SHA: [15a66513da301e895968d36b9bb7f19c94d2006c](https://github.com/jupyter/docker-stacks/commit/15a66513da301e895968d36b9bb7f19c94d2006c)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/minimal-notebook:15a66513da30
+- Git commit SHA: [15a66513da301e895968d36b9bb7f19c94d2006c](https://github.com/jupyter/docker-stacks/commit/15a66513da301e895968d36b9bb7f19c94d2006c)
+- Git commit message:
 ```
 Merge pull request #1046 from romainx/lab_clean
 

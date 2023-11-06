@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-11-08T15:48:06Z
-* Docker image: jupyter/scipy-notebook:5d512c34edf1
-* Docker image size: 2.59GB
-* Git commit SHA: [5d512c34edf12fec3b4c4eefd7f045be34780171](https://github.com/jupyter/docker-stacks/commit/5d512c34edf12fec3b4c4eefd7f045be34780171)
-* Git commit message:
+- Build datetime: 2021-11-08T15:48:06Z
+- Docker image: jupyter/scipy-notebook:5d512c34edf1
+- Docker image size: 2.59GB
+- Git commit SHA: [5d512c34edf12fec3b4c4eefd7f045be34780171](https://github.com/jupyter/docker-stacks/commit/5d512c34edf12fec3b4c4eefd7f045be34780171)
+- Git commit message:
 ```
 Merge pull request #1513 from mathbunnyru/asalikhov/fix_docker_workflow
 

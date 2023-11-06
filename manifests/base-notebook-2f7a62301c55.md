@@ -1,8 +1,8 @@
-* Build datetime: 2020-03-06T13:25:48Z
+- Build datetime: 2020-03-06T13:25:48Z
 * DockerHub build code: bcznyyntdjfb5rzybgpuwjm
-* Docker image: index.docker.io/jupyter/base-notebook:2f7a62301c55
-* Git commit SHA: [2f7a62301c55c4d76f68637057753e6f13cb7f24](https://github.com/jupyter/docker-stacks/commit/2f7a62301c55c4d76f68637057753e6f13cb7f24)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:2f7a62301c55
+- Git commit SHA: [2f7a62301c55c4d76f68637057753e6f13cb7f24](https://github.com/jupyter/docker-stacks/commit/2f7a62301c55c4d76f68637057753e6f13cb7f24)
+- Git commit message:
 ```
 Merge pull request #1024 from romainx/conda_outdated
 

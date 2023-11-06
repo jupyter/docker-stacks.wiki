@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-01-16T03:39:12Z
-* Docker image: jupyter/tensorflow-notebook:0e871e65ac77
-* Docker image size: 3.84GB
-* Git commit SHA: [0e871e65ac775df40fd38b032ae7b76bd81fccd7](https://github.com/jupyter/docker-stacks/commit/0e871e65ac775df40fd38b032ae7b76bd81fccd7)
-* Git commit message:
+- Build datetime: 2023-01-16T03:39:12Z
+- Docker image: jupyter/tensorflow-notebook:0e871e65ac77
+- Docker image size: 3.84GB
+- Git commit SHA: [0e871e65ac775df40fd38b032ae7b76bd81fccd7](https://github.com/jupyter/docker-stacks/commit/0e871e65ac775df40fd38b032ae7b76bd81fccd7)
+- Git commit message:
 ```
 Improve issue template (#1857)
 ```

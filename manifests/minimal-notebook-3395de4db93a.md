@@ -1,8 +1,8 @@
-* Build datetime: 2021-03-21T16:37:46Z
-* Docker image: jupyter/minimal-notebook:3395de4db93a
-* Docker image size: 1.53GB
-* Git commit SHA: [3395de4db93ada5e8eb0fd7da70a1a32ce4b8381](https://github.com/jupyter/docker-stacks/commit/3395de4db93ada5e8eb0fd7da70a1a32ce4b8381)
-* Git commit message:
+- Build datetime: 2021-03-21T16:37:46Z
+- Docker image: jupyter/minimal-notebook:3395de4db93a
+- Docker image size: 1.53GB
+- Git commit SHA: [3395de4db93ada5e8eb0fd7da70a1a32ce4b8381](https://github.com/jupyter/docker-stacks/commit/3395de4db93ada5e8eb0fd7da70a1a32ce4b8381)
+- Git commit message:
 ```
 Merge pull request #1256 from tbluejeans/fix-spark-properties
 

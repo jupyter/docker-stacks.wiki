@@ -1,8 +1,8 @@
-* Build datetime: 2019-07-16T13:32:15Z
+- Build datetime: 2019-07-16T13:32:15Z
 * DockerHub build code: bupv42zf5jwvzfmon4dtvs6
-* Docker image: index.docker.io/jupyter/base-notebook:0fe100ed78a2
-* Git commit SHA: [0fe100ed78a246d19777954fbe17f0eaadc71f26](https://github.com/jupyter/docker-stacks/commit/0fe100ed78a246d19777954fbe17f0eaadc71f26)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:0fe100ed78a2
+- Git commit SHA: [0fe100ed78a246d19777954fbe17f0eaadc71f26](https://github.com/jupyter/docker-stacks/commit/0fe100ed78a246d19777954fbe17f0eaadc71f26)
+- Git commit message:
 ```
 Merge pull request #896 from minrk/conda-47
 

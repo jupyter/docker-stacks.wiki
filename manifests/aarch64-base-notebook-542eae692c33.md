@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-10-20T22:16:56Z
-* Docker image: `quay.io/jupyter/base-notebook:542eae692c33`
-* Docker image size: 977MB
-* Git commit SHA: [542eae692c33e885fa5957a3fea989f7852c130d](https://github.com/jupyter/docker-stacks/commit/542eae692c33e885fa5957a3fea989f7852c130d)
-* Git commit message:
+- Build datetime: 2023-10-20T22:16:56Z
+- Docker image: `quay.io/jupyter/base-notebook:542eae692c33`
+- Docker image size: 977MB
+- Git commit SHA: [542eae692c33e885fa5957a3fea989f7852c130d](https://github.com/jupyter/docker-stacks/commit/542eae692c33e885fa5957a3fea989f7852c130d)
+- Git commit message:
 ```
 Write registry to a file with all tags
 ```

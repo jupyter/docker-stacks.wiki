@@ -1,8 +1,8 @@
-* Build datetime: 2019-04-01T12:59:39Z
+- Build datetime: 2019-04-01T12:59:39Z
 * DockerHub build code: b6k6ikmwz8onxtdhr3hq757
-* Docker image: index.docker.io/jupyter/all-spark-notebook:be289da10d60
-* Git commit SHA: [be289da10d60657f171068d3dcc34063a4295394](https://github.com/jupyter/docker-stacks/commit/be289da10d60657f171068d3dcc34063a4295394)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/all-spark-notebook:be289da10d60
+- Git commit SHA: [be289da10d60657f171068d3dcc34063a4295394](https://github.com/jupyter/docker-stacks/commit/be289da10d60657f171068d3dcc34063a4295394)
+- Git commit message:
 ```
 Merge pull request #838 from nils-werner/patch-1
 

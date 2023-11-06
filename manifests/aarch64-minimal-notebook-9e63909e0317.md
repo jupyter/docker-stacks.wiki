@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-09-26T16:43:05Z
-* Docker image: jupyter/minimal-notebook:9e63909e0317
-* Docker image size: 1.33GB
-* Git commit SHA: [9e63909e031772ba06e5fa2a3dcd058e9cf259d8](https://github.com/jupyter/docker-stacks/commit/9e63909e031772ba06e5fa2a3dcd058e9cf259d8)
-* Git commit message:
+- Build datetime: 2022-09-26T16:43:05Z
+- Docker image: jupyter/minimal-notebook:9e63909e0317
+- Docker image size: 1.33GB
+- Git commit SHA: [9e63909e031772ba06e5fa2a3dcd058e9cf259d8](https://github.com/jupyter/docker-stacks/commit/9e63909e031772ba06e5fa2a3dcd058e9cf259d8)
+- Git commit message:
 ```
 Bump stefanzweifel/git-auto-commit-action from 4.14.1 to 4.15.0 (#1790)
 

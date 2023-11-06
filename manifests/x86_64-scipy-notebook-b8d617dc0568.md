@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-07-25T09:17:28Z
-* Docker image: jupyter/scipy-notebook:b8d617dc0568
-* Docker image size: 4.07GB
-* Git commit SHA: [b8d617dc0568d60f6583c42f989da51ec80e9af6](https://github.com/jupyter/docker-stacks/commit/b8d617dc0568d60f6583c42f989da51ec80e9af6)
-* Git commit message:
+- Build datetime: 2023-07-25T09:17:28Z
+- Docker image: jupyter/scipy-notebook:b8d617dc0568
+- Docker image size: 4.07GB
+- Git commit SHA: [b8d617dc0568d60f6583c42f989da51ec80e9af6](https://github.com/jupyter/docker-stacks/commit/b8d617dc0568d60f6583c42f989da51ec80e9af6)
+- Git commit message:
 ```
 Some fixes for Jupyter Notebook 7 (#1944)
 

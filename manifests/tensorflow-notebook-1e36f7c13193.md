@@ -1,9 +1,9 @@
-* Build datetime: 2020-05-27T23:31:07Z
+- Build datetime: 2020-05-27T23:31:07Z
 * DockerHub build code: b9z6vvt5anequzqkjynqvss
-* Docker image: index.docker.io/jupyter/tensorflow-notebook:1e36f7c13193
-* Docker image size: 
-* Git commit SHA: [1e36f7c131938ea891eea10c8f6df9b10453c263](https://github.com/jupyter/docker-stacks/commit/1e36f7c131938ea891eea10c8f6df9b10453c263)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/tensorflow-notebook:1e36f7c13193
+- Docker image size: 
+- Git commit SHA: [1e36f7c131938ea891eea10c8f6df9b10453c263](https://github.com/jupyter/docker-stacks/commit/1e36f7c131938ea891eea10c8f6df9b10453c263)
+- Git commit message:
 ```
 Merge pull request #1093 from dirkcgrunwald/PR_jupyterlab_2113
 

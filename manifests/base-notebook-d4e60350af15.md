@@ -1,8 +1,8 @@
-* Build datetime: 2020-01-20T04:53:38Z
+- Build datetime: 2020-01-20T04:53:38Z
 * DockerHub build code: ba9rfapjbjt39hhzegdjqsn
-* Docker image: index.docker.io/jupyter/base-notebook:d4e60350af15
-* Git commit SHA: [d4e60350af15ce90ec2ca8c30efe2e4284d02e68](https://github.com/jupyter/docker-stacks/commit/d4e60350af15ce90ec2ca8c30efe2e4284d02e68)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:d4e60350af15
+- Git commit SHA: [d4e60350af15ce90ec2ca8c30efe2e4284d02e68](https://github.com/jupyter/docker-stacks/commit/d4e60350af15ce90ec2ca8c30efe2e4284d02e68)
+- Git commit message:
 ```
 Merge pull request #973 from mathematicalmichael/patch-1
 

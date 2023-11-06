@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-05-13T17:18:44Z
-* Docker image: jupyter/tensorflow-notebook:44fe185f9495
-* Docker image size: 7.6GB
-* Git commit SHA: [44fe185f94959cb81045fe320df4fbe0c649b46a](https://github.com/jupyter/docker-stacks/commit/44fe185f94959cb81045fe320df4fbe0c649b46a)
-* Git commit message:
+- Build datetime: 2022-05-13T17:18:44Z
+- Docker image: jupyter/tensorflow-notebook:44fe185f9495
+- Docker image size: 7.6GB
+- Git commit SHA: [44fe185f94959cb81045fe320df4fbe0c649b46a](https://github.com/jupyter/docker-stacks/commit/44fe185f94959cb81045fe320df4fbe0c649b46a)
+- Git commit message:
 ```
 Merge pull request #1704 from mathbunnyru/asalikhov/fix_health_with_cert
 

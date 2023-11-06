@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-02-28T10:49:48Z
-* Docker image: jupyter/docker-stacks-foundation:73debbc0f17a
-* Docker image size: 322MB
-* Git commit SHA: [73debbc0f17a62e49eb8d6d96c5d4cbbef18cc9f](https://github.com/jupyter/docker-stacks/commit/73debbc0f17a62e49eb8d6d96c5d4cbbef18cc9f)
-* Git commit message:
+- Build datetime: 2023-02-28T10:49:48Z
+- Docker image: jupyter/docker-stacks-foundation:73debbc0f17a
+- Docker image size: 322MB
+- Git commit SHA: [73debbc0f17a62e49eb8d6d96c5d4cbbef18cc9f](https://github.com/jupyter/docker-stacks/commit/73debbc0f17a62e49eb8d6d96c5d4cbbef18cc9f)
+- Git commit message:
 ```
 Remove unrelevant information about healthcheck
 ```

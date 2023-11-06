@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-11-20T11:29:03Z
-* Docker image: jupyter/tensorflow-notebook:6e246ea4bbff
-* Docker image size: 7.86GB
-* Git commit SHA: [6e246ea4bbff1eb812b0520b01ab68a2a42b2dad](https://github.com/jupyter/docker-stacks/commit/6e246ea4bbff1eb812b0520b01ab68a2a42b2dad)
-* Git commit message:
+- Build datetime: 2021-11-20T11:29:03Z
+- Docker image: jupyter/tensorflow-notebook:6e246ea4bbff
+- Docker image size: 7.86GB
+- Git commit SHA: [6e246ea4bbff1eb812b0520b01ab68a2a42b2dad](https://github.com/jupyter/docker-stacks/commit/6e246ea4bbff1eb812b0520b01ab68a2a42b2dad)
+- Git commit message:
 ```
 Merge pull request #1537 from tomyun/julia-1.6.4
 

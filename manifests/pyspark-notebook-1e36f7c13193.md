@@ -1,9 +1,9 @@
-* Build datetime: 2020-05-27T22:19:24Z
+- Build datetime: 2020-05-27T22:19:24Z
 * DockerHub build code: b2q8og6pvrfgmo8mtetru3p
-* Docker image: index.docker.io/jupyter/pyspark-notebook:1e36f7c13193
-* Docker image size: 
-* Git commit SHA: [1e36f7c131938ea891eea10c8f6df9b10453c263](https://github.com/jupyter/docker-stacks/commit/1e36f7c131938ea891eea10c8f6df9b10453c263)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/pyspark-notebook:1e36f7c13193
+- Docker image size: 
+- Git commit SHA: [1e36f7c131938ea891eea10c8f6df9b10453c263](https://github.com/jupyter/docker-stacks/commit/1e36f7c131938ea891eea10c8f6df9b10453c263)
+- Git commit message:
 ```
 Merge pull request #1093 from dirkcgrunwald/PR_jupyterlab_2113
 

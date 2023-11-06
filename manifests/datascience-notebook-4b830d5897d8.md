@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-04-25T05:16:33Z
-* Docker image: jupyter/datascience-notebook:4b830d5897d8
-* Docker image size: 4.42GB
-* Git commit SHA: [4b830d5897d8f114009dab2945e8b339dba3cd78](https://github.com/jupyter/docker-stacks/commit/4b830d5897d8f114009dab2945e8b339dba3cd78)
-* Git commit message:
+- Build datetime: 2022-04-25T05:16:33Z
+- Docker image: jupyter/datascience-notebook:4b830d5897d8
+- Docker image size: 4.42GB
+- Git commit SHA: [4b830d5897d8f114009dab2945e8b339dba3cd78](https://github.com/jupyter/docker-stacks/commit/4b830d5897d8f114009dab2945e8b339dba3cd78)
+- Git commit message:
 ```
 Merge pull request #1687 from yacchin1205/fix/healthcheck-for-jupyterhub
 

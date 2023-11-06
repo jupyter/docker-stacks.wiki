@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-09-26T04:26:47Z
-* Docker image: jupyter/pyspark-notebook:73d25bd3d557
-* Docker image size: 3.59GB
-* Git commit SHA: [73d25bd3d5573637b2d5d2dea1dd1a449dfe4feb](https://github.com/jupyter/docker-stacks/commit/73d25bd3d5573637b2d5d2dea1dd1a449dfe4feb)
-* Git commit message:
+- Build datetime: 2022-09-26T04:26:47Z
+- Docker image: jupyter/pyspark-notebook:73d25bd3d557
+- Docker image size: 3.59GB
+- Git commit SHA: [73d25bd3d5573637b2d5d2dea1dd1a449dfe4feb](https://github.com/jupyter/docker-stacks/commit/73d25bd3d5573637b2d5d2dea1dd1a449dfe4feb)
+- Git commit message:
 ```
 Fix job name
 ```

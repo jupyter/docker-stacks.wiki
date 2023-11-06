@@ -1,8 +1,8 @@
-* Build datetime: 2019-04-01T21:24:22Z
+- Build datetime: 2019-04-01T21:24:22Z
 * DockerHub build code: bg5a3cmwffr2nxych982ezj
-* Docker image: index.docker.io/jupyter/datascience-notebook:65761486d5d3
-* Git commit SHA: [65761486d5d3875b6090e49e8a9a7fb208a50d75](https://github.com/jupyter/docker-stacks/commit/65761486d5d3875b6090e49e8a9a7fb208a50d75)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:65761486d5d3
+- Git commit SHA: [65761486d5d3875b6090e49e8a9a7fb208a50d75](https://github.com/jupyter/docker-stacks/commit/65761486d5d3875b6090e49e8a9a7fb208a50d75)
+- Git commit message:
 ```
 Merge pull request #836 from ying-w/master
 

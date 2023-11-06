@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-05-31T18:13:36Z
-* Docker image: jupyter/pyspark-notebook:5e1a27a81278
-* Docker image size: 3.79GB
-* Git commit SHA: [5e1a27a812789731155b618d3a39147ce3c5a403](https://github.com/jupyter/docker-stacks/commit/5e1a27a812789731155b618d3a39147ce3c5a403)
-* Git commit message:
+- Build datetime: 2022-05-31T18:13:36Z
+- Docker image: jupyter/pyspark-notebook:5e1a27a81278
+- Docker image size: 3.79GB
+- Git commit SHA: [5e1a27a812789731155b618d3a39147ce3c5a403](https://github.com/jupyter/docker-stacks/commit/5e1a27a812789731155b618d3a39147ce3c5a403)
+- Git commit message:
 ```
 Merge pull request #1716 from jupyter/pre-commit-ci-update-config
 

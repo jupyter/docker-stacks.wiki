@@ -1,8 +1,8 @@
-* Build datetime: 2020-05-24T13:49:14Z
+- Build datetime: 2020-05-24T13:49:14Z
 * DockerHub build code: bfvofhcndopglna4wtwzcwg
-* Docker image: index.docker.io/jupyter/base-notebook:dd9c644fe10f
-* Git commit SHA: [dd9c644fe10f6a6bd5a159549133556e05fbf568](https://github.com/jupyter/docker-stacks/commit/dd9c644fe10f6a6bd5a159549133556e05fbf568)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:dd9c644fe10f
+- Git commit SHA: [dd9c644fe10f6a6bd5a159549133556e05fbf568](https://github.com/jupyter/docker-stacks/commit/dd9c644fe10f6a6bd5a159549133556e05fbf568)
+- Git commit message:
 ```
 Merge pull request #1078 from romainx/#1077
 

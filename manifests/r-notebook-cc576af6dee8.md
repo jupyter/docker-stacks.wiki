@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-07-16T22:58:57Z
-* Docker image: jupyter/r-notebook:cc576af6dee8
-* Docker image size: 2.49GB
-* Git commit SHA: [cc576af6dee8f04f848c411c42db00522d71bae5](https://github.com/jupyter/docker-stacks/commit/cc576af6dee8f04f848c411c42db00522d71bae5)
-* Git commit message:
+- Build datetime: 2021-07-16T22:58:57Z
+- Docker image: jupyter/r-notebook:cc576af6dee8
+- Docker image size: 2.49GB
+- Git commit SHA: [cc576af6dee8f04f848c411c42db00522d71bae5](https://github.com/jupyter/docker-stacks/commit/cc576af6dee8f04f848c411c42db00522d71bae5)
+- Git commit message:
 ```
 Merge pull request #1408 from consideRatio/pr/fix-mistake-in-arm-pr
 

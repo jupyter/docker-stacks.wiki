@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-10-18T04:57:12Z
-* Docker image: jupyter/minimal-notebook:fb6fe5dd8122
-* Docker image size: 1.37GB
-* Git commit SHA: [fb6fe5dd812200163f8291fa96d6cb25b5049394](https://github.com/jupyter/docker-stacks/commit/fb6fe5dd812200163f8291fa96d6cb25b5049394)
-* Git commit message:
+- Build datetime: 2021-10-18T04:57:12Z
+- Docker image: jupyter/minimal-notebook:fb6fe5dd8122
+- Docker image size: 1.37GB
+- Git commit SHA: [fb6fe5dd812200163f8291fa96d6cb25b5049394](https://github.com/jupyter/docker-stacks/commit/fb6fe5dd812200163f8291fa96d6cb25b5049394)
+- Git commit message:
 ```
 Merge pull request #1492 from mathbunnyru/asalikhov/fix_readmes
 

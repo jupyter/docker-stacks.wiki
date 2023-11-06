@@ -1,8 +1,8 @@
-* Build datetime: 2021-02-25T06:12:22Z
-* Docker image: jupyter/datascience-notebook:67b8fb91f950
-* Docker image size: 3.94GB
-* Git commit SHA: [67b8fb91f950d0099b179f27b7c6eeccb3179a9f](https://github.com/jupyter/docker-stacks/commit/67b8fb91f950d0099b179f27b7c6eeccb3179a9f)
-* Git commit message:
+- Build datetime: 2021-02-25T06:12:22Z
+- Docker image: jupyter/datascience-notebook:67b8fb91f950
+- Docker image size: 3.94GB
+- Git commit SHA: [67b8fb91f950d0099b179f27b7c6eeccb3179a9f](https://github.com/jupyter/docker-stacks/commit/67b8fb91f950d0099b179f27b7c6eeccb3179a9f)
+- Git commit message:
 ```
 Merge pull request #1244 from DavidSpek/update-rmarkdown
 

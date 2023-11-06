@@ -1,8 +1,8 @@
-* Build datetime: 2019-05-11T14:43:20Z
+- Build datetime: 2019-05-11T14:43:20Z
 * DockerHub build code: bigsve9eurrv9kjrrvzhrda
-* Docker image: index.docker.io/jupyter/base-notebook:34497cbcad4d
-* Git commit SHA: [34497cbcad4dcb8abe3d60bfee7f662c70847df3](https://github.com/jupyter/docker-stacks/commit/34497cbcad4dcb8abe3d60bfee7f662c70847df3)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:34497cbcad4d
+- Git commit SHA: [34497cbcad4dcb8abe3d60bfee7f662c70847df3](https://github.com/jupyter/docker-stacks/commit/34497cbcad4dcb8abe3d60bfee7f662c70847df3)
+- Git commit message:
 ```
 Merge pull request #870 from jamesdbrock/community-ihaskell-init
 

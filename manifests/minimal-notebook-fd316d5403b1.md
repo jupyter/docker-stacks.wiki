@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-21T11:42:04Z
-* Docker image: jupyter/minimal-notebook:fd316d5403b1
-* Docker image size: 1.52GB
-* Git commit SHA: [fd316d5403b130db95e64c4da30aace837ce0af3](https://github.com/jupyter/docker-stacks/commit/fd316d5403b130db95e64c4da30aace837ce0af3)
-* Git commit message:
+- Build datetime: 2021-05-21T11:42:04Z
+- Docker image: jupyter/minimal-notebook:fd316d5403b1
+- Docker image size: 1.52GB
+- Git commit SHA: [fd316d5403b130db95e64c4da30aace837ce0af3](https://github.com/jupyter/docker-stacks/commit/fd316d5403b130db95e64c4da30aace837ce0af3)
+- Git commit message:
 ```
 Merge pull request #1313 from mathbunnyru/asalikhov/makefile_codestyle
 

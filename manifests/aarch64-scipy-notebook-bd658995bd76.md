@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-12-05T03:20:49Z
-* Docker image: jupyter/scipy-notebook:bd658995bd76
-* Docker image size: 2.77GB
-* Git commit SHA: [bd658995bd76b4bc4e30f67d2de02c03ae432e59](https://github.com/jupyter/docker-stacks/commit/bd658995bd76b4bc4e30f67d2de02c03ae432e59)
-* Git commit message:
+- Build datetime: 2022-12-05T03:20:49Z
+- Docker image: jupyter/scipy-notebook:bd658995bd76
+- Docker image size: 2.77GB
+- Git commit SHA: [bd658995bd76b4bc4e30f67d2de02c03ae432e59](https://github.com/jupyter/docker-stacks/commit/bd658995bd76b4bc4e30f67d2de02c03ae432e59)
+- Git commit message:
 ```
 Fix interactive block diag link
 ```

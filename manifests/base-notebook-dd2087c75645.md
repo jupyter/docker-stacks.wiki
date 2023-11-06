@@ -1,9 +1,9 @@
-* Build datetime: 2020-06-15T12:56:41Z
+- Build datetime: 2020-06-15T12:56:41Z
 * DockerHub build code: bw23xw9umqq4kl67aq2gdy5
-* Docker image: index.docker.io/jupyter/base-notebook:dd2087c75645
-* Docker image size: 
-* Git commit SHA: [dd2087c7564588e89b774218bee8c07c60ef49c9](https://github.com/jupyter/docker-stacks/commit/dd2087c7564588e89b774218bee8c07c60ef49c9)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:dd2087c75645
+- Docker image size: 
+- Git commit SHA: [dd2087c7564588e89b774218bee8c07c60ef49c9](https://github.com/jupyter/docker-stacks/commit/dd2087c7564588e89b774218bee8c07c60ef49c9)
+- Git commit message:
 ```
 Merge pull request #1109 from mathbunnyru/asalikhov/bash_codestyle
 

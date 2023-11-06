@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-07-03T03:37:26Z
-* Docker image: jupyter/scipy-notebook:c44f6e947686
-* Docker image size: 4.05GB
-* Git commit SHA: [c44f6e9476867f252ca77a75f58cf6c243607101](https://github.com/jupyter/docker-stacks/commit/c44f6e9476867f252ca77a75f58cf6c243607101)
-* Git commit message:
+- Build datetime: 2023-07-03T03:37:26Z
+- Docker image: jupyter/scipy-notebook:c44f6e947686
+- Docker image size: 4.05GB
+- Git commit SHA: [c44f6e9476867f252ca77a75f58cf6c243607101](https://github.com/jupyter/docker-stacks/commit/c44f6e9476867f252ca77a75f58cf6c243607101)
+- Git commit message:
 ```
 Remove extra line in some test files
 ```

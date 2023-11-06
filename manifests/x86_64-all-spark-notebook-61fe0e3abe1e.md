@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-10-10T04:36:29Z
-* Docker image: jupyter/all-spark-notebook:61fe0e3abe1e
-* Docker image size: 4.55GB
-* Git commit SHA: [61fe0e3abe1ede994e2f1aeca5488d3cb02ddb96](https://github.com/jupyter/docker-stacks/commit/61fe0e3abe1ede994e2f1aeca5488d3cb02ddb96)
-* Git commit message:
+- Build datetime: 2022-10-10T04:36:29Z
+- Docker image: jupyter/all-spark-notebook:61fe0e3abe1e
+- Docker image size: 4.55GB
+- Git commit SHA: [61fe0e3abe1ede994e2f1aeca5488d3cb02ddb96](https://github.com/jupyter/docker-stacks/commit/61fe0e3abe1ede994e2f1aeca5488d3cb02ddb96)
+- Git commit message:
 ```
 Build images with ubuntu-22.04 and python-3.10
 ```

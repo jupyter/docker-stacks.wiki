@@ -1,8 +1,8 @@
-* Build datetime: 2019-04-22T14:31:39Z
+- Build datetime: 2019-04-22T14:31:39Z
 * DockerHub build code: bzaz9vhkxwvgbuqnyvusvzr
-* Docker image: index.docker.io/jupyter/base-notebook:f646d2b2a3af
-* Git commit SHA: [f646d2b2a3afde5403525523f5657bc6b93d1a84](https://github.com/jupyter/docker-stacks/commit/f646d2b2a3afde5403525523f5657bc6b93d1a84)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:f646d2b2a3af
+- Git commit SHA: [f646d2b2a3afde5403525523f5657bc6b93d1a84](https://github.com/jupyter/docker-stacks/commit/f646d2b2a3afde5403525523f5657bc6b93d1a84)
+- Git commit message:
 ```
 Merge pull request #844 from parente/transifex
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-07-16T21:49:35Z
-* Docker image: jupyter/all-spark-notebook:514883dc662a
-* Docker image size: 4.02GB
-* Git commit SHA: [514883dc662a5fc918cb01a620da8d966aadbd64](https://github.com/jupyter/docker-stacks/commit/514883dc662a5fc918cb01a620da8d966aadbd64)
-* Git commit message:
+- Build datetime: 2021-07-16T21:49:35Z
+- Docker image: jupyter/all-spark-notebook:514883dc662a
+- Docker image size: 4.02GB
+- Git commit SHA: [514883dc662a5fc918cb01a620da8d966aadbd64](https://github.com/jupyter/docker-stacks/commit/514883dc662a5fc918cb01a620da8d966aadbd64)
+- Git commit message:
 ```
 Merge pull request #1399 from mathbunnyru/asalikhov/arm_builds
 

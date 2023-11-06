@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-12-14T03:22:04Z
-* Docker image: jupyter/tensorflow-notebook:b4aab842011e
-* Docker image size: 7.13GB
-* Git commit SHA: [b4aab842011e2d0fc8f3d6623a0b50f62767a378](https://github.com/jupyter/docker-stacks/commit/b4aab842011e2d0fc8f3d6623a0b50f62767a378)
-* Git commit message:
+- Build datetime: 2021-12-14T03:22:04Z
+- Docker image: jupyter/tensorflow-notebook:b4aab842011e
+- Docker image size: 7.13GB
+- Git commit SHA: [b4aab842011e2d0fc8f3d6623a0b50f62767a378](https://github.com/jupyter/docker-stacks/commit/b4aab842011e2d0fc8f3d6623a0b50f62767a378)
+- Git commit message:
 ```
 Merge pull request #1545 from mathbunnyru/asalikhov/try_old_mamba
 

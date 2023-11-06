@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-19T12:58:17Z
-* Docker image: jupyter/r-notebook:8391dae15051
-* Docker image size: 2.57GB
-* Git commit SHA: [8391dae1505176af2ad7a4ccb106cf5e560df528](https://github.com/jupyter/docker-stacks/commit/8391dae1505176af2ad7a4ccb106cf5e560df528)
-* Git commit message:
+- Build datetime: 2021-05-19T12:58:17Z
+- Docker image: jupyter/r-notebook:8391dae15051
+- Docker image size: 2.57GB
+- Git commit SHA: [8391dae1505176af2ad7a4ccb106cf5e560df528](https://github.com/jupyter/docker-stacks/commit/8391dae1505176af2ad7a4ccb106cf5e560df528)
+- Git commit message:
 ```
 Merge pull request #1310 from mathbunnyru/asalikhov/broken_links
 

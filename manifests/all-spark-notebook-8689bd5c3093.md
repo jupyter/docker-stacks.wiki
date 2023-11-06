@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-01-12T07:26:01Z
-* Docker image: jupyter/all-spark-notebook:8689bd5c3093
-* Docker image size: 4.29GB
-* Git commit SHA: [8689bd5c3093433c6d602c2d98d4d4ab73c94dcf](https://github.com/jupyter/docker-stacks/commit/8689bd5c3093433c6d602c2d98d4d4ab73c94dcf)
-* Git commit message:
+- Build datetime: 2022-01-12T07:26:01Z
+- Docker image: jupyter/all-spark-notebook:8689bd5c3093
+- Docker image size: 4.29GB
+- Git commit SHA: [8689bd5c3093433c6d602c2d98d4d4ab73c94dcf](https://github.com/jupyter/docker-stacks/commit/8689bd5c3093433c6d602c2d98d4d4ab73c94dcf)
+- Git commit message:
 ```
 Merge pull request #1567 from jupyter/dependabot/github_actions/stefanzweifel/git-auto-commit-action-4.13.0
 

@@ -1,8 +1,8 @@
-* Build datetime: 2019-11-10T03:21:02Z
+- Build datetime: 2019-11-10T03:21:02Z
 * DockerHub build code: bqa7hvmasnrfwbn36pdqphy
-* Docker image: index.docker.io/jupyter/base-notebook:b7b941cd8d7e
-* Git commit SHA: [b7b941cd8d7e6c01c14f96a29ad52f5ee0a57ef2](https://github.com/jupyter/docker-stacks/commit/b7b941cd8d7e6c01c14f96a29ad52f5ee0a57ef2)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:b7b941cd8d7e
+- Git commit SHA: [b7b941cd8d7e6c01c14f96a29ad52f5ee0a57ef2](https://github.com/jupyter/docker-stacks/commit/b7b941cd8d7e6c01c14f96a29ad52f5ee0a57ef2)
+- Git commit message:
 ```
 Merge pull request #957 from flixr/jupyterlab_1.2.1
 

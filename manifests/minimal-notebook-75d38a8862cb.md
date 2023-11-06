@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-18T14:17:00Z
-* Docker image: jupyter/minimal-notebook:75d38a8862cb
-* Docker image size: 1.53GB
-* Git commit SHA: [75d38a8862cb4612c23eb526d8968fcc1e2df37e](https://github.com/jupyter/docker-stacks/commit/75d38a8862cb4612c23eb526d8968fcc1e2df37e)
-* Git commit message:
+- Build datetime: 2021-06-18T14:17:00Z
+- Docker image: jupyter/minimal-notebook:75d38a8862cb
+- Docker image size: 1.53GB
+- Git commit SHA: [75d38a8862cb4612c23eb526d8968fcc1e2df37e](https://github.com/jupyter/docker-stacks/commit/75d38a8862cb4612c23eb526d8968fcc1e2df37e)
+- Git commit message:
 ```
 Merge pull request #1371 from mathbunnyru/asalikhov/update_r_libs
 

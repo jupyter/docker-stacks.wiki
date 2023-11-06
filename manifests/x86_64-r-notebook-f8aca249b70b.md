@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-12-19T03:23:50Z
-* Docker image: jupyter/r-notebook:f8aca249b70b
-* Docker image size: 2.71GB
-* Git commit SHA: [f8aca249b70bf8d29087edfad641dc5385ea58b7](https://github.com/jupyter/docker-stacks/commit/f8aca249b70bf8d29087edfad641dc5385ea58b7)
-* Git commit message:
+- Build datetime: 2022-12-19T03:23:50Z
+- Docker image: jupyter/r-notebook:f8aca249b70b
+- Docker image size: 2.71GB
+- Git commit SHA: [f8aca249b70bf8d29087edfad641dc5385ea58b7](https://github.com/jupyter/docker-stacks/commit/f8aca249b70bf8d29087edfad641dc5385ea58b7)
+- Git commit message:
 ```
 Recipe for Microsoft SQL Server (#1847)
 

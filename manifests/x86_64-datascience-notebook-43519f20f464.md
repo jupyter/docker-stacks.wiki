@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-06-03T21:14:24Z
-* Docker image: jupyter/datascience-notebook:43519f20f464
-* Docker image size: 5.56GB
-* Git commit SHA: [43519f20f4648e159b6bd3c874ca635e62fe69ee](https://github.com/jupyter/docker-stacks/commit/43519f20f4648e159b6bd3c874ca635e62fe69ee)
-* Git commit message:
+- Build datetime: 2023-06-03T21:14:24Z
+- Docker image: jupyter/datascience-notebook:43519f20f464
+- Docker image size: 5.56GB
+- Git commit SHA: [43519f20f4648e159b6bd3c874ca635e62fe69ee](https://github.com/jupyter/docker-stacks/commit/43519f20f4648e159b6bd3c874ca635e62fe69ee)
+- Git commit message:
 ```
 Do not pin nodejs version (#1914)
 ```

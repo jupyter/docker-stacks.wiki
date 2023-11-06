@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-05-26T14:12:27Z
-* Docker image: jupyter/minimal-notebook:7a3418ac4a4d
-* Docker image size: 1.38GB
-* Git commit SHA: [7a3418ac4a4d0eeddace2ed41909599640b1a03e](https://github.com/jupyter/docker-stacks/commit/7a3418ac4a4d0eeddace2ed41909599640b1a03e)
-* Git commit message:
+- Build datetime: 2023-05-26T14:12:27Z
+- Docker image: jupyter/minimal-notebook:7a3418ac4a4d
+- Docker image size: 1.38GB
+- Git commit SHA: [7a3418ac4a4d0eeddace2ed41909599640b1a03e](https://github.com/jupyter/docker-stacks/commit/7a3418ac4a4d0eeddace2ed41909599640b1a03e)
+- Git commit message:
 ```
 Remove jupyter_server version fix (#1905)
 ```

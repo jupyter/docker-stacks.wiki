@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-25T12:55:09Z
+- Build datetime: 2020-02-25T12:55:09Z
 * DockerHub build code: bniyx9qzb7w2yz5kwfwkj2d
-* Docker image: index.docker.io/jupyter/base-notebook:a07573d685a4
-* Git commit SHA: [a07573d685a4642d50f4214b10065e23cda6d928](https://github.com/jupyter/docker-stacks/commit/a07573d685a4642d50f4214b10065e23cda6d928)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:a07573d685a4
+- Git commit SHA: [a07573d685a4642d50f4214b10065e23cda6d928](https://github.com/jupyter/docker-stacks/commit/a07573d685a4642d50f4214b10065e23cda6d928)
+- Git commit message:
 ```
 Merge pull request #1026 from ChristophSchranz/asCommunityStack
 

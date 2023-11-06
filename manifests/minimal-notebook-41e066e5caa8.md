@@ -1,8 +1,8 @@
-* Build datetime: 2019-03-21T02:20:26Z
+- Build datetime: 2019-03-21T02:20:26Z
 * DockerHub build code: bgtqhjbnhxnyutx5hhgyb3e
-* Docker image: index.docker.io/jupyter/minimal-notebook:41e066e5caa8
-* Git commit SHA: [41e066e5caa8b1a675b1b1730b4685db12671719](https://github.com/jupyter/docker-stacks/commit/41e066e5caa8b1a675b1b1730b4685db12671719)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/minimal-notebook:41e066e5caa8
+- Git commit SHA: [41e066e5caa8b1a675b1b1730b4685db12671719](https://github.com/jupyter/docker-stacks/commit/41e066e5caa8b1a675b1b1730b4685db12671719)
+- Git commit message:
 ```
 Swap GG link for Discourse
 ```

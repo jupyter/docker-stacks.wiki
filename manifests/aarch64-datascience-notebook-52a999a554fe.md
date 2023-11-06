@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-09-18T03:48:06Z
-* Docker image: jupyter/datascience-notebook:52a999a554fe
-* Docker image size: 5.74GB
-* Git commit SHA: [52a999a554fe42951e017f7be132d808695a1261](https://github.com/jupyter/docker-stacks/commit/52a999a554fe42951e017f7be132d808695a1261)
-* Git commit message:
+- Build datetime: 2023-09-18T03:48:06Z
+- Docker image: jupyter/datascience-notebook:52a999a554fe
+- Docker image size: 5.74GB
+- Git commit SHA: [52a999a554fe42951e017f7be132d808695a1261](https://github.com/jupyter/docker-stacks/commit/52a999a554fe42951e017f7be132d808695a1261)
+- Git commit message:
 ```
 Upgrade `Apache Spark` to 3.5.0 (#1995)
 

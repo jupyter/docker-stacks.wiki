@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-02-28T13:47:36Z
-* Docker image: jupyter/datascience-notebook:e407f93c8dcc
-* Docker image size: 4.34GB
-* Git commit SHA: [e407f93c8dccbeca5919eedfa6d5330f563f226f](https://github.com/jupyter/docker-stacks/commit/e407f93c8dccbeca5919eedfa6d5330f563f226f)
-* Git commit message:
+- Build datetime: 2023-02-28T13:47:36Z
+- Docker image: jupyter/datascience-notebook:e407f93c8dcc
+- Docker image size: 4.34GB
+- Git commit SHA: [e407f93c8dccbeca5919eedfa6d5330f563f226f](https://github.com/jupyter/docker-stacks/commit/e407f93c8dccbeca5919eedfa6d5330f563f226f)
+- Git commit message:
 ```
 Remove extra space
 ```

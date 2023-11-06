@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-10-31T11:35:32Z
-* Docker image: `quay.io/jupyter/all-spark-notebook:64248b85c673`
-* Docker image size: 5.46GB
-* Git commit SHA: [64248b85c6734ac7250011a2f7fe7d5ff98a2df5](https://github.com/jupyter/docker-stacks/commit/64248b85c6734ac7250011a2f7fe7d5ff98a2df5)
-* Git commit message:
+- Build datetime: 2023-10-31T11:35:32Z
+- Docker image: `quay.io/jupyter/all-spark-notebook:64248b85c673`
+- Docker image size: 5.46GB
+- Git commit SHA: [64248b85c6734ac7250011a2f7fe7d5ff98a2df5](https://github.com/jupyter/docker-stacks/commit/64248b85c6734ac7250011a2f7fe7d5ff98a2df5)
+- Git commit message:
 ```
 Increase timeout in test_spark_notebooks
 ```

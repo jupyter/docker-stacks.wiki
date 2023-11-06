@@ -1,8 +1,8 @@
-* Build datetime: 2019-04-10T15:44:32Z
+- Build datetime: 2019-04-10T15:44:32Z
 * DockerHub build code: bratalp4hp5rbt5fzvy8q3e
-* Docker image: index.docker.io/jupyter/scipy-notebook:4cdbc9cdb7d1
-* Git commit SHA: [4cdbc9cdb7d1b8d46e5c2cc2a6f600633d2afa97](https://github.com/jupyter/docker-stacks/commit/4cdbc9cdb7d1b8d46e5c2cc2a6f600633d2afa97)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/scipy-notebook:4cdbc9cdb7d1
+- Git commit SHA: [4cdbc9cdb7d1b8d46e5c2cc2a6f600633d2afa97](https://github.com/jupyter/docker-stacks/commit/4cdbc9cdb7d1b8d46e5c2cc2a6f600633d2afa97)
+- Git commit message:
 ```
 Merge pull request #846 from parente/fix-spark-2.4.1
 

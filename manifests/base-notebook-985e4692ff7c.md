@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-07-16T13:35:47Z
-* Docker image: jupyter/base-notebook:985e4692ff7c
-* Docker image size: 687MB
-* Git commit SHA: [985e4692ff7cc60420403a628755292bf892d118](https://github.com/jupyter/docker-stacks/commit/985e4692ff7cc60420403a628755292bf892d118)
-* Git commit message:
+- Build datetime: 2021-07-16T13:35:47Z
+- Docker image: jupyter/base-notebook:985e4692ff7c
+- Docker image size: 687MB
+- Git commit SHA: [985e4692ff7cc60420403a628755292bf892d118](https://github.com/jupyter/docker-stacks/commit/985e4692ff7cc60420403a628755292bf892d118)
+- Git commit message:
 ```
 Merge pull request #1403 from mathbunnyru/asalikhov/refactor_make
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-09-11T04:18:16Z
-* Docker image: jupyter/all-spark-notebook:b72e40b2e3b1
-* Docker image size: 5.62GB
-* Git commit SHA: [b72e40b2e3b1a5cd46b972dd576ff89be1d8b440](https://github.com/jupyter/docker-stacks/commit/b72e40b2e3b1a5cd46b972dd576ff89be1d8b440)
-* Git commit message:
+- Build datetime: 2023-09-11T04:18:16Z
+- Docker image: jupyter/all-spark-notebook:b72e40b2e3b1
+- Docker image size: 5.62GB
+- Git commit SHA: [b72e40b2e3b1a5cd46b972dd576ff89be1d8b440](https://github.com/jupyter/docker-stacks/commit/b72e40b2e3b1a5cd46b972dd576ff89be1d8b440)
+- Git commit message:
 ```
 Do not set default name for the issues
 ```

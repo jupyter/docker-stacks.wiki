@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-07-06T10:52:42Z
-* Docker image: jupyter/minimal-notebook:819aa102303d
-* Docker image size: 1.42GB
-* Git commit SHA: [819aa102303d65c749d63c2f55aab179f755772b](https://github.com/jupyter/docker-stacks/commit/819aa102303d65c749d63c2f55aab179f755772b)
-* Git commit message:
+- Build datetime: 2023-07-06T10:52:42Z
+- Docker image: jupyter/minimal-notebook:819aa102303d
+- Docker image size: 1.42GB
+- Git commit SHA: [819aa102303d65c749d63c2f55aab179f755772b](https://github.com/jupyter/docker-stacks/commit/819aa102303d65c749d63c2f55aab179f755772b)
+- Git commit message:
 ```
 Add tensorflow-notebook artifacts download
 ```

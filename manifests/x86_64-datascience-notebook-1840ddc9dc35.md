@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-12-05T16:54:19Z
-* Docker image: jupyter/datascience-notebook:1840ddc9dc35
-* Docker image size: 4.55GB
-* Git commit SHA: [1840ddc9dc35be3fc1294dadfa02b151888c8fcf](https://github.com/jupyter/docker-stacks/commit/1840ddc9dc35be3fc1294dadfa02b151888c8fcf)
-* Git commit message:
+- Build datetime: 2022-12-05T16:54:19Z
+- Docker image: jupyter/datascience-notebook:1840ddc9dc35
+- Docker image size: 4.55GB
+- Git commit SHA: [1840ddc9dc35be3fc1294dadfa02b151888c8fcf](https://github.com/jupyter/docker-stacks/commit/1840ddc9dc35be3fc1294dadfa02b151888c8fcf)
+- Git commit message:
 ```
 Bump stefanzweifel/git-auto-commit-action from 4.15.4 to 4.16.0 (#1841)
 

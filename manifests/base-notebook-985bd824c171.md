@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-12-15T12:55:48Z
-* Docker image: jupyter/base-notebook:985bd824c171
-* Docker image size: 682MB
-* Git commit SHA: [985bd824c171483849a63e32a9337ee95a712d8b](https://github.com/jupyter/docker-stacks/commit/985bd824c171483849a63e32a9337ee95a712d8b)
-* Git commit message:
+- Build datetime: 2021-12-15T12:55:48Z
+- Docker image: jupyter/base-notebook:985bd824c171
+- Docker image size: 682MB
+- Git commit SHA: [985bd824c171483849a63e32a9337ee95a712d8b](https://github.com/jupyter/docker-stacks/commit/985bd824c171483849a63e32a9337ee95a712d8b)
+- Git commit message:
 ```
 Merge pull request #1546 from maresb/fix-spurious-warning
 

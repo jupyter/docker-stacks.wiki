@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-06-19T18:20:42Z
-* Docker image: jupyter/pyspark-notebook:799403c4c690
-* Docker image size: 4.63GB
-* Git commit SHA: [799403c4c690327b0a45b4d3a4b9203fe2b15746](https://github.com/jupyter/docker-stacks/commit/799403c4c690327b0a45b4d3a4b9203fe2b15746)
-* Git commit message:
+- Build datetime: 2023-06-19T18:20:42Z
+- Docker image: jupyter/pyspark-notebook:799403c4c690
+- Docker image size: 4.63GB
+- Git commit SHA: [799403c4c690327b0a45b4d3a4b9203fe2b15746](https://github.com/jupyter/docker-stacks/commit/799403c4c690327b0a45b4d3a4b9203fe2b15746)
+- Git commit message:
 ```
 Do not use wget --quiet, as it makes debugging much harder
 ```

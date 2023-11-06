@@ -1,8 +1,8 @@
-* Build datetime: 2019-07-04T15:43:53Z
+- Build datetime: 2019-07-04T15:43:53Z
 * DockerHub build code: bnvia8sfbh2lhrdgbqr997h
-* Docker image: index.docker.io/jupyter/all-spark-notebook:6c3390a9292e
-* Git commit SHA: [6c3390a9292e8475d18026eb60f8d712b5b901db](https://github.com/jupyter/docker-stacks/commit/6c3390a9292e8475d18026eb60f8d712b5b901db)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/all-spark-notebook:6c3390a9292e
+- Git commit SHA: [6c3390a9292e8475d18026eb60f8d712b5b901db](https://github.com/jupyter/docker-stacks/commit/6c3390a9292e8475d18026eb60f8d712b5b901db)
+- Git commit message:
 ```
 Merge pull request #893 from jamesdbrock/haskell-learn-binder
 

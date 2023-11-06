@@ -1,8 +1,8 @@
-* Build datetime: 2019-07-04T15:10:45Z
+- Build datetime: 2019-07-04T15:10:45Z
 * DockerHub build code: bxeckdqzdprzyxtrgh9rbz4
-* Docker image: index.docker.io/jupyter/datascience-notebook:6c3390a9292e
-* Git commit SHA: [6c3390a9292e8475d18026eb60f8d712b5b901db](https://github.com/jupyter/docker-stacks/commit/6c3390a9292e8475d18026eb60f8d712b5b901db)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:6c3390a9292e
+- Git commit SHA: [6c3390a9292e8475d18026eb60f8d712b5b901db](https://github.com/jupyter/docker-stacks/commit/6c3390a9292e8475d18026eb60f8d712b5b901db)
+- Git commit message:
 ```
 Merge pull request #893 from jamesdbrock/haskell-learn-binder
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-11-08T05:05:34Z
-* Docker image: jupyter/base-notebook:7aa954ab78d1
-* Docker image size: 676MB
-* Git commit SHA: [7aa954ab78d1fbaad4566ff67c316a33366760e9](https://github.com/jupyter/docker-stacks/commit/7aa954ab78d1fbaad4566ff67c316a33366760e9)
-* Git commit message:
+- Build datetime: 2021-11-08T05:05:34Z
+- Docker image: jupyter/base-notebook:7aa954ab78d1
+- Docker image size: 676MB
+- Git commit SHA: [7aa954ab78d1fbaad4566ff67c316a33366760e9](https://github.com/jupyter/docker-stacks/commit/7aa954ab78d1fbaad4566ff67c316a33366760e9)
+- Git commit message:
 ```
 Merge pull request #1510 from mathbunnyru/asalikhov/refactor_github_workflows
 

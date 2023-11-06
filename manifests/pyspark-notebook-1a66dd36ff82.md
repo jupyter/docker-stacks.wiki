@@ -1,9 +1,9 @@
-* Build datetime: 2020-08-02T04:51:50Z
+- Build datetime: 2020-08-02T04:51:50Z
 * DockerHub build code: bhwmoumowa2khpvr9znkgq8
-* Docker image: index.docker.io/jupyter/pyspark-notebook:1a66dd36ff82
-* Docker image size: 
-* Git commit SHA: [1a66dd36ff821bcef814afe86dbc3dba8cd2198d](https://github.com/jupyter/docker-stacks/commit/1a66dd36ff821bcef814afe86dbc3dba8cd2198d)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/pyspark-notebook:1a66dd36ff82
+- Docker image size: 
+- Git commit SHA: [1a66dd36ff821bcef814afe86dbc3dba8cd2198d](https://github.com/jupyter/docker-stacks/commit/1a66dd36ff821bcef814afe86dbc3dba8cd2198d)
+- Git commit message:
 ```
 Merge pull request #1130 from FASTGenomics/master
 

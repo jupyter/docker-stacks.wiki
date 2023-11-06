@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-10-09T13:46:02Z
-* Docker image: jupyter/pyspark-notebook:f3079808ca8c
-* Docker image size: 3.68GB
-* Git commit SHA: [f3079808ca8cf7a0520a0845fb954e1866913942](https://github.com/jupyter/docker-stacks/commit/f3079808ca8cf7a0520a0845fb954e1866913942)
-* Git commit message:
+- Build datetime: 2022-10-09T13:46:02Z
+- Docker image: jupyter/pyspark-notebook:f3079808ca8c
+- Docker image size: 3.68GB
+- Git commit SHA: [f3079808ca8cf7a0520a0845fb954e1866913942](https://github.com/jupyter/docker-stacks/commit/f3079808ca8cf7a0520a0845fb954e1866913942)
+- Git commit message:
 ```
 Build images with ubuntu-20.04 and python-3.10
 ```

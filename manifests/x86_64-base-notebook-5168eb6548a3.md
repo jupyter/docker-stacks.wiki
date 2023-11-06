@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-11-07T03:33:15Z
-* Docker image: jupyter/base-notebook:5168eb6548a3
-* Docker image size: 979MB
-* Git commit SHA: [5168eb6548a3411332f9ce996fff7f4edb80f04d](https://github.com/jupyter/docker-stacks/commit/5168eb6548a3411332f9ce996fff7f4edb80f04d)
-* Git commit message:
+- Build datetime: 2022-11-07T03:33:15Z
+- Docker image: jupyter/base-notebook:5168eb6548a3
+- Docker image size: 979MB
+- Git commit SHA: [5168eb6548a3411332f9ce996fff7f4edb80f04d](https://github.com/jupyter/docker-stacks/commit/5168eb6548a3411332f9ce996fff7f4edb80f04d)
+- Git commit message:
 ```
 Start using matrix in reuseable workflows directly (#1822)
 

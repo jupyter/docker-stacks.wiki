@@ -1,9 +1,9 @@
-* Build datetime: 2020-06-13T17:31:59Z
+- Build datetime: 2020-06-13T17:31:59Z
 * DockerHub build code: bvdrukxsxguzw2g7rvjfhgq
-* Docker image: index.docker.io/jupyter/base-notebook:1f318f43ad41
-* Docker image size: 
-* Git commit SHA: [1f318f43ad412c02c8bbf21b15db5faba20928c3](https://github.com/jupyter/docker-stacks/commit/1f318f43ad412c02c8bbf21b15db5faba20928c3)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:1f318f43ad41
+- Docker image size: 
+- Git commit SHA: [1f318f43ad412c02c8bbf21b15db5faba20928c3](https://github.com/jupyter/docker-stacks/commit/1f318f43ad412c02c8bbf21b15db5faba20928c3)
+- Git commit message:
 ```
 Merge pull request #1100 from romainx/hadolint
 

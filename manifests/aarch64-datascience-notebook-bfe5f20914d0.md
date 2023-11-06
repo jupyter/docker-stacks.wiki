@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-07-26T17:34:34Z
-* Docker image: jupyter/datascience-notebook:bfe5f20914d0
-* Docker image size: 5.71GB
-* Git commit SHA: [bfe5f20914d0b049c10f65392ac7c9371f3406be](https://github.com/jupyter/docker-stacks/commit/bfe5f20914d0b049c10f65392ac7c9371f3406be)
-* Git commit message:
+- Build datetime: 2023-07-26T17:34:34Z
+- Docker image: jupyter/datascience-notebook:bfe5f20914d0
+- Docker image size: 5.71GB
+- Git commit SHA: [bfe5f20914d0b049c10f65392ac7c9371f3406be](https://github.com/jupyter/docker-stacks/commit/bfe5f20914d0b049c10f65392ac7c9371f3406be)
+- Git commit message:
 ```
 Use correct ServerApp options in examples and tests (#1947)
 ```

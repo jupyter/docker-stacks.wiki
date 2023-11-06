@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-08-25T10:36:46Z
-* Docker image: jupyter/pyspark-notebook:42a72720dcd0
-* Docker image size: 3.17GB
-* Git commit SHA: [42a72720dcd02be08d4fc13d1712023e43de35bb](https://github.com/jupyter/docker-stacks/commit/42a72720dcd02be08d4fc13d1712023e43de35bb)
-* Git commit message:
+- Build datetime: 2021-08-25T10:36:46Z
+- Docker image: jupyter/pyspark-notebook:42a72720dcd0
+- Docker image size: 3.17GB
+- Git commit SHA: [42a72720dcd02be08d4fc13d1712023e43de35bb](https://github.com/jupyter/docker-stacks/commit/42a72720dcd02be08d4fc13d1712023e43de35bb)
+- Git commit message:
 ```
 Merge pull request #1442 from mathbunnyru/asalikhov/remove_pooch_pin
 

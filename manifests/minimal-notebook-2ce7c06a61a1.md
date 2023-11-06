@@ -1,8 +1,8 @@
-* Build datetime: 2019-08-11T00:13:01Z
+- Build datetime: 2019-08-11T00:13:01Z
 * DockerHub build code: b6ehv2cqd2cne5wfcezb9qt
-* Docker image: index.docker.io/jupyter/minimal-notebook:2ce7c06a61a1
-* Git commit SHA: [2ce7c06a61a1efc8d3d88bdd9ea718ee645ea78d](https://github.com/jupyter/docker-stacks/commit/2ce7c06a61a1efc8d3d88bdd9ea718ee645ea78d)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/minimal-notebook:2ce7c06a61a1
+- Git commit SHA: [2ce7c06a61a1efc8d3d88bdd9ea718ee645ea78d](https://github.com/jupyter/docker-stacks/commit/2ce7c06a61a1efc8d3d88bdd9ea718ee645ea78d)
+- Git commit message:
 ```
 Merge pull request #920 from rkdarst/sort-installs
 

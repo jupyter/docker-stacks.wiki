@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-12-13T17:53:53Z
-* Docker image: jupyter/minimal-notebook:14068d88e602
-* Docker image size: 1.47GB
-* Git commit SHA: [14068d88e6021ba5759a2334c9b213c53f28761f](https://github.com/jupyter/docker-stacks/commit/14068d88e6021ba5759a2334c9b213c53f28761f)
-* Git commit message:
+- Build datetime: 2022-12-13T17:53:53Z
+- Docker image: jupyter/minimal-notebook:14068d88e602
+- Docker image size: 1.47GB
+- Git commit SHA: [14068d88e6021ba5759a2334c9b213c53f28761f](https://github.com/jupyter/docker-stacks/commit/14068d88e6021ba5759a2334c9b213c53f28761f)
+- Git commit message:
 ```
 Rename GitHub workflow properly
 ```

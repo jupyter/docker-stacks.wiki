@@ -1,8 +1,8 @@
-* Build datetime: 2019-05-05T23:58:54Z
+- Build datetime: 2019-05-05T23:58:54Z
 * DockerHub build code: bjx4rbaa6j4hnuvjd7enmyn
-* Docker image: index.docker.io/jupyter/base-notebook:07da4dee32c7
-* Git commit SHA: [07da4dee32c7062f515a74dfd08199349321a305](https://github.com/jupyter/docker-stacks/commit/07da4dee32c7062f515a74dfd08199349321a305)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:07da4dee32c7
+- Git commit SHA: [07da4dee32c7062f515a74dfd08199349321a305](https://github.com/jupyter/docker-stacks/commit/07da4dee32c7062f515a74dfd08199349321a305)
+- Git commit message:
 ```
 Fix cron test behavior
 

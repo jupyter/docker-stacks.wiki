@@ -1,8 +1,8 @@
-* Build datetime: 2020-03-17T23:49:39Z
+- Build datetime: 2020-03-17T23:49:39Z
 * DockerHub build code: b4t7dy3kw9t8pcgukdnxmjh
-* Docker image: index.docker.io/jupyter/tensorflow-notebook:dc9744740e12
-* Git commit SHA: [dc9744740e128ad7ca7c235d5f54791883c2ea69](https://github.com/jupyter/docker-stacks/commit/dc9744740e128ad7ca7c235d5f54791883c2ea69)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/tensorflow-notebook:dc9744740e12
+- Git commit SHA: [dc9744740e128ad7ca7c235d5f54791883c2ea69](https://github.com/jupyter/docker-stacks/commit/dc9744740e128ad7ca7c235d5f54791883c2ea69)
+- Git commit message:
 ```
 Merge pull request #1047 from romainx/bump_conda
 

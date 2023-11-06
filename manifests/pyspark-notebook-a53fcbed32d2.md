@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-05-01T12:06:37Z
-* Docker image: jupyter/pyspark-notebook:a53fcbed32d2
-* Docker image size: 3.79GB
-* Git commit SHA: [a53fcbed32d2169120990a637fd7fcdc3d1c350a](https://github.com/jupyter/docker-stacks/commit/a53fcbed32d2169120990a637fd7fcdc3d1c350a)
-* Git commit message:
+- Build datetime: 2022-05-01T12:06:37Z
+- Docker image: jupyter/pyspark-notebook:a53fcbed32d2
+- Docker image size: 3.79GB
+- Git commit SHA: [a53fcbed32d2169120990a637fd7fcdc3d1c350a](https://github.com/jupyter/docker-stacks/commit/a53fcbed32d2169120990a637fd7fcdc3d1c350a)
+- Git commit message:
 ```
 Merge pull request #1594 from maresb/micromamba
 

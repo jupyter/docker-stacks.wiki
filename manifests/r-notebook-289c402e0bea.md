@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-03T20:48:43Z
-* Docker image: jupyter/r-notebook:289c402e0bea
-* Docker image size: 2.56GB
-* Git commit SHA: [289c402e0bea60b168aa5f9654284900fc1691f7](https://github.com/jupyter/docker-stacks/commit/289c402e0bea60b168aa5f9654284900fc1691f7)
-* Git commit message:
+- Build datetime: 2021-05-03T20:48:43Z
+- Docker image: jupyter/r-notebook:289c402e0bea
+- Docker image size: 2.56GB
+- Git commit SHA: [289c402e0bea60b168aa5f9654284900fc1691f7](https://github.com/jupyter/docker-stacks/commit/289c402e0bea60b168aa5f9654284900fc1691f7)
+- Git commit message:
 ```
 Merge pull request #1281 from mathbunnyru/asalikhov/github_write_permissions
 

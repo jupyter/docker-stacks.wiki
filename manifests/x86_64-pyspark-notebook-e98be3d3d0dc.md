@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-05-26T08:19:09Z
-* Docker image: jupyter/pyspark-notebook:e98be3d3d0dc
-* Docker image size: 4.52GB
-* Git commit SHA: [e98be3d3d0dc4905b8bdb57f5fdf8de6d6bef50d](https://github.com/jupyter/docker-stacks/commit/e98be3d3d0dc4905b8bdb57f5fdf8de6d6bef50d)
-* Git commit message:
+- Build datetime: 2023-05-26T08:19:09Z
+- Docker image: jupyter/pyspark-notebook:e98be3d3d0dc
+- Docker image size: 4.52GB
+- Git commit SHA: [e98be3d3d0dc4905b8bdb57f5fdf8de6d6bef50d](https://github.com/jupyter/docker-stacks/commit/e98be3d3d0dc4905b8bdb57f5fdf8de6d6bef50d)
+- Git commit message:
 ```
 Install nodejs >= 18.0 (#1902)
 

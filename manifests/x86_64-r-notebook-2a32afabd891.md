@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-04-24T03:26:26Z
-* Docker image: jupyter/r-notebook:2a32afabd891
-* Docker image size: 2.81GB
-* Git commit SHA: [2a32afabd8915f38bbedcddd7355c9e9e5d31efb](https://github.com/jupyter/docker-stacks/commit/2a32afabd8915f38bbedcddd7355c9e9e5d31efb)
-* Git commit message:
+- Build datetime: 2023-04-24T03:26:26Z
+- Docker image: jupyter/r-notebook:2a32afabd891
+- Docker image size: 2.81GB
+- Git commit SHA: [2a32afabd8915f38bbedcddd7355c9e9e5d31efb](https://github.com/jupyter/docker-stacks/commit/2a32afabd8915f38bbedcddd7355c9e9e5d31efb)
+- Git commit message:
 ```
 Upgrade `Apache Spark` to 3.4.0 (#1880)
 

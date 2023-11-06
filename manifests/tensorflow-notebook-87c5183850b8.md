@@ -1,8 +1,8 @@
-* Build datetime: 2019-07-27T13:42:03Z
+- Build datetime: 2019-07-27T13:42:03Z
 * DockerHub build code: bnzkwjsejemg9aq6vkjk4p8
-* Docker image: index.docker.io/jupyter/tensorflow-notebook:87c5183850b8
-* Git commit SHA: [87c5183850b8acb51d079585f9c1fe352678d21f](https://github.com/jupyter/docker-stacks/commit/87c5183850b8acb51d079585f9c1fe352678d21f)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/tensorflow-notebook:87c5183850b8
+- Git commit SHA: [87c5183850b8acb51d079585f9c1fe352678d21f](https://github.com/jupyter/docker-stacks/commit/87c5183850b8acb51d079585f9c1fe352678d21f)
+- Git commit message:
 ```
 Merge pull request #903 from jbindinga/master
 

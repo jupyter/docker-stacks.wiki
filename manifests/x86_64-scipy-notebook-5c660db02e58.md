@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-06-05T03:44:04Z
-* Docker image: jupyter/scipy-notebook:5c660db02e58
-* Docker image size: 3.99GB
-* Git commit SHA: [5c660db02e58948f057962bc6f1a352fef77285b](https://github.com/jupyter/docker-stacks/commit/5c660db02e58948f057962bc6f1a352fef77285b)
-* Git commit message:
+- Build datetime: 2023-06-05T03:44:04Z
+- Docker image: jupyter/scipy-notebook:5c660db02e58
+- Docker image size: 3.99GB
+- Git commit SHA: [5c660db02e58948f057962bc6f1a352fef77285b](https://github.com/jupyter/docker-stacks/commit/5c660db02e58948f057962bc6f1a352fef77285b)
+- Git commit message:
 ```
 Try to remove r-sparklyr fix (#1915)
 ```

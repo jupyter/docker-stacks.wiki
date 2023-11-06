@@ -1,9 +1,9 @@
-* Build datetime: 2020-07-20T18:24:22Z
+- Build datetime: 2020-07-20T18:24:22Z
 * DockerHub build code: bzbknjytaynaymfc2vh8ys8
-* Docker image: index.docker.io/jupyter/all-spark-notebook:b90cce83f37b
-* Docker image size: 
-* Git commit SHA: [b90cce83f37b0ce0c752f49a9ee5747033c03b36](https://github.com/jupyter/docker-stacks/commit/b90cce83f37b0ce0c752f49a9ee5747033c03b36)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/all-spark-notebook:b90cce83f37b
+- Docker image size: 
+- Git commit SHA: [b90cce83f37b0ce0c752f49a9ee5747033c03b36](https://github.com/jupyter/docker-stacks/commit/b90cce83f37b0ce0c752f49a9ee5747033c03b36)
+- Git commit message:
 ```
 Merge pull request #1125 from mathbunnyru/asalikhov/u20_0703
 

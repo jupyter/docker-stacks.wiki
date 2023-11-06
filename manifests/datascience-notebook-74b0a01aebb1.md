@@ -1,8 +1,8 @@
-* Build datetime: 2020-09-26T20:08:36Z
-* Docker image: jupyter/datascience-notebook:74b0a01aebb1
-* Docker image size: 3.88GB
-* Git commit SHA: [74b0a01aebb194c47c4dd58b9fb7f462719b4db2](https://github.com/jupyter/docker-stacks/commit/74b0a01aebb194c47c4dd58b9fb7f462719b4db2)
-* Git commit message:
+- Build datetime: 2020-09-26T20:08:36Z
+- Docker image: jupyter/datascience-notebook:74b0a01aebb1
+- Docker image size: 3.88GB
+- Git commit SHA: [74b0a01aebb194c47c4dd58b9fb7f462719b4db2](https://github.com/jupyter/docker-stacks/commit/74b0a01aebb194c47c4dd58b9fb7f462719b4db2)
+- Git commit message:
 ```
 Merge pull request #1170 from romainx/test_imp
 

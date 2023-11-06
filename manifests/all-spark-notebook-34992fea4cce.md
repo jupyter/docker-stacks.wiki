@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-21T06:31:46Z
-* Docker image: jupyter/all-spark-notebook:34992fea4cce
-* Docker image size: 4.02GB
-* Git commit SHA: [34992fea4cce414d18a89b63c396203e22072400](https://github.com/jupyter/docker-stacks/commit/34992fea4cce414d18a89b63c396203e22072400)
-* Git commit message:
+- Build datetime: 2021-06-21T06:31:46Z
+- Docker image: jupyter/all-spark-notebook:34992fea4cce
+- Docker image size: 4.02GB
+- Git commit SHA: [34992fea4cce414d18a89b63c396203e22072400](https://github.com/jupyter/docker-stacks/commit/34992fea4cce414d18a89b63c396203e22072400)
+- Git commit message:
 ```
 Merge pull request #1374 from mathbunnyru/asalikhov/docs_build_process
 

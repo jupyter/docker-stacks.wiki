@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-09-15T15:47:38Z
-* Docker image: jupyter/all-spark-notebook:4a6a153a87ec
-* Docker image size: 4.05GB
-* Git commit SHA: [4a6a153a87ecc90cd0f73eaeec6861c622c18aae](https://github.com/jupyter/docker-stacks/commit/4a6a153a87ecc90cd0f73eaeec6861c622c18aae)
-* Git commit message:
+- Build datetime: 2021-09-15T15:47:38Z
+- Docker image: jupyter/all-spark-notebook:4a6a153a87ec
+- Docker image size: 4.05GB
+- Git commit SHA: [4a6a153a87ecc90cd0f73eaeec6861c622c18aae](https://github.com/jupyter/docker-stacks/commit/4a6a153a87ecc90cd0f73eaeec6861c622c18aae)
+- Git commit message:
 ```
 Merge pull request #1466 from twalcari/patch-4
 

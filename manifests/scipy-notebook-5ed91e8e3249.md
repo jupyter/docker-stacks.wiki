@@ -1,8 +1,8 @@
-* Build datetime: 2019-04-09T00:53:44Z
+- Build datetime: 2019-04-09T00:53:44Z
 * DockerHub build code: b5ngxfsarhd7zkoafljtjfp
-* Docker image: index.docker.io/jupyter/scipy-notebook:5ed91e8e3249
-* Git commit SHA: [5ed91e8e32495c18e3fb837f0a1f5f6ef0610e9e](https://github.com/jupyter/docker-stacks/commit/5ed91e8e32495c18e3fb837f0a1f5f6ef0610e9e)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/scipy-notebook:5ed91e8e3249
+- Git commit SHA: [5ed91e8e32495c18e3fb837f0a1f5f6ef0610e9e](https://github.com/jupyter/docker-stacks/commit/5ed91e8e32495c18e3fb837f0a1f5f6ef0610e9e)
+- Git commit message:
 ```
 Merge pull request #845 from jupyter-on-openshift/block-su-and-sudo
 

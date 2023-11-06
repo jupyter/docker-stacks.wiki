@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-28T02:24:06Z
+- Build datetime: 2020-02-28T02:24:06Z
 * DockerHub build code: blda4ttugnjdjutvdl6krkx
-* Docker image: index.docker.io/jupyter/base-notebook:996145fa4671
-* Git commit SHA: [996145fa467140ae5b2790a12c8051d20b2b6f0b](https://github.com/jupyter/docker-stacks/commit/996145fa467140ae5b2790a12c8051d20b2b6f0b)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:996145fa4671
+- Git commit SHA: [996145fa467140ae5b2790a12c8051d20b2b6f0b](https://github.com/jupyter/docker-stacks/commit/996145fa467140ae5b2790a12c8051d20b2b6f0b)
+- Git commit message:
 ```
 Merge pull request #1028 from KyriakosZorbas/cgspatial-notebook
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-02-28T13:28:16Z
-* Docker image: jupyter/r-notebook:e407f93c8dcc
-* Docker image size: 2.56GB
-* Git commit SHA: [e407f93c8dccbeca5919eedfa6d5330f563f226f](https://github.com/jupyter/docker-stacks/commit/e407f93c8dccbeca5919eedfa6d5330f563f226f)
-* Git commit message:
+- Build datetime: 2023-02-28T13:28:16Z
+- Docker image: jupyter/r-notebook:e407f93c8dcc
+- Docker image size: 2.56GB
+- Git commit SHA: [e407f93c8dccbeca5919eedfa6d5330f563f226f](https://github.com/jupyter/docker-stacks/commit/e407f93c8dccbeca5919eedfa6d5330f563f226f)
+- Git commit message:
 ```
 Remove extra space
 ```

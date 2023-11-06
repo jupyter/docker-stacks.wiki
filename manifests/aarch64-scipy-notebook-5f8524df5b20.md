@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-08-21T08:46:52Z
-* Docker image: jupyter/scipy-notebook:5f8524df5b20
-* Docker image size: 3.83GB
-* Git commit SHA: [5f8524df5b20ce8d0e9daefb48eaa45a85382d5d](https://github.com/jupyter/docker-stacks/commit/5f8524df5b20ce8d0e9daefb48eaa45a85382d5d)
-* Git commit message:
+- Build datetime: 2023-08-21T08:46:52Z
+- Docker image: jupyter/scipy-notebook:5f8524df5b20
+- Docker image size: 3.83GB
+- Git commit SHA: [5f8524df5b20ce8d0e9daefb48eaa45a85382d5d](https://github.com/jupyter/docker-stacks/commit/5f8524df5b20ce8d0e9daefb48eaa45a85382d5d)
+- Git commit message:
 ```
 Use long options in useradd (#1978)
 ```

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-21T10:35:14Z
-* Docker image: jupyter/all-spark-notebook:d65306c07e36
-* Docker image size: 4.11GB
-* Git commit SHA: [d65306c07e365f997082e6e426401efbd4ba3e96](https://github.com/jupyter/docker-stacks/commit/d65306c07e365f997082e6e426401efbd4ba3e96)
-* Git commit message:
+- Build datetime: 2021-05-21T10:35:14Z
+- Docker image: jupyter/all-spark-notebook:d65306c07e36
+- Docker image size: 4.11GB
+- Git commit SHA: [d65306c07e365f997082e6e426401efbd4ba3e96](https://github.com/jupyter/docker-stacks/commit/d65306c07e365f997082e6e426401efbd4ba3e96)
+- Git commit message:
 ```
 Merge pull request #1312 from mathbunnyru/asalikhov/issue_template_typo
 

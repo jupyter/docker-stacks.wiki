@@ -1,8 +1,8 @@
-* Build datetime: 2019-04-01T11:51:01Z
+- Build datetime: 2019-04-01T11:51:01Z
 * DockerHub build code: bngaabgezwpwngg4pwe8gg8
-* Docker image: index.docker.io/jupyter/r-notebook:be289da10d60
-* Git commit SHA: [be289da10d60657f171068d3dcc34063a4295394](https://github.com/jupyter/docker-stacks/commit/be289da10d60657f171068d3dcc34063a4295394)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/r-notebook:be289da10d60
+- Git commit SHA: [be289da10d60657f171068d3dcc34063a4295394](https://github.com/jupyter/docker-stacks/commit/be289da10d60657f171068d3dcc34063a4295394)
+- Git commit message:
 ```
 Merge pull request #838 from nils-werner/patch-1
 

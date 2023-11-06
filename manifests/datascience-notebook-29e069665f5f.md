@@ -1,8 +1,8 @@
-* Build datetime: 2020-01-29T18:01:23Z
+- Build datetime: 2020-01-29T18:01:23Z
 * DockerHub build code: bxzg4eqeubgd74essdhj2sk
-* Docker image: index.docker.io/jupyter/datascience-notebook:29e069665f5f
-* Git commit SHA: [29e069665f5fec2e9f1b607055f9c860c7f9cb02](https://github.com/jupyter/docker-stacks/commit/29e069665f5fec2e9f1b607055f9c860c7f9cb02)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:29e069665f5f
+- Git commit SHA: [29e069665f5fec2e9f1b607055f9c860c7f9cb02](https://github.com/jupyter/docker-stacks/commit/29e069665f5fec2e9f1b607055f9c860c7f9cb02)
+- Git commit message:
 ```
 Fix missed base64 decode from last PR
 

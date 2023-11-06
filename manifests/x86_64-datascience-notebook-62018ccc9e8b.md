@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-05-01T03:46:42Z
-* Docker image: jupyter/datascience-notebook:62018ccc9e8b
-* Docker image size: 5.47GB
-* Git commit SHA: [62018ccc9e8b1ed5d9b775903cc22aa03c327cd5](https://github.com/jupyter/docker-stacks/commit/62018ccc9e8b1ed5d9b775903cc22aa03c327cd5)
-* Git commit message:
+- Build datetime: 2023-05-01T03:46:42Z
+- Docker image: jupyter/datascience-notebook:62018ccc9e8b
+- Docker image size: 5.47GB
+- Git commit SHA: [62018ccc9e8b1ed5d9b775903cc22aa03c327cd5](https://github.com/jupyter/docker-stacks/commit/62018ccc9e8b1ed5d9b775903cc22aa03c327cd5)
+- Git commit message:
 ```
 add jupyterlab-git extension (#1895)
 

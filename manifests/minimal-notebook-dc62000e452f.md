@@ -1,8 +1,8 @@
-* Build datetime: 2020-09-25T17:23:52Z
-* Docker image: jupyter/minimal-notebook:dc62000e452f
-* Docker image size: 1.63GB
-* Git commit SHA: [dc62000e452fdaa216fd18b78964643aba2f1ed0](https://github.com/jupyter/docker-stacks/commit/dc62000e452fdaa216fd18b78964643aba2f1ed0)
-* Git commit message:
+- Build datetime: 2020-09-25T17:23:52Z
+- Docker image: jupyter/minimal-notebook:dc62000e452f
+- Docker image size: 1.63GB
+- Git commit SHA: [dc62000e452fdaa216fd18b78964643aba2f1ed0](https://github.com/jupyter/docker-stacks/commit/dc62000e452fdaa216fd18b78964643aba2f1ed0)
+- Git commit message:
 ```
 Merge pull request #1169 from mpmdean/cm-super-scipy-notebook
 

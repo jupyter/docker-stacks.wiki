@@ -1,8 +1,8 @@
-* Build datetime: 2019-03-18T23:09:16Z
+- Build datetime: 2019-03-18T23:09:16Z
 * DockerHub build code: bwvokfk97lyxw7t7bdqtx6j
-* Docker image: index.docker.io/jupyter/all-spark-notebook:bb454cf8a541
-* Git commit SHA: [bb454cf8a5415361451583c579fe787c8e943260](https://github.com/jupyter/docker-stacks/commit/bb454cf8a5415361451583c579fe787c8e943260)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/all-spark-notebook:bb454cf8a541
+- Git commit SHA: [bb454cf8a5415361451583c579fe787c8e943260](https://github.com/jupyter/docker-stacks/commit/bb454cf8a5415361451583c579fe787c8e943260)
+- Git commit message:
 ```
 Merge pull request #830 from parente/image-manifests
 

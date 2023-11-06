@@ -1,8 +1,8 @@
-* Build datetime: 2019-04-26T16:18:16Z
+- Build datetime: 2019-04-26T16:18:16Z
 * DockerHub build code: buu4quix9whljrwyebvfwpu
-* Docker image: index.docker.io/jupyter/datascience-notebook:ae5f7e104dd5
-* Git commit SHA: [ae5f7e104dd57bb2e321f5f6729bc1793817d183](https://github.com/jupyter/docker-stacks/commit/ae5f7e104dd57bb2e321f5f6729bc1793817d183)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:ae5f7e104dd5
+- Git commit SHA: [ae5f7e104dd57bb2e321f5f6729bc1793817d183](https://github.com/jupyter/docker-stacks/commit/ae5f7e104dd57bb2e321f5f6729bc1793817d183)
+- Git commit message:
 ```
 Merge pull request #854 from parente/update-txs
 

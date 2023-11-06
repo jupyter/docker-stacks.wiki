@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-07-05T16:58:24Z
-* Docker image: jupyter/minimal-notebook:92a0a0ae2326
-* Docker image size: 1.48GB
-* Git commit SHA: [92a0a0ae2326e6e0d34df08b4db6ee0196b327ca](https://github.com/jupyter/docker-stacks/commit/92a0a0ae2326e6e0d34df08b4db6ee0196b327ca)
-* Git commit message:
+- Build datetime: 2022-07-05T16:58:24Z
+- Docker image: jupyter/minimal-notebook:92a0a0ae2326
+- Docker image size: 1.48GB
+- Git commit SHA: [92a0a0ae2326e6e0d34df08b4db6ee0196b327ca](https://github.com/jupyter/docker-stacks/commit/92a0a0ae2326e6e0d34df08b4db6ee0196b327ca)
+- Git commit message:
 ```
 Revert "Only enable base notebook for quick test"
 

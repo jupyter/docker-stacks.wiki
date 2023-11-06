@@ -1,9 +1,9 @@
-* Build datetime: 2020-05-28T00:44:12Z
+- Build datetime: 2020-05-28T00:44:12Z
 * DockerHub build code: bw4m32qll8nx6duqotjat3o
-* Docker image: index.docker.io/jupyter/base-notebook:8ac6e5841279
-* Docker image size: 
-* Git commit SHA: [8ac6e5841279746452769555f822f2c70f9d5232](https://github.com/jupyter/docker-stacks/commit/8ac6e5841279746452769555f822f2c70f9d5232)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:8ac6e5841279
+- Docker image size: 
+- Git commit SHA: [8ac6e5841279746452769555f822f2c70f9d5232](https://github.com/jupyter/docker-stacks/commit/8ac6e5841279746452769555f822f2c70f9d5232)
+- Git commit message:
 ```
 Merge pull request #911 from parente/remove-mesos
 

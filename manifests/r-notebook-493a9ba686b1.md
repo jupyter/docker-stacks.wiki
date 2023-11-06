@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-07-16T16:21:52Z
-* Docker image: jupyter/r-notebook:493a9ba686b1
-* Docker image size: 2.49GB
-* Git commit SHA: [493a9ba686b1613eb1839d6c015ab66909e849c0](https://github.com/jupyter/docker-stacks/commit/493a9ba686b1613eb1839d6c015ab66909e849c0)
-* Git commit message:
+- Build datetime: 2021-07-16T16:21:52Z
+- Docker image: jupyter/r-notebook:493a9ba686b1
+- Docker image size: 2.49GB
+- Git commit SHA: [493a9ba686b1613eb1839d6c015ab66909e849c0](https://github.com/jupyter/docker-stacks/commit/493a9ba686b1613eb1839d6c015ab66909e849c0)
+- Git commit message:
 ```
 Add Github workflow grouping (#1406)
 

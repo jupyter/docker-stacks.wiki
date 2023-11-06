@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-06T16:14:46Z
-* Docker image: jupyter/scipy-notebook:512afd49b925
-* Docker image size: 2.65GB
-* Git commit SHA: [512afd49b92509bbb50863d71da80ff8da4cb444](https://github.com/jupyter/docker-stacks/commit/512afd49b92509bbb50863d71da80ff8da4cb444)
-* Git commit message:
+- Build datetime: 2021-05-06T16:14:46Z
+- Docker image: jupyter/scipy-notebook:512afd49b925
+- Docker image size: 2.65GB
+- Git commit SHA: [512afd49b92509bbb50863d71da80ff8da4cb444](https://github.com/jupyter/docker-stacks/commit/512afd49b92509bbb50863d71da80ff8da4cb444)
+- Git commit message:
 ```
 Merge pull request #1288 from mathbunnyru/asalikhov/hadolint_pre_commit
 

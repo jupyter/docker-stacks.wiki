@@ -1,8 +1,8 @@
-* Build datetime: 2019-04-09T00:20:23Z
+- Build datetime: 2019-04-09T00:20:23Z
 * DockerHub build code: bdmdeljgnitw9aebmduqcdi
-* Docker image: index.docker.io/jupyter/minimal-notebook:5ed91e8e3249
-* Git commit SHA: [5ed91e8e32495c18e3fb837f0a1f5f6ef0610e9e](https://github.com/jupyter/docker-stacks/commit/5ed91e8e32495c18e3fb837f0a1f5f6ef0610e9e)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/minimal-notebook:5ed91e8e3249
+- Git commit SHA: [5ed91e8e32495c18e3fb837f0a1f5f6ef0610e9e](https://github.com/jupyter/docker-stacks/commit/5ed91e8e32495c18e3fb837f0a1f5f6ef0610e9e)
+- Git commit message:
 ```
 Merge pull request #845 from jupyter-on-openshift/block-su-and-sudo
 

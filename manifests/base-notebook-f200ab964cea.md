@@ -1,8 +1,8 @@
-* Build datetime: 2020-08-19T17:17:49Z
-* Docker image: jupyter/base-notebook:f200ab964cea
-* Docker image size: 721MB
-* Git commit SHA: [f200ab964cea7dec8c25991e34fce5ea689eeb32](https://github.com/jupyter/docker-stacks/commit/f200ab964cea7dec8c25991e34fce5ea689eeb32)
-* Git commit message:
+- Build datetime: 2020-08-19T17:17:49Z
+- Docker image: jupyter/base-notebook:f200ab964cea
+- Docker image size: 721MB
+- Git commit SHA: [f200ab964cea7dec8c25991e34fce5ea689eeb32](https://github.com/jupyter/docker-stacks/commit/f200ab964cea7dec8c25991e34fce5ea689eeb32)
+- Git commit message:
 ```
 Merge pull request #1149 from ImreSamu/julia_1_5_0
 

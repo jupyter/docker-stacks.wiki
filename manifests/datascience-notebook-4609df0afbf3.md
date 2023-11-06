@@ -1,8 +1,8 @@
-* Build datetime: 2020-03-14T00:07:23Z
+- Build datetime: 2020-03-14T00:07:23Z
 * DockerHub build code: bzeghtv6vil5keifg9aoetb
-* Docker image: index.docker.io/jupyter/datascience-notebook:4609df0afbf3
-* Git commit SHA: [4609df0afbf33a7ee05057a78b9858bc5aa4cc6a](https://github.com/jupyter/docker-stacks/commit/4609df0afbf33a7ee05057a78b9858bc5aa4cc6a)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:4609df0afbf3
+- Git commit SHA: [4609df0afbf33a7ee05057a78b9858bc5aa4cc6a](https://github.com/jupyter/docker-stacks/commit/4609df0afbf33a7ee05057a78b9858bc5aa4cc6a)
+- Git commit message:
 ```
 Merge pull request #1042 from twalcari/patch-2
 

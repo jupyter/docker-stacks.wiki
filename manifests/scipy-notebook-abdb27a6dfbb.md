@@ -1,8 +1,8 @@
-* Build datetime: 2019-05-12T16:22:58Z
+- Build datetime: 2019-05-12T16:22:58Z
 * DockerHub build code: bypkqaje7b5bdqj3pofpute
-* Docker image: index.docker.io/jupyter/scipy-notebook:abdb27a6dfbb
-* Git commit SHA: [abdb27a6dfbb304caea773c9b81df0330d917627](https://github.com/jupyter/docker-stacks/commit/abdb27a6dfbb304caea773c9b81df0330d917627)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/scipy-notebook:abdb27a6dfbb
+- Git commit SHA: [abdb27a6dfbb304caea773c9b81df0330d917627](https://github.com/jupyter/docker-stacks/commit/abdb27a6dfbb304caea773c9b81df0330d917627)
+- Git commit message:
 ```
 Merge pull request #869 from minrk/hub1
 

@@ -1,8 +1,8 @@
-* Build datetime: 2019-03-15T21:47:36Z
+- Build datetime: 2019-03-15T21:47:36Z
 * DockerHub build code: bdcctku9nph3fwbzky7ztw5
-* Docker image: index.docker.io/jupyter/tensorflow-notebook:eb149a8c333a
-* Git commit SHA: [eb149a8c333a27fb326ff98de841f4084c3f5577](https://github.com/jupyter/docker-stacks/commit/eb149a8c333a27fb326ff98de841f4084c3f5577)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/tensorflow-notebook:eb149a8c333a
+- Git commit SHA: [eb149a8c333a27fb326ff98de841f4084c3f5577](https://github.com/jupyter/docker-stacks/commit/eb149a8c333a27fb326ff98de841f4084c3f5577)
+- Git commit message:
 ```
 Merge pull request #828 from parente/image-manifests
 

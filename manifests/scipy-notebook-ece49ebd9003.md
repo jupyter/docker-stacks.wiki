@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-22T16:34:51Z
-* Docker image: jupyter/scipy-notebook:ece49ebd9003
-* Docker image size: 2.69GB
-* Git commit SHA: [ece49ebd9003bd2d5eacf718887f8c11e7d77dca](https://github.com/jupyter/docker-stacks/commit/ece49ebd9003bd2d5eacf718887f8c11e7d77dca)
-* Git commit message:
+- Build datetime: 2021-06-22T16:34:51Z
+- Docker image: jupyter/scipy-notebook:ece49ebd9003
+- Docker image size: 2.69GB
+- Git commit SHA: [ece49ebd9003bd2d5eacf718887f8c11e7d77dca](https://github.com/jupyter/docker-stacks/commit/ece49ebd9003bd2d5eacf718887f8c11e7d77dca)
+- Git commit message:
 ```
 Merge pull request #1381 from mathbunnyru/asalikhov/update_julia
 

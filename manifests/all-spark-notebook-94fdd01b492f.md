@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-28T04:08:01Z
+- Build datetime: 2020-02-28T04:08:01Z
 * DockerHub build code: bqiwp6wlomwrp9fuggiatei
-* Docker image: index.docker.io/jupyter/all-spark-notebook:94fdd01b492f
-* Git commit SHA: [94fdd01b492f80dc0faa0f3576007932b76882de](https://github.com/jupyter/docker-stacks/commit/94fdd01b492f80dc0faa0f3576007932b76882de)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/all-spark-notebook:94fdd01b492f
+- Git commit SHA: [94fdd01b492f80dc0faa0f3576007932b76882de](https://github.com/jupyter/docker-stacks/commit/94fdd01b492f80dc0faa0f3576007932b76882de)
+- Git commit message:
 ```
 [ci skip] Update en source strings (build: 1536.1)
 

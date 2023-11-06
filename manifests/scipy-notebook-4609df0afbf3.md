@@ -1,8 +1,8 @@
-* Build datetime: 2020-03-13T23:00:29Z
+- Build datetime: 2020-03-13T23:00:29Z
 * DockerHub build code: bjkexd7d2ukfvcmfpeskzrj
-* Docker image: index.docker.io/jupyter/scipy-notebook:4609df0afbf3
-* Git commit SHA: [4609df0afbf33a7ee05057a78b9858bc5aa4cc6a](https://github.com/jupyter/docker-stacks/commit/4609df0afbf33a7ee05057a78b9858bc5aa4cc6a)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/scipy-notebook:4609df0afbf3
+- Git commit SHA: [4609df0afbf33a7ee05057a78b9858bc5aa4cc6a](https://github.com/jupyter/docker-stacks/commit/4609df0afbf33a7ee05057a78b9858bc5aa4cc6a)
+- Git commit message:
 ```
 Merge pull request #1042 from twalcari/patch-2
 

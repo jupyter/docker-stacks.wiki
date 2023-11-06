@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-09-20T04:32:53Z
-* Docker image: jupyter/base-notebook:b94c2f2db600
-* Docker image size: 667MB
-* Git commit SHA: [b94c2f2db6009553035422e87ce893bcaf7b4a3c](https://github.com/jupyter/docker-stacks/commit/b94c2f2db6009553035422e87ce893bcaf7b4a3c)
-* Git commit message:
+- Build datetime: 2021-09-20T04:32:53Z
+- Docker image: jupyter/base-notebook:b94c2f2db600
+- Docker image size: 667MB
+- Git commit SHA: [b94c2f2db6009553035422e87ce893bcaf7b4a3c](https://github.com/jupyter/docker-stacks/commit/b94c2f2db6009553035422e87ce893bcaf7b4a3c)
+- Git commit message:
 ```
 Merge pull request #1467 from twalcari/patch-4
 

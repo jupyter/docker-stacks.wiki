@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-08-14T03:03:47Z
-* Docker image: jupyter/docker-stacks-foundation:72ef9bc17da0
-* Docker image size: 350MB
-* Git commit SHA: [72ef9bc17da0617ae3b408983b8122a396bb87a6](https://github.com/jupyter/docker-stacks/commit/72ef9bc17da0617ae3b408983b8122a396bb87a6)
-* Git commit message:
+- Build datetime: 2023-08-14T03:03:47Z
+- Docker image: jupyter/docker-stacks-foundation:72ef9bc17da0
+- Docker image size: 350MB
+- Git commit SHA: [72ef9bc17da0617ae3b408983b8122a396bb87a6](https://github.com/jupyter/docker-stacks/commit/72ef9bc17da0617ae3b408983b8122a396bb87a6)
+- Git commit message:
 ```
 Healthcheck gives correct result even behind proxy (#1964)
 

@@ -1,8 +1,8 @@
-* Build datetime: 2019-12-02T16:19:37Z
+- Build datetime: 2019-12-02T16:19:37Z
 * DockerHub build code: bbgtrgkdkegmefs3naxh3xd
-* Docker image: index.docker.io/jupyter/all-spark-notebook:7a0c7325e470
-* Git commit SHA: [7a0c7325e470b6d9aea05d2baedfc690e858bcba](https://github.com/jupyter/docker-stacks/commit/7a0c7325e470b6d9aea05d2baedfc690e858bcba)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/all-spark-notebook:7a0c7325e470
+- Git commit SHA: [7a0c7325e470b6d9aea05d2baedfc690e858bcba](https://github.com/jupyter/docker-stacks/commit/7a0c7325e470b6d9aea05d2baedfc690e858bcba)
+- Git commit message:
 ```
 Merge pull request #959 from jjangsangy/master
 

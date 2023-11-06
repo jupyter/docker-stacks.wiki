@@ -1,9 +1,9 @@
-* Build datetime: 2020-07-30T12:29:14Z
+- Build datetime: 2020-07-30T12:29:14Z
 * DockerHub build code: bgfyhatbuemxljvuvxmbjpj
-* Docker image: index.docker.io/jupyter/base-notebook:acb539921413
-* Docker image size: 
-* Git commit SHA: [acb539921413e49dbe65e8cefdbd59d4bffe5be5](https://github.com/jupyter/docker-stacks/commit/acb539921413e49dbe65e8cefdbd59d4bffe5be5)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:acb539921413
+- Docker image size: 
+- Git commit SHA: [acb539921413e49dbe65e8cefdbd59d4bffe5be5](https://github.com/jupyter/docker-stacks/commit/acb539921413e49dbe65e8cefdbd59d4bffe5be5)
+- Git commit message:
 ```
 Merge pull request #1127 from mathbunnyru/asalikhov/update_packages
 

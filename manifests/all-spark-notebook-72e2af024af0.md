@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-02-15T07:22:20Z
-* Docker image: jupyter/all-spark-notebook:72e2af024af0
-* Docker image size: 4.53GB
-* Git commit SHA: [72e2af024af0d7c7fe036e12eb01f369a152162e](https://github.com/jupyter/docker-stacks/commit/72e2af024af0d7c7fe036e12eb01f369a152162e)
-* Git commit message:
+- Build datetime: 2022-02-15T07:22:20Z
+- Docker image: jupyter/all-spark-notebook:72e2af024af0
+- Docker image size: 4.53GB
+- Git commit SHA: [72e2af024af0d7c7fe036e12eb01f369a152162e](https://github.com/jupyter/docker-stacks/commit/72e2af024af0d7c7fe036e12eb01f369a152162e)
+- Git commit message:
 ```
 Merge pull request #1624 from mathbunnyru/asalikhov/parallel_tests
 

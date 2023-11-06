@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-11-15T17:24:20Z
-* Docker image: jupyter/minimal-notebook:42a5fe732564
-* Docker image size: 1.37GB
-* Git commit SHA: [42a5fe7325641e4343801f0e4e2e2c1228972ab2](https://github.com/jupyter/docker-stacks/commit/42a5fe7325641e4343801f0e4e2e2c1228972ab2)
-* Git commit message:
+- Build datetime: 2021-11-15T17:24:20Z
+- Docker image: jupyter/minimal-notebook:42a5fe732564
+- Docker image size: 1.37GB
+- Git commit SHA: [42a5fe7325641e4343801f0e4e2e2c1228972ab2](https://github.com/jupyter/docker-stacks/commit/42a5fe7325641e4343801f0e4e2e2c1228972ab2)
+- Git commit message:
 ```
 Merge pull request #1531 from mathbunnyru/asalikhov/fix_notebook_args
 

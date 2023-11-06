@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-25T14:08:14Z
-* Docker image: jupyter/pyspark-notebook:65c71a997042
-* Docker image size: 3.4GB
-* Git commit SHA: [65c71a9970428815c8b9b710b3efb0cf07e4c5a1](https://github.com/jupyter/docker-stacks/commit/65c71a9970428815c8b9b710b3efb0cf07e4c5a1)
-* Git commit message:
+- Build datetime: 2021-05-25T14:08:14Z
+- Docker image: jupyter/pyspark-notebook:65c71a997042
+- Docker image size: 3.4GB
+- Git commit SHA: [65c71a9970428815c8b9b710b3efb0cf07e4c5a1](https://github.com/jupyter/docker-stacks/commit/65c71a9970428815c8b9b710b3efb0cf07e4c5a1)
+- Git commit message:
 ```
 Merge pull request #1332 from mathbunnyru/asalikhov/update_install_packages
 

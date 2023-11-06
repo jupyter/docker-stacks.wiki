@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-07-04T22:39:18Z
-* Docker image: jupyter/pyspark-notebook:5eb78a141bf8
-* Docker image size: 3.74GB
-* Git commit SHA: [5eb78a141bf8ff9cf7245d2a5ad76913ac3617c6](https://github.com/jupyter/docker-stacks/commit/5eb78a141bf8ff9cf7245d2a5ad76913ac3617c6)
-* Git commit message:
+- Build datetime: 2022-07-04T22:39:18Z
+- Docker image: jupyter/pyspark-notebook:5eb78a141bf8
+- Docker image size: 3.74GB
+- Git commit SHA: [5eb78a141bf8ff9cf7245d2a5ad76913ac3617c6](https://github.com/jupyter/docker-stacks/commit/5eb78a141bf8ff9cf7245d2a5ad76913ac3617c6)
+- Git commit message:
 ```
 Do not import sparklyr, because it requires spark>=3.3
 ```

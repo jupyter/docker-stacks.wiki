@@ -1,9 +1,9 @@
-* Build datetime: 2020-07-12T20:51:00Z
+- Build datetime: 2020-07-12T20:51:00Z
 * DockerHub build code: bohpqzqldydqgwuigvetyt6
-* Docker image: index.docker.io/jupyter/minimal-notebook:ea01ec4d9f57
-* Docker image size: 
-* Git commit SHA: [ea01ec4d9f5715ab7dd85d4742ad6416c343c8bd](https://github.com/jupyter/docker-stacks/commit/ea01ec4d9f5715ab7dd85d4742ad6416c343c8bd)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/minimal-notebook:ea01ec4d9f57
+- Docker image size: 
+- Git commit SHA: [ea01ec4d9f5715ab7dd85d4742ad6416c343c8bd](https://github.com/jupyter/docker-stacks/commit/ea01ec4d9f5715ab7dd85d4742ad6416c343c8bd)
+- Git commit message:
 ```
 Merge pull request #1120 from Bidek56/miniconda-4.8.3
 

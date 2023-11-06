@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-08T16:17:19Z
+- Build datetime: 2020-02-08T16:17:19Z
 * DockerHub build code: bkr4xsxon8b27fdb64xbdxr
-* Docker image: index.docker.io/jupyter/r-notebook:36bce751008f
-* Git commit SHA: [36bce751008f2c38cf9bd1cfc5f4ba46f6b426f1](https://github.com/jupyter/docker-stacks/commit/36bce751008f2c38cf9bd1cfc5f4ba46f6b426f1)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/r-notebook:36bce751008f
+- Git commit SHA: [36bce751008f2c38cf9bd1cfc5f4ba46f6b426f1](https://github.com/jupyter/docker-stacks/commit/36bce751008f2c38cf9bd1cfc5f4ba46f6b426f1)
+- Git commit message:
 ```
 Merge pull request #1000 from romainx/master
 

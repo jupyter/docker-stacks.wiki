@@ -1,8 +1,8 @@
-* Build datetime: 2019-03-25T23:47:52Z
+- Build datetime: 2019-03-25T23:47:52Z
 * DockerHub build code: bjgnz65kppiqyrdp9jylmqa
-* Docker image: index.docker.io/jupyter/datascience-notebook:59b402ce701d
-* Git commit SHA: [59b402ce701dbf759387325abd18cafd0fb546e7](https://github.com/jupyter/docker-stacks/commit/59b402ce701dbf759387325abd18cafd0fb546e7)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:59b402ce701d
+- Git commit SHA: [59b402ce701dbf759387325abd18cafd0fb546e7](https://github.com/jupyter/docker-stacks/commit/59b402ce701dbf759387325abd18cafd0fb546e7)
+- Git commit message:
 ```
 Merge pull request #835 from InfuseAI/tzdata-in-minimal
 

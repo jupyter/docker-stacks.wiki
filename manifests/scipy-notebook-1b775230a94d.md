@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-11-10T20:25:47Z
-* Docker image: jupyter/scipy-notebook:1b775230a94d
-* Docker image size: 2.59GB
-* Git commit SHA: [1b775230a94d51f5b7ac7eed787432dedb0258b9](https://github.com/jupyter/docker-stacks/commit/1b775230a94d51f5b7ac7eed787432dedb0258b9)
-* Git commit message:
+- Build datetime: 2021-11-10T20:25:47Z
+- Docker image: jupyter/scipy-notebook:1b775230a94d
+- Docker image size: 2.59GB
+- Git commit SHA: [1b775230a94d51f5b7ac7eed787432dedb0258b9](https://github.com/jupyter/docker-stacks/commit/1b775230a94d51f5b7ac7eed787432dedb0258b9)
+- Git commit message:
 ```
 Merge pull request #1523 from mathbunnyru/asalikhov/fix_when_symlink_fails
 

@@ -1,8 +1,8 @@
-* Build datetime: 2020-03-05T12:40:45Z
+- Build datetime: 2020-03-05T12:40:45Z
 * DockerHub build code: btelajr2uf2j5djqqjnw5dg
-* Docker image: index.docker.io/jupyter/base-notebook:a99b28116efe
-* Git commit SHA: [a99b28116efe534f241b808c57598eadbda80a76](https://github.com/jupyter/docker-stacks/commit/a99b28116efe534f241b808c57598eadbda80a76)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:a99b28116efe
+- Git commit SHA: [a99b28116efe534f241b808c57598eadbda80a76](https://github.com/jupyter/docker-stacks/commit/a99b28116efe534f241b808c57598eadbda80a76)
+- Git commit message:
 ```
 Merge pull request #1029 from mpmdean/master
 

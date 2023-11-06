@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-07-11T19:04:54Z
-* Docker image: jupyter/pyspark-notebook:b186ce5fea6a
-* Docker image size: 3.75GB
-* Git commit SHA: [b186ce5fea6aa9af23fb74167dca52908cb28d71](https://github.com/jupyter/docker-stacks/commit/b186ce5fea6aa9af23fb74167dca52908cb28d71)
-* Git commit message:
+- Build datetime: 2022-07-11T19:04:54Z
+- Docker image: jupyter/pyspark-notebook:b186ce5fea6a
+- Docker image size: 3.75GB
+- Git commit SHA: [b186ce5fea6aa9af23fb74167dca52908cb28d71](https://github.com/jupyter/docker-stacks/commit/b186ce5fea6aa9af23fb74167dca52908cb28d71)
+- Git commit message:
 ```
 Update test_packages.py
 ```

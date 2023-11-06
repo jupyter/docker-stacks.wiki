@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-07-28T09:21:53Z
-* Docker image: jupyter/all-spark-notebook:df06e241034c
-* Docker image size: 5.8GB
-* Git commit SHA: [df06e241034cb28bc7ba5ae014395ff041dff9d4](https://github.com/jupyter/docker-stacks/commit/df06e241034cb28bc7ba5ae014395ff041dff9d4)
-* Git commit message:
+- Build datetime: 2023-07-28T09:21:53Z
+- Docker image: jupyter/all-spark-notebook:df06e241034c
+- Docker image size: 5.8GB
+- Git commit SHA: [df06e241034cb28bc7ba5ae014395ff041dff9d4](https://github.com/jupyter/docker-stacks/commit/df06e241034cb28bc7ba5ae014395ff041dff9d4)
+- Git commit message:
 ```
 Improve wording in docs about Jupyter Notebook (#1949)
 

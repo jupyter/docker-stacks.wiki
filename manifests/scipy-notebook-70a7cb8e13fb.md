@@ -1,8 +1,8 @@
-* Build datetime: 2021-02-24T06:27:13Z
-* Docker image: jupyter/scipy-notebook:70a7cb8e13fb
-* Docker image size: 2.65GB
-* Git commit SHA: [70a7cb8e13fb3e89264d21bd7bc86b1599d1b1f3](https://github.com/jupyter/docker-stacks/commit/70a7cb8e13fb3e89264d21bd7bc86b1599d1b1f3)
-* Git commit message:
+- Build datetime: 2021-02-24T06:27:13Z
+- Docker image: jupyter/scipy-notebook:70a7cb8e13fb
+- Docker image size: 2.65GB
+- Git commit SHA: [70a7cb8e13fb3e89264d21bd7bc86b1599d1b1f3](https://github.com/jupyter/docker-stacks/commit/70a7cb8e13fb3e89264d21bd7bc86b1599d1b1f3)
+- Git commit message:
 ```
 Merge pull request #1241 from miramar-labs/update-pyspark-notebook
 

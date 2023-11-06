@@ -1,8 +1,8 @@
-* Build datetime: 2020-01-20T04:34:59Z
+- Build datetime: 2020-01-20T04:34:59Z
 * DockerHub build code: bcrjf5dhgfle3j9hlw9uqkn
-* Docker image: index.docker.io/jupyter/base-notebook:d73f472b3214
-* Git commit SHA: [d73f472b32140ac047aacfdcfc48e7fe77149d1a](https://github.com/jupyter/docker-stacks/commit/d73f472b32140ac047aacfdcfc48e7fe77149d1a)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:d73f472b3214
+- Git commit SHA: [d73f472b32140ac047aacfdcfc48e7fe77149d1a](https://github.com/jupyter/docker-stacks/commit/d73f472b32140ac047aacfdcfc48e7fe77149d1a)
+- Git commit message:
 ```
 Merge pull request #924 from adriendelsalle/patch-1
 

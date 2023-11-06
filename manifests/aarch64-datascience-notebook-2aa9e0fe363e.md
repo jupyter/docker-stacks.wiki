@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-08-24T23:42:53Z
-* Docker image: jupyter/datascience-notebook:2aa9e0fe363e
-* Docker image size: 5.62GB
-* Git commit SHA: [2aa9e0fe363ed6a9b6f4a4777558862e77c63362](https://github.com/jupyter/docker-stacks/commit/2aa9e0fe363ed6a9b6f4a4777558862e77c63362)
-* Git commit message:
+- Build datetime: 2023-08-24T23:42:53Z
+- Docker image: jupyter/datascience-notebook:2aa9e0fe363e
+- Docker image size: 5.62GB
+- Git commit SHA: [2aa9e0fe363ed6a9b6f4a4777558862e77c63362](https://github.com/jupyter/docker-stacks/commit/2aa9e0fe363ed6a9b6f4a4777558862e77c63362)
+- Git commit message:
 ```
 Add --build-arg OWNER to build process, so forks use correct images
 ```

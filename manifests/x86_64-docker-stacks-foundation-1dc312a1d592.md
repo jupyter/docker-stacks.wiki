@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-02-08T14:55:06Z
-* Docker image: jupyter/docker-stacks-foundation:1dc312a1d592
-* Docker image size: 358MB
-* Git commit SHA: [1dc312a1d5925c92347fa05688f5d58b48876054](https://github.com/jupyter/docker-stacks/commit/1dc312a1d5925c92347fa05688f5d58b48876054)
-* Git commit message:
+- Build datetime: 2023-02-08T14:55:06Z
+- Docker image: jupyter/docker-stacks-foundation:1dc312a1d592
+- Docker image size: 358MB
+- Git commit SHA: [1dc312a1d5925c92347fa05688f5d58b48876054](https://github.com/jupyter/docker-stacks/commit/1dc312a1d5925c92347fa05688f5d58b48876054)
+- Git commit message:
 ```
 Install rpy2 on aarch64 as well (#1871)
 ```

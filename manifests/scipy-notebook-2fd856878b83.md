@@ -1,8 +1,8 @@
-* Build datetime: 2020-02-12T18:29:37Z
+- Build datetime: 2020-02-12T18:29:37Z
 * DockerHub build code: b7kecktjqzlzqjco9unumhk
-* Docker image: index.docker.io/jupyter/scipy-notebook:2fd856878b83
-* Git commit SHA: [2fd856878b834114a6008be76165eaee90feac6f](https://github.com/jupyter/docker-stacks/commit/2fd856878b834114a6008be76165eaee90feac6f)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/scipy-notebook:2fd856878b83
+- Git commit SHA: [2fd856878b834114a6008be76165eaee90feac6f](https://github.com/jupyter/docker-stacks/commit/2fd856878b834114a6008be76165eaee90feac6f)
+- Git commit message:
 ```
 Merge pull request #1007 from romainx/master
 

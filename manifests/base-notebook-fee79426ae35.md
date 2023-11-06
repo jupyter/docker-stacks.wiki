@@ -1,8 +1,8 @@
-* Build datetime: 2019-04-01T14:38:56Z
+- Build datetime: 2019-04-01T14:38:56Z
 * DockerHub build code: bmtadm5sandd5qfsi7qunpq
-* Docker image: index.docker.io/jupyter/base-notebook:fee79426ae35
-* Git commit SHA: [fee79426ae3517c5ec27fff1d9a0ab703bbbfd4e](https://github.com/jupyter/docker-stacks/commit/fee79426ae3517c5ec27fff1d9a0ab703bbbfd4e)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:fee79426ae35
+- Git commit SHA: [fee79426ae3517c5ec27fff1d9a0ab703bbbfd4e](https://github.com/jupyter/docker-stacks/commit/fee79426ae3517c5ec27fff1d9a0ab703bbbfd4e)
+- Git commit message:
 ```
 Merge pull request #837 from vilhelmen/manpage_recipes
 

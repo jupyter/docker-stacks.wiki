@@ -1,8 +1,8 @@
-* Build datetime: 2020-09-26T05:18:34Z
-* Docker image: jupyter/datascience-notebook:332db3db9ebb
-* Docker image size: 3.98GB
-* Git commit SHA: [332db3db9ebb51167ef6b21cf261022bd0fc4eae](https://github.com/jupyter/docker-stacks/commit/332db3db9ebb51167ef6b21cf261022bd0fc4eae)
-* Git commit message:
+- Build datetime: 2020-09-26T05:18:34Z
+- Docker image: jupyter/datascience-notebook:332db3db9ebb
+- Docker image size: 3.98GB
+- Git commit SHA: [332db3db9ebb51167ef6b21cf261022bd0fc4eae](https://github.com/jupyter/docker-stacks/commit/332db3db9ebb51167ef6b21cf261022bd0fc4eae)
+- Git commit message:
 ```
 Merge pull request #1166 from jan-janssen/master
 

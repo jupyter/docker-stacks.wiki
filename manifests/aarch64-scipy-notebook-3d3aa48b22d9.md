@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-08-28T18:38:43Z
-* Docker image: jupyter/scipy-notebook:3d3aa48b22d9
-* Docker image size: 3.83GB
-* Git commit SHA: [3d3aa48b22d90bc3ef6130131a3298882e693b25](https://github.com/jupyter/docker-stacks/commit/3d3aa48b22d90bc3ef6130131a3298882e693b25)
-* Git commit message:
+- Build datetime: 2023-08-28T18:38:43Z
+- Docker image: jupyter/scipy-notebook:3d3aa48b22d9
+- Docker image size: 3.83GB
+- Git commit SHA: [3d3aa48b22d90bc3ef6130131a3298882e693b25](https://github.com/jupyter/docker-stacks/commit/3d3aa48b22d90bc3ef6130131a3298882e693b25)
+- Git commit message:
 ```
 Update setup-julia.bash with Julia v1.9.3 (#1985)
 ```

@@ -1,8 +1,8 @@
-* Build datetime: 2019-07-29T14:15:53Z
+- Build datetime: 2019-07-29T14:15:53Z
 * DockerHub build code: bsgkmbuctqjn8cxwx6rkk9b
-* Docker image: index.docker.io/jupyter/tensorflow-notebook:307ad2bb5fce
-* Git commit SHA: [307ad2bb5fcef03ac2863f9acf40d1bdc4cf9b0b](https://github.com/jupyter/docker-stacks/commit/307ad2bb5fcef03ac2863f9acf40d1bdc4cf9b0b)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/tensorflow-notebook:307ad2bb5fce
+- Git commit SHA: [307ad2bb5fcef03ac2863f9acf40d1bdc4cf9b0b](https://github.com/jupyter/docker-stacks/commit/307ad2bb5fcef03ac2863f9acf40d1bdc4cf9b0b)
+- Git commit message:
 ```
 Merge pull request #913 from maresb/official
 

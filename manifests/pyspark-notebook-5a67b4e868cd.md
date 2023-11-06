@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-02-28T05:12:08Z
-* Docker image: jupyter/pyspark-notebook:5a67b4e868cd
-* Docker image size: 3.81GB
-* Git commit SHA: [5a67b4e868cd4b243ac83b1a7d39b2b080e4eff6](https://github.com/jupyter/docker-stacks/commit/5a67b4e868cd4b243ac83b1a7d39b2b080e4eff6)
-* Git commit message:
+- Build datetime: 2022-02-28T05:12:08Z
+- Docker image: jupyter/pyspark-notebook:5a67b4e868cd
+- Docker image size: 3.81GB
+- Git commit SHA: [5a67b4e868cd4b243ac83b1a7d39b2b080e4eff6](https://github.com/jupyter/docker-stacks/commit/5a67b4e868cd4b243ac83b1a7d39b2b080e4eff6)
+- Git commit message:
 ```
 Merge pull request #1638 from mathbunnyru/asalikhov/use_sphinx_book_theme_rc
 

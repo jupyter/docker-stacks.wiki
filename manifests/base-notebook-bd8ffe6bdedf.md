@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-27T16:23:10Z
-* Docker image: jupyter/base-notebook:bd8ffe6bdedf
-* Docker image size: 674MB
-* Git commit SHA: [bd8ffe6bdedff3c8642f5d51f3a227156ab48b39](https://github.com/jupyter/docker-stacks/commit/bd8ffe6bdedff3c8642f5d51f3a227156ab48b39)
-* Git commit message:
+- Build datetime: 2021-06-27T16:23:10Z
+- Docker image: jupyter/base-notebook:bd8ffe6bdedf
+- Docker image size: 674MB
+- Git commit SHA: [bd8ffe6bdedff3c8642f5d51f3a227156ab48b39](https://github.com/jupyter/docker-stacks/commit/bd8ffe6bdedff3c8642f5d51f3a227156ab48b39)
+- Git commit message:
 ```
 Create dependabot.yml for GitHub actions
 ```

@@ -1,8 +1,8 @@
-* Build datetime: 2019-07-04T10:09:58Z
+- Build datetime: 2019-07-04T10:09:58Z
 * DockerHub build code: bgtcfhbe8dsqv2hzuyudo6l
-* Docker image: index.docker.io/jupyter/scipy-notebook:1e374527e15a
-* Git commit SHA: [1e374527e15a532134f7ad40631c2c9c5f38e73b](https://github.com/jupyter/docker-stacks/commit/1e374527e15a532134f7ad40631c2c9c5f38e73b)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/scipy-notebook:1e374527e15a
+- Git commit SHA: [1e374527e15a532134f7ad40631c2c9c5f38e73b](https://github.com/jupyter/docker-stacks/commit/1e374527e15a532134f7ad40631c2c9c5f38e73b)
+- Git commit message:
 ```
 Merge pull request #895 from jamesdbrock/conda-pin-version
 

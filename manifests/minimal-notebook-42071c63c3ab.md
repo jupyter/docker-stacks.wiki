@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-11-10T01:43:10Z
-* Docker image: jupyter/minimal-notebook:42071c63c3ab
-* Docker image size: 1.37GB
-* Git commit SHA: [42071c63c3ab0996cff7280a96e20d25cae8eb81](https://github.com/jupyter/docker-stacks/commit/42071c63c3ab0996cff7280a96e20d25cae8eb81)
-* Git commit message:
+- Build datetime: 2021-11-10T01:43:10Z
+- Docker image: jupyter/minimal-notebook:42071c63c3ab
+- Docker image size: 1.37GB
+- Git commit SHA: [42071c63c3ab0996cff7280a96e20d25cae8eb81](https://github.com/jupyter/docker-stacks/commit/42071c63c3ab0996cff7280a96e20d25cae8eb81)
+- Git commit message:
 ```
 Merge pull request #1512 from maresb/rework-start-part-1
 

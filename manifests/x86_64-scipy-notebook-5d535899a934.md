@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-09-29T08:25:47Z
-* Docker image: jupyter/scipy-notebook:5d535899a934
-* Docker image size: 2.96GB
-* Git commit SHA: [5d535899a934f93c95ab3b41a75936b23a43b0e9](https://github.com/jupyter/docker-stacks/commit/5d535899a934f93c95ab3b41a75936b23a43b0e9)
-* Git commit message:
+- Build datetime: 2022-09-29T08:25:47Z
+- Docker image: jupyter/scipy-notebook:5d535899a934
+- Docker image size: 2.96GB
+- Git commit SHA: [5d535899a934f93c95ab3b41a75936b23a43b0e9](https://github.com/jupyter/docker-stacks/commit/5d535899a934f93c95ab3b41a75936b23a43b0e9)
+- Git commit message:
 ```
 Add python major.minor version tag (#1791)
 ```

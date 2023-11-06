@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-27T10:32:16Z
-* Docker image: jupyter/tensorflow-notebook:aee3cbba7790
-* Docker image size: 3.06GB
-* Git commit SHA: [aee3cbba779011582cea478b0a14bfdafb9cdf6d](https://github.com/jupyter/docker-stacks/commit/aee3cbba779011582cea478b0a14bfdafb9cdf6d)
-* Git commit message:
+- Build datetime: 2021-06-27T10:32:16Z
+- Docker image: jupyter/tensorflow-notebook:aee3cbba7790
+- Docker image size: 3.06GB
+- Git commit SHA: [aee3cbba779011582cea478b0a14bfdafb9cdf6d](https://github.com/jupyter/docker-stacks/commit/aee3cbba779011582cea478b0a14bfdafb9cdf6d)
+- Git commit message:
 ```
 Merge pull request #1388 from mathbunnyru/asalikhov/tests_style
 

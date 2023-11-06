@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-04-02T11:33:19Z
-* Docker image: jupyter/datascience-notebook:c6f0aa1d94a4
-* Docker image size: 4.46GB
-* Git commit SHA: [c6f0aa1d94a4b07dd02042ad7c58d9c64bd7b278](https://github.com/jupyter/docker-stacks/commit/c6f0aa1d94a4b07dd02042ad7c58d9c64bd7b278)
-* Git commit message:
+- Build datetime: 2022-04-02T11:33:19Z
+- Docker image: jupyter/datascience-notebook:c6f0aa1d94a4
+- Docker image size: 4.46GB
+- Git commit SHA: [c6f0aa1d94a4b07dd02042ad7c58d9c64bd7b278](https://github.com/jupyter/docker-stacks/commit/c6f0aa1d94a4b07dd02042ad7c58d9c64bd7b278)
+- Git commit message:
 ```
 [TMP] Disable tests (#1675)
 ```

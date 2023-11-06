@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-02-13T04:21:09Z
-* Docker image: jupyter/all-spark-notebook:db35f7652aee
-* Docker image size: 6.6GB
-* Git commit SHA: [db35f7652aeeb6baf962e964e6d10f2fcb9c10af](https://github.com/jupyter/docker-stacks/commit/db35f7652aeeb6baf962e964e6d10f2fcb9c10af)
-* Git commit message:
+- Build datetime: 2023-02-13T04:21:09Z
+- Docker image: jupyter/all-spark-notebook:db35f7652aee
+- Docker image size: 6.6GB
+- Git commit SHA: [db35f7652aeeb6baf962e964e6d10f2fcb9c10af](https://github.com/jupyter/docker-stacks/commit/db35f7652aeeb6baf962e964e6d10f2fcb9c10af)
+- Git commit message:
 ```
 Do not check 127.0.0.1 links
 ```

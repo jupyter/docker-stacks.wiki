@@ -1,8 +1,8 @@
-* Build datetime: 2019-11-10T09:27:00Z
+- Build datetime: 2019-11-10T09:27:00Z
 * DockerHub build code: btzcvmfhnwqqlnjrspwfqxa
-* Docker image: index.docker.io/jupyter/all-spark-notebook:814ef10d64fb
-* Git commit SHA: [814ef10d64fb79570b4eea7a3dfae02669a01dec](https://github.com/jupyter/docker-stacks/commit/814ef10d64fb79570b4eea7a3dfae02669a01dec)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/all-spark-notebook:814ef10d64fb
+- Git commit SHA: [814ef10d64fb79570b4eea7a3dfae02669a01dec](https://github.com/jupyter/docker-stacks/commit/814ef10d64fb79570b4eea7a3dfae02669a01dec)
+- Git commit message:
 ```
 Merge pull request #960 from parente/parente/help
 

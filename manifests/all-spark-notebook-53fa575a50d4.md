@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-03-16T17:13:34Z
-* Docker image: jupyter/all-spark-notebook:53fa575a50d4
-* Docker image size: 4.58GB
-* Git commit SHA: [53fa575a50d4237dbe719043ba449b32322f3ffb](https://github.com/jupyter/docker-stacks/commit/53fa575a50d4237dbe719043ba449b32322f3ffb)
-* Git commit message:
+- Build datetime: 2022-03-16T17:13:34Z
+- Docker image: jupyter/all-spark-notebook:53fa575a50d4
+- Docker image size: 4.58GB
+- Git commit SHA: [53fa575a50d4237dbe719043ba449b32322f3ffb](https://github.com/jupyter/docker-stacks/commit/53fa575a50d4237dbe719043ba449b32322f3ffb)
+- Git commit message:
 ```
 Merge pull request #1656 from mathbunnyru/asalikhov/pycharm_issues
 

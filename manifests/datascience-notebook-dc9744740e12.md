@@ -1,8 +1,8 @@
-* Build datetime: 2020-03-18T00:30:29Z
+- Build datetime: 2020-03-18T00:30:29Z
 * DockerHub build code: banmrte3ecbemuabzjvafat
-* Docker image: index.docker.io/jupyter/datascience-notebook:dc9744740e12
-* Git commit SHA: [dc9744740e128ad7ca7c235d5f54791883c2ea69](https://github.com/jupyter/docker-stacks/commit/dc9744740e128ad7ca7c235d5f54791883c2ea69)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:dc9744740e12
+- Git commit SHA: [dc9744740e128ad7ca7c235d5f54791883c2ea69](https://github.com/jupyter/docker-stacks/commit/dc9744740e128ad7ca7c235d5f54791883c2ea69)
+- Git commit message:
 ```
 Merge pull request #1047 from romainx/bump_conda
 

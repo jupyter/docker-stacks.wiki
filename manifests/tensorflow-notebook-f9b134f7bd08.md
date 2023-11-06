@@ -1,8 +1,8 @@
-* Build datetime: 2020-05-03T03:47:30Z
+- Build datetime: 2020-05-03T03:47:30Z
 * DockerHub build code: bfnf7arlbusgyf9kmpxmr3q
-* Docker image: index.docker.io/jupyter/tensorflow-notebook:f9b134f7bd08
-* Git commit SHA: [f9b134f7bd086095e37b3f64db5b7eeb17202052](https://github.com/jupyter/docker-stacks/commit/f9b134f7bd086095e37b3f64db5b7eeb17202052)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/tensorflow-notebook:f9b134f7bd08
+- Git commit SHA: [f9b134f7bd086095e37b3f64db5b7eeb17202052](https://github.com/jupyter/docker-stacks/commit/f9b134f7bd086095e37b3f64db5b7eeb17202052)
+- Git commit message:
 ```
 Merge pull request #1075 from romainx/test_matplotlib
 

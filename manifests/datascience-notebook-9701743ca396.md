@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-11-15T14:39:51Z
-* Docker image: jupyter/datascience-notebook:9701743ca396
-* Docker image size: 4.14GB
-* Git commit SHA: [9701743ca396b08180beaa1aa26a5c1a5924dd6c](https://github.com/jupyter/docker-stacks/commit/9701743ca396b08180beaa1aa26a5c1a5924dd6c)
-* Git commit message:
+- Build datetime: 2021-11-15T14:39:51Z
+- Docker image: jupyter/datascience-notebook:9701743ca396
+- Docker image size: 4.14GB
+- Git commit SHA: [9701743ca396b08180beaa1aa26a5c1a5924dd6c](https://github.com/jupyter/docker-stacks/commit/9701743ca396b08180beaa1aa26a5c1a5924dd6c)
+- Git commit message:
 ```
 Merge pull request #1527 from maresb/notebook_args
 

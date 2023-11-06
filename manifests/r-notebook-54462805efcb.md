@@ -1,9 +1,9 @@
-* Build datetime: 2020-06-25T12:47:45Z
+- Build datetime: 2020-06-25T12:47:45Z
 * DockerHub build code: b5bzemrnjfgwnvkjhbuypvf
-* Docker image: index.docker.io/jupyter/r-notebook:54462805efcb
-* Docker image size: 
-* Git commit SHA: [54462805efcb7e1df1be5b760945dddd1410ed5d](https://github.com/jupyter/docker-stacks/commit/54462805efcb7e1df1be5b760945dddd1410ed5d)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/r-notebook:54462805efcb
+- Docker image size: 
+- Git commit SHA: [54462805efcb7e1df1be5b760945dddd1410ed5d](https://github.com/jupyter/docker-stacks/commit/54462805efcb7e1df1be5b760945dddd1410ed5d)
+- Git commit message:
 ```
 [ci skip] Update en source strings (build: 1850.1)
 

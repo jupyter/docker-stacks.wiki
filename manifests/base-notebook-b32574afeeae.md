@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-21T17:04:36Z
-* Docker image: jupyter/base-notebook:b32574afeeae
-* Docker image size: 674MB
-* Git commit SHA: [b32574afeeaea556262972ec447cf8cbecb02cef](https://github.com/jupyter/docker-stacks/commit/b32574afeeaea556262972ec447cf8cbecb02cef)
-* Git commit message:
+- Build datetime: 2021-06-21T17:04:36Z
+- Docker image: jupyter/base-notebook:b32574afeeae
+- Docker image size: 674MB
+- Git commit SHA: [b32574afeeaea556262972ec447cf8cbecb02cef](https://github.com/jupyter/docker-stacks/commit/b32574afeeaea556262972ec447cf8cbecb02cef)
+- Git commit message:
 ```
 Merge pull request #1379 from mathbunnyru/asalikhov/docs_long_lines
 

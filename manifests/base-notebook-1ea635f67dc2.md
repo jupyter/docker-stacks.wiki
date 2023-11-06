@@ -1,9 +1,9 @@
-* Build datetime: 2020-06-25T12:28:24Z
+- Build datetime: 2020-06-25T12:28:24Z
 * DockerHub build code: bt6exel7mzwe65t4minde9k
-* Docker image: index.docker.io/jupyter/base-notebook:1ea635f67dc2
-* Docker image size: 
-* Git commit SHA: [1ea635f67dc2d529adee39bd061498fd8dad59a5](https://github.com/jupyter/docker-stacks/commit/1ea635f67dc2d529adee39bd061498fd8dad59a5)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/base-notebook:1ea635f67dc2
+- Docker image size: 
+- Git commit SHA: [1ea635f67dc2d529adee39bd061498fd8dad59a5](https://github.com/jupyter/docker-stacks/commit/1ea635f67dc2d529adee39bd061498fd8dad59a5)
+- Git commit message:
 ```
 Merge pull request #1105 from ttimbers/r4.0
 

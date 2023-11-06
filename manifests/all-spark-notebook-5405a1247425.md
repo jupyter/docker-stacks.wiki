@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-23T22:10:33Z
-* Docker image: jupyter/all-spark-notebook:5405a1247425
-* Docker image size: 4.11GB
-* Git commit SHA: [5405a12474256b119ea09754fb3cb9270a9ce423](https://github.com/jupyter/docker-stacks/commit/5405a12474256b119ea09754fb3cb9270a9ce423)
-* Git commit message:
+- Build datetime: 2021-05-23T22:10:33Z
+- Docker image: jupyter/all-spark-notebook:5405a1247425
+- Docker image size: 4.11GB
+- Git commit SHA: [5405a12474256b119ea09754fb3cb9270a9ce423](https://github.com/jupyter/docker-stacks/commit/5405a12474256b119ea09754fb3cb9270a9ce423)
+- Git commit message:
 ```
 Merge pull request #1329 from mathbunnyru/asalikhov/add_copy_button
 

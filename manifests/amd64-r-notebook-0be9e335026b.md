@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-07-26T07:56:27Z
-* Docker image: jupyter/r-notebook:0be9e335026b
-* Docker image size: 2.69GB
-* Git commit SHA: [0be9e335026b21a452c888481ab6341dcdd183a5](https://github.com/jupyter/docker-stacks/commit/0be9e335026b21a452c888481ab6341dcdd183a5)
-* Git commit message:
+- Build datetime: 2022-07-26T07:56:27Z
+- Docker image: jupyter/r-notebook:0be9e335026b
+- Docker image size: 2.69GB
+- Git commit SHA: [0be9e335026b21a452c888481ab6341dcdd183a5](https://github.com/jupyter/docker-stacks/commit/0be9e335026b21a452c888481ab6341dcdd183a5)
+- Git commit message:
 ```
 Fix typo
 ```

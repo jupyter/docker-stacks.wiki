@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-07-04T05:52:48Z
-* Docker image: jupyter/r-notebook:fb699d9420fa
-* Docker image size: 2.66GB
-* Git commit SHA: [fb699d9420fac797edf6fbc877b7364be30a8851](https://github.com/jupyter/docker-stacks/commit/fb699d9420fac797edf6fbc877b7364be30a8851)
-* Git commit message:
+- Build datetime: 2022-07-04T05:52:48Z
+- Docker image: jupyter/r-notebook:fb699d9420fa
+- Docker image size: 2.66GB
+- Git commit SHA: [fb699d9420fac797edf6fbc877b7364be30a8851](https://github.com/jupyter/docker-stacks/commit/fb699d9420fac797edf6fbc877b7364be30a8851)
+- Git commit message:
 ```
 Merge pull request #1730 from jupyter/pre-commit-ci-update-config
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-10-13T07:09:17Z
-* Docker image: jupyter/base-notebook:d5256ad236da
-* Docker image size: 892MB
-* Git commit SHA: [d5256ad236da54aafb6b164a9ff91f5ed6391613](https://github.com/jupyter/docker-stacks/commit/d5256ad236da54aafb6b164a9ff91f5ed6391613)
-* Git commit message:
+- Build datetime: 2022-10-13T07:09:17Z
+- Docker image: jupyter/base-notebook:d5256ad236da
+- Docker image size: 892MB
+- Git commit SHA: [d5256ad236da54aafb6b164a9ff91f5ed6391613](https://github.com/jupyter/docker-stacks/commit/d5256ad236da54aafb6b164a9ff91f5ed6391613)
+- Git commit message:
 ```
 add openpyxl to scipy-notebook (#1804) (#1805)
 ```

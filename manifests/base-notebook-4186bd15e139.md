@@ -1,8 +1,8 @@
-* Build datetime: 2021-02-24T19:00:36Z
-* Docker image: jupyter/base-notebook:4186bd15e139
-* Docker image size: 681MB
-* Git commit SHA: [4186bd15e1399976d6ac9bfecab4e423a6d45524](https://github.com/jupyter/docker-stacks/commit/4186bd15e1399976d6ac9bfecab4e423a6d45524)
-* Git commit message:
+- Build datetime: 2021-02-24T19:00:36Z
+- Docker image: jupyter/base-notebook:4186bd15e139
+- Docker image size: 681MB
+- Git commit SHA: [4186bd15e1399976d6ac9bfecab4e423a6d45524](https://github.com/jupyter/docker-stacks/commit/4186bd15e1399976d6ac9bfecab4e423a6d45524)
+- Git commit message:
 ```
 Merge pull request #1243 from mathbunnyru/asalikhov/push_all_tags
 

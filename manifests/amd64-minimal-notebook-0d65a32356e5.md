@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-08-19T13:15:23Z
-* Docker image: jupyter/minimal-notebook:0d65a32356e5
-* Docker image size: 1.59GB
-* Git commit SHA: [0d65a32356e5935685d31ddf3e08b3da6bc6c032](https://github.com/jupyter/docker-stacks/commit/0d65a32356e5935685d31ddf3e08b3da6bc6c032)
-* Git commit message:
+- Build datetime: 2022-08-19T13:15:23Z
+- Docker image: jupyter/minimal-notebook:0d65a32356e5
+- Docker image size: 1.59GB
+- Git commit SHA: [0d65a32356e5935685d31ddf3e08b3da6bc6c032](https://github.com/jupyter/docker-stacks/commit/0d65a32356e5935685d31ddf3e08b3da6bc6c032)
+- Git commit message:
 ```
 Update Julia to 1.8.0 (#1774)
 ```

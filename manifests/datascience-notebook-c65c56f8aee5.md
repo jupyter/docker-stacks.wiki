@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-27T11:22:26Z
-* Docker image: jupyter/datascience-notebook:c65c56f8aee5
-* Docker image size: 3.97GB
-* Git commit SHA: [c65c56f8aee569a9f5327f902577144e66972153](https://github.com/jupyter/docker-stacks/commit/c65c56f8aee569a9f5327f902577144e66972153)
-* Git commit message:
+- Build datetime: 2021-06-27T11:22:26Z
+- Docker image: jupyter/datascience-notebook:c65c56f8aee5
+- Docker image size: 3.97GB
+- Git commit SHA: [c65c56f8aee569a9f5327f902577144e66972153](https://github.com/jupyter/docker-stacks/commit/c65c56f8aee569a9f5327f902577144e66972153)
+- Git commit message:
 ```
 Merge pull request #1389 from mathbunnyru/asalikhov/assert_after_logs
 

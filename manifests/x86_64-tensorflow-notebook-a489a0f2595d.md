@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-06-28T11:30:46Z
-* Docker image: jupyter/tensorflow-notebook:a489a0f2595d
-* Docker image size: 5.76GB
-* Git commit SHA: [a489a0f2595dbe30544573ff3b167353cc73d969](https://github.com/jupyter/docker-stacks/commit/a489a0f2595dbe30544573ff3b167353cc73d969)
-* Git commit message:
+- Build datetime: 2023-06-28T11:30:46Z
+- Docker image: jupyter/tensorflow-notebook:a489a0f2595d
+- Docker image size: 5.76GB
+- Git commit SHA: [a489a0f2595dbe30544573ff3b167353cc73d969](https://github.com/jupyter/docker-stacks/commit/a489a0f2595dbe30544573ff3b167353cc73d969)
+- Git commit message:
 ```
 Add jupyter/julia-notebook (#1926)
 

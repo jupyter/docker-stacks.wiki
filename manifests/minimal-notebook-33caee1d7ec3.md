@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-06-28T20:23:43Z
-* Docker image: jupyter/minimal-notebook:33caee1d7ec3
-* Docker image size: 1.37GB
-* Git commit SHA: [33caee1d7ec3e0d33cabaf99d0a6292963793410](https://github.com/jupyter/docker-stacks/commit/33caee1d7ec3e0d33cabaf99d0a6292963793410)
-* Git commit message:
+- Build datetime: 2021-06-28T20:23:43Z
+- Docker image: jupyter/minimal-notebook:33caee1d7ec3
+- Docker image size: 1.37GB
+- Git commit SHA: [33caee1d7ec3e0d33cabaf99d0a6292963793410](https://github.com/jupyter/docker-stacks/commit/33caee1d7ec3e0d33cabaf99d0a6292963793410)
+- Git commit message:
 ```
 Merge pull request #1386 from mathbunnyru/asalikhov/units_test
 

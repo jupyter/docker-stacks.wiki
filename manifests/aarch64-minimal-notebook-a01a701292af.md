@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-06-01T20:51:46Z
-* Docker image: jupyter/minimal-notebook:a01a701292af
-* Docker image size: 1.37GB
-* Git commit SHA: [a01a701292af60fee308022d1046a03b79b12355](https://github.com/jupyter/docker-stacks/commit/a01a701292af60fee308022d1046a03b79b12355)
-* Git commit message:
+- Build datetime: 2023-06-01T20:51:46Z
+- Docker image: jupyter/minimal-notebook:a01a701292af
+- Docker image size: 1.37GB
+- Git commit SHA: [a01a701292af60fee308022d1046a03b79b12355](https://github.com/jupyter/docker-stacks/commit/a01a701292af60fee308022d1046a03b79b12355)
+- Git commit message:
 ```
 Build aarch64 tensorflow image (#1911)
 ```

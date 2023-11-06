@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-08-22T05:04:21Z
-* Docker image: jupyter/pyspark-notebook:0fd68f0e6a84
-* Docker image size: 3.57GB
-* Git commit SHA: [0fd68f0e6a84a01b4fda82dfc7cc0978bc7c6ec9](https://github.com/jupyter/docker-stacks/commit/0fd68f0e6a84a01b4fda82dfc7cc0978bc7c6ec9)
-* Git commit message:
+- Build datetime: 2022-08-22T05:04:21Z
+- Docker image: jupyter/pyspark-notebook:0fd68f0e6a84
+- Docker image size: 3.57GB
+- Git commit SHA: [0fd68f0e6a84a01b4fda82dfc7cc0978bc7c6ec9](https://github.com/jupyter/docker-stacks/commit/0fd68f0e6a84a01b4fda82dfc7cc0978bc7c6ec9)
+- Git commit message:
 ```
 Remove inkscape package from the minimal-notebook (#1765)
 

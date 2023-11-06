@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2023-01-15T08:19:11Z
-* Docker image: jupyter/pyspark-notebook:c2a30b2d7ffa
-* Docker image size: 3.58GB
-* Git commit SHA: [c2a30b2d7ffad140bde83d7afcd5cf83816a5f60](https://github.com/jupyter/docker-stacks/commit/c2a30b2d7ffad140bde83d7afcd5cf83816a5f60)
-* Git commit message:
+- Build datetime: 2023-01-15T08:19:11Z
+- Docker image: jupyter/pyspark-notebook:c2a30b2d7ffa
+- Docker image size: 3.58GB
+- Git commit SHA: [c2a30b2d7ffad140bde83d7afcd5cf83816a5f60](https://github.com/jupyter/docker-stacks/commit/c2a30b2d7ffad140bde83d7afcd5cf83816a5f60)
+- Git commit message:
 ```
 Update Julia to 1.8.5 (#1858)
 ```

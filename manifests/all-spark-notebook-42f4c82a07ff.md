@@ -1,8 +1,8 @@
-* Build datetime: 2020-11-08T17:00:19Z
-* Docker image: jupyter/all-spark-notebook:42f4c82a07ff
-* Docker image size: 4.05GB
-* Git commit SHA: [42f4c82a07ff63af0f14492293e331eafa7691a9](https://github.com/jupyter/docker-stacks/commit/42f4c82a07ff63af0f14492293e331eafa7691a9)
-* Git commit message:
+- Build datetime: 2020-11-08T17:00:19Z
+- Docker image: jupyter/all-spark-notebook:42f4c82a07ff
+- Docker image size: 4.05GB
+- Git commit SHA: [42f4c82a07ff63af0f14492293e331eafa7691a9](https://github.com/jupyter/docker-stacks/commit/42f4c82a07ff63af0f14492293e331eafa7691a9)
+- Git commit message:
 ```
 Merge pull request #1126 from mathbunnyru/asalikhov/remove_py2
 

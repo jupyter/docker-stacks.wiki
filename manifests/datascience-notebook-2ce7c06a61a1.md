@@ -1,8 +1,8 @@
-* Build datetime: 2019-08-11T02:20:37Z
+- Build datetime: 2019-08-11T02:20:37Z
 * DockerHub build code: bmvxyvfrgxn4qouf6c4gzac
-* Docker image: index.docker.io/jupyter/datascience-notebook:2ce7c06a61a1
-* Git commit SHA: [2ce7c06a61a1efc8d3d88bdd9ea718ee645ea78d](https://github.com/jupyter/docker-stacks/commit/2ce7c06a61a1efc8d3d88bdd9ea718ee645ea78d)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/datascience-notebook:2ce7c06a61a1
+- Git commit SHA: [2ce7c06a61a1efc8d3d88bdd9ea718ee645ea78d](https://github.com/jupyter/docker-stacks/commit/2ce7c06a61a1efc8d3d88bdd9ea718ee645ea78d)
+- Git commit message:
 ```
 Merge pull request #920 from rkdarst/sort-installs
 

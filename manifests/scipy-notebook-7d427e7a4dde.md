@@ -1,8 +1,8 @@
-* Build datetime: 2019-04-15T15:21:40Z
+- Build datetime: 2019-04-15T15:21:40Z
 * DockerHub build code: buccbfymozjuw4w29fxmuwp
-* Docker image: index.docker.io/jupyter/scipy-notebook:7d427e7a4dde
-* Git commit SHA: [7d427e7a4ddefd4b7e297afa937a88ad8c485847](https://github.com/jupyter/docker-stacks/commit/7d427e7a4ddefd4b7e297afa937a88ad8c485847)
-* Git commit message:
+- Docker image: index.docker.io/jupyter/scipy-notebook:7d427e7a4dde
+- Git commit SHA: [7d427e7a4ddefd4b7e297afa937a88ad8c485847](https://github.com/jupyter/docker-stacks/commit/7d427e7a4ddefd4b7e297afa937a88ad8c485847)
+- Git commit message:
 ```
 Merge pull request #849 from parente/vuln-reporting
 

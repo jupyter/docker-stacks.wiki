@@ -1,8 +1,8 @@
-* Build datetime: 2020-10-12T12:45:38Z
-* Docker image: jupyter/all-spark-notebook:feacdbfc2e89
-* Docker image size: 3.87GB
-* Git commit SHA: [feacdbfc2e899864275086222cc16a49ec76aaf8](https://github.com/jupyter/docker-stacks/commit/feacdbfc2e899864275086222cc16a49ec76aaf8)
-* Git commit message:
+- Build datetime: 2020-10-12T12:45:38Z
+- Docker image: jupyter/all-spark-notebook:feacdbfc2e89
+- Docker image size: 3.87GB
+- Git commit SHA: [feacdbfc2e899864275086222cc16a49ec76aaf8](https://github.com/jupyter/docker-stacks/commit/feacdbfc2e899864275086222cc16a49ec76aaf8)
+- Git commit message:
 ```
 Merge pull request #1176 from mathbunnyru/asalikhov/pre_commit
 

@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2021-05-21T15:35:35Z
-* Docker image: jupyter/all-spark-notebook:a59a9e6deb98
-* Docker image size: 4.11GB
-* Git commit SHA: [a59a9e6deb98817e25183b8613bf38681d8753ac](https://github.com/jupyter/docker-stacks/commit/a59a9e6deb98817e25183b8613bf38681d8753ac)
-* Git commit message:
+- Build datetime: 2021-05-21T15:35:35Z
+- Docker image: jupyter/all-spark-notebook:a59a9e6deb98
+- Docker image size: 4.11GB
+- Git commit SHA: [a59a9e6deb98817e25183b8613bf38681d8753ac](https://github.com/jupyter/docker-stacks/commit/a59a9e6deb98817e25183b8613bf38681d8753ac)
+- Git commit message:
 ```
 Merge pull request #1315 from mathbunnyru/asalikhov/shellcheck
 

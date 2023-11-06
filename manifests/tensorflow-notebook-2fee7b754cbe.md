@@ -2,11 +2,11 @@
 
 ## Build Info
 
-* Build datetime: 2022-01-22T00:07:38Z
-* Docker image: jupyter/tensorflow-notebook:2fee7b754cbe
-* Docker image size: 7.27GB
-* Git commit SHA: [2fee7b754cbe7499fd1ac10fb1d795be3b8a1e34](https://github.com/jupyter/docker-stacks/commit/2fee7b754cbe7499fd1ac10fb1d795be3b8a1e34)
-* Git commit message:
+- Build datetime: 2022-01-22T00:07:38Z
+- Docker image: jupyter/tensorflow-notebook:2fee7b754cbe
+- Docker image size: 7.27GB
+- Git commit SHA: [2fee7b754cbe7499fd1ac10fb1d795be3b8a1e34](https://github.com/jupyter/docker-stacks/commit/2fee7b754cbe7499fd1ac10fb1d795be3b8a1e34)
+- Git commit message:
 ```
 Rename helpers->package_helper.py
 ```

@@ -1,6 +1,5 @@
 # Build manifest for image: minimal-notebook:5f31a1fdba72
 
-
 ## Build Info
 
 - Build datetime: 2023-11-06T03:14:21Z

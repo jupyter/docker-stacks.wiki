@@ -7,7 +7,7 @@ using, contributing to, and maintaining the Jupyter Docker stacks images.
 ## Build History
 
 This is an auto-generated index of information from the build system.
-In this index you can find image tags, links to commits, and build manifests that describe the image.
+In this index, you can find image tags, links to commits, and build manifests that describe the image.
 All the builds are grouped by month.
 
 | Month |

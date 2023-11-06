@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build datetime: 2023-11-06T00:40:40Z
+- Build datetime: 2023-11-06T03:35:14Z
 - Docker image: `quay.io/jupyter/datascience-notebook:5f31a1fdba72`
 - Docker image size: 5.96GB
 - Git commit SHA: [5f31a1fdba722b72d2c6f0b24cb884eab523d0dd](https://github.com/jupyter/docker-stacks/commit/5f31a1fdba722b72d2c6f0b24cb884eab523d0dd)
@@ -26,7 +26,7 @@ Python 3.11.6
           conda version : 23.9.0
     conda-build version : not installed
          python version : 3.11.6.final.0
-       virtual packages : __archspec=1=x86_64_v4
+       virtual packages : __archspec=1=zen2
                           __glibc=2.35=0
                           __linux=6.2.0=0
                           __unix=0=0
@@ -1403,11 +1403,11 @@ Build Info:
   Official https://julialang.org/ release
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 2 × Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+  CPU: 4 × AMD EPYC 7763 64-Core Processor
   WORD_SIZE: 64
   LIBM: libopenlibm
-  LLVM: libLLVM-14.0.6 (ORCJIT, icelake-server)
-  Threads: 1 on 2 virtual cores
+  LLVM: libLLVM-14.0.6 (ORCJIT, znver3)
+  Threads: 1 on 4 virtual cores
 Environment:
   JULIA_DEPOT_PATH = /opt/julia
   JULIA_PKGDIR = /opt/julia

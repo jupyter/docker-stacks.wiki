@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build datetime: 2023-11-06T00:03:35Z
+- Build datetime: 2023-11-06T03:09:45Z
 - Docker image: `quay.io/jupyter/base-notebook:5f31a1fdba72`
 - Docker image size: 1.07GB
 - Git commit SHA: [5f31a1fdba722b72d2c6f0b24cb884eab523d0dd](https://github.com/jupyter/docker-stacks/commit/5f31a1fdba722b72d2c6f0b24cb884eab523d0dd)
@@ -26,7 +26,7 @@ Python 3.11.6
           conda version : 23.9.0
     conda-build version : not installed
          python version : 3.11.6.final.0
-       virtual packages : __archspec=1=zen2
+       virtual packages : __archspec=1=x86_64_v4
                           __glibc=2.35=0
                           __linux=6.2.0=0
                           __unix=0=0

@@ -6,8 +6,8 @@ using, contributing to, and maintaining the Jupyter Docker stacks images.
 
 ## Build History
 
-This is an auto-generated index of information from the image building system.
-In this index you can find image tags, changed commits, and manifests that describes the image installed software versions.
+This is an auto-generated index of information from the build system.
+In this index you can find image tags, changed commits, and manifests that describe the installed software.
 All the builds are grouped by months.
 
 Note that image tags like `python-3.9.6` will be updated just like the `latest` tag

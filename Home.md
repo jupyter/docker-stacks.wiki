@@ -13,8 +13,8 @@ All the builds are grouped by month.
 Note: we only store last 4500 manifest files because of GitHub limits.
 That's why old manifest files might not be available. If you want to clone this repo and access the Git history, use the following command: `git clone git@github.com:jupyter/docker-stacks.wiki.git`
 
-| Month |
-| - |
+| Month                  |
+| ---------------------- |
 | [`2023-11`](./2023-11) |
 | [`2023-10`](./2023-10) |
 | [`2023-09`](./2023-09) |

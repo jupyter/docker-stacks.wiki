@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build datetime: 2023-05-15T03:27:28Z
+- Build timestamp: 2023-05-15T03:27:28Z
 - Docker image: jupyter/r-notebook:513d0cb8a67c
 - Docker image size: 2.71GB
 - Git commit SHA: [513d0cb8a67cd1060f60e0d74f90e37187cd952e](https://github.com/jupyter/docker-stacks/commit/513d0cb8a67cd1060f60e0d74f90e37187cd952e)

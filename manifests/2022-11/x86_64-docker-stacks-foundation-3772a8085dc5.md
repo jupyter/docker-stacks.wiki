@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build datetime: 2022-11-28T03:14:56Z
+- Build timestamp: 2022-11-28T03:14:56Z
 - Docker image: jupyter/docker-stacks-foundation:3772a8085dc5
 - Docker image size: 366MB
 - Git commit SHA: [3772a8085dc57f4629eaf435f5dd79fefe4e63d6](https://github.com/jupyter/docker-stacks/commit/3772a8085dc57f4629eaf435f5dd79fefe4e63d6)

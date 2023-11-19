@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build datetime: 2022-11-14T03:50:46Z
+- Build timestamp: 2022-11-14T03:50:46Z
 - Docker image: jupyter/scipy-notebook:bb1c56b5c73e
 - Docker image size: 3.03GB
 - Git commit SHA: [bb1c56b5c73ea791cc7555da232ae0c87f18c992](https://github.com/jupyter/docker-stacks/commit/bb1c56b5c73ea791cc7555da232ae0c87f18c992)

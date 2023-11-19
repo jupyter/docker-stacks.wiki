@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build datetime: 2023-09-11T03:59:23Z
+- Build timestamp: 2023-09-11T03:59:23Z
 - Docker image: jupyter/pyspark-notebook:b72e40b2e3b1
 - Docker image size: 4.88GB
 - Git commit SHA: [b72e40b2e3b1a5cd46b972dd576ff89be1d8b440](https://github.com/jupyter/docker-stacks/commit/b72e40b2e3b1a5cd46b972dd576ff89be1d8b440)

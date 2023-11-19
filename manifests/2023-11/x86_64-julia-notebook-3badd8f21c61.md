@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build datetime: 2023-11-07T00:03:02Z
+- Build timestamp: 2023-11-07T00:03:02Z
 - Docker image: `quay.io/jupyter/julia-notebook:3badd8f21c61`
 - Docker image size: 2.4GB
 - Git commit SHA: [3badd8f21c611b7722fb751a5063931d0173a4c6](https://github.com/jupyter/docker-stacks/commit/3badd8f21c611b7722fb751a5063931d0173a4c6)

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build datetime: 2023-10-23T03:52:05Z
+- Build timestamp: 2023-10-23T03:52:05Z
 - Docker image: `quay.io/jupyter/datascience-notebook:b33174154062`
 - Docker image size: 5.92GB
 - Git commit SHA: [b33174154062e33318b9b421b5aada8d46dcdc12](https://github.com/jupyter/docker-stacks/commit/b33174154062e33318b9b421b5aada8d46dcdc12)

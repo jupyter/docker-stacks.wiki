@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build datetime: 2023-07-17T03:55:27Z
+- Build timestamp: 2023-07-17T03:55:27Z
 - Docker image: jupyter/tensorflow-notebook:141d72d9e602
 - Docker image size: 5.68GB
 - Git commit SHA: [141d72d9e602647584f8241c112a549a66cf3fa4](https://github.com/jupyter/docker-stacks/commit/141d72d9e602647584f8241c112a549a66cf3fa4)

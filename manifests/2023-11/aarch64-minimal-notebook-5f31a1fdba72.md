@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build datetime: 2023-11-06T03:13:45Z
+- Build timestamp: 2023-11-06T03:13:45Z
 - Docker image: `quay.io/jupyter/minimal-notebook:5f31a1fdba72`
 - Docker image size: 1.46GB
 - Git commit SHA: [5f31a1fdba722b72d2c6f0b24cb884eab523d0dd](https://github.com/jupyter/docker-stacks/commit/5f31a1fdba722b72d2c6f0b24cb884eab523d0dd)

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build datetime: 2022-08-22T04:51:43Z
+- Build timestamp: 2022-08-22T04:51:43Z
 - Docker image: jupyter/datascience-notebook:0fd68f0e6a84
 - Docker image size: 4.45GB
 - Git commit SHA: [0fd68f0e6a84a01b4fda82dfc7cc0978bc7c6ec9](https://github.com/jupyter/docker-stacks/commit/0fd68f0e6a84a01b4fda82dfc7cc0978bc7c6ec9)

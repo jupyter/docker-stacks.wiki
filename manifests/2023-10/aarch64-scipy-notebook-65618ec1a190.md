@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build datetime: 2023-10-31T16:12:36Z
+- Build timestamp: 2023-10-31T16:12:36Z
 - Docker image: `quay.io/jupyter/scipy-notebook:65618ec1a190`
 - Docker image size: 3.9GB
 - Git commit SHA: [65618ec1a190bcb4a134e12df09c87843db8cda4](https://github.com/jupyter/docker-stacks/commit/65618ec1a190bcb4a134e12df09c87843db8cda4)

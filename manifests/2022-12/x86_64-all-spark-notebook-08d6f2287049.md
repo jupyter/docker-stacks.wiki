@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build datetime: 2022-12-12T04:06:09Z
+- Build timestamp: 2022-12-12T04:06:09Z
 - Docker image: jupyter/all-spark-notebook:08d6f2287049
 - Docker image size: 4.66GB
 - Git commit SHA: [08d6f2287049fd3a03b127682fd4a4a31fc6ea4c](https://github.com/jupyter/docker-stacks/commit/08d6f2287049fd3a03b127682fd4a4a31fc6ea4c)

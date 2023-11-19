@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build datetime: 2023-08-25T09:59:13Z
+- Build timestamp: 2023-08-25T09:59:13Z
 - Docker image: jupyter/minimal-notebook:cc47dbd7d84a
 - Docker image size: 1.45GB
 - Git commit SHA: [cc47dbd7d84a86ebfad3bd4cd8d73047d60e2f71](https://github.com/jupyter/docker-stacks/commit/cc47dbd7d84a86ebfad3bd4cd8d73047d60e2f71)

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2023-11-26T00:50:51Z
+- Build timestamp: 2023-11-27T03:07:15Z
 - Docker image: `quay.io/jupyter/base-notebook:d91bb62be0cb`
 - Docker image size: 1.07GB
 - Git commit SHA: [d91bb62be0cb525529e6028d9dfcb53d20775fe5](https://github.com/jupyter/docker-stacks/commit/d91bb62be0cb525529e6028d9dfcb53d20775fe5)
@@ -98,7 +98,7 @@ fqdn                      1.5.1              pyhd8ed1ab_0    conda-forge
 gmp                       6.3.0                h59595ed_0    conda-forge
 greenlet                  3.0.1           py311hb755f60_0    conda-forge
 icu                       73.2                 h59595ed_0    conda-forge
-idna                      3.5                pyhd8ed1ab_0    conda-forge
+idna                      3.6                pyhd8ed1ab_0    conda-forge
 importlib-metadata        6.8.0              pyha770c72_0    conda-forge
 importlib_metadata        6.8.0                hd8ed1ab_0    conda-forge
 importlib_resources       6.1.1              pyhd8ed1ab_0    conda-forge
@@ -241,7 +241,7 @@ wcwidth                   0.2.12             pyhd8ed1ab_0    conda-forge
 webcolors                 1.13               pyhd8ed1ab_0    conda-forge
 webencodings              0.5.1              pyhd8ed1ab_2    conda-forge
 websocket-client          1.6.4              pyhd8ed1ab_0    conda-forge
-wheel                     0.41.3             pyhd8ed1ab_0    conda-forge
+wheel                     0.42.0             pyhd8ed1ab_0    conda-forge
 xz                        5.2.6                h166bdaf_0    conda-forge
 yaml                      0.2.5                h7f98852_2    conda-forge
 yaml-cpp                  0.8.0                h59595ed_0    conda-forge

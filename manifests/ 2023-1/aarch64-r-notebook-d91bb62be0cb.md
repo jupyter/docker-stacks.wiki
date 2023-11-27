@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2023-11-26T01:04:56Z
+- Build timestamp: 2023-11-27T03:23:50Z
 - Docker image: `quay.io/jupyter/r-notebook:d91bb62be0cb`
 - Docker image size: 2.73GB
 - Git commit SHA: [d91bb62be0cb525529e6028d9dfcb53d20775fe5](https://github.com/jupyter/docker-stacks/commit/d91bb62be0cb525529e6028d9dfcb53d20775fe5)
@@ -118,7 +118,7 @@ greenlet                  3.0.1           py311h8715677_0    conda-forge
 gxx_impl_linux-aarch64    13.2.0               h5669b93_3    conda-forge
 harfbuzz                  8.3.0                hebeb849_0    conda-forge
 icu                       73.2                 h787c7f5_0    conda-forge
-idna                      3.5                pyhd8ed1ab_0    conda-forge
+idna                      3.6                pyhd8ed1ab_0    conda-forge
 importlib-metadata        6.8.0              pyha770c72_0    conda-forge
 importlib_metadata        6.8.0                hd8ed1ab_0    conda-forge
 importlib_resources       6.1.1              pyhd8ed1ab_0    conda-forge
@@ -511,7 +511,7 @@ wcwidth                   0.2.12             pyhd8ed1ab_0    conda-forge
 webcolors                 1.13               pyhd8ed1ab_0    conda-forge
 webencodings              0.5.1              pyhd8ed1ab_2    conda-forge
 websocket-client          1.6.4              pyhd8ed1ab_0    conda-forge
-wheel                     0.41.3             pyhd8ed1ab_0    conda-forge
+wheel                     0.42.0             pyhd8ed1ab_0    conda-forge
 xorg-kbproto              1.0.7             h3557bc0_1002    conda-forge
 xorg-libice               1.1.1                h7935292_0    conda-forge
 xorg-libsm                1.2.4                h5a01bc2_0    conda-forge

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2023-11-26T00:47:37Z
+- Build timestamp: 2023-11-27T03:04:02Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:d91bb62be0cb`
 - Docker image size: 397MB
 - Git commit SHA: [d91bb62be0cb525529e6028d9dfcb53d20775fe5](https://github.com/jupyter/docker-stacks/commit/d91bb62be0cb525529e6028d9dfcb53d20775fe5)
@@ -70,7 +70,7 @@ conda-package-handling    2.2.0              pyh38be061_0    conda-forge
 conda-package-streaming   0.9.0              pyhd8ed1ab_0    conda-forge
 fmt                       10.1.1               h00ab1b0_0    conda-forge
 icu                       73.2                 h59595ed_0    conda-forge
-idna                      3.5                pyhd8ed1ab_0    conda-forge
+idna                      3.6                pyhd8ed1ab_0    conda-forge
 jsonpatch                 1.33               pyhd8ed1ab_0    conda-forge
 jsonpointer               2.4             py311h38be061_3    conda-forge
 jupyter_core              5.5.0           py311h38be061_0    conda-forge
@@ -126,7 +126,7 @@ truststore                0.8.0              pyhd8ed1ab_0    conda-forge
 typing_extensions         4.8.0              pyha770c72_0    conda-forge
 tzdata                    2023c                h71feb2d_0    conda-forge
 urllib3                   2.1.0              pyhd8ed1ab_0    conda-forge
-wheel                     0.41.3             pyhd8ed1ab_0    conda-forge
+wheel                     0.42.0             pyhd8ed1ab_0    conda-forge
 xz                        5.2.6                h166bdaf_0    conda-forge
 yaml-cpp                  0.8.0                h59595ed_0    conda-forge
 zstandard                 0.22.0          py311haa97af0_0    conda-forge

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2023-11-26T01:31:06Z
+- Build timestamp: 2023-11-27T03:39:46Z
 - Docker image: `quay.io/jupyter/datascience-notebook:d91bb62be0cb`
 - Docker image size: 5.95GB
 - Git commit SHA: [d91bb62be0cb525529e6028d9dfcb53d20775fe5](https://github.com/jupyter/docker-stacks/commit/d91bb62be0cb525529e6028d9dfcb53d20775fe5)
@@ -123,7 +123,7 @@ contourpy                 1.2.0           py311h098ece5_0    conda-forge
 cryptography              41.0.5          py311hd42d77a_0    conda-forge
 curl                      8.4.0                h4e8248e_0    conda-forge
 cycler                    0.12.1             pyhd8ed1ab_0    conda-forge
-cython                    3.0.5           py311h8715677_0    conda-forge
+cython                    3.0.6           py311h8715677_0    conda-forge
 cytoolz                   0.12.2          py311hc8f2f60_1    conda-forge
 dask                      2023.11.0          pyhd8ed1ab_0    conda-forge
 dask-core                 2023.11.0          pyhd8ed1ab_0    conda-forge
@@ -169,7 +169,7 @@ h5py                      3.10.0          nompi_py311haaf5ff5_100    conda-forge
 harfbuzz                  8.3.0                hebeb849_0    conda-forge
 hdf5                      1.14.2          nompi_ha486f32_100    conda-forge
 icu                       73.2                 h787c7f5_0    conda-forge
-idna                      3.5                pyhd8ed1ab_0    conda-forge
+idna                      3.6                pyhd8ed1ab_0    conda-forge
 imagecodecs               2023.9.18       py311h1ace9ac_2    conda-forge
 imageio                   2.31.5             pyh8c1a49c_0    conda-forge
 importlib-metadata        6.8.0              pyha770c72_0    conda-forge
@@ -659,7 +659,7 @@ wcwidth                   0.2.12             pyhd8ed1ab_0    conda-forge
 webcolors                 1.13               pyhd8ed1ab_0    conda-forge
 webencodings              0.5.1              pyhd8ed1ab_2    conda-forge
 websocket-client          1.6.4              pyhd8ed1ab_0    conda-forge
-wheel                     0.41.3             pyhd8ed1ab_0    conda-forge
+wheel                     0.42.0             pyhd8ed1ab_0    conda-forge
 widgetsnbextension        4.0.9              pyhd8ed1ab_0    conda-forge
 xlrd                      2.0.1              pyhd8ed1ab_3    conda-forge
 xorg-kbproto              1.0.7             h3557bc0_1002    conda-forge
@@ -1404,11 +1404,11 @@ Build Info:
   Official https://julialang.org/ release
 Platform Info:
   OS: Linux (aarch64-linux-gnu)
-  CPU: 1 × Neoverse-N1
+  CPU: 2 × Neoverse-N1
   WORD_SIZE: 64
   LIBM: libopenlibm
   LLVM: libLLVM-14.0.6 (ORCJIT, neoverse-n1)
-  Threads: 1 on 1 virtual cores
+  Threads: 1 on 2 virtual cores
 Environment:
   JULIA_DEPOT_PATH = /opt/julia
   JULIA_PKGDIR = /opt/julia

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2023-11-26T01:14:05Z
+- Build timestamp: 2023-11-27T03:29:27Z
 - Docker image: `quay.io/jupyter/tensorflow-notebook:d91bb62be0cb`
 - Docker image size: 5.9GB
 - Git commit SHA: [d91bb62be0cb525529e6028d9dfcb53d20775fe5](https://github.com/jupyter/docker-stacks/commit/d91bb62be0cb525529e6028d9dfcb53d20775fe5)
@@ -119,7 +119,7 @@ configurable-http-proxy   4.6.0                he2f69ee_0    conda-forge
 contourpy                 1.2.0           py311h9547e67_0    conda-forge
 cryptography              41.0.5          py311h63ff55d_0    conda-forge
 cycler                    0.12.1             pyhd8ed1ab_0    conda-forge
-cython                    3.0.5           py311hb755f60_0    conda-forge
+cython                    3.0.6           py311hb755f60_0    conda-forge
 cytoolz                   0.12.2          py311h459d7ec_1    conda-forge
 dask                      2023.11.0          pyhd8ed1ab_0    conda-forge
 dask-core                 2023.11.0          pyhd8ed1ab_0    conda-forge
@@ -155,7 +155,7 @@ grpcio                    1.59.3                   pypi_0    pypi
 h5py                      3.10.0          nompi_py311h3839ddf_100    conda-forge
 hdf5                      1.14.2          nompi_h4f84152_100    conda-forge
 icu                       73.2                 h59595ed_0    conda-forge
-idna                      3.5                pyhd8ed1ab_0    conda-forge
+idna                      3.6                pyhd8ed1ab_0    conda-forge
 imagecodecs               2023.9.18       py311h089f87a_2    conda-forge
 imageio                   2.31.5             pyh8c1a49c_0    conda-forge
 importlib-metadata        6.8.0              pyha770c72_0    conda-forge
@@ -419,7 +419,7 @@ webcolors                 1.13               pyhd8ed1ab_0    conda-forge
 webencodings              0.5.1              pyhd8ed1ab_2    conda-forge
 websocket-client          1.6.4              pyhd8ed1ab_0    conda-forge
 werkzeug                  3.0.1                    pypi_0    pypi
-wheel                     0.41.3             pyhd8ed1ab_0    conda-forge
+wheel                     0.42.0             pyhd8ed1ab_0    conda-forge
 widgetsnbextension        4.0.9              pyhd8ed1ab_0    conda-forge
 wrapt                     1.14.1                   pypi_0    pypi
 xlrd                      2.0.1              pyhd8ed1ab_3    conda-forge

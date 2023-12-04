@@ -15,6 +15,7 @@ That's why old manifest files might not be available. If you want to clone this 
 
 | Month                  |
 | ---------------------- |
+| [`2023-12`](./2023-12) |
 | [`2023-11`](./2023-11) |
 | [`2023-10`](./2023-10) |
 | [`2023-09`](./2023-09) |

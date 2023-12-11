@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2023-12-08T08:51:55Z
+- Build timestamp: 2023-12-11T03:17:58Z
 - Docker image: `quay.io/jupyter/r-notebook:42ff5aa6383d`
 - Docker image size: 2.84GB
 - Git commit SHA: [42ff5aa6383de09733c172eb3b66dc45c8df7199](https://github.com/jupyter/docker-stacks/commit/42ff5aa6383de09733c172eb3b66dc45c8df7199)
@@ -118,7 +118,7 @@ gettext                   0.21.1               h27087fc_0    conda-forge
 gfortran_impl_linux-64    13.2.0               h76e1118_3    conda-forge
 gmp                       6.3.0                h59595ed_0    conda-forge
 graphite2                 1.3.13            h58526e2_1001    conda-forge
-greenlet                  3.0.1           py311hb755f60_0    conda-forge
+greenlet                  3.0.2           py311hb755f60_0    conda-forge
 gxx_impl_linux-64         13.2.0               h338b0a0_3    conda-forge
 harfbuzz                  8.3.0                h3d44ed6_0    conda-forge
 icu                       73.2                 h59595ed_0    conda-forge
@@ -160,7 +160,7 @@ libblas                   3.9.0           20_linux64_openblas    conda-forge
 libcurl                   8.5.0                hca28451_0    conda-forge
 libdeflate                1.19                 hd590300_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
-libev                     4.33                 h516909a_1    conda-forge
+libev                     4.33                 hd590300_2    conda-forge
 libexpat                  2.5.0                hcb278e6_1    conda-forge
 libffi                    3.4.2                h7f98852_5    conda-forge
 libgcc-devel_linux-64     13.2.0             ha9c7c90_103    conda-forge
@@ -175,7 +175,7 @@ libjpeg-turbo             3.0.0                hd590300_1    conda-forge
 liblapack                 3.9.0           20_linux64_openblas    conda-forge
 libmamba                  1.5.4                had39da4_0    conda-forge
 libmambapy                1.5.4           py311hf2555c7_0    conda-forge
-libnghttp2                1.58.0               h47da74e_0    conda-forge
+libnghttp2                1.58.0               h47da74e_1    conda-forge
 libnsl                    2.0.1                hd590300_0    conda-forge
 libopenblas               0.3.25          pthreads_h413a1c8_0    conda-forge
 libpng                    1.6.39               h753d276_0    conda-forge
@@ -262,7 +262,7 @@ r-bit64                   4.0.5             r43h57805ef_2    conda-forge
 r-bitops                  1.0_7             r43h57805ef_2    conda-forge
 r-blob                    1.2.4             r43hc72bb7e_1    conda-forge
 r-brew                    1.0_8             r43hc72bb7e_2    conda-forge
-r-brio                    1.1.3             r43h57805ef_2    conda-forge
+r-brio                    1.1.4             r43h57805ef_0    conda-forge
 r-broom                   1.0.5             r43hc72bb7e_1    conda-forge
 r-bslib                   0.6.1             r43hc72bb7e_0    conda-forge
 r-cachem                  1.0.8             r43h57805ef_1    conda-forge
@@ -281,10 +281,10 @@ r-cpp11                   0.4.7             r43hc72bb7e_0    conda-forge
 r-crayon                  1.5.2             r43hc72bb7e_2    conda-forge
 r-credentials             2.0.1             r43hc72bb7e_0    conda-forge
 r-curl                    5.1.0             r43hf9611b0_0    conda-forge
-r-data.table              1.14.8            r43h029312a_2    conda-forge
+r-data.table              1.14.10           r43h029312a_0    conda-forge
 r-dbi                     1.1.3             r43hc72bb7e_2    conda-forge
 r-dbplyr                  2.4.0             r43hc72bb7e_0    conda-forge
-r-desc                    1.4.2             r43hc72bb7e_2    conda-forge
+r-desc                    1.4.3             r43hc72bb7e_0    conda-forge
 r-devtools                2.4.5             r43hc72bb7e_2    conda-forge
 r-diagram                 1.6.5             r43ha770c72_2    conda-forge
 r-dials                   1.2.0             r43hc72bb7e_1    conda-forge
@@ -384,7 +384,7 @@ r-plyr                    1.8.9             r43ha503ecb_0    conda-forge
 r-praise                  1.0.0           r43hc72bb7e_1007    conda-forge
 r-prettyunits             1.2.0             r43hc72bb7e_0    conda-forge
 r-proc                    1.18.5            r43ha503ecb_0    conda-forge
-r-processx                3.8.2             r43h57805ef_0    conda-forge
+r-processx                3.8.3             r43h57805ef_0    conda-forge
 r-prodlim                 2023.08.28        r43ha503ecb_0    conda-forge
 r-profvis                 0.3.8             r43h57805ef_3    conda-forge
 r-progress                1.2.3             r43hc72bb7e_0    conda-forge
@@ -504,8 +504,8 @@ tqdm                      4.66.1             pyhd8ed1ab_0    conda-forge
 traitlets                 5.14.0             pyhd8ed1ab_0    conda-forge
 truststore                0.8.0              pyhd8ed1ab_0    conda-forge
 types-python-dateutil     2.8.19.14          pyhd8ed1ab_0    conda-forge
-typing-extensions         4.8.0                hd8ed1ab_0    conda-forge
-typing_extensions         4.8.0              pyha770c72_0    conda-forge
+typing-extensions         4.9.0                hd8ed1ab_0    conda-forge
+typing_extensions         4.9.0              pyha770c72_0    conda-forge
 typing_utils              0.1.0              pyhd8ed1ab_0    conda-forge
 tzdata                    2023c                h71feb2d_0    conda-forge
 unixodbc                  2.3.12               h661eb56_0    conda-forge
@@ -801,7 +801,7 @@ sensible-utils/now 0.0.17 all [installed,local]
 sudo/now 1.9.9-1ubuntu2.4 amd64 [installed,local]
 sysvinit-utils/now 3.01-1ubuntu1 amd64 [installed,local]
 t1utils/now 1.41-4build2 amd64 [installed,local]
-tar/now 1.34+dfsg-1ubuntu0.1.22.04.1 amd64 [installed,local]
+tar/now 1.34+dfsg-1ubuntu0.1.22.04.2 amd64 [installed,local]
 teckit/now 2.5.11+ds1-1 amd64 [installed,local]
 tex-common/now 6.17 all [installed,local]
 texlive-base/now 2021.20220204-1 all [installed,local]
@@ -866,7 +866,7 @@ bit64         "bit64"         "4.0.5"
 bitops        "bitops"        "1.0-7"
 blob          "blob"          "1.2.4"
 brew          "brew"          "1.0-8"
-brio          "brio"          "1.1.3"
+brio          "brio"          "1.1.4"
 broom         "broom"         "1.0.5"
 bslib         "bslib"         "0.6.1"
 cachem        "cachem"        "1.0.8"
@@ -886,11 +886,11 @@ cpp11         "cpp11"         "0.4.7"
 crayon        "crayon"        "1.5.2"
 credentials   "credentials"   "2.0.1"
 curl          "curl"          "5.1.0"
-data.table    "data.table"    "1.14.8"
+data.table    "data.table"    "1.14.10"
 datasets      "datasets"      "4.3.2"
 DBI           "DBI"           "1.1.3"
 dbplyr        "dbplyr"        "2.4.0"
-desc          "desc"          "1.4.2"
+desc          "desc"          "1.4.3"
 devtools      "devtools"      "2.4.5"
 diagram       "diagram"       "1.6.5"
 dials         "dials"         "1.2.0"
@@ -995,7 +995,7 @@ plyr          "plyr"          "1.8.9"
 praise        "praise"        "1.0.0"
 prettyunits   "prettyunits"   "1.2.0"
 pROC          "pROC"          "1.18.5"
-processx      "processx"      "3.8.2"
+processx      "processx"      "3.8.3"
 prodlim       "prodlim"       "2023.08.28"
 profvis       "profvis"       "0.3.8"
 progress      "progress"      "1.2.3"

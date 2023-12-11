@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2023-12-08T08:46:08Z
+- Build timestamp: 2023-12-11T03:11:55Z
 - Docker image: `quay.io/jupyter/minimal-notebook:42ff5aa6383d`
 - Docker image size: 1.58GB
 - Git commit SHA: [42ff5aa6383de09733c172eb3b66dc45c8df7199](https://github.com/jupyter/docker-stacks/commit/42ff5aa6383de09733c172eb3b66dc45c8df7199)
@@ -42,7 +42,7 @@ Python 3.11.6
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/23.11.0 requests/2.31.0 CPython/3.11.6 Linux/6.2.0-1016-azure ubuntu/22.04.3 glibc/2.35 solver/libmamba conda-libmamba-solver/23.11.1 libmambapy/1.5.4
+             user-agent : conda/23.11.0 requests/2.31.0 CPython/3.11.6 Linux/6.2.0-1018-azure ubuntu/22.04.3 glibc/2.35 solver/libmamba conda-libmamba-solver/23.11.1 libmambapy/1.5.4
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -99,7 +99,7 @@ executing                 2.0.1              pyhd8ed1ab_0    conda-forge
 fmt                       10.1.1               h00ab1b0_1    conda-forge
 fqdn                      1.5.1              pyhd8ed1ab_0    conda-forge
 gmp                       6.3.0                h59595ed_0    conda-forge
-greenlet                  3.0.1           py311hb755f60_0    conda-forge
+greenlet                  3.0.2           py311hb755f60_0    conda-forge
 icu                       73.2                 h59595ed_0    conda-forge
 idna                      3.6                pyhd8ed1ab_0    conda-forge
 importlib-metadata        7.0.0              pyha770c72_0    conda-forge
@@ -135,7 +135,7 @@ ld_impl_linux-64          2.40                 h41732ed_0    conda-forge
 libarchive                3.7.2                h2aa1ff5_1    conda-forge
 libcurl                   8.5.0                hca28451_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
-libev                     4.33                 h516909a_1    conda-forge
+libev                     4.33                 hd590300_2    conda-forge
 libexpat                  2.5.0                hcb278e6_1    conda-forge
 libffi                    3.4.2                h7f98852_5    conda-forge
 libgcc-ng                 13.2.0               h807b86a_3    conda-forge
@@ -143,7 +143,7 @@ libgomp                   13.2.0               h807b86a_3    conda-forge
 libiconv                  1.17                 h166bdaf_0    conda-forge
 libmamba                  1.5.4                had39da4_0    conda-forge
 libmambapy                1.5.4           py311hf2555c7_0    conda-forge
-libnghttp2                1.58.0               h47da74e_0    conda-forge
+libnghttp2                1.58.0               h47da74e_1    conda-forge
 libnsl                    2.0.1                hd590300_0    conda-forge
 libsodium                 1.0.18               h36c2ea0_1    conda-forge
 libsolv                   0.7.27               hfc55251_0    conda-forge
@@ -234,8 +234,8 @@ tqdm                      4.66.1             pyhd8ed1ab_0    conda-forge
 traitlets                 5.14.0             pyhd8ed1ab_0    conda-forge
 truststore                0.8.0              pyhd8ed1ab_0    conda-forge
 types-python-dateutil     2.8.19.14          pyhd8ed1ab_0    conda-forge
-typing-extensions         4.8.0                hd8ed1ab_0    conda-forge
-typing_extensions         4.8.0              pyha770c72_0    conda-forge
+typing-extensions         4.9.0                hd8ed1ab_0    conda-forge
+typing_extensions         4.9.0              pyha770c72_0    conda-forge
 typing_utils              0.1.0              pyhd8ed1ab_0    conda-forge
 tzdata                    2023c                h71feb2d_0    conda-forge
 uri-template              1.3.0              pyhd8ed1ab_0    conda-forge
@@ -454,7 +454,7 @@ sensible-utils/now 0.0.17 all [installed,local]
 sudo/now 1.9.9-1ubuntu2.4 amd64 [installed,local]
 sysvinit-utils/now 3.01-1ubuntu1 amd64 [installed,local]
 t1utils/now 1.41-4build2 amd64 [installed,local]
-tar/now 1.34+dfsg-1ubuntu0.1.22.04.1 amd64 [installed,local]
+tar/now 1.34+dfsg-1ubuntu0.1.22.04.2 amd64 [installed,local]
 teckit/now 2.5.11+ds1-1 amd64 [installed,local]
 tex-common/now 6.17 all [installed,local]
 texlive-base/now 2021.20220204-1 all [installed,local]

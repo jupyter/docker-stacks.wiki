@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2023-12-08T08:38:51Z
+- Build timestamp: 2023-12-11T03:04:13Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:42ff5aa6383d`
-- Docker image size: 351MB
+- Docker image size: 352MB
 - Git commit SHA: [42ff5aa6383de09733c172eb3b66dc45c8df7199](https://github.com/jupyter/docker-stacks/commit/42ff5aa6383de09733c172eb3b66dc45c8df7199)
 - Git commit message:
 
@@ -82,7 +82,7 @@ ld_impl_linux-aarch64     2.40                 h2d8c526_0    conda-forge
 libarchive                3.7.2                hd2f85e0_1    conda-forge
 libcurl                   8.5.0                h4e8248e_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
-libev                     4.33                 h516909a_1    conda-forge
+libev                     4.33                 h31becfc_2    conda-forge
 libexpat                  2.5.0                hd600fc2_1    conda-forge
 libffi                    3.4.2                h3557bc0_5    conda-forge
 libgcc-ng                 13.2.0               hf8544c7_3    conda-forge
@@ -90,7 +90,7 @@ libgomp                   13.2.0               hf8544c7_3    conda-forge
 libiconv                  1.17                 h9cdd2b7_0    conda-forge
 libmamba                  1.5.4                hea3be6c_0    conda-forge
 libmambapy                1.5.4           py311h765b69a_0    conda-forge
-libnghttp2                1.58.0               hb0e430d_0    conda-forge
+libnghttp2                1.58.0               hb0e430d_1    conda-forge
 libnsl                    2.0.1                h31becfc_0    conda-forge
 libsolv                   0.7.27               hd84c7bf_0    conda-forge
 libsqlite                 3.44.2               h194ca79_0    conda-forge
@@ -245,7 +245,7 @@ sed/now 4.8-1ubuntu2 arm64 [installed,local]
 sensible-utils/now 0.0.17 all [installed,local]
 sudo/now 1.9.9-1ubuntu2.4 arm64 [installed,local]
 sysvinit-utils/now 3.01-1ubuntu1 arm64 [installed,local]
-tar/now 1.34+dfsg-1ubuntu0.1.22.04.1 arm64 [installed,local]
+tar/now 1.34+dfsg-1ubuntu0.1.22.04.2 arm64 [installed,local]
 tini/now 0.19.0-1 arm64 [installed,local]
 ubuntu-keyring/now 2021.03.26 all [installed,local]
 usrmerge/now 25ubuntu2 all [installed,local]

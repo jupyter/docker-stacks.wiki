@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2023-12-08T08:38:39Z
+- Build timestamp: 2023-12-11T03:04:02Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:42ff5aa6383d`
 - Docker image size: 399MB
 - Git commit SHA: [42ff5aa6383de09733c172eb3b66dc45c8df7199](https://github.com/jupyter/docker-stacks/commit/42ff5aa6383de09733c172eb3b66dc45c8df7199)
@@ -83,7 +83,7 @@ ld_impl_linux-64          2.40                 h41732ed_0    conda-forge
 libarchive                3.7.2                h2aa1ff5_1    conda-forge
 libcurl                   8.5.0                hca28451_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
-libev                     4.33                 h516909a_1    conda-forge
+libev                     4.33                 hd590300_2    conda-forge
 libexpat                  2.5.0                hcb278e6_1    conda-forge
 libffi                    3.4.2                h7f98852_5    conda-forge
 libgcc-ng                 13.2.0               h807b86a_3    conda-forge
@@ -91,7 +91,7 @@ libgomp                   13.2.0               h807b86a_3    conda-forge
 libiconv                  1.17                 h166bdaf_0    conda-forge
 libmamba                  1.5.4                had39da4_0    conda-forge
 libmambapy                1.5.4           py311hf2555c7_0    conda-forge
-libnghttp2                1.58.0               h47da74e_0    conda-forge
+libnghttp2                1.58.0               h47da74e_1    conda-forge
 libnsl                    2.0.1                hd590300_0    conda-forge
 libsolv                   0.7.27               hfc55251_0    conda-forge
 libsqlite                 3.44.2               h2797004_0    conda-forge
@@ -246,7 +246,7 @@ sed/now 4.8-1ubuntu2 amd64 [installed,local]
 sensible-utils/now 0.0.17 all [installed,local]
 sudo/now 1.9.9-1ubuntu2.4 amd64 [installed,local]
 sysvinit-utils/now 3.01-1ubuntu1 amd64 [installed,local]
-tar/now 1.34+dfsg-1ubuntu0.1.22.04.1 amd64 [installed,local]
+tar/now 1.34+dfsg-1ubuntu0.1.22.04.2 amd64 [installed,local]
 tini/now 0.19.0-1 amd64 [installed,local]
 ubuntu-keyring/now 2021.03.26 all [installed,local]
 usrmerge/now 25ubuntu2 all [installed,local]

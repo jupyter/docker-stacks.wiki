@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2023-12-08T09:54:46Z
+- Build timestamp: 2023-12-11T04:01:24Z
 - Docker image: `quay.io/jupyter/all-spark-notebook:42ff5aa6383d`
 - Docker image size: 5.83GB
 - Git commit SHA: [42ff5aa6383de09733c172eb3b66dc45c8df7199](https://github.com/jupyter/docker-stacks/commit/42ff5aa6383de09733c172eb3b66dc45c8df7199)
@@ -75,7 +75,7 @@ aws-c-common              0.9.10               h31becfc_0    conda-forge
 aws-c-compression         0.2.17               hb4825c3_7    conda-forge
 aws-c-event-stream        0.3.2                h028cdfe_8    conda-forge
 aws-c-http                0.7.14               h0a9a19f_3    conda-forge
-aws-c-io                  0.13.36              h60f4cfa_1    conda-forge
+aws-c-io                  0.13.36              hcd54cbc_2    conda-forge
 aws-c-mqtt                0.9.10               hd720f31_2    conda-forge
 aws-c-s3                  0.4.3                h937fcef_0    conda-forge
 aws-c-sdkutils            0.1.12               hb4825c3_6    conda-forge
@@ -164,7 +164,7 @@ gmp                       6.3.0                h2f0025b_0    conda-forge
 gmpy2                     2.1.2           py311h00bc151_1    conda-forge
 googleapis-common-protos  1.62.0             pyhd8ed1ab_0    conda-forge
 graphite2                 1.3.13            h7fd3ca4_1001    conda-forge
-greenlet                  3.0.1           py311h8715677_0    conda-forge
+greenlet                  3.0.2           py311h8715677_0    conda-forge
 grpcio                    1.59.3          py311h1a7908d_0    conda-forge
 grpcio-status             1.59.3             pyhd8ed1ab_0    conda-forge
 gxx_impl_linux-aarch64    13.2.0               h5669b93_3    conda-forge
@@ -237,7 +237,7 @@ libcrc32c                 1.1.2                h01db608_0    conda-forge
 libcurl                   8.5.0                h4e8248e_0    conda-forge
 libdeflate                1.19                 h31becfc_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
-libev                     4.33                 h516909a_1    conda-forge
+libev                     4.33                 h31becfc_2    conda-forge
 libevent                  2.1.12               h4ba1bb4_1    conda-forge
 libexpat                  2.5.0                hd600fc2_1    conda-forge
 libffi                    3.4.2                h3557bc0_5    conda-forge
@@ -257,7 +257,7 @@ libllvm14                 14.0.6               h966f666_4    conda-forge
 libllvm15                 15.0.7               hc720cd8_3    conda-forge
 libmamba                  1.5.4                hea3be6c_0    conda-forge
 libmambapy                1.5.4           py311h765b69a_0    conda-forge
-libnghttp2                1.58.0               hb0e430d_0    conda-forge
+libnghttp2                1.58.0               hb0e430d_1    conda-forge
 libnsl                    2.0.1                h31becfc_0    conda-forge
 libnuma                   2.0.16               hb4cce97_1    conda-forge
 libopenblas               0.3.25          pthreads_h5a5ec62_0    conda-forge
@@ -470,7 +470,7 @@ rfc3986-validator         0.1.1              pyh9f0ad1d_0    conda-forge
 rpds-py                   0.13.2          py311h32437ce_0    conda-forge
 ruamel.yaml               0.18.5          py311hcd402e7_0    conda-forge
 ruamel.yaml.clib          0.2.7           py311hcd402e7_2    conda-forge
-s2n                       1.3.56               h5a25046_0    conda-forge
+s2n                       1.4.0                h5a25046_0    conda-forge
 scikit-image              0.22.0          py311h2fc9f9c_2    conda-forge
 scikit-learn              1.3.2           py311hb93614b_2    conda-forge
 scipy                     1.11.3          py311h69ead2a_1    conda-forge
@@ -491,10 +491,10 @@ statsmodels               0.14.0          py311hf13da56_2    conda-forge
 svt-av1                   1.7.0                h2f0025b_0    conda-forge
 sympy                     1.12            pypyh9d50eac_103    conda-forge
 sysroot_linux-aarch64     2.17                h5b4a56d_13    conda-forge
-tblib                     2.0.0              pyhd8ed1ab_0    conda-forge
+tblib                     3.0.0              pyhd8ed1ab_0    conda-forge
 terminado                 0.18.0             pyh0d859eb_0    conda-forge
 threadpoolctl             3.2.0              pyha21a80b_0    conda-forge
-tifffile                  2023.9.26          pyhd8ed1ab_0    conda-forge
+tifffile                  2023.12.9          pyhd8ed1ab_0    conda-forge
 tinycss2                  1.2.1              pyhd8ed1ab_0    conda-forge
 tk                        8.6.13               h194ca79_0    conda-forge
 tktable                   2.10                 h4f9ca69_5    conda-forge
@@ -505,8 +505,8 @@ tqdm                      4.66.1             pyhd8ed1ab_0    conda-forge
 traitlets                 5.14.0             pyhd8ed1ab_0    conda-forge
 truststore                0.8.0              pyhd8ed1ab_0    conda-forge
 types-python-dateutil     2.8.19.14          pyhd8ed1ab_0    conda-forge
-typing-extensions         4.8.0                hd8ed1ab_0    conda-forge
-typing_extensions         4.8.0              pyha770c72_0    conda-forge
+typing-extensions         4.9.0                hd8ed1ab_0    conda-forge
+typing_extensions         4.9.0              pyha770c72_0    conda-forge
 typing_utils              0.1.0              pyhd8ed1ab_0    conda-forge
 tzdata                    2023c                h71feb2d_0    conda-forge
 ucx                       1.15.0               hc739b80_1    conda-forge
@@ -963,7 +963,7 @@ shared-mime-info/now 2.1-2 arm64 [installed,local]
 sudo/now 1.9.9-1ubuntu2.4 arm64 [installed,local]
 sysvinit-utils/now 3.01-1ubuntu1 arm64 [installed,local]
 t1utils/now 1.41-4build2 arm64 [installed,local]
-tar/now 1.34+dfsg-1ubuntu0.1.22.04.1 arm64 [installed,local]
+tar/now 1.34+dfsg-1ubuntu0.1.22.04.2 arm64 [installed,local]
 teckit/now 2.5.11+ds1-1 arm64 [installed,local]
 tex-common/now 6.17 all [installed,local]
 texlive-base/now 2021.20220204-1 all [installed,local]

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-01-07T15:16:08Z
+- Build timestamp: 2024-01-08T03:44:16Z
 - Docker image: `quay.io/jupyter/all-spark-notebook:2a9c7dbc268e`
 - Docker image size: 5.92GB
 - Git commit SHA: [2a9c7dbc268e5b85daa841c52c54a721bd1a48b0](https://github.com/jupyter/docker-stacks/commit/2a9c7dbc268e5b85daa841c52c54a721bd1a48b0)
@@ -341,7 +341,7 @@ pexpect                   4.8.0              pyh1a96a4e_2    conda-forge
 pickleshare               0.7.5                   py_1003    conda-forge
 pillow                    10.2.0          py311ha6c5da5_0    conda-forge
 pip                       23.3.2             pyhd8ed1ab_0    conda-forge
-pixman                    0.42.2               h59595ed_0    conda-forge
+pixman                    0.43.0               h59595ed_0    conda-forge
 pkgutil-resolve-name      1.3.10             pyhd8ed1ab_1    conda-forge
 platformdirs              4.1.0              pyhd8ed1ab_0    conda-forge
 pluggy                    1.3.0              pyhd8ed1ab_0    conda-forge

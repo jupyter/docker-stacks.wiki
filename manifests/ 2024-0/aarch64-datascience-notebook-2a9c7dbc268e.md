@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-01-07T15:25:26Z
+- Build timestamp: 2024-01-08T03:53:35Z
 - Docker image: `quay.io/jupyter/datascience-notebook:2a9c7dbc268e`
 - Docker image size: 6.04GB
 - Git commit SHA: [2a9c7dbc268e5b85daa841c52c54a721bd1a48b0](https://github.com/jupyter/docker-stacks/commit/2a9c7dbc268e5b85daa841c52c54a721bd1a48b0)
@@ -343,7 +343,7 @@ pexpect                   4.8.0              pyh1a96a4e_2    conda-forge
 pickleshare               0.7.5                   py_1003    conda-forge
 pillow                    10.2.0          py311hbcc2232_0    conda-forge
 pip                       23.3.2             pyhd8ed1ab_0    conda-forge
-pixman                    0.42.2               h2f0025b_0    conda-forge
+pixman                    0.43.0               h2f0025b_0    conda-forge
 pkgutil-resolve-name      1.3.10             pyhd8ed1ab_1    conda-forge
 platformdirs              4.1.0              pyhd8ed1ab_0    conda-forge
 pluggy                    1.3.0              pyhd8ed1ab_0    conda-forge

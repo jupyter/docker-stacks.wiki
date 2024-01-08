@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-01-07T14:48:56Z
+- Build timestamp: 2024-01-08T03:16:56Z
 - Docker image: `quay.io/jupyter/r-notebook:2a9c7dbc268e`
 - Docker image size: 2.82GB
 - Git commit SHA: [2a9c7dbc268e5b85daa841c52c54a721bd1a48b0](https://github.com/jupyter/docker-stacks/commit/2a9c7dbc268e5b85daa841c52c54a721bd1a48b0)
@@ -227,7 +227,7 @@ pcre2                     10.42                hcad00b1_0    conda-forge
 pexpect                   4.8.0              pyh1a96a4e_2    conda-forge
 pickleshare               0.7.5                   py_1003    conda-forge
 pip                       23.3.2             pyhd8ed1ab_0    conda-forge
-pixman                    0.42.2               h59595ed_0    conda-forge
+pixman                    0.43.0               h59595ed_0    conda-forge
 pkgutil-resolve-name      1.3.10             pyhd8ed1ab_1    conda-forge
 platformdirs              4.1.0              pyhd8ed1ab_0    conda-forge
 pluggy                    1.3.0              pyhd8ed1ab_0    conda-forge

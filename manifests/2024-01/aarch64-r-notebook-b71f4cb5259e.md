@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-01-21T13:47:53Z
+- Build timestamp: 2024-01-22T03:18:15Z
 - Docker image: `quay.io/jupyter/r-notebook:b71f4cb5259e`
 - Docker image size: 2.72GB
 - Git commit SHA: [b71f4cb5259e0ae8b658065eac90381ad578ec20](https://github.com/jupyter/docker-stacks/commit/b71f4cb5259e0ae8b658065eac90381ad578ec20)
@@ -209,7 +209,7 @@ nbconvert-core            7.14.2             pyhd8ed1ab_0    conda-forge
 nbconvert-pandoc          7.14.2             pyhd8ed1ab_0    conda-forge
 nbformat                  5.9.2              pyhd8ed1ab_0    conda-forge
 ncurses                   6.4                  h0425590_2    conda-forge
-nest-asyncio              1.5.9              pyhd8ed1ab_0    conda-forge
+nest-asyncio              1.6.0              pyhd8ed1ab_0    conda-forge
 nodejs                    20.9.0               hc1f8a26_0    conda-forge
 notebook                  7.0.7              pyhd8ed1ab_0    conda-forge
 notebook-shim             0.2.3              pyhd8ed1ab_0    conda-forge
@@ -360,7 +360,7 @@ r-memoise                 2.0.1             r43hc72bb7e_2    conda-forge
 r-mgcv                    1.9_1             r43hd98ab41_0    conda-forge
 r-mime                    0.12              r43h25e906a_2    conda-forge
 r-miniui                  0.1.1.1         r43hc72bb7e_1004    conda-forge
-r-modeldata               1.2.0             r43hc72bb7e_0    conda-forge
+r-modeldata               1.3.0             r43hc72bb7e_0    conda-forge
 r-modelenv                0.1.1             r43hc72bb7e_1    conda-forge
 r-modelmetrics            1.2.2.2           r43h93f32a7_3    conda-forge
 r-modelr                  0.1.11            r43hc72bb7e_1    conda-forge
@@ -470,7 +470,7 @@ r-xfun                    0.41              r43h93f32a7_0    conda-forge
 r-xml2                    1.3.6             r43hf9302b4_1    conda-forge
 r-xopen                   1.0.0           r43hc72bb7e_1005    conda-forge
 r-xtable                  1.8_4             r43hc72bb7e_5    conda-forge
-r-xts                     0.13.1            r43h25e906a_1    conda-forge
+r-xts                     0.13.2            r43h25e906a_0    conda-forge
 r-yaml                    2.3.8             r43h25e906a_0    conda-forge
 r-yardstick               1.3.0             r43h9d23599_0    conda-forge
 r-zip                     2.3.0             r43h25e906a_1    conda-forge
@@ -969,7 +969,7 @@ methods       "methods"       "4.3.2"
 mgcv          "mgcv"          "1.9-1"
 mime          "mime"          "0.12"
 miniUI        "miniUI"        "0.1.1.1"
-modeldata     "modeldata"     "1.2.0"
+modeldata     "modeldata"     "1.3.0"
 modelenv      "modelenv"      "0.1.1"
 ModelMetrics  "ModelMetrics"  "1.2.2.2"
 modelr        "modelr"        "0.1.11"
@@ -1086,7 +1086,7 @@ xfun          "xfun"          "0.41"
 xml2          "xml2"          "1.3.6"
 xopen         "xopen"         "1.0.0"
 xtable        "xtable"        "1.8-4"
-xts           "xts"           "0.13.1"
+xts           "xts"           "0.13.2"
 yaml          "yaml"          "2.3.8"
 yardstick     "yardstick"     "1.3.0"
 zip           "zip"           "2.3.0"

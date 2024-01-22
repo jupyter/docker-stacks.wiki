@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2024-01-21T13:49:21Z
+- Build timestamp: 2024-01-22T03:20:53Z
 - Docker image: `quay.io/jupyter/tensorflow-notebook:b71f4cb5259e`
-- Docker image size: 5.93GB
+- Docker image size: 5.94GB
 - Git commit SHA: [b71f4cb5259e0ae8b658065eac90381ad578ec20](https://github.com/jupyter/docker-stacks/commit/b71f4cb5259e0ae8b658065eac90381ad578ec20)
 - Git commit message:
 
@@ -295,7 +295,7 @@ nbconvert-pandoc          7.14.2             pyhd8ed1ab_0    conda-forge
 nbdime                    4.0.1              pyhd8ed1ab_0    conda-forge
 nbformat                  5.9.2              pyhd8ed1ab_0    conda-forge
 ncurses                   6.4                  h59595ed_2    conda-forge
-nest-asyncio              1.5.9              pyhd8ed1ab_0    conda-forge
+nest-asyncio              1.6.0              pyhd8ed1ab_0    conda-forge
 networkx                  3.2.1              pyhd8ed1ab_0    conda-forge
 nodejs                    20.9.0               hb753e55_0    conda-forge
 nomkl                     1.0                  h5ca1d4c_0    conda-forge
@@ -377,7 +377,7 @@ ruamel.yaml.clib          0.2.7           py311h459d7ec_2    conda-forge
 s2n                       1.4.1                h06160fa_0    conda-forge
 scikit-image              0.22.0          py311h320fe9a_2    conda-forge
 scikit-learn              1.4.0           py311hc009520_0    conda-forge
-scipy                     1.11.4          py311h64a7726_0    conda-forge
+scipy                     1.12.0          py311h64a7726_0    conda-forge
 seaborn                   0.13.1               hd8ed1ab_0    conda-forge
 seaborn-base              0.13.1             pyhd8ed1ab_0    conda-forge
 send2trash                1.8.2              pyh41d4057_0    conda-forge

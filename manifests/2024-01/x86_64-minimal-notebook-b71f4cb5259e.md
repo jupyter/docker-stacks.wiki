@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-01-21T13:38:46Z
+- Build timestamp: 2024-01-22T03:09:32Z
 - Docker image: `quay.io/jupyter/minimal-notebook:b71f4cb5259e`
 - Docker image size: 1.57GB
 - Git commit SHA: [b71f4cb5259e0ae8b658065eac90381ad578ec20](https://github.com/jupyter/docker-stacks/commit/b71f4cb5259e0ae8b658065eac90381ad578ec20)
@@ -170,7 +170,7 @@ nbconvert-core            7.14.2             pyhd8ed1ab_0    conda-forge
 nbconvert-pandoc          7.14.2             pyhd8ed1ab_0    conda-forge
 nbformat                  5.9.2              pyhd8ed1ab_0    conda-forge
 ncurses                   6.4                  h59595ed_2    conda-forge
-nest-asyncio              1.5.9              pyhd8ed1ab_0    conda-forge
+nest-asyncio              1.6.0              pyhd8ed1ab_0    conda-forge
 nodejs                    20.9.0               hb753e55_0    conda-forge
 notebook                  7.0.7              pyhd8ed1ab_0    conda-forge
 notebook-shim             0.2.3              pyhd8ed1ab_0    conda-forge

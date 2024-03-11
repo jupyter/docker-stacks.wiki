@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-03-06T23:03:08Z
+- Build timestamp: 2024-03-11T03:11:40Z
 - Docker image: `quay.io/jupyter/minimal-notebook:07dc2d08734b`
 - Docker image size: 1.48GB
 - Git commit SHA: [07dc2d08734b384ab7370956d47909bda9bc928b](https://github.com/jupyter/docker-stacks/commit/07dc2d08734b384ab7370956d47909bda9bc928b)
@@ -106,16 +106,16 @@ httpx                     0.27.0             pyhd8ed1ab_0    conda-forge
 hyperframe                6.0.1              pyhd8ed1ab_0    conda-forge
 icu                       73.2                 h787c7f5_0    conda-forge
 idna                      3.6                pyhd8ed1ab_0    conda-forge
-importlib-metadata        7.0.1              pyha770c72_0    conda-forge
-importlib_metadata        7.0.1                hd8ed1ab_0    conda-forge
-importlib_resources       6.1.2              pyhd8ed1ab_0    conda-forge
+importlib-metadata        7.0.2              pyha770c72_0    conda-forge
+importlib_metadata        7.0.2                hd8ed1ab_0    conda-forge
+importlib_resources       6.1.3              pyhd8ed1ab_0    conda-forge
 ipykernel                 6.29.3             pyhd33586a_0    conda-forge
 ipython                   8.22.2             pyh707e725_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
 isoduration               20.11.0            pyhd8ed1ab_0    conda-forge
 jedi                      0.19.1             pyhd8ed1ab_0    conda-forge
 jinja2                    3.1.3              pyhd8ed1ab_0    conda-forge
-json5                     0.9.21             pyhd8ed1ab_0    conda-forge
+json5                     0.9.22             pyhd8ed1ab_0    conda-forge
 jsonpatch                 1.33               pyhd8ed1ab_0    conda-forge
 jsonpointer               2.4             py311hec3470c_3    conda-forge
 jsonschema                4.21.1             pyhd8ed1ab_0    conda-forge
@@ -130,7 +130,7 @@ jupyter_server_terminals  0.5.2              pyhd8ed1ab_0    conda-forge
 jupyter_telemetry         0.1.0              pyhd8ed1ab_1    conda-forge
 jupyterhub                4.0.2              pyh31011fe_0    conda-forge
 jupyterhub-base           4.0.2              pyh31011fe_0    conda-forge
-jupyterlab                4.1.3              pyhd8ed1ab_0    conda-forge
+jupyterlab                4.1.4              pyhd8ed1ab_0    conda-forge
 jupyterlab_pygments       0.3.0              pyhd8ed1ab_1    conda-forge
 jupyterlab_server         2.25.3             pyhd8ed1ab_0    conda-forge
 keyutils                  1.6.1                h4e544f5_0    conda-forge
@@ -181,7 +181,7 @@ notebook-shim             0.2.4              pyhd8ed1ab_0    conda-forge
 oauthlib                  3.2.2              pyhd8ed1ab_0    conda-forge
 openssl                   3.2.1                h31becfc_0    conda-forge
 overrides                 7.7.0              pyhd8ed1ab_0    conda-forge
-packaging                 23.2               pyhd8ed1ab_0    conda-forge
+packaging                 24.0               pyhd8ed1ab_0    conda-forge
 pamela                    1.1.0              pyh1a96a4e_0    conda-forge
 pandoc                    3.1.12.2             h8af1aa0_0    conda-forge
 pandocfilters             1.5.0              pyhd8ed1ab_0    conda-forge
@@ -200,7 +200,7 @@ pure_eval                 0.2.2              pyhd8ed1ab_0    conda-forge
 pybind11-abi              4                    hd8ed1ab_3    conda-forge
 pycosat                   0.6.6           py311hcd402e7_0    conda-forge
 pycparser                 2.21               pyhd8ed1ab_0    conda-forge
-pycurl                    7.45.3          py311h27758ed_0    conda-forge
+pycurl                    7.45.3          py311h27758ed_1    conda-forge
 pygments                  2.17.2             pyhd8ed1ab_0    conda-forge
 pyjwt                     2.8.0              pyhd8ed1ab_1    conda-forge
 pyopenssl                 24.0.0             pyhd8ed1ab_0    conda-forge
@@ -282,7 +282,7 @@ dash/now 0.5.11+git20210903+057cd650a4ed-3build1 arm64 [installed,local]
 debconf/now 1.5.79ubuntu1 all [installed,local]
 debianutils/now 5.5-1ubuntu2 arm64 [installed,local]
 diffutils/now 1:3.8-0ubuntu2 arm64 [installed,local]
-dpkg/now 1.21.1ubuntu2.2 arm64 [installed,local]
+dpkg/now 1.21.1ubuntu2.3 arm64 [installed,local]
 e2fsprogs/now 1.46.5-2ubuntu1.1 arm64 [installed,local]
 findutils/now 4.8.0-1ubuntu3 arm64 [installed,local]
 fontconfig-config/now 2.13.1-4.2ubuntu5 all [installed,local]

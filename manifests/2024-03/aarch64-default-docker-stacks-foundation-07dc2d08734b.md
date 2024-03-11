@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2024-03-06T22:56:04Z
+- Build timestamp: 2024-03-11T03:04:24Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:07dc2d08734b`
-- Docker image size: 340MB
+- Docker image size: 341MB
 - Git commit SHA: [07dc2d08734b384ab7370956d47909bda9bc928b](https://github.com/jupyter/docker-stacks/commit/07dc2d08734b384ab7370956d47909bda9bc928b)
 - Git commit message:
 
@@ -106,7 +106,7 @@ mamba                     1.5.7           py311hb6c5aa6_0    conda-forge
 menuinst                  2.0.2           py311hec3470c_0    conda-forge
 ncurses                   6.4                  h0425590_2    conda-forge
 openssl                   3.2.1                h31becfc_0    conda-forge
-packaging                 23.2               pyhd8ed1ab_0    conda-forge
+packaging                 24.0               pyhd8ed1ab_0    conda-forge
 pip                       24.0               pyhd8ed1ab_0    conda-forge
 platformdirs              4.2.0              pyhd8ed1ab_0    conda-forge
 pluggy                    1.4.0              pyhd8ed1ab_0    conda-forge
@@ -157,7 +157,7 @@ dash/now 0.5.11+git20210903+057cd650a4ed-3build1 arm64 [installed,local]
 debconf/now 1.5.79ubuntu1 all [installed,local]
 debianutils/now 5.5-1ubuntu2 arm64 [installed,local]
 diffutils/now 1:3.8-0ubuntu2 arm64 [installed,local]
-dpkg/now 1.21.1ubuntu2.2 arm64 [installed,local]
+dpkg/now 1.21.1ubuntu2.3 arm64 [installed,local]
 e2fsprogs/now 1.46.5-2ubuntu1.1 arm64 [installed,local]
 findutils/now 4.8.0-1ubuntu3 arm64 [installed,local]
 gcc-12-base/now 12.3.0-1ubuntu1~22.04 arm64 [installed,local]

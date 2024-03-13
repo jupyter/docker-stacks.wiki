@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-03-13T11:44:55Z
+- Build timestamp: 2024-03-13T13:16:54Z
 - Docker image: `quay.io/jupyter/pytorch-notebook:07dc2d08734b`
 - Docker image size: 9.33GB
 - Git commit SHA: [07dc2d08734b384ab7370956d47909bda9bc928b](https://github.com/jupyter/docker-stacks/commit/07dc2d08734b384ab7370956d47909bda9bc928b)
@@ -42,7 +42,7 @@ Python 3.11.8
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/24.1.2 requests/2.31.0 CPython/3.11.8 Linux/6.5.0-1016-azure ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.1.0 libmambapy/1.5.7
+             user-agent : conda/24.1.2 requests/2.31.0 CPython/3.11.8 Linux/6.5.0-1015-azure ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.1.0 libmambapy/1.5.7
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False

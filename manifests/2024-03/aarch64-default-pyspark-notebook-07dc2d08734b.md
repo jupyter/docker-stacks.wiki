@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-03-13T13:19:45Z
+- Build timestamp: 2024-03-13T17:38:59Z
 - Docker image: `quay.io/jupyter/pyspark-notebook:07dc2d08734b`
 - Docker image size: 4.46GB
 - Git commit SHA: [07dc2d08734b384ab7370956d47909bda9bc928b](https://github.com/jupyter/docker-stacks/commit/07dc2d08734b384ab7370956d47909bda9bc928b)
@@ -163,7 +163,7 @@ imagecodecs               2024.1.1        py311h77a647d_2    conda-forge
 imageio                   2.34.0             pyh4b66e23_0    conda-forge
 importlib-metadata        7.0.2              pyha770c72_0    conda-forge
 importlib_metadata        7.0.2                hd8ed1ab_0    conda-forge
-importlib_resources       6.1.3              pyhd8ed1ab_0    conda-forge
+importlib_resources       6.3.0              pyhd8ed1ab_0    conda-forge
 ipykernel                 6.29.3             pyhd33586a_0    conda-forge
 ipympl                    0.9.3              pyhd8ed1ab_0    conda-forge
 ipython                   8.22.2             pyh707e725_0    conda-forge
@@ -374,7 +374,7 @@ scipy                     1.12.0          py311h69ead2a_2    conda-forge
 seaborn                   0.13.2               hd8ed1ab_0    conda-forge
 seaborn-base              0.13.2             pyhd8ed1ab_0    conda-forge
 send2trash                1.8.2              pyh41d4057_0    conda-forge
-setuptools                69.1.1             pyhd8ed1ab_0    conda-forge
+setuptools                69.2.0             pyhd8ed1ab_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 smmap                     5.0.0              pyhd8ed1ab_0    conda-forge
 snappy                    1.1.10               he8610fa_0    conda-forge

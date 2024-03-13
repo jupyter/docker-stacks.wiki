@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-03-13T12:59:19Z
+- Build timestamp: 2024-03-13T17:18:03Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:07dc2d08734b`
 - Docker image size: 385MB
 - Git commit SHA: [07dc2d08734b384ab7370956d47909bda9bc928b](https://github.com/jupyter/docker-stacks/commit/07dc2d08734b384ab7370956d47909bda9bc928b)
@@ -42,7 +42,7 @@ Python 3.11.8
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/24.1.2 requests/2.31.0 CPython/3.11.8 Linux/6.5.0-1015-azure ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.1.0 libmambapy/1.5.7
+             user-agent : conda/24.1.2 requests/2.31.0 CPython/3.11.8 Linux/6.5.0-1016-azure ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.1.0 libmambapy/1.5.7
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -123,7 +123,7 @@ reproc-cpp                14.2.4.post0         h59595ed_1    conda-forge
 requests                  2.31.0             pyhd8ed1ab_0    conda-forge
 ruamel.yaml               0.18.6          py311h459d7ec_0    conda-forge
 ruamel.yaml.clib          0.2.8           py311h459d7ec_0    conda-forge
-setuptools                69.1.1             pyhd8ed1ab_0    conda-forge
+setuptools                69.2.0             pyhd8ed1ab_0    conda-forge
 tk                        8.6.13          noxft_h4845f30_101    conda-forge
 tqdm                      4.66.2             pyhd8ed1ab_0    conda-forge
 traitlets                 5.14.2             pyhd8ed1ab_0    conda-forge

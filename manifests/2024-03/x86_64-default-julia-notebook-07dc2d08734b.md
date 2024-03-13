@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-03-13T13:09:48Z
+- Build timestamp: 2024-03-13T17:28:43Z
 - Docker image: `quay.io/jupyter/julia-notebook:07dc2d08734b`
 - Docker image size: 2.44GB
 - Git commit SHA: [07dc2d08734b384ab7370956d47909bda9bc928b](https://github.com/jupyter/docker-stacks/commit/07dc2d08734b384ab7370956d47909bda9bc928b)
@@ -42,7 +42,7 @@ Python 3.11.8
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/24.1.2 requests/2.31.0 CPython/3.11.8 Linux/6.5.0-1015-azure ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.1.0 libmambapy/1.5.7
+             user-agent : conda/24.1.2 requests/2.31.0 CPython/3.11.8 Linux/6.5.0-1016-azure ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.1.0 libmambapy/1.5.7
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -112,7 +112,7 @@ icu                       73.2                 h59595ed_0    conda-forge
 idna                      3.6                pyhd8ed1ab_0    conda-forge
 importlib-metadata        7.0.2              pyha770c72_0    conda-forge
 importlib_metadata        7.0.2                hd8ed1ab_0    conda-forge
-importlib_resources       6.1.3              pyhd8ed1ab_0    conda-forge
+importlib_resources       6.3.0              pyhd8ed1ab_0    conda-forge
 ipykernel                 6.29.3             pyhd33586a_0    conda-forge
 ipython                   8.22.2             pyh707e725_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
@@ -231,7 +231,7 @@ rpds-py                   0.18.0          py311h46250e7_0    conda-forge
 ruamel.yaml               0.18.6          py311h459d7ec_0    conda-forge
 ruamel.yaml.clib          0.2.8           py311h459d7ec_0    conda-forge
 send2trash                1.8.2              pyh41d4057_0    conda-forge
-setuptools                69.1.1             pyhd8ed1ab_0    conda-forge
+setuptools                69.2.0             pyhd8ed1ab_0    conda-forge
 simpervisor               1.0.0              pyhd8ed1ab_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 sniffio                   1.3.1              pyhd8ed1ab_0    conda-forge

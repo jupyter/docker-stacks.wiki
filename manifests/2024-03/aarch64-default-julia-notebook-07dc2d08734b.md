@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-03-13T13:15:35Z
+- Build timestamp: 2024-03-13T17:34:19Z
 - Docker image: `quay.io/jupyter/julia-notebook:07dc2d08734b`
 - Docker image size: 2.37GB
 - Git commit SHA: [07dc2d08734b384ab7370956d47909bda9bc928b](https://github.com/jupyter/docker-stacks/commit/07dc2d08734b384ab7370956d47909bda9bc928b)
@@ -111,7 +111,7 @@ icu                       73.2                 h787c7f5_0    conda-forge
 idna                      3.6                pyhd8ed1ab_0    conda-forge
 importlib-metadata        7.0.2              pyha770c72_0    conda-forge
 importlib_metadata        7.0.2                hd8ed1ab_0    conda-forge
-importlib_resources       6.1.3              pyhd8ed1ab_0    conda-forge
+importlib_resources       6.3.0              pyhd8ed1ab_0    conda-forge
 ipykernel                 6.29.3             pyhd33586a_0    conda-forge
 ipython                   8.22.2             pyh707e725_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
@@ -230,7 +230,7 @@ rpds-py                   0.18.0          py311h32437ce_0    conda-forge
 ruamel.yaml               0.18.6          py311hcd402e7_0    conda-forge
 ruamel.yaml.clib          0.2.8           py311hcd402e7_0    conda-forge
 send2trash                1.8.2              pyh41d4057_0    conda-forge
-setuptools                69.1.1             pyhd8ed1ab_0    conda-forge
+setuptools                69.2.0             pyhd8ed1ab_0    conda-forge
 simpervisor               1.0.0              pyhd8ed1ab_0    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge
 sniffio                   1.3.1              pyhd8ed1ab_0    conda-forge

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-03-13T12:59:18Z
+- Build timestamp: 2024-03-13T17:18:14Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:07dc2d08734b`
 - Docker image size: 341MB
 - Git commit SHA: [07dc2d08734b384ab7370956d47909bda9bc928b](https://github.com/jupyter/docker-stacks/commit/07dc2d08734b384ab7370956d47909bda9bc928b)
@@ -122,7 +122,7 @@ reproc-cpp                14.2.4.post0         h2f0025b_1    conda-forge
 requests                  2.31.0             pyhd8ed1ab_0    conda-forge
 ruamel.yaml               0.18.6          py311hcd402e7_0    conda-forge
 ruamel.yaml.clib          0.2.8           py311hcd402e7_0    conda-forge
-setuptools                69.1.1             pyhd8ed1ab_0    conda-forge
+setuptools                69.2.0             pyhd8ed1ab_0    conda-forge
 tk                        8.6.13               h194ca79_0    conda-forge
 tqdm                      4.66.2             pyhd8ed1ab_0    conda-forge
 traitlets                 5.14.2             pyhd8ed1ab_0    conda-forge

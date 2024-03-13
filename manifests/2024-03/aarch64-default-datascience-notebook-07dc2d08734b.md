@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-03-13T13:27:20Z
+- Build timestamp: 2024-03-13T17:46:31Z
 - Docker image: `quay.io/jupyter/datascience-notebook:07dc2d08734b`
 - Docker image size: 5.65GB
 - Git commit SHA: [07dc2d08734b384ab7370956d47909bda9bc928b](https://github.com/jupyter/docker-stacks/commit/07dc2d08734b384ab7370956d47909bda9bc928b)
@@ -184,7 +184,7 @@ imagecodecs               2024.1.1        py311h77a647d_2    conda-forge
 imageio                   2.34.0             pyh4b66e23_0    conda-forge
 importlib-metadata        7.0.2              pyha770c72_0    conda-forge
 importlib_metadata        7.0.2                hd8ed1ab_0    conda-forge
-importlib_resources       6.1.3              pyhd8ed1ab_0    conda-forge
+importlib_resources       6.3.0              pyhd8ed1ab_0    conda-forge
 ipykernel                 6.29.3             pyhd33586a_0    conda-forge
 ipympl                    0.9.3              pyhd8ed1ab_0    conda-forge
 ipython                   8.22.2             pyh707e725_0    conda-forge
@@ -633,7 +633,7 @@ seaborn                   0.13.2               hd8ed1ab_0    conda-forge
 seaborn-base              0.13.2             pyhd8ed1ab_0    conda-forge
 sed                       4.8                  ha0d5d3d_0    conda-forge
 send2trash                1.8.2              pyh41d4057_0    conda-forge
-setuptools                69.1.1             pyhd8ed1ab_0    conda-forge
+setuptools                69.2.0             pyhd8ed1ab_0    conda-forge
 simpervisor               1.0.0              pyhd8ed1ab_0    conda-forge
 simplegeneric             0.8.1                      py_1    conda-forge
 six                       1.16.0             pyh6c4a22f_0    conda-forge

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-03-11T03:04:19Z
+- Build timestamp: 2024-03-13T11:28:42Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:07dc2d08734b`
 - Docker image size: 385MB
 - Git commit SHA: [07dc2d08734b384ab7370956d47909bda9bc928b](https://github.com/jupyter/docker-stacks/commit/07dc2d08734b384ab7370956d47909bda9bc928b)
@@ -76,7 +76,7 @@ icu                       73.2                 h59595ed_0    conda-forge
 idna                      3.6                pyhd8ed1ab_0    conda-forge
 jsonpatch                 1.33               pyhd8ed1ab_0    conda-forge
 jsonpointer               2.4             py311h38be061_3    conda-forge
-jupyter_core              5.7.1           py311h38be061_0    conda-forge
+jupyter_core              5.7.2           py311h38be061_0    conda-forge
 keyutils                  1.6.1                h166bdaf_0    conda-forge
 krb5                      1.21.2               h659d440_0    conda-forge
 ld_impl_linux-64          2.40                 h41732ed_0    conda-forge
@@ -94,7 +94,7 @@ libmambapy                1.5.7           py311hf2555c7_0    conda-forge
 libnghttp2                1.58.0               h47da74e_1    conda-forge
 libnsl                    2.0.1                hd590300_0    conda-forge
 libsolv                   0.7.28               hfc55251_0    conda-forge
-libsqlite                 3.45.1               h2797004_0    conda-forge
+libsqlite                 3.45.2               h2797004_0    conda-forge
 libssh2                   1.11.0               h0841786_0    conda-forge
 libstdcxx-ng              13.2.0               h7e041cc_5    conda-forge
 libuuid                   2.38.1               h0b41bf4_0    conda-forge
@@ -126,7 +126,7 @@ ruamel.yaml.clib          0.2.8           py311h459d7ec_0    conda-forge
 setuptools                69.1.1             pyhd8ed1ab_0    conda-forge
 tk                        8.6.13          noxft_h4845f30_101    conda-forge
 tqdm                      4.66.2             pyhd8ed1ab_0    conda-forge
-traitlets                 5.14.1             pyhd8ed1ab_0    conda-forge
+traitlets                 5.14.2             pyhd8ed1ab_0    conda-forge
 truststore                0.8.0              pyhd8ed1ab_0    conda-forge
 tzdata                    2024a                h0c530f3_0    conda-forge
 urllib3                   2.2.1              pyhd8ed1ab_0    conda-forge

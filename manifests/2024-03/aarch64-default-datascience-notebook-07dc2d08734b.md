@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-03-13T17:46:31Z
+- Build timestamp: 2024-03-14T10:33:33Z
 - Docker image: `quay.io/jupyter/datascience-notebook:07dc2d08734b`
 - Docker image size: 5.65GB
 - Git commit SHA: [07dc2d08734b384ab7370956d47909bda9bc928b](https://github.com/jupyter/docker-stacks/commit/07dc2d08734b384ab7370956d47909bda9bc928b)
@@ -62,7 +62,7 @@ aiosignal                 1.3.1              pyhd8ed1ab_0    conda-forge
 alembic                   1.13.1             pyhd8ed1ab_1    conda-forge
 altair                    5.2.0              pyhd8ed1ab_0    conda-forge
 anyio                     4.3.0              pyhd8ed1ab_0    conda-forge
-aom                       3.8.1                h0425590_0    conda-forge
+aom                       3.8.2                h0425590_0    conda-forge
 archspec                  0.2.3              pyhd8ed1ab_0    conda-forge
 argon2-cffi               23.1.0             pyhd8ed1ab_0    conda-forge
 argon2-cffi-bindings      21.2.0          py311hcd402e7_4    conda-forge
@@ -141,7 +141,7 @@ entrypoints               0.4                pyhd8ed1ab_0    conda-forge
 et_xmlfile                1.1.0              pyhd8ed1ab_0    conda-forge
 exceptiongroup            1.2.0              pyhd8ed1ab_2    conda-forge
 executing                 2.0.1              pyhd8ed1ab_0    conda-forge
-expat                     2.6.1                h2f0025b_0    conda-forge
+expat                     2.6.2                h2f0025b_0    conda-forge
 fmt                       10.2.1               h2a328a1_0    conda-forge
 font-ttf-dejavu-sans-mono 2.37                 hab24e00_0    conda-forge
 font-ttf-inconsolata      3.000                h77eed37_0    conda-forge
@@ -203,7 +203,7 @@ jsonschema-with-format-nongpl 4.21.1             pyhd8ed1ab_0    conda-forge
 jupyter-lsp               2.2.4              pyhd8ed1ab_0    conda-forge
 jupyter-pluto-proxy       0.1.2              pyhd8ed1ab_0    conda-forge
 jupyter-server-mathjax    0.2.6              pyh5bfe37b_1    conda-forge
-jupyter-server-proxy      4.1.1              pyhd8ed1ab_0    conda-forge
+jupyter-server-proxy      4.1.2              pyhd8ed1ab_0    conda-forge
 jupyter_client            8.6.1              pyhd8ed1ab_0    conda-forge
 jupyter_core              5.7.2           py311hec3470c_0    conda-forge
 jupyter_events            0.9.1              pyhd8ed1ab_0    conda-forge
@@ -248,7 +248,7 @@ libdeflate                1.19                 h31becfc_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
 libev                     4.33                 h31becfc_2    conda-forge
 libevent                  2.1.12               h4ba1bb4_1    conda-forge
-libexpat                  2.6.1                h2f0025b_0    conda-forge
+libexpat                  2.6.2                h2f0025b_0    conda-forge
 libffi                    3.4.2                h3557bc0_5    conda-forge
 libgcc-devel_linux-aarch64 13.2.0             h0a96a4f_105    conda-forge
 libgcc-ng                 13.2.0               hf8544c7_5    conda-forge
@@ -273,7 +273,6 @@ libmambapy                1.5.7           py311h765b69a_0    conda-forge
 libnghttp2                1.58.0               hb0e430d_1    conda-forge
 libnl                     3.9.0                h31becfc_0    conda-forge
 libnsl                    2.0.1                h31becfc_0    conda-forge
-libnuma                   2.0.16               hb4cce97_1    conda-forge
 libopenblas               0.3.26          pthreads_h5a5ec62_0    conda-forge
 libparquet                15.0.1           hb18b541_0_cpu    conda-forge
 libpng                    1.6.43               h194ca79_0    conda-forge
@@ -532,7 +531,7 @@ r-purrr                   1.0.2             r43h25e906a_0    conda-forge
 r-quadprog                1.5_8             r43h919c588_5    conda-forge
 r-quantmod                0.4.26            r43hc72bb7e_0    conda-forge
 r-r6                      2.5.1             r43hc72bb7e_2    conda-forge
-r-ragg                    1.2.7             r43h650c3de_0    conda-forge
+r-ragg                    1.3.0             r43h650c3de_0    conda-forge
 r-randomforest            4.7_1.1           r43hd5055e1_2    conda-forge
 r-rappdirs                0.3.3             r43h25e906a_2    conda-forge
 r-rcmdcheck               1.4.0             r43h785f33e_2    conda-forge
@@ -667,7 +666,7 @@ typing_extensions         4.10.0             pyha770c72_0    conda-forge
 typing_utils              0.1.0              pyhd8ed1ab_0    conda-forge
 tzdata                    2024a                h0c530f3_0    conda-forge
 tzlocal                   5.2             py311hec3470c_0    conda-forge
-ucx                       1.15.0               h1e2e2b1_6    conda-forge
+ucx                       1.15.0               hcf8619e_7    conda-forge
 unixodbc                  2.3.12               h7b6a552_0    conda-forge
 uri-template              1.3.0              pyhd8ed1ab_0    conda-forge
 urllib3                   2.2.1              pyhd8ed1ab_0    conda-forge
@@ -1320,7 +1319,7 @@ purrr         "purrr"         "1.0.2"
 quadprog      "quadprog"      "1.5-8"
 quantmod      "quantmod"      "0.4.26"
 R6            "R6"            "2.5.1"
-ragg          "ragg"          "1.2.7"
+ragg          "ragg"          "1.3.0"
 randomForest  "randomForest"  "4.7-1.1"
 rappdirs      "rappdirs"      "0.3.3"
 rcmdcheck     "rcmdcheck"     "1.4.0"

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-03-13T17:48:01Z
+- Build timestamp: 2024-03-14T10:35:16Z
 - Docker image: `quay.io/jupyter/all-spark-notebook:07dc2d08734b`
 - Docker image size: 5.31GB
 - Git commit SHA: [07dc2d08734b384ab7370956d47909bda9bc928b](https://github.com/jupyter/docker-stacks/commit/07dc2d08734b384ab7370956d47909bda9bc928b)
@@ -60,7 +60,7 @@ _sysroot_linux-aarch64_curr_repodata_hack 4                   h57d6b7b_14    con
 alembic                   1.13.1             pyhd8ed1ab_1    conda-forge
 altair                    5.2.0              pyhd8ed1ab_0    conda-forge
 anyio                     4.3.0              pyhd8ed1ab_0    conda-forge
-aom                       3.8.1                h0425590_0    conda-forge
+aom                       3.8.2                h0425590_0    conda-forge
 archspec                  0.2.3              pyhd8ed1ab_0    conda-forge
 argon2-cffi               23.1.0             pyhd8ed1ab_0    conda-forge
 argon2-cffi-bindings      21.2.0          py311hcd402e7_4    conda-forge
@@ -139,7 +139,7 @@ entrypoints               0.4                pyhd8ed1ab_0    conda-forge
 et_xmlfile                1.1.0              pyhd8ed1ab_0    conda-forge
 exceptiongroup            1.2.0              pyhd8ed1ab_2    conda-forge
 executing                 2.0.1              pyhd8ed1ab_0    conda-forge
-expat                     2.6.1                h2f0025b_0    conda-forge
+expat                     2.6.2                h2f0025b_0    conda-forge
 fmt                       10.2.1               h2a328a1_0    conda-forge
 font-ttf-dejavu-sans-mono 2.37                 hab24e00_0    conda-forge
 font-ttf-inconsolata      3.000                h77eed37_0    conda-forge
@@ -246,7 +246,7 @@ libdeflate                1.19                 h31becfc_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
 libev                     4.33                 h31becfc_2    conda-forge
 libevent                  2.1.12               h4ba1bb4_1    conda-forge
-libexpat                  2.6.1                h2f0025b_0    conda-forge
+libexpat                  2.6.2                h2f0025b_0    conda-forge
 libffi                    3.4.2                h3557bc0_5    conda-forge
 libgcc-devel_linux-aarch64 13.2.0             h0a96a4f_105    conda-forge
 libgcc-ng                 13.2.0               hf8544c7_5    conda-forge
@@ -270,7 +270,6 @@ libmambapy                1.5.7           py311h765b69a_0    conda-forge
 libnghttp2                1.58.0               hb0e430d_1    conda-forge
 libnl                     3.9.0                h31becfc_0    conda-forge
 libnsl                    2.0.1                h31becfc_0    conda-forge
-libnuma                   2.0.16               hb4cce97_1    conda-forge
 libopenblas               0.3.26          pthreads_h5a5ec62_0    conda-forge
 libparquet                15.0.1           hb18b541_0_cpu    conda-forge
 libpng                    1.6.43               h194ca79_0    conda-forge
@@ -522,7 +521,7 @@ typing-extensions         4.10.0               hd8ed1ab_0    conda-forge
 typing_extensions         4.10.0             pyha770c72_0    conda-forge
 typing_utils              0.1.0              pyhd8ed1ab_0    conda-forge
 tzdata                    2024a                h0c530f3_0    conda-forge
-ucx                       1.15.0               h1e2e2b1_6    conda-forge
+ucx                       1.15.0               hcf8619e_7    conda-forge
 uri-template              1.3.0              pyhd8ed1ab_0    conda-forge
 urllib3                   2.2.1              pyhd8ed1ab_0    conda-forge
 wcwidth                   0.2.13             pyhd8ed1ab_0    conda-forge

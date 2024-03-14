@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-03-13T17:18:14Z
+- Build timestamp: 2024-03-14T10:04:26Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:07dc2d08734b`
 - Docker image size: 341MB
 - Git commit SHA: [07dc2d08734b384ab7370956d47909bda9bc928b](https://github.com/jupyter/docker-stacks/commit/07dc2d08734b384ab7370956d47909bda9bc928b)
@@ -83,7 +83,7 @@ libarchive                3.7.2                hd2f85e0_1    conda-forge
 libcurl                   8.5.0                h4e8248e_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
 libev                     4.33                 h31becfc_2    conda-forge
-libexpat                  2.6.1                h2f0025b_0    conda-forge
+libexpat                  2.6.2                h2f0025b_0    conda-forge
 libffi                    3.4.2                h3557bc0_5    conda-forge
 libgcc-ng                 13.2.0               hf8544c7_5    conda-forge
 libgomp                   13.2.0               hf8544c7_5    conda-forge

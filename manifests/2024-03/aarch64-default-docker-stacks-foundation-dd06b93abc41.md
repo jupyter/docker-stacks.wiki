@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-03-19T10:13:39Z
+- Build timestamp: 2024-03-25T03:04:10Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:dd06b93abc41`
 - Docker image size: 343MB
 - Git commit SHA: [dd06b93abc41a5de327f8fbe3e597e4ed4c1bc0d](https://github.com/jupyter/docker-stacks/commit/dd06b93abc41a5de327f8fbe3e597e4ed4c1bc0d)
@@ -56,7 +56,7 @@ Python 3.11.8
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-aarch64
-             user-agent : conda/24.1.2 requests/2.31.0 CPython/3.11.8 Linux/6.5.0-1015-gcp ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.1.0 libmambapy/1.5.7
+             user-agent : conda/24.1.2 requests/2.31.0 CPython/3.11.8 Linux/6.5.0-1016-gcp ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.1.0 libmambapy/1.5.7
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -112,13 +112,13 @@ libssh2                   1.11.0               h492db2e_0    conda-forge
 libstdcxx-ng              13.2.0               h9a76618_5    conda-forge
 libuuid                   2.38.1               hb4cce97_0    conda-forge
 libxcrypt                 4.4.36               h31becfc_1    conda-forge
-libxml2                   2.12.6               h3091e33_0    conda-forge
+libxml2                   2.12.6               h3091e33_1    conda-forge
 libzlib                   1.2.13               h31becfc_5    conda-forge
 lz4-c                     1.9.4                hd600fc2_0    conda-forge
 lzo                       2.10              h516909a_1000    conda-forge
 mamba                     1.5.7           py311hb6c5aa6_0    conda-forge
 menuinst                  2.0.2           py311hec3470c_0    conda-forge
-ncurses                   6.4                  h0425590_2    conda-forge
+ncurses                   6.4.20240210         h0425590_0    conda-forge
 openssl                   3.2.1                h31becfc_1    conda-forge
 packaging                 24.0               pyhd8ed1ab_0    conda-forge
 pip                       24.0               pyhd8ed1ab_0    conda-forge
@@ -143,7 +143,7 @@ traitlets                 5.14.2             pyhd8ed1ab_0    conda-forge
 truststore                0.8.0              pyhd8ed1ab_0    conda-forge
 tzdata                    2024a                h0c530f3_0    conda-forge
 urllib3                   2.2.1              pyhd8ed1ab_0    conda-forge
-wheel                     0.42.0             pyhd8ed1ab_0    conda-forge
+wheel                     0.43.0             pyhd8ed1ab_0    conda-forge
 xz                        5.2.6                h9cdd2b7_0    conda-forge
 yaml-cpp                  0.8.0                h2f0025b_0    conda-forge
 zstandard                 0.22.0          py311hb827a26_0    conda-forge

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-03-30T10:55:27Z
+- Build timestamp: 2024-03-30T14:36:10Z
 - Docker image: `quay.io/jupyter/all-spark-notebook:b9553a8e5d33`
 - Docker image size: 5.52GB
 - Git commit SHA: [b9553a8e5d33a8d59eac52b0d8790d3f46f6f03c](https://github.com/jupyter/docker-stacks/commit/b9553a8e5d33a8d59eac52b0d8790d3f46f6f03c)
@@ -242,8 +242,8 @@ jupyter_events            0.10.0             pyhd8ed1ab_0    conda-forge
 jupyter_server            2.13.0             pyhd8ed1ab_0    conda-forge
 jupyter_server_terminals  0.5.3              pyhd8ed1ab_0    conda-forge
 jupyter_telemetry         0.1.0              pyhd8ed1ab_1    conda-forge
-jupyterhub                4.1.3              pyh31011fe_0    conda-forge
-jupyterhub-base           4.1.3              pyh31011fe_0    conda-forge
+jupyterhub                4.1.4              pyh31011fe_0    conda-forge
+jupyterhub-base           4.1.4              pyh31011fe_0    conda-forge
 jupyterlab                4.1.5              pyhd8ed1ab_0    conda-forge
 jupyterlab-git            0.50.0             pyhd8ed1ab_1    conda-forge
 jupyterlab_pygments       0.3.0              pyhd8ed1ab_1    conda-forge

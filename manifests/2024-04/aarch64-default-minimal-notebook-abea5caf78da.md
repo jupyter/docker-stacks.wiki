@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-04-19T10:47:30Z
+- Build timestamp: 2024-04-22T03:10:40Z
 - Docker image: `quay.io/jupyter/minimal-notebook:abea5caf78da`
 - Docker image size: 1.5GB
 - Git commit SHA: [abea5caf78da2dbe1af0ded0b1e184191016ba57](https://github.com/jupyter/docker-stacks/commit/abea5caf78da2dbe1af0ded0b1e184191016ba57)
@@ -29,7 +29,7 @@ Co-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.c
 
 ## Python Packages
 
-Python 3.11.8
+Python 3.11.9
 
 `mamba info --quiet`:
 
@@ -40,7 +40,7 @@ Python 3.11.8
  populated config files : /opt/conda/.condarc
           conda version : 24.3.0
     conda-build version : not installed
-         python version : 3.11.8.final.0
+         python version : 3.11.9.final.0
                  solver : libmamba (default)
        virtual packages : __archspec=1=neoverse_n1
                           __conda=24.3.0=0
@@ -57,7 +57,7 @@ Python 3.11.8
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-aarch64
-             user-agent : conda/24.3.0 requests/2.31.0 CPython/3.11.8 Linux/6.5.0-1016-gcp ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.1.0 libmambapy/1.5.8
+             user-agent : conda/24.3.0 requests/2.31.0 CPython/3.11.9 Linux/6.5.0-1016-gcp ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.1.0 libmambapy/1.5.8
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -150,7 +150,7 @@ jupyterlab_pygments       0.3.0              pyhd8ed1ab_1    conda-forge
 jupyterlab_server         2.26.0             pyhd8ed1ab_0    conda-forge
 keyutils                  1.6.1                h4e544f5_0    conda-forge
 krb5                      1.21.2               hc419048_0    conda-forge
-ld_impl_linux-aarch64     2.40                 h2d8c526_0    conda-forge
+ld_impl_linux-aarch64     2.40                 hba4e955_0    conda-forge
 libarchive                3.7.2                hd2f85e0_1    conda-forge
 libcurl                   8.7.1                h4e8248e_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
@@ -206,7 +206,7 @@ pickleshare               0.7.5                   py_1003    conda-forge
 pip                       24.0               pyhd8ed1ab_0    conda-forge
 pkgutil-resolve-name      1.3.10             pyhd8ed1ab_1    conda-forge
 platformdirs              4.2.0              pyhd8ed1ab_0    conda-forge
-pluggy                    1.4.0              pyhd8ed1ab_0    conda-forge
+pluggy                    1.5.0              pyhd8ed1ab_0    conda-forge
 prometheus_client         0.20.0             pyhd8ed1ab_0    conda-forge
 prompt-toolkit            3.0.42             pyha770c72_0    conda-forge
 psutil                    5.9.8           py311hcd402e7_0    conda-forge
@@ -220,14 +220,14 @@ pygments                  2.17.2             pyhd8ed1ab_0    conda-forge
 pyjwt                     2.8.0              pyhd8ed1ab_1    conda-forge
 pyopenssl                 24.0.0             pyhd8ed1ab_0    conda-forge
 pysocks                   1.7.1              pyha2e5f31_6    conda-forge
-python                    3.11.8          h43d1f9e_0_cpython    conda-forge
+python                    3.11.9          hddfb980_0_cpython    conda-forge
 python-dateutil           2.9.0              pyhd8ed1ab_0    conda-forge
 python-fastjsonschema     2.19.1             pyhd8ed1ab_0    conda-forge
 python-json-logger        2.0.7              pyhd8ed1ab_0    conda-forge
 python_abi                3.11                    4_cp311    conda-forge
 pytz                      2024.1             pyhd8ed1ab_0    conda-forge
 pyyaml                    6.0.1           py311hcd402e7_1    conda-forge
-pyzmq                     26.0.0          py311h0fdcd05_0    conda-forge
+pyzmq                     26.0.2          py311hb8d4657_0    conda-forge
 readline                  8.2                  h8fc344f_1    conda-forge
 referencing               0.34.0             pyhd8ed1ab_0    conda-forge
 reproc                    14.2.4.post0         h31becfc_1    conda-forge
@@ -251,7 +251,7 @@ tk                        8.6.13               h194ca79_0    conda-forge
 tomli                     2.0.1              pyhd8ed1ab_0    conda-forge
 tornado                   6.4             py311hc8f2f60_0    conda-forge
 tqdm                      4.66.2             pyhd8ed1ab_0    conda-forge
-traitlets                 5.14.2             pyhd8ed1ab_0    conda-forge
+traitlets                 5.14.3             pyhd8ed1ab_0    conda-forge
 truststore                0.8.0              pyhd8ed1ab_0    conda-forge
 types-python-dateutil     2.9.0.20240316     pyhd8ed1ab_0    conda-forge
 typing-extensions         4.11.0               hd8ed1ab_0    conda-forge

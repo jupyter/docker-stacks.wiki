@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-04-19T09:44:00Z
+- Build timestamp: 2024-04-22T03:04:21Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:abea5caf78da`
 - Docker image size: 355MB
 - Git commit SHA: [abea5caf78da2dbe1af0ded0b1e184191016ba57](https://github.com/jupyter/docker-stacks/commit/abea5caf78da2dbe1af0ded0b1e184191016ba57)
@@ -29,7 +29,7 @@ Co-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.c
 
 ## Python Packages
 
-Python 3.11.8
+Python 3.11.9
 
 `mamba info --quiet`:
 
@@ -40,7 +40,7 @@ Python 3.11.8
  populated config files : /opt/conda/.condarc
           conda version : 24.3.0
     conda-build version : not installed
-         python version : 3.11.8.final.0
+         python version : 3.11.9.final.0
                  solver : libmamba (default)
        virtual packages : __archspec=1=neoverse_n1
                           __conda=24.3.0=0
@@ -57,7 +57,7 @@ Python 3.11.8
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-aarch64
-             user-agent : conda/24.3.0 requests/2.31.0 CPython/3.11.8 Linux/6.5.0-1016-gcp ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.1.0 libmambapy/1.5.8
+             user-agent : conda/24.3.0 requests/2.31.0 CPython/3.11.9 Linux/6.5.0-1016-gcp ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.1.0 libmambapy/1.5.8
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -93,7 +93,7 @@ jsonpointer               2.4             py311hec3470c_3    conda-forge
 jupyter_core              5.7.2           py311hec3470c_0    conda-forge
 keyutils                  1.6.1                h4e544f5_0    conda-forge
 krb5                      1.21.2               hc419048_0    conda-forge
-ld_impl_linux-aarch64     2.40                 h2d8c526_0    conda-forge
+ld_impl_linux-aarch64     2.40                 hba4e955_0    conda-forge
 libarchive                3.7.2                hd2f85e0_1    conda-forge
 libcurl                   8.7.1                h4e8248e_0    conda-forge
 libedit                   3.1.20191231         he28a2e2_2    conda-forge
@@ -124,12 +124,12 @@ openssl                   3.2.1                h31becfc_1    conda-forge
 packaging                 24.0               pyhd8ed1ab_0    conda-forge
 pip                       24.0               pyhd8ed1ab_0    conda-forge
 platformdirs              4.2.0              pyhd8ed1ab_0    conda-forge
-pluggy                    1.4.0              pyhd8ed1ab_0    conda-forge
+pluggy                    1.5.0              pyhd8ed1ab_0    conda-forge
 pybind11-abi              4                    hd8ed1ab_3    conda-forge
 pycosat                   0.6.6           py311hcd402e7_0    conda-forge
 pycparser                 2.22               pyhd8ed1ab_0    conda-forge
 pysocks                   1.7.1              pyha2e5f31_6    conda-forge
-python                    3.11.8          h43d1f9e_0_cpython    conda-forge
+python                    3.11.9          hddfb980_0_cpython    conda-forge
 python_abi                3.11                    4_cp311    conda-forge
 readline                  8.2                  h8fc344f_1    conda-forge
 reproc                    14.2.4.post0         h31becfc_1    conda-forge
@@ -140,7 +140,7 @@ ruamel.yaml.clib          0.2.8           py311hcd402e7_0    conda-forge
 setuptools                69.5.1             pyhd8ed1ab_0    conda-forge
 tk                        8.6.13               h194ca79_0    conda-forge
 tqdm                      4.66.2             pyhd8ed1ab_0    conda-forge
-traitlets                 5.14.2             pyhd8ed1ab_0    conda-forge
+traitlets                 5.14.3             pyhd8ed1ab_0    conda-forge
 truststore                0.8.0              pyhd8ed1ab_0    conda-forge
 tzdata                    2024a                h0c530f3_0    conda-forge
 urllib3                   2.2.1              pyhd8ed1ab_0    conda-forge

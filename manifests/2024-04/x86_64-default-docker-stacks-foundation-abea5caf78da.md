@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2024-04-22T03:04:08Z
+- Build timestamp: 2024-04-29T03:04:05Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:abea5caf78da`
-- Docker image size: 402MB
+- Docker image size: 400MB
 - Git commit SHA: [abea5caf78da2dbe1af0ded0b1e184191016ba57](https://github.com/jupyter/docker-stacks/commit/abea5caf78da2dbe1af0ded0b1e184191016ba57)
 - Git commit message:
 
@@ -101,8 +101,8 @@ libedit                   3.1.20191231         he28a2e2_2    conda-forge
 libev                     4.33                 hd590300_2    conda-forge
 libexpat                  2.6.2                h59595ed_0    conda-forge
 libffi                    3.4.2                h7f98852_5    conda-forge
-libgcc-ng                 13.2.0               h807b86a_5    conda-forge
-libgomp                   13.2.0               h807b86a_5    conda-forge
+libgcc-ng                 13.2.0               hc881cc4_6    conda-forge
+libgomp                   13.2.0               hc881cc4_6    conda-forge
 libiconv                  1.17                 hd590300_2    conda-forge
 libmamba                  1.5.8                had39da4_0    conda-forge
 libmambapy                1.5.8           py311hf2555c7_0    conda-forge
@@ -111,7 +111,7 @@ libnsl                    2.0.1                hd590300_0    conda-forge
 libsolv                   0.7.28               hfc55251_2    conda-forge
 libsqlite                 3.45.3               h2797004_0    conda-forge
 libssh2                   1.11.0               h0841786_0    conda-forge
-libstdcxx-ng              13.2.0               h7e041cc_5    conda-forge
+libstdcxx-ng              13.2.0               h95c4c6d_6    conda-forge
 libuuid                   2.38.1               h0b41bf4_0    conda-forge
 libxcrypt                 4.4.36               hd590300_1    conda-forge
 libxml2                   2.12.6               h232c23b_2    conda-forge
@@ -124,7 +124,7 @@ ncurses                   6.4.20240210         h59595ed_0    conda-forge
 openssl                   3.2.1                hd590300_1    conda-forge
 packaging                 24.0               pyhd8ed1ab_0    conda-forge
 pip                       24.0               pyhd8ed1ab_0    conda-forge
-platformdirs              4.2.0              pyhd8ed1ab_0    conda-forge
+platformdirs              4.2.1              pyhd8ed1ab_0    conda-forge
 pluggy                    1.5.0              pyhd8ed1ab_0    conda-forge
 pybind11-abi              4                    hd8ed1ab_3    conda-forge
 pycosat                   0.6.6           py311h459d7ec_0    conda-forge

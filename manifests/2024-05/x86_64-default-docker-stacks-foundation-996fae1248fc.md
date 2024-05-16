@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-05-06T12:59:31Z
+- Build timestamp: 2024-05-16T22:30:11Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:996fae1248fc`
 - Docker image size: 385MB
 - Git commit SHA: [996fae1248fcdd583a6a85be1f753d09acce9e25](https://github.com/jupyter/docker-stacks/commit/996fae1248fcdd583a6a85be1f753d09acce9e25)
@@ -23,12 +23,12 @@ Python 3.11.9
      active environment : None
        user config file : /home/jovyan/.condarc
  populated config files : /opt/conda/.condarc
-          conda version : 24.4.0
+          conda version : 24.5.0
     conda-build version : not installed
          python version : 3.11.9.final.0
                  solver : libmamba (default)
        virtual packages : __archspec=1=zen2
-                          __conda=24.4.0=0
+                          __conda=24.5.0=0
                           __glibc=2.35=0
                           __linux=6.5.0=0
                           __unix=0=0
@@ -42,7 +42,7 @@ Python 3.11.9
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/24.4.0 requests/2.31.0 CPython/3.11.9 Linux/6.5.0-1018-azure ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.1.0 libmambapy/1.5.8
+             user-agent : conda/24.5.0 requests/2.31.0 CPython/3.11.9 Linux/6.5.0-1021-azure ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.1.0 libmambapy/1.5.8
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -66,12 +66,13 @@ certifi                   2024.2.2           pyhd8ed1ab_0    conda-forge
 cffi                      1.16.0          py311hb3a22ac_0    conda-forge
 charset-normalizer        3.3.2              pyhd8ed1ab_0    conda-forge
 colorama                  0.4.6              pyhd8ed1ab_0    conda-forge
-conda                     24.4.0          py311h38be061_0    conda-forge
+conda                     24.5.0          py311h38be061_0    conda-forge
 conda-libmamba-solver     24.1.0             pyhd8ed1ab_0    conda-forge
 conda-package-handling    2.2.0              pyh38be061_0    conda-forge
 conda-package-streaming   0.9.0              pyhd8ed1ab_0    conda-forge
 distro                    1.9.0              pyhd8ed1ab_0    conda-forge
 fmt                       10.2.1               h00ab1b0_0    conda-forge
+frozendict                2.4.4           py311h331c9d8_0    conda-forge
 icu                       73.2                 h59595ed_0    conda-forge
 idna                      3.7                pyhd8ed1ab_0    conda-forge
 jsonpatch                 1.33               pyhd8ed1ab_0    conda-forge
@@ -86,8 +87,8 @@ libedit                   3.1.20191231         he28a2e2_2    conda-forge
 libev                     4.33                 hd590300_2    conda-forge
 libexpat                  2.6.2                h59595ed_0    conda-forge
 libffi                    3.4.2                h7f98852_5    conda-forge
-libgcc-ng                 13.2.0               h77fa898_6    conda-forge
-libgomp                   13.2.0               h77fa898_6    conda-forge
+libgcc-ng                 13.2.0               h77fa898_7    conda-forge
+libgomp                   13.2.0               h77fa898_7    conda-forge
 libiconv                  1.17                 hd590300_2    conda-forge
 libmamba                  1.5.8                had39da4_0    conda-forge
 libmambapy                1.5.8           py311hf2555c7_0    conda-forge
@@ -96,20 +97,20 @@ libnsl                    2.0.1                hd590300_0    conda-forge
 libsolv                   0.7.29               ha6fb4c9_0    conda-forge
 libsqlite                 3.45.3               h2797004_0    conda-forge
 libssh2                   1.11.0               h0841786_0    conda-forge
-libstdcxx-ng              13.2.0               hc0a3c3a_6    conda-forge
+libstdcxx-ng              13.2.0               hc0a3c3a_7    conda-forge
 libuuid                   2.38.1               h0b41bf4_0    conda-forge
 libxcrypt                 4.4.36               hd590300_1    conda-forge
-libxml2                   2.12.6               h232c23b_2    conda-forge
+libxml2                   2.12.7               hc051c1a_0    conda-forge
 libzlib                   1.2.13               hd590300_5    conda-forge
 lz4-c                     1.9.4                hcb278e6_0    conda-forge
 lzo                       2.10              hd590300_1001    conda-forge
 mamba                     1.5.8           py311h3072747_0    conda-forge
 menuinst                  2.0.2           py311h38be061_0    conda-forge
-ncurses                   6.4.20240210         h59595ed_0    conda-forge
+ncurses                   6.5                  h59595ed_0    conda-forge
 openssl                   3.3.0                hd590300_0    conda-forge
 packaging                 24.0               pyhd8ed1ab_0    conda-forge
 pip                       24.0               pyhd8ed1ab_0    conda-forge
-platformdirs              4.2.1              pyhd8ed1ab_0    conda-forge
+platformdirs              4.2.2              pyhd8ed1ab_0    conda-forge
 pluggy                    1.5.0              pyhd8ed1ab_0    conda-forge
 pybind11-abi              4                    hd8ed1ab_3    conda-forge
 pycosat                   0.6.6           py311h459d7ec_0    conda-forge

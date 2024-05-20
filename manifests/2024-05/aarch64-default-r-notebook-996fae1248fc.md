@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-05-16T22:43:50Z
+- Build timestamp: 2024-05-20T03:18:19Z
 - Docker image: `quay.io/jupyter/r-notebook:996fae1248fc`
 - Docker image size: 2.73GB
 - Git commit SHA: [996fae1248fcdd583a6a85be1f753d09acce9e25](https://github.com/jupyter/docker-stacks/commit/996fae1248fcdd583a6a85be1f753d09acce9e25)
@@ -269,7 +269,7 @@ r-bitops                  1.0_7             r43h25e906a_2    conda-forge
 r-blob                    1.2.4             r43hc72bb7e_1    conda-forge
 r-brew                    1.0_10            r43hc72bb7e_0    conda-forge
 r-brio                    1.1.5             r43hc1cf72c_0    conda-forge
-r-broom                   1.0.5             r43hc72bb7e_1    conda-forge
+r-broom                   1.0.6             r43hc72bb7e_0    conda-forge
 r-bslib                   0.7.0             r43hc72bb7e_0    conda-forge
 r-cachem                  1.1.0             r43hc1cf72c_0    conda-forge
 r-callr                   3.7.6             r43hc72bb7e_0    conda-forge
@@ -349,7 +349,7 @@ r-isoband                 0.2.7             r43h93f32a7_2    conda-forge
 r-iterators               1.0.14            r43hc72bb7e_2    conda-forge
 r-jquerylib               0.1.4             r43hc72bb7e_2    conda-forge
 r-jsonlite                1.8.8             r43h25e906a_0    conda-forge
-r-kernsmooth              2.23_22           r43h919c588_0    conda-forge
+r-kernsmooth              2.23_24           r43h34e7ce4_0    conda-forge
 r-knitr                   1.46              r43hc72bb7e_0    conda-forge
 r-labeling                0.4.3             r43hc72bb7e_0    conda-forge
 r-later                   1.3.2             r43h93f32a7_0    conda-forge
@@ -376,7 +376,7 @@ r-nlme                    3.1_164           r43hd5055e1_0    conda-forge
 r-nnet                    7.3_19            r43h25e906a_1    conda-forge
 r-numderiv                2016.8_1.1        r43hc72bb7e_5    conda-forge
 r-nycflights13            1.0.2             r43hc72bb7e_2    conda-forge
-r-openssl                 2.1.2             r43h21ca366_0    conda-forge
+r-openssl                 2.2.0             r43h21ca366_0    conda-forge
 r-parallelly              1.37.1            r43h9d23599_0    conda-forge
 r-parsnip                 1.2.1             r43hc72bb7e_0    conda-forge
 r-patchwork               1.2.0             r43hc72bb7e_0    conda-forge
@@ -421,7 +421,7 @@ r-repr                    1.1.7             r43h785f33e_0    conda-forge
 r-reprex                  2.1.0             r43hc72bb7e_0    conda-forge
 r-reshape2                1.4.4             r43h93f32a7_3    conda-forge
 r-rlang                   1.1.3             r43h93f32a7_0    conda-forge
-r-rmarkdown               2.26              r43hc72bb7e_0    conda-forge
+r-rmarkdown               2.27              r43hc72bb7e_0    conda-forge
 r-rodbc                   1.3_23            r43h9d23599_0    conda-forge
 r-roxygen2                7.3.1             r43h93f32a7_0    conda-forge
 r-rpart                   4.1.23            r43h25e906a_0    conda-forge
@@ -873,7 +873,7 @@ bitops        "bitops"        "1.0-7"
 blob          "blob"          "1.2.4"
 brew          "brew"          "1.0-10"
 brio          "brio"          "1.1.5"
-broom         "broom"         "1.0.5"
+broom         "broom"         "1.0.6"
 bslib         "bslib"         "0.7.0"
 cachem        "cachem"        "1.1.0"
 callr         "callr"         "3.7.6"
@@ -958,7 +958,7 @@ isoband       "isoband"       "0.2.7"
 iterators     "iterators"     "1.0.14"
 jquerylib     "jquerylib"     "0.1.4"
 jsonlite      "jsonlite"      "1.8.8"
-KernSmooth    "KernSmooth"    "2.23-22"
+KernSmooth    "KernSmooth"    "2.23-24"
 knitr         "knitr"         "1.46"
 labeling      "labeling"      "0.4.3"
 later         "later"         "1.3.2"
@@ -986,7 +986,7 @@ nlme          "nlme"          "3.1-164"
 nnet          "nnet"          "7.3-19"
 numDeriv      "numDeriv"      "2016.8-1.1"
 nycflights13  "nycflights13"  "1.0.2"
-openssl       "openssl"       "2.1.2"
+openssl       "openssl"       "2.2.0"
 parallel      "parallel"      "4.3.3"
 parallelly    "parallelly"    "1.37.1"
 parsnip       "parsnip"       "1.2.1"
@@ -1032,7 +1032,7 @@ repr          "repr"          "1.1.7"
 reprex        "reprex"        "2.1.0"
 reshape2      "reshape2"      "1.4.4"
 rlang         "rlang"         "1.1.3"
-rmarkdown     "rmarkdown"     "2.26"
+rmarkdown     "rmarkdown"     "2.27"
 RODBC         "RODBC"         "1.3-23"
 roxygen2      "roxygen2"      "7.3.1"
 rpart         "rpart"         "4.1.23"

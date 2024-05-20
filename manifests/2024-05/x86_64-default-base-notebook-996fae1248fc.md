@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-05-16T22:32:40Z
+- Build timestamp: 2024-05-20T03:07:04Z
 - Docker image: `quay.io/jupyter/base-notebook:996fae1248fc`
 - Docker image size: 1.03GB
 - Git commit SHA: [996fae1248fcdd583a6a85be1f753d09acce9e25](https://github.com/jupyter/docker-stacks/commit/996fae1248fcdd583a6a85be1f753d09acce9e25)

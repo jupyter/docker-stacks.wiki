@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2024-06-04T21:23:22Z
+- Build timestamp: 2024-06-10T03:04:53Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:1ff0f37561b7`
-- Docker image size: 353MB
+- Docker image size: 342MB
 - Git commit SHA: [1ff0f37561b78589616cbd8ef2e6d67591efd76d](https://github.com/jupyter/docker-stacks/commit/1ff0f37561b78589616cbd8ef2e6d67591efd76d)
 - Git commit message:
 
@@ -67,8 +67,8 @@ charset-normalizer        3.3.2              pyhd8ed1ab_0    conda-forge
 colorama                  0.4.6              pyhd8ed1ab_0    conda-forge
 conda                     24.5.0          py311hec3470c_0    conda-forge
 conda-libmamba-solver     24.1.0             pyhd8ed1ab_0    conda-forge
-conda-package-handling    2.2.0              pyh38be061_0    conda-forge
-conda-package-streaming   0.9.0              pyhd8ed1ab_0    conda-forge
+conda-package-handling    2.3.0              pyh7900ff3_0    conda-forge
+conda-package-streaming   0.10.0             pyhd8ed1ab_0    conda-forge
 distro                    1.9.0              pyhd8ed1ab_0    conda-forge
 fmt                       10.2.1               h2a328a1_0    conda-forge
 frozendict                2.4.4           py311hf4892ed_0    conda-forge
@@ -99,14 +99,14 @@ libssh2                   1.11.0               h492db2e_0    conda-forge
 libstdcxx-ng              13.2.0               h3f4de04_7    conda-forge
 libuuid                   2.38.1               hb4cce97_0    conda-forge
 libxcrypt                 4.4.36               h31becfc_1    conda-forge
-libxml2                   2.12.7               habd4b41_0    conda-forge
+libxml2                   2.12.7               h49dc7a2_1    conda-forge
 libzlib                   1.3.1                h68df207_1    conda-forge
 lz4-c                     1.9.4                hd600fc2_0    conda-forge
 lzo                       2.10              h31becfc_1001    conda-forge
 mamba                     1.5.8           py311hb6c5aa6_0    conda-forge
 menuinst                  2.1.0           py311hec3470c_0    conda-forge
 ncurses                   6.5                  h0425590_0    conda-forge
-openssl                   3.3.0                h68df207_3    conda-forge
+openssl                   3.3.1                h68df207_0    conda-forge
 packaging                 24.0               pyhd8ed1ab_0    conda-forge
 pip                       24.0               pyhd8ed1ab_0    conda-forge
 platformdirs              4.2.2              pyhd8ed1ab_0    conda-forge

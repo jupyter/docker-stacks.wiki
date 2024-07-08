@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-07-02T09:40:21Z
+- Build timestamp: 2024-07-08T03:03:52Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:615b8cc01b33`
 - Docker image size: 386MB
 - Git commit SHA: [615b8cc01b3347da6536cc3c73303a27bc623135](https://github.com/jupyter/docker-stacks/commit/615b8cc01b3347da6536cc3c73303a27bc623135)
@@ -61,7 +61,7 @@ boltons                   24.0.0             pyhd8ed1ab_0    conda-forge
 brotli-python             1.1.0           py311hb755f60_1    conda-forge
 bzip2                     1.0.8                hd590300_5    conda-forge
 c-ares                    1.28.1               hd590300_0    conda-forge
-ca-certificates           2024.6.2             hbcca054_0    conda-forge
+ca-certificates           2024.7.4             hbcca054_0    conda-forge
 certifi                   2024.6.2           pyhd8ed1ab_0    conda-forge
 cffi                      1.16.0          py311hb3a22ac_0    conda-forge
 charset-normalizer        3.3.2              pyhd8ed1ab_0    conda-forge

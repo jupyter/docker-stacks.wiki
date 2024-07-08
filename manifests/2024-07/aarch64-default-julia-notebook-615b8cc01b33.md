@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2024-07-02T09:57:26Z
+- Build timestamp: 2024-07-08T03:21:09Z
 - Docker image: `quay.io/jupyter/julia-notebook:615b8cc01b33`
-- Docker image size: 2.22GB
+- Docker image size: 2.24GB
 - Git commit SHA: [615b8cc01b3347da6536cc3c73303a27bc623135](https://github.com/jupyter/docker-stacks/commit/615b8cc01b3347da6536cc3c73303a27bc623135)
 - Git commit message:
 
@@ -76,7 +76,7 @@ boltons                   24.0.0             pyhd8ed1ab_0    conda-forge
 brotli-python             1.1.0           py311h8715677_1    conda-forge
 bzip2                     1.0.8                h31becfc_5    conda-forge
 c-ares                    1.28.1               h31becfc_0    conda-forge
-ca-certificates           2024.6.2             hcefe29a_0    conda-forge
+ca-certificates           2024.7.4             hcefe29a_0    conda-forge
 cached-property           1.5.2                hd8ed1ab_1    conda-forge
 cached_property           1.5.2              pyha770c72_1    conda-forge
 certifi                   2024.6.2           pyhd8ed1ab_0    conda-forge
@@ -89,7 +89,7 @@ conda                     24.5.0          py311hec3470c_0    conda-forge
 conda-libmamba-solver     24.1.0             pyhd8ed1ab_0    conda-forge
 conda-package-handling    2.3.0              pyh7900ff3_0    conda-forge
 conda-package-streaming   0.10.0             pyhd8ed1ab_0    conda-forge
-configurable-http-proxy   4.6.2                h4e45a9e_0    conda-forge
+configurable-http-proxy   4.6.2                h0ee932a_1    conda-forge
 cryptography              42.0.8          py311h0290c5f_0    conda-forge
 debugpy                   1.8.2           py311h113a62e_0    conda-forge
 decorator                 5.1.1              pyhd8ed1ab_0    conda-forge
@@ -180,7 +180,7 @@ nbconvert-core            7.16.4             pyhd8ed1ab_1    conda-forge
 nbformat                  5.10.4             pyhd8ed1ab_0    conda-forge
 ncurses                   6.5                  h0425590_0    conda-forge
 nest-asyncio              1.6.0              pyhd8ed1ab_0    conda-forge
-nodejs                    20.12.2              hc1f8a26_0    conda-forge
+nodejs                    22.4.0               hc499004_0    conda-forge
 notebook                  7.2.1              pyhd8ed1ab_0    conda-forge
 notebook-shim             0.2.4              pyhd8ed1ab_0    conda-forge
 oauthlib                  3.2.2              pyhd8ed1ab_0    conda-forge
@@ -205,8 +205,8 @@ pybind11-abi              4                    hd8ed1ab_3    conda-forge
 pycosat                   0.6.6           py311hcd402e7_0    conda-forge
 pycparser                 2.22               pyhd8ed1ab_0    conda-forge
 pycurl                    7.45.3          py311h27758ed_1    conda-forge
-pydantic                  2.8.0              pyhd8ed1ab_0    conda-forge
-pydantic-core             2.20.0          py311h4713408_0    conda-forge
+pydantic                  2.8.2              pyhd8ed1ab_0    conda-forge
+pydantic-core             2.20.1          py311h4713408_0    conda-forge
 pygments                  2.18.0             pyhd8ed1ab_0    conda-forge
 pyjwt                     2.8.0              pyhd8ed1ab_1    conda-forge
 pyopenssl                 24.0.0             pyhd8ed1ab_0    conda-forge
@@ -480,7 +480,7 @@ texlive-plain-generic/now 2021.20220204-1 all [installed,local]
 texlive-xetex/now 2021.20220204-1 all [installed,local]
 tini/now 0.19.0-1 arm64 [installed,local]
 tipa/now 2:1.3-21 all [installed,local]
-tzdata/now 2024a-0ubuntu0.22.04 all [installed,local]
+tzdata/now 2024a-0ubuntu0.22.04.1 all [installed,local]
 ubuntu-keyring/now 2021.03.26 all [installed,local]
 ucf/now 3.0043 all [installed,local]
 unzip/now 6.0-26ubuntu3.2 arm64 [installed,local]

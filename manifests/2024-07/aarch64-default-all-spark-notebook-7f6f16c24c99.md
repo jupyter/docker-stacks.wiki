@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-07-25T07:29:32Z
+- Build timestamp: 2024-07-29T03:45:46Z
 - Docker image: `quay.io/jupyter/all-spark-notebook:7f6f16c24c99`
 - Docker image size: 5.19GB
 - Git commit SHA: [7f6f16c24c99923cd52a54015c302ed1fb7756c5](https://github.com/jupyter/docker-stacks/commit/7f6f16c24c99923cd52a54015c302ed1fb7756c5)
@@ -56,7 +56,7 @@ Python 3.11.9
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-aarch64
-             user-agent : conda/24.5.0 requests/2.32.3 CPython/3.11.9 Linux/6.5.0-1023-gcp ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.7.0 libmambapy/1.5.8
+             user-agent : conda/24.5.0 requests/2.32.3 CPython/3.11.9 Linux/6.5.0-1025-gcp ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.7.0 libmambapy/1.5.8
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -99,9 +99,9 @@ aws-crt-cpp               0.27.3               h9b188e2_2    conda-forge
 aws-sdk-cpp               1.11.329             hecfb68f_9    conda-forge
 azure-core-cpp            1.13.0               h60f91e5_0    conda-forge
 azure-identity-cpp        1.8.0                hf0f394c_2    conda-forge
-azure-storage-blobs-cpp   12.11.0              h17ca4bd_2    conda-forge
+azure-storage-blobs-cpp   12.12.0              h17ca4bd_0    conda-forge
 azure-storage-common-cpp  12.7.0               h68dbd84_1    conda-forge
-azure-storage-files-datalake-cpp 12.10.0              hb8698ff_2    conda-forge
+azure-storage-files-datalake-cpp 12.11.0              h36e5eb4_1    conda-forge
 babel                     2.14.0             pyhd8ed1ab_0    conda-forge
 beautifulsoup4            4.12.3             pyha770c72_0    conda-forge
 binutils_impl_linux-aarch64 2.40                 hf54a868_7    conda-forge
@@ -110,7 +110,7 @@ blas-devel                3.9.0           23_linuxaarch64_openblas    conda-forg
 bleach                    6.1.0              pyhd8ed1ab_0    conda-forge
 blinker                   1.8.2              pyhd8ed1ab_0    conda-forge
 blosc                     1.21.6               hd2997c2_0    conda-forge
-bokeh                     3.5.0              pyhd8ed1ab_0    conda-forge
+bokeh                     3.5.1              pyhd8ed1ab_0    conda-forge
 boltons                   24.0.0             pyhd8ed1ab_0    conda-forge
 bottleneck                1.4.0           py311h15a17d6_1    conda-forge
 brotli                    1.1.0                h31becfc_1    conda-forge
@@ -247,10 +247,10 @@ lerc                      4.0.0                h4de3ea5_0    conda-forge
 libabseil                 20240116.2      cxx17_h0a1ffab_1    conda-forge
 libaec                    1.1.3                h2f0025b_0    conda-forge
 libarchive                3.7.4                h2c0effa_0    conda-forge
-libarrow                  17.0.0           h684a116_1_cpu    conda-forge
-libarrow-acero            17.0.0           h5ad3122_1_cpu    conda-forge
-libarrow-dataset          17.0.0           h5ad3122_1_cpu    conda-forge
-libarrow-substrait        17.0.0           h08b7278_1_cpu    conda-forge
+libarrow                  17.0.0           hb676354_2_cpu    conda-forge
+libarrow-acero            17.0.0           h5ad3122_2_cpu    conda-forge
+libarrow-dataset          17.0.0           h5ad3122_2_cpu    conda-forge
+libarrow-substrait        17.0.0           h08b7278_2_cpu    conda-forge
 libavif16                 1.1.0                hcbef6eb_0    conda-forge
 libblas                   3.9.0           23_linuxaarch64_openblas    conda-forge
 libbrotlicommon           1.1.0                h31becfc_1    conda-forge
@@ -286,7 +286,7 @@ libmambapy                1.5.8           py311h765b69a_0    conda-forge
 libnghttp2                1.58.0               hb0e430d_1    conda-forge
 libnsl                    2.0.1                h31becfc_0    conda-forge
 libopenblas               0.3.27          pthreads_h076ed1e_1    conda-forge
-libparquet                17.0.0           h6fe2c6f_1_cpu    conda-forge
+libparquet                17.0.0           h6fe2c6f_2_cpu    conda-forge
 libpng                    1.6.43               h194ca79_0    conda-forge
 libprotobuf               4.25.3               h648ac29_0    conda-forge
 libre2-11                 2023.09.01           h9d008c2_2    conda-forge
@@ -406,7 +406,7 @@ r-bitops                  1.0_7             r43hc1cf72c_3    conda-forge
 r-blob                    1.2.4             r43hc72bb7e_2    conda-forge
 r-cli                     3.6.3             r43h6170684_1    conda-forge
 r-codetools               0.2_20            r43hc72bb7e_1    conda-forge
-r-colorspace              2.1_0             r43hc1cf72c_2    conda-forge
+r-colorspace              2.1_1             r43hc1cf72c_0    conda-forge
 r-config                  0.3.2             r43hc72bb7e_1    conda-forge
 r-crayon                  1.5.3             r43hc72bb7e_1    conda-forge
 r-curl                    5.2.1             r43h723b1f8_1    conda-forge
@@ -465,7 +465,7 @@ r-vctrs                   0.6.5             r43h6170684_1    conda-forge
 r-viridislite             0.4.2             r43hc72bb7e_2    conda-forge
 r-withr                   3.0.0             r43hc72bb7e_1    conda-forge
 r-xml2                    1.3.6             r43hf9302b4_1    conda-forge
-r-yaml                    2.3.9             r43hc1cf72c_0    conda-forge
+r-yaml                    2.3.10            r43hc1cf72c_0    conda-forge
 rav1e                     0.6.6                h1d8f897_2    conda-forge
 re2                       2023.09.01           h9caee61_2    conda-forge
 readline                  8.2                  h8fc344f_1    conda-forge
@@ -1050,7 +1050,7 @@ bitops       "bitops"       "1.0-7"
 blob         "blob"         "1.2.4"
 cli          "cli"          "3.6.3"
 codetools    "codetools"    "0.2-20"
-colorspace   "colorspace"   "2.1-0"
+colorspace   "colorspace"   "2.1-1"
 compiler     "compiler"     "4.3.3"
 config       "config"       "0.3.2"
 crayon       "crayon"       "1.5.3"
@@ -1122,7 +1122,7 @@ vctrs        "vctrs"        "0.6.5"
 viridisLite  "viridisLite"  "0.4.2"
 withr        "withr"        "3.0.0"
 xml2         "xml2"         "1.3.6"
-yaml         "yaml"         "2.3.9"
+yaml         "yaml"         "2.3.10"
 >
 >
 ```

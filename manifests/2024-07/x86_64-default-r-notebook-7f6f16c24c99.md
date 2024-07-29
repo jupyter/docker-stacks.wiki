@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-07-25T06:35:28Z
+- Build timestamp: 2024-07-29T03:14:14Z
 - Docker image: `quay.io/jupyter/r-notebook:7f6f16c24c99`
 - Docker image size: 2.91GB
 - Git commit SHA: [7f6f16c24c99923cd52a54015c302ed1fb7756c5](https://github.com/jupyter/docker-stacks/commit/7f6f16c24c99923cd52a54015c302ed1fb7756c5)
@@ -278,7 +278,7 @@ pyzmq                     26.0.3          py311h08a0b41_0    conda-forge
 r-askpass                 1.2.0             r43hb1dbf0f_1    conda-forge
 r-assertthat              0.2.1             r43hc72bb7e_5    conda-forge
 r-backports               1.5.0             r43hb1dbf0f_1    conda-forge
-r-base                    4.3.3               h9967228_12    conda-forge
+r-base                    4.3.3               h9967228_13    conda-forge
 r-base64enc               0.1_3           r43hb1dbf0f_1007    conda-forge
 r-bit                     4.0.5             r43hb1dbf0f_2    conda-forge
 r-bit64                   4.0.5             r43hb1dbf0f_3    conda-forge
@@ -290,21 +290,21 @@ r-broom                   1.0.6             r43hc72bb7e_1    conda-forge
 r-bslib                   0.7.0             r43hc72bb7e_1    conda-forge
 r-cachem                  1.1.0             r43hb1dbf0f_1    conda-forge
 r-callr                   3.7.6             r43hc72bb7e_1    conda-forge
-r-caret                   6.0_94            r43h57805ef_1    conda-forge
+r-caret                   6.0_94            r43hdb488b9_2    conda-forge
 r-cellranger              1.1.0           r43hc72bb7e_1007    conda-forge
 r-class                   7.3_22            r43hb1dbf0f_2    conda-forge
 r-cli                     3.6.3             r43h0d4f4ea_1    conda-forge
 r-clipr                   0.8.0             r43hc72bb7e_3    conda-forge
 r-clock                   0.7.1             r43h0d4f4ea_0    conda-forge
 r-codetools               0.2_20            r43hc72bb7e_1    conda-forge
-r-colorspace              2.1_0             r43hb1dbf0f_2    conda-forge
+r-colorspace              2.1_1             r43hdb488b9_0    conda-forge
 r-commonmark              1.9.1             r43hb1dbf0f_1    conda-forge
 r-conflicted              1.2.0             r43h785f33e_2    conda-forge
 r-cpp11                   0.4.7             r43hc72bb7e_1    conda-forge
 r-crayon                  1.5.3             r43hc72bb7e_1    conda-forge
 r-credentials             2.0.1             r43hc72bb7e_1    conda-forge
 r-curl                    5.2.1             r43h6b349a7_1    conda-forge
-r-data.table              1.15.4            r43ha8f4200_0    conda-forge
+r-data.table              1.15.4            r43h5f06984_1    conda-forge
 r-dbi                     1.2.3             r43hc72bb7e_1    conda-forge
 r-dbplyr                  2.5.0             r43hc72bb7e_1    conda-forge
 r-desc                    1.4.3             r43hc72bb7e_1    conda-forge
@@ -317,7 +317,7 @@ r-digest                  0.6.36            r43ha18555a_1    conda-forge
 r-dofuture                1.0.1             r43hc72bb7e_1    conda-forge
 r-downlit                 0.4.4             r43hc72bb7e_1    conda-forge
 r-dplyr                   1.1.4             r43h0d4f4ea_1    conda-forge
-r-dtplyr                  1.3.1             r43hc72bb7e_1    conda-forge
+r-dtplyr                  1.3.1             r43hc72bb7e_2    conda-forge
 r-e1071                   1.7_14            r43h0d4f4ea_1    conda-forge
 r-ellipsis                0.3.2             r43hb1dbf0f_3    conda-forge
 r-evaluate                0.24.0            r43hc72bb7e_1    conda-forge
@@ -359,7 +359,7 @@ r-httr2                   1.0.2             r43hc72bb7e_1    conda-forge
 r-ids                     1.0.1             r43hc72bb7e_4    conda-forge
 r-infer                   1.0.7             r43hc72bb7e_1    conda-forge
 r-ini                     0.3.1           r43hc72bb7e_1006    conda-forge
-r-ipred                   0.9_15            r43hdb488b9_0    conda-forge
+r-ipred                   0.9_15            r43hdb488b9_1    conda-forge
 r-irdisplay               1.1               r43hd8ed1ab_3    conda-forge
 r-irkernel                1.3.2             r43h785f33e_2    conda-forge
 r-isoband                 0.2.7             r43ha18555a_3    conda-forge
@@ -386,7 +386,7 @@ r-mime                    0.12              r43hb1dbf0f_3    conda-forge
 r-miniui                  0.1.1.1         r43hc72bb7e_1005    conda-forge
 r-modeldata               1.4.0             r43hc72bb7e_1    conda-forge
 r-modelenv                0.1.1             r43hc72bb7e_2    conda-forge
-r-modelmetrics            1.2.2.2           r43ha503ecb_3    conda-forge
+r-modelmetrics            1.2.2.2           r43h0d4f4ea_4    conda-forge
 r-modelr                  0.1.11            r43hc72bb7e_2    conda-forge
 r-munsell                 0.5.1             r43hc72bb7e_1    conda-forge
 r-nlme                    3.1_165           r43hbcb9c34_1    conda-forge
@@ -394,7 +394,7 @@ r-nnet                    7.3_19            r43hb1dbf0f_2    conda-forge
 r-numderiv                2016.8_1.1        r43hc72bb7e_6    conda-forge
 r-nycflights13            1.0.2             r43hc72bb7e_2    conda-forge
 r-openssl                 2.2.0             r43h5bbf899_1    conda-forge
-r-parallelly              1.37.1            r43hb1dbf0f_1    conda-forge
+r-parallelly              1.38.0            r43hdb488b9_0    conda-forge
 r-parsnip                 1.2.1             r43hc72bb7e_1    conda-forge
 r-patchwork               1.2.0             r43hc72bb7e_1    conda-forge
 r-pbdzmq                  0.3_11            r43h2a40ca3_1    conda-forge
@@ -409,7 +409,7 @@ r-praise                  1.0.0           r43hc72bb7e_1008    conda-forge
 r-prettyunits             1.2.0             r43hc72bb7e_1    conda-forge
 r-proc                    1.18.5            r43ha18555a_1    conda-forge
 r-processx                3.8.4             r43hb1dbf0f_1    conda-forge
-r-prodlim                 2024.06.25        r43ha18555a_0    conda-forge
+r-prodlim                 2024.06.25        r43h0d4f4ea_1    conda-forge
 r-profvis                 0.3.8             r43h57805ef_3    conda-forge
 r-progress                1.2.3             r43hc72bb7e_1    conda-forge
 r-progressr               0.14.0            r43hc72bb7e_1    conda-forge
@@ -430,7 +430,7 @@ r-rcpparmadillo           14.0.0_1          r43hb424bfc_1    conda-forge
 r-rcurl                   1.98_1.16         r43h6b349a7_0    conda-forge
 r-readr                   2.1.5             r43h0d4f4ea_1    conda-forge
 r-readxl                  1.4.3             r43he58e087_1    conda-forge
-r-recipes                 1.1.0             r43hc72bb7e_0    conda-forge
+r-recipes                 1.1.0             r43hc72bb7e_1    conda-forge
 r-rematch                 2.0.0             r43hc72bb7e_1    conda-forge
 r-rematch2                2.1.2             r43hc72bb7e_4    conda-forge
 r-remotes                 2.5.0             r43hc72bb7e_1    conda-forge
@@ -495,7 +495,7 @@ r-xml2                    1.3.6             r43hbfba7a4_1    conda-forge
 r-xopen                   1.0.1             r43hc72bb7e_1    conda-forge
 r-xtable                  1.8_4             r43hc72bb7e_6    conda-forge
 r-xts                     0.14.0            r43hb1dbf0f_1    conda-forge
-r-yaml                    2.3.9             r43hdb488b9_0    conda-forge
+r-yaml                    2.3.10            r43hdb488b9_0    conda-forge
 r-yardstick               1.3.1             r43hdb488b9_1    conda-forge
 r-zip                     2.3.1             r43hb1dbf0f_1    conda-forge
 r-zoo                     1.8_12            r43hb1dbf0f_2    conda-forge
@@ -902,7 +902,7 @@ cli           "cli"           "3.6.3"
 clipr         "clipr"         "0.8.0"
 clock         "clock"         "0.7.1"
 codetools     "codetools"     "0.2-20"
-colorspace    "colorspace"    "2.1-0"
+colorspace    "colorspace"    "2.1-1"
 commonmark    "commonmark"    "1.9.1"
 compiler      "compiler"      "4.3.3"
 conflicted    "conflicted"    "1.2.0"
@@ -1006,7 +1006,7 @@ numDeriv      "numDeriv"      "2016.8-1.1"
 nycflights13  "nycflights13"  "1.0.2"
 openssl       "openssl"       "2.2.0"
 parallel      "parallel"      "4.3.3"
-parallelly    "parallelly"    "1.37.1"
+parallelly    "parallelly"    "1.38.0"
 parsnip       "parsnip"       "1.2.1"
 patchwork     "patchwork"     "1.2.0"
 pbdZMQ        "pbdZMQ"        "0.3-11"
@@ -1113,7 +1113,7 @@ xml2          "xml2"          "1.3.6"
 xopen         "xopen"         "1.0.1"
 xtable        "xtable"        "1.8-4"
 xts           "xts"           "0.14.0"
-yaml          "yaml"          "2.3.9"
+yaml          "yaml"          "2.3.10"
 yardstick     "yardstick"     "1.3.1"
 zip           "zip"           "2.3.1"
 zoo           "zoo"           "1.8-12"

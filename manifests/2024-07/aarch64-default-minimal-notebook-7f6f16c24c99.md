@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-07-25T06:40:50Z
+- Build timestamp: 2024-07-29T03:15:55Z
 - Docker image: `quay.io/jupyter/minimal-notebook:7f6f16c24c99`
 - Docker image size: 1.41GB
 - Git commit SHA: [7f6f16c24c99923cd52a54015c302ed1fb7756c5](https://github.com/jupyter/docker-stacks/commit/7f6f16c24c99923cd52a54015c302ed1fb7756c5)
@@ -56,7 +56,7 @@ Python 3.11.9
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-aarch64
-             user-agent : conda/24.5.0 requests/2.32.3 CPython/3.11.9 Linux/6.5.0-1023-gcp ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.7.0 libmambapy/1.5.8
+             user-agent : conda/24.5.0 requests/2.32.3 CPython/3.11.9 Linux/6.5.0-1025-gcp ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.7.0 libmambapy/1.5.8
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False

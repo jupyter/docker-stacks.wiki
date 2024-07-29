@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-07-25T06:43:01Z
+- Build timestamp: 2024-07-29T03:22:16Z
 - Docker image: `quay.io/jupyter/pytorch-notebook:7f6f16c24c99`
 - Docker image size: 9.14GB
 - Git commit SHA: [7f6f16c24c99923cd52a54015c302ed1fb7756c5](https://github.com/jupyter/docker-stacks/commit/7f6f16c24c99923cd52a54015c302ed1fb7756c5)
@@ -96,11 +96,11 @@ aws-c-sdkutils            0.1.16               he027950_3    conda-forge
 aws-checksums             0.1.18               he027950_7    conda-forge
 aws-crt-cpp               0.27.3               hda66527_2    conda-forge
 aws-sdk-cpp               1.11.329             h46c3b66_9    conda-forge
-azure-core-cpp            1.12.0               h830ed8b_0    conda-forge
-azure-identity-cpp        1.8.0                hdb0d106_1    conda-forge
-azure-storage-blobs-cpp   12.11.0              ha67cba7_1    conda-forge
-azure-storage-common-cpp  12.6.0               he3f277c_1    conda-forge
-azure-storage-files-datalake-cpp 12.10.0              h29b5301_1    conda-forge
+azure-core-cpp            1.13.0               h935415a_0    conda-forge
+azure-identity-cpp        1.8.0                hd126650_2    conda-forge
+azure-storage-blobs-cpp   12.12.0              hd2e3451_0    conda-forge
+azure-storage-common-cpp  12.7.0               h10ac4d7_1    conda-forge
+azure-storage-files-datalake-cpp 12.11.0              h325d260_1    conda-forge
 babel                     2.14.0             pyhd8ed1ab_0    conda-forge
 beautifulsoup4            4.12.3             pyha770c72_0    conda-forge
 blas                      2.123                  openblas    conda-forge
@@ -108,7 +108,7 @@ blas-devel                3.9.0           23_linux64_openblas    conda-forge
 bleach                    6.1.0              pyhd8ed1ab_0    conda-forge
 blinker                   1.8.2              pyhd8ed1ab_0    conda-forge
 blosc                     1.21.6               hef167b5_0    conda-forge
-bokeh                     3.5.0              pyhd8ed1ab_0    conda-forge
+bokeh                     3.5.1              pyhd8ed1ab_0    conda-forge
 boltons                   24.0.0             pyhd8ed1ab_0    conda-forge
 bottleneck                1.4.0           py311h18e1886_1    conda-forge
 brotli                    1.1.0                hd590300_1    conda-forge
@@ -224,10 +224,10 @@ lerc                      4.0.0                h27087fc_0    conda-forge
 libabseil                 20240116.2      cxx17_he02047a_1    conda-forge
 libaec                    1.1.3                h59595ed_0    conda-forge
 libarchive                3.7.4                hfca40fe_0    conda-forge
-libarrow                  17.0.0           h34456a7_0_cpu    conda-forge
-libarrow-acero            17.0.0           he02047a_0_cpu    conda-forge
-libarrow-dataset          17.0.0           he02047a_0_cpu    conda-forge
-libarrow-substrait        17.0.0           hc9a23c6_0_cpu    conda-forge
+libarrow                  17.0.0           h4b47046_2_cpu    conda-forge
+libarrow-acero            17.0.0           he02047a_2_cpu    conda-forge
+libarrow-dataset          17.0.0           he02047a_2_cpu    conda-forge
+libarrow-substrait        17.0.0           hc9a23c6_2_cpu    conda-forge
 libavif16                 1.1.0                h9b56c87_0    conda-forge
 libblas                   3.9.0           23_linux64_openblas    conda-forge
 libbrotlicommon           1.1.0                hd590300_1    conda-forge
@@ -261,7 +261,7 @@ libmambapy                1.5.8           py311hf2555c7_0    conda-forge
 libnghttp2                1.58.0               h47da74e_1    conda-forge
 libnsl                    2.0.1                hd590300_0    conda-forge
 libopenblas               0.3.27          pthreads_hac2b453_1    conda-forge
-libparquet                17.0.0           h9e5060d_0_cpu    conda-forge
+libparquet                17.0.0           h9e5060d_2_cpu    conda-forge
 libpng                    1.6.43               h2797004_0    conda-forge
 libprotobuf               4.25.3               h08a7969_0    conda-forge
 libre2-11                 2023.09.01           h5a48ba9_2    conda-forge
@@ -294,7 +294,7 @@ matplotlib-inline         0.1.7              pyhd8ed1ab_0    conda-forge
 menuinst                  2.1.1           py311h38be061_0    conda-forge
 mistune                   3.0.2              pyhd8ed1ab_0    conda-forge
 mpc                       1.3.1                hfe3b2da_0    conda-forge
-mpfr                      4.2.1                h9458935_1    conda-forge
+mpfr                      4.2.1                h38ae2d0_2    conda-forge
 mpmath                    1.3.0              pyhd8ed1ab_0    conda-forge
 msgpack-python            1.0.8           py311h52f7536_0    conda-forge
 munkres                   1.1.4              pyh9f0ad1d_0    conda-forge

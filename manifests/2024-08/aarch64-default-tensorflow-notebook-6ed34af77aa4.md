@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-08-04T19:49:36Z
+- Build timestamp: 2024-08-05T03:40:41Z
 - Docker image: `quay.io/jupyter/tensorflow-notebook:6ed34af77aa4`
 - Docker image size: 4.78GB
 - Git commit SHA: [6ed34af77aa40408faf079d0ec6cd790d430750a](https://github.com/jupyter/docker-stacks/commit/6ed34af77aa40408faf079d0ec6cd790d430750a)
@@ -61,7 +61,7 @@ Python 3.11.9
 _openmp_mutex             4.5                  2_kmp_llvm    conda-forge
 absl-py                   2.1.0                    pypi_0    pypi
 aiohappyeyeballs          2.3.4                    pypi_0    pypi
-aiohttp                   3.10.0                   pypi_0    pypi
+aiohttp                   3.10.1                   pypi_0    pypi
 aiosignal                 1.3.1                    pypi_0    pypi
 alembic                   1.13.2             pyhd8ed1ab_0    conda-forge
 altair                    5.3.0              pyhd8ed1ab_0    conda-forge

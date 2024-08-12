@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-08-11T16:01:51Z
+- Build timestamp: 2024-08-12T03:14:18Z
 - Docker image: `quay.io/jupyter/r-notebook:6f74c72a92f2`
 - Docker image size: 2.91GB
 - Git commit SHA: [6f74c72a92f229ced23b73c138cc9580ca89ea22](https://github.com/jupyter/docker-stacks/commit/6f74c72a92f229ced23b73c138cc9580ca89ea22)
@@ -398,7 +398,7 @@ r-pillar                  1.9.0             r43hc72bb7e_2    conda-forge
 r-pkgbuild                1.4.4             r43hc72bb7e_1    conda-forge
 r-pkgconfig               2.0.3             r43hc72bb7e_4    conda-forge
 r-pkgdown                 2.1.0             r43hc72bb7e_1    conda-forge
-r-pkgload                 1.3.4             r43hc72bb7e_1    conda-forge
+r-pkgload                 1.4.0             r43hc72bb7e_0    conda-forge
 r-plogr                   0.2.0           r43hc72bb7e_1006    conda-forge
 r-plyr                    1.8.9             r43ha18555a_1    conda-forge
 r-praise                  1.0.0           r43hc72bb7e_1008    conda-forge
@@ -1011,7 +1011,7 @@ pillar        "pillar"        "1.9.0"
 pkgbuild      "pkgbuild"      "1.4.4"
 pkgconfig     "pkgconfig"     "2.0.3"
 pkgdown       "pkgdown"       "2.1.0"
-pkgload       "pkgload"       "1.3.4"
+pkgload       "pkgload"       "1.4.0"
 plogr         "plogr"         "0.2.0"
 plyr          "plyr"          "1.8.9"
 praise        "praise"        "1.0.0"

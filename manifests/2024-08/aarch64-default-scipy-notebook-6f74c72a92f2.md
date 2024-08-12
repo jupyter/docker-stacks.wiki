@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-08-11T16:17:48Z
+- Build timestamp: 2024-08-12T03:31:26Z
 - Docker image: `quay.io/jupyter/scipy-notebook:6f74c72a92f2`
 - Docker image size: 3.53GB
 - Git commit SHA: [6f74c72a92f229ced23b73c138cc9580ca89ea22](https://github.com/jupyter/docker-stacks/commit/6f74c72a92f229ced23b73c138cc9580ca89ea22)
@@ -66,7 +66,7 @@ Python 3.11.9
 # Name                    Version                   Build  Channel
 _openmp_mutex             4.5                  2_kmp_llvm    conda-forge
 alembic                   1.13.2             pyhd8ed1ab_0    conda-forge
-altair                    5.3.0              pyhd8ed1ab_0    conda-forge
+altair                    5.4.0              pyhd8ed1ab_0    conda-forge
 annotated-types           0.7.0              pyhd8ed1ab_0    conda-forge
 anyio                     4.4.0              pyhd8ed1ab_0    conda-forge
 aom                       3.9.1                hcccb83c_0    conda-forge
@@ -218,10 +218,10 @@ lerc                      4.0.0                h4de3ea5_0    conda-forge
 libabseil                 20240116.2      cxx17_h0a1ffab_1    conda-forge
 libaec                    1.1.3                h2f0025b_0    conda-forge
 libarchive                3.7.4                h2c0effa_0    conda-forge
-libarrow                  17.0.0           ha652254_5_cpu    conda-forge
-libarrow-acero            17.0.0           h5ad3122_5_cpu    conda-forge
-libarrow-dataset          17.0.0           h5ad3122_5_cpu    conda-forge
-libarrow-substrait        17.0.0           h08b7278_5_cpu    conda-forge
+libarrow                  17.0.0           ha48d69f_6_cpu    conda-forge
+libarrow-acero            17.0.0           h5ad3122_6_cpu    conda-forge
+libarrow-dataset          17.0.0           h5ad3122_6_cpu    conda-forge
+libarrow-substrait        17.0.0           h08b7278_6_cpu    conda-forge
 libavif16                 1.1.1                hcbef6eb_0    conda-forge
 libblas                   3.9.0           23_linuxaarch64_openblas    conda-forge
 libbrotlicommon           1.1.0                h31becfc_1    conda-forge
@@ -240,8 +240,8 @@ libgcc-ng                 14.1.0               he277a41_0    conda-forge
 libgfortran-ng            14.1.0               he9431aa_0    conda-forge
 libgfortran5              14.1.0               h9420597_0    conda-forge
 libgomp                   14.1.0               he277a41_0    conda-forge
-libgoogle-cloud           2.26.0               hc02380a_0    conda-forge
-libgoogle-cloud-storage   2.26.0               hd572f31_0    conda-forge
+libgoogle-cloud           2.28.0               hc02380a_0    conda-forge
+libgoogle-cloud-storage   2.28.0               hd572f31_0    conda-forge
 libgrpc                   1.62.2               h98a9317_0    conda-forge
 libhwy                    1.1.0                h2a328a1_0    conda-forge
 libiconv                  1.17                 h31becfc_2    conda-forge
@@ -255,7 +255,7 @@ libmambapy                1.5.8           py311h765b69a_0    conda-forge
 libnghttp2                1.58.0               hb0e430d_1    conda-forge
 libnsl                    2.0.1                h31becfc_0    conda-forge
 libopenblas               0.3.27          pthreads_h076ed1e_1    conda-forge
-libparquet                17.0.0           h6fe2c6f_5_cpu    conda-forge
+libparquet                17.0.0           h6fe2c6f_6_cpu    conda-forge
 libpng                    1.6.43               h194ca79_0    conda-forge
 libprotobuf               4.25.3               h648ac29_0    conda-forge
 libre2-11                 2023.09.01           h9d008c2_2    conda-forge
@@ -293,6 +293,7 @@ mpfr                      4.2.1                ha2d0fc4_1    conda-forge
 mpmath                    1.3.0              pyhd8ed1ab_0    conda-forge
 msgpack-python            1.0.8           py311hdc7ef93_0    conda-forge
 munkres                   1.1.4              pyh9f0ad1d_0    conda-forge
+narwhals                  1.3.0              pyhd8ed1ab_0    conda-forge
 nbclassic                 1.1.0              pyhd8ed1ab_0    conda-forge
 nbclient                  0.10.0             pyhd8ed1ab_0    conda-forge
 nbconvert-core            7.16.4             pyhd8ed1ab_1    conda-forge

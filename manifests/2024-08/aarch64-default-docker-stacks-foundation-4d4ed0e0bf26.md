@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2024-08-14T14:38:57Z
+- Build timestamp: 2024-08-19T03:04:26Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:4d4ed0e0bf26`
-- Docker image size: 351MB
+- Docker image size: 344MB
 - Git commit SHA: [4d4ed0e0bf2685d301c98992e2ad7ccd2df8a839](https://github.com/jupyter/docker-stacks/commit/4d4ed0e0bf2685d301c98992e2ad7ccd2df8a839)
 - Git commit message:
 
@@ -119,7 +119,7 @@ pycosat                   0.6.6           py311hcd402e7_0    conda-forge
 pycparser                 2.22               pyhd8ed1ab_0    conda-forge
 pysocks                   1.7.1              pyha2e5f31_6    conda-forge
 python                    3.11.9          hddfb980_0_cpython    conda-forge
-python_abi                3.11                    4_cp311    conda-forge
+python_abi                3.11                    5_cp311    conda-forge
 readline                  8.2                  h8fc344f_1    conda-forge
 reproc                    14.2.4.post0         h31becfc_1    conda-forge
 reproc-cpp                14.2.4.post0         h2f0025b_1    conda-forge

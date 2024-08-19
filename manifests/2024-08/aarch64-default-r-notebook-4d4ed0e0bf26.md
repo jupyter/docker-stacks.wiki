@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2024-08-14T15:02:32Z
+- Build timestamp: 2024-08-19T03:19:05Z
 - Docker image: `quay.io/jupyter/r-notebook:4d4ed0e0bf26`
-- Docker image size: 2.91GB
+- Docker image size: 2.9GB
 - Git commit SHA: [4d4ed0e0bf2685d301c98992e2ad7ccd2df8a839](https://github.com/jupyter/docker-stacks/commit/4d4ed0e0bf2685d301c98992e2ad7ccd2df8a839)
 - Git commit message:
 
@@ -132,7 +132,7 @@ icu                       75.1                 hf9b3779_0    conda-forge
 idna                      3.7                pyhd8ed1ab_0    conda-forge
 importlib-metadata        8.2.0              pyha770c72_0    conda-forge
 importlib_metadata        8.2.0                hd8ed1ab_0    conda-forge
-importlib_resources       6.4.0              pyhd8ed1ab_0    conda-forge
+importlib_resources       6.4.2              pyhd8ed1ab_0    conda-forge
 ipykernel                 6.29.5             pyh3099207_0    conda-forge
 ipython                   8.26.0             pyh707e725_0    conda-forge
 ipython_genutils          0.2.0              pyhd8ed1ab_1    conda-forge
@@ -256,7 +256,7 @@ python                    3.11.9          hddfb980_0_cpython    conda-forge
 python-dateutil           2.9.0              pyhd8ed1ab_0    conda-forge
 python-fastjsonschema     2.20.0             pyhd8ed1ab_0    conda-forge
 python-json-logger        2.0.7              pyhd8ed1ab_0    conda-forge
-python_abi                3.11                    4_cp311    conda-forge
+python_abi                3.11                    5_cp311    conda-forge
 pytz                      2024.1             pyhd8ed1ab_0    conda-forge
 pyyaml                    6.0.2           py311hf4892ed_0    conda-forge
 pyzmq                     26.1.0          py311hb8d4657_0    conda-forge
@@ -320,7 +320,7 @@ r-future                  1.34.0            r43h785f33e_0    conda-forge
 r-future.apply            1.11.2            r43hc72bb7e_1    conda-forge
 r-gargle                  1.5.2             r43h785f33e_1    conda-forge
 r-generics                0.1.3             r43hc72bb7e_3    conda-forge
-r-gert                    2.1.0             r43h5dba814_1    conda-forge
+r-gert                    2.1.1             r43h5dba814_0    conda-forge
 r-ggplot2                 3.5.1             r43hc72bb7e_1    conda-forge
 r-gh                      1.4.1             r43hc72bb7e_1    conda-forge
 r-gitcreds                0.1.2             r43hc72bb7e_3    conda-forge
@@ -378,7 +378,7 @@ r-nlme                    3.1_165           r43h5b510ea_1    conda-forge
 r-nnet                    7.3_19            r43hc1cf72c_2    conda-forge
 r-numderiv                2016.8_1.1        r43hc72bb7e_6    conda-forge
 r-nycflights13            1.0.2             r43hc72bb7e_2    conda-forge
-r-openssl                 2.2.0             r43h21ca366_1    conda-forge
+r-openssl                 2.2.1             r43h21ca366_0    conda-forge
 r-parallelly              1.38.0            r43hc1cf72c_0    conda-forge
 r-parsnip                 1.2.1             r43hc72bb7e_1    conda-forge
 r-patchwork               1.2.0             r43hc72bb7e_1    conda-forge
@@ -423,7 +423,7 @@ r-repr                    1.1.7             r43h785f33e_1    conda-forge
 r-reprex                  2.1.1             r43hc72bb7e_1    conda-forge
 r-reshape2                1.4.4             r43h6170684_4    conda-forge
 r-rlang                   1.1.4             r43h6170684_1    conda-forge
-r-rmarkdown               2.27              r43hc72bb7e_1    conda-forge
+r-rmarkdown               2.28              r43hc72bb7e_0    conda-forge
 r-rodbc                   1.3_23            r43hf571b26_1    conda-forge
 r-roxygen2                7.3.2             r43h6170684_1    conda-forge
 r-rpart                   4.1.23            r43hc1cf72c_1    conda-forge
@@ -457,7 +457,7 @@ r-tidyverse               2.0.0             r43h785f33e_2    conda-forge
 r-timechange              0.3.0             r43h6170684_1    conda-forge
 r-timedate                4032.109          r43hc72bb7e_1    conda-forge
 r-tinytex                 0.52              r43hc72bb7e_0    conda-forge
-r-tseries                 0.10_56           r43h34e7ce4_1    conda-forge
+r-tseries                 0.10_57           r43h34e7ce4_0    conda-forge
 r-ttr                     0.24.4            r43hc1cf72c_1    conda-forge
 r-tune                    1.2.1             r43hc72bb7e_0    conda-forge
 r-tzdb                    0.4.0             r43h6170684_2    conda-forge
@@ -475,7 +475,7 @@ r-whisker                 0.4.1             r43hc72bb7e_2    conda-forge
 r-withr                   3.0.1             r43hc72bb7e_0    conda-forge
 r-workflows               1.1.4             r43hc72bb7e_1    conda-forge
 r-workflowsets            1.1.0             r43h785f33e_0    conda-forge
-r-xfun                    0.46              r43h6170684_0    conda-forge
+r-xfun                    0.47              r43h6170684_0    conda-forge
 r-xml2                    1.3.6             r43h8669be1_2    conda-forge
 r-xopen                   1.0.1             r43hc72bb7e_1    conda-forge
 r-xtable                  1.8_4             r43hc72bb7e_6    conda-forge
@@ -927,7 +927,7 @@ future        "future"        "1.34.0"
 future.apply  "future.apply"  "1.11.2"
 gargle        "gargle"        "1.5.2"
 generics      "generics"      "0.1.3"
-gert          "gert"          "2.1.0"
+gert          "gert"          "2.1.1"
 ggplot2       "ggplot2"       "3.5.1"
 gh            "gh"            "1.4.1"
 gitcreds      "gitcreds"      "0.1.2"
@@ -989,7 +989,7 @@ nlme          "nlme"          "3.1-165"
 nnet          "nnet"          "7.3-19"
 numDeriv      "numDeriv"      "2016.8-1.1"
 nycflights13  "nycflights13"  "1.0.2"
-openssl       "openssl"       "2.2.0"
+openssl       "openssl"       "2.2.1"
 parallel      "parallel"      "4.3.3"
 parallelly    "parallelly"    "1.38.0"
 parsnip       "parsnip"       "1.2.1"
@@ -1035,7 +1035,7 @@ repr          "repr"          "1.1.7"
 reprex        "reprex"        "2.1.1"
 reshape2      "reshape2"      "1.4.4"
 rlang         "rlang"         "1.1.4"
-rmarkdown     "rmarkdown"     "2.27"
+rmarkdown     "rmarkdown"     "2.28"
 RODBC         "RODBC"         "1.3-23"
 roxygen2      "roxygen2"      "7.3.2"
 rpart         "rpart"         "4.1.23"
@@ -1074,7 +1074,7 @@ timechange    "timechange"    "0.3.0"
 timeDate      "timeDate"      "4032.109"
 tinytex       "tinytex"       "0.52"
 tools         "tools"         "4.3.3"
-tseries       "tseries"       "0.10-56"
+tseries       "tseries"       "0.10-57"
 TTR           "TTR"           "0.24.4"
 tune          "tune"          "1.2.1"
 tzdb          "tzdb"          "0.4.0"
@@ -1093,7 +1093,7 @@ whisker       "whisker"       "0.4.1"
 withr         "withr"         "3.0.1"
 workflows     "workflows"     "1.1.4"
 workflowsets  "workflowsets"  "1.1.0"
-xfun          "xfun"          "0.46"
+xfun          "xfun"          "0.47"
 xml2          "xml2"          "1.3.6"
 xopen         "xopen"         "1.0.1"
 xtable        "xtable"        "1.8-4"

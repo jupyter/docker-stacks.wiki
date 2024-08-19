@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2024-08-14T14:48:58Z
+- Build timestamp: 2024-08-19T03:14:04Z
 - Docker image: `quay.io/jupyter/julia-notebook:4d4ed0e0bf26`
-- Docker image size: 2.3GB
+- Docker image size: 2.29GB
 - Git commit SHA: [4d4ed0e0bf2685d301c98992e2ad7ccd2df8a839](https://github.com/jupyter/docker-stacks/commit/4d4ed0e0bf2685d301c98992e2ad7ccd2df8a839)
 - Git commit message:
 
@@ -56,8 +56,8 @@ Python 3.11.9
 # Name                    Version                   Build  Channel
 _libgcc_mutex             0.1                 conda_forge    conda-forge
 _openmp_mutex             4.5                       2_gnu    conda-forge
-aiohappyeyeballs          2.3.5              pyhd8ed1ab_0    conda-forge
-aiohttp                   3.10.3          py311h61187de_0    conda-forge
+aiohappyeyeballs          2.3.6              pyhd8ed1ab_0    conda-forge
+aiohttp                   3.10.4          py311h61187de_0    conda-forge
 aiosignal                 1.3.1              pyhd8ed1ab_0    conda-forge
 alembic                   1.13.2             pyhd8ed1ab_0    conda-forge
 annotated-types           0.7.0              pyhd8ed1ab_0    conda-forge
@@ -115,7 +115,7 @@ icu                       75.1                 he02047a_0    conda-forge
 idna                      3.7                pyhd8ed1ab_0    conda-forge
 importlib-metadata        8.2.0              pyha770c72_0    conda-forge
 importlib_metadata        8.2.0                hd8ed1ab_0    conda-forge
-importlib_resources       6.4.0              pyhd8ed1ab_0    conda-forge
+importlib_resources       6.4.2              pyhd8ed1ab_0    conda-forge
 ipykernel                 6.29.5             pyh3099207_0    conda-forge
 ipython                   8.26.0             pyh707e725_0    conda-forge
 ipython_genutils          0.2.0              pyhd8ed1ab_1    conda-forge
@@ -217,7 +217,7 @@ python                    3.11.9          hb806964_0_cpython    conda-forge
 python-dateutil           2.9.0              pyhd8ed1ab_0    conda-forge
 python-fastjsonschema     2.20.0             pyhd8ed1ab_0    conda-forge
 python-json-logger        2.0.7              pyhd8ed1ab_0    conda-forge
-python_abi                3.11                    4_cp311    conda-forge
+python_abi                3.11                    5_cp311    conda-forge
 pytz                      2024.1             pyhd8ed1ab_0    conda-forge
 pyyaml                    6.0.2           py311h61187de_0    conda-forge
 pyzmq                     26.1.0          py311h759c1eb_0    conda-forge
@@ -528,6 +528,6 @@ nothing
 Status `/opt/julia/environments/v1.10/Project.toml`
   [f67ccb44] HDF5 v0.17.2
   [7073ff75] IJulia v1.25.0
-  [c3e4b0f8] Pluto v0.19.45
+  [c3e4b0f8] Pluto v0.19.46
 nothing
 ```

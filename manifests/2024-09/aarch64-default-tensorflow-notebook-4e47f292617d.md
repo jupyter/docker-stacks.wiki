@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-09-01T00:21:32Z
+- Build timestamp: 2024-09-02T03:33:57Z
 - Docker image: `quay.io/jupyter/tensorflow-notebook:4e47f292617d`
 - Docker image size: 5.17GB
 - Git commit SHA: [4e47f292617d18b21e46767eb96ebff04c5ec5c9](https://github.com/jupyter/docker-stacks/commit/4e47f292617d18b21e46767eb96ebff04c5ec5c9)
@@ -84,8 +84,8 @@ aws-c-mqtt                0.10.4              h1d106f6_18    conda-forge
 aws-c-s3                  0.6.4               h406eec3_11    conda-forge
 aws-c-sdkutils            0.1.19               hc4ff714_2    conda-forge
 aws-checksums             0.1.18              hc4ff714_10    conda-forge
-aws-crt-cpp               0.28.1               he86e375_0    conda-forge
-aws-sdk-cpp               1.11.379             h76069d7_7    conda-forge
+aws-crt-cpp               0.28.2               he86e375_0    conda-forge
+aws-sdk-cpp               1.11.379             h301129d_8    conda-forge
 azure-core-cpp            1.13.0               h60f91e5_0    conda-forge
 azure-identity-cpp        1.8.0                hf0f394c_2    conda-forge
 azure-storage-blobs-cpp   12.12.0              h17ca4bd_0    conda-forge
@@ -143,7 +143,7 @@ distro                    1.9.0              pyhd8ed1ab_0    conda-forge
 entrypoints               0.4                pyhd8ed1ab_0    conda-forge
 et_xmlfile                1.1.0              pyhd8ed1ab_0    conda-forge
 exceptiongroup            1.2.2              pyhd8ed1ab_0    conda-forge
-executing                 2.0.1              pyhd8ed1ab_0    conda-forge
+executing                 2.1.0              pyhd8ed1ab_0    conda-forge
 flatbuffers               24.3.25                  pypi_0    pypi
 fmt                       10.2.1               h2a328a1_0    conda-forge
 fonttools                 4.53.1          py311hf4892ed_0    conda-forge
@@ -221,10 +221,10 @@ lerc                      4.0.0                h4de3ea5_0    conda-forge
 libabseil                 20240116.2      cxx17_h0a1ffab_1    conda-forge
 libaec                    1.1.3                h2f0025b_0    conda-forge
 libarchive                3.7.4                h2c0effa_0    conda-forge
-libarrow                  17.0.0          h2d02bac_12_cpu    conda-forge
-libarrow-acero            17.0.0          h5ad3122_12_cpu    conda-forge
-libarrow-dataset          17.0.0          h5ad3122_12_cpu    conda-forge
-libarrow-substrait        17.0.0          h08b7278_12_cpu    conda-forge
+libarrow                  17.0.0          h854a042_13_cpu    conda-forge
+libarrow-acero            17.0.0          h5ad3122_13_cpu    conda-forge
+libarrow-dataset          17.0.0          h5ad3122_13_cpu    conda-forge
+libarrow-substrait        17.0.0          h08b7278_13_cpu    conda-forge
 libavif16                 1.1.1                ha8a48cf_1    conda-forge
 libblas                   3.9.0           23_linuxaarch64_openblas    conda-forge
 libbrotlicommon           1.1.0                h31becfc_1    conda-forge
@@ -261,7 +261,7 @@ libmambapy                1.5.9           py311hc516dd5_0    conda-forge
 libnghttp2                1.58.0               hb0e430d_1    conda-forge
 libnsl                    2.0.1                h31becfc_0    conda-forge
 libopenblas               0.3.27          pthreads_h076ed1e_1    conda-forge
-libparquet                17.0.0          h501616e_12_cpu    conda-forge
+libparquet                17.0.0          h501616e_13_cpu    conda-forge
 libpng                    1.6.43               h194ca79_0    conda-forge
 libprotobuf               4.25.3               h648ac29_0    conda-forge
 libre2-11                 2023.09.01           h9d008c2_2    conda-forge
@@ -419,7 +419,7 @@ tensorflow-io-gcs-filesystem 0.37.1                   pypi_0    pypi
 termcolor                 2.4.0                    pypi_0    pypi
 terminado                 0.18.1             pyh0d859eb_0    conda-forge
 threadpoolctl             3.5.0              pyhc1e730c_0    conda-forge
-tifffile                  2024.8.28          pyhd8ed1ab_0    conda-forge
+tifffile                  2024.8.30          pyhd8ed1ab_0    conda-forge
 tinycss2                  1.3.0              pyhd8ed1ab_0    conda-forge
 tk                        8.6.13               h194ca79_0    conda-forge
 tomli                     2.0.1              pyhd8ed1ab_0    conda-forge
@@ -450,7 +450,7 @@ xyzservices               2024.6.0           pyhd8ed1ab_0    conda-forge
 xz                        5.2.6                h9cdd2b7_0    conda-forge
 yaml                      0.2.5                hf897c2e_2    conda-forge
 yaml-cpp                  0.8.0                h2f0025b_0    conda-forge
-yarl                      1.9.6                    pypi_0    pypi
+yarl                      1.9.7                    pypi_0    pypi
 zeromq                    4.3.5                h28faeed_4    conda-forge
 zfp                       1.0.1                h0a1ffab_1    conda-forge
 zict                      3.0.0              pyhd8ed1ab_0    conda-forge

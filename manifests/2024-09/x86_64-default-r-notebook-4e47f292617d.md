@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-09-01T00:04:02Z
+- Build timestamp: 2024-09-02T03:14:41Z
 - Docker image: `quay.io/jupyter/r-notebook:4e47f292617d`
 - Docker image size: 3.17GB
 - Git commit SHA: [4e47f292617d18b21e46767eb96ebff04c5ec5c9](https://github.com/jupyter/docker-stacks/commit/4e47f292617d18b21e46767eb96ebff04c5ec5c9)
@@ -102,7 +102,7 @@ defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 distro                    1.9.0              pyhd8ed1ab_0    conda-forge
 entrypoints               0.4                pyhd8ed1ab_0    conda-forge
 exceptiongroup            1.2.2              pyhd8ed1ab_0    conda-forge
-executing                 2.0.1              pyhd8ed1ab_0    conda-forge
+executing                 2.1.0              pyhd8ed1ab_0    conda-forge
 expat                     2.6.2                h59595ed_0    conda-forge
 fmt                       10.2.1               h00ab1b0_0    conda-forge
 font-ttf-dejavu-sans-mono 2.37                 hab24e00_0    conda-forge

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-09-01T00:04:58Z
+- Build timestamp: 2024-09-02T03:15:46Z
 - Docker image: `quay.io/jupyter/julia-notebook:4e47f292617d`
 - Docker image size: 2.47GB
 - Git commit SHA: [4e47f292617d18b21e46767eb96ebff04c5ec5c9](https://github.com/jupyter/docker-stacks/commit/4e47f292617d18b21e46767eb96ebff04c5ec5c9)
@@ -99,7 +99,7 @@ defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 distro                    1.9.0              pyhd8ed1ab_0    conda-forge
 entrypoints               0.4                pyhd8ed1ab_0    conda-forge
 exceptiongroup            1.2.2              pyhd8ed1ab_0    conda-forge
-executing                 2.0.1              pyhd8ed1ab_0    conda-forge
+executing                 2.1.0              pyhd8ed1ab_0    conda-forge
 fmt                       10.2.1               h00ab1b0_0    conda-forge
 fqdn                      1.5.1              pyhd8ed1ab_0    conda-forge
 frozendict                2.4.4           py311h331c9d8_0    conda-forge

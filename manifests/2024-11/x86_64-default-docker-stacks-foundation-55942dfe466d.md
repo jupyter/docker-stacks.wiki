@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2024-11-11T03:08:17Z
+- Build timestamp: 2024-11-19T00:41:25Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:55942dfe466d`
-- Docker image size: 355MB
+- Docker image size: 352MB
 - Git commit SHA: [55942dfe466d65acaa3e63b72eb8a98839af8dfc](https://github.com/jupyter/docker-stacks/commit/55942dfe466d65acaa3e63b72eb8a98839af8dfc)
 - Git commit message:
 
@@ -104,15 +104,15 @@ libstdcxx                 14.2.0               hc0a3c3a_1    conda-forge
 libstdcxx-ng              14.2.0               h4852527_1    conda-forge
 libuuid                   2.38.1               h0b41bf4_0    conda-forge
 libxcrypt                 4.4.36               hd590300_1    conda-forge
-libxml2                   2.13.4               h064dc61_2    conda-forge
+libxml2                   2.13.5               h064dc61_0    conda-forge
 libzlib                   1.3.1                hb9d3cd8_2    conda-forge
 lz4-c                     1.9.4                hcb278e6_0    conda-forge
 lzo                       2.10              hd590300_1001    conda-forge
 mamba                     1.5.10          py312h9460a1c_1    conda-forge
 menuinst                  2.2.0           py312h7900ff3_0    conda-forge
 ncurses                   6.5                  he02047a_1    conda-forge
-openssl                   3.3.2                hb9d3cd8_0    conda-forge
-packaging                 24.1               pyhd8ed1ab_0    conda-forge
+openssl                   3.4.0                hb9d3cd8_0    conda-forge
+packaging                 24.2               pyhff2d567_1    conda-forge
 pip                       24.3.1             pyh8b19718_0    conda-forge
 platformdirs              4.3.6              pyhd8ed1ab_0    conda-forge
 pluggy                    1.5.0              pyhd8ed1ab_0    conda-forge
@@ -123,12 +123,12 @@ pysocks                   1.7.1              pyha2e5f31_6    conda-forge
 python                    3.12.7          hc5c86c4_0_cpython    conda-forge
 python_abi                3.12                    5_cp312    conda-forge
 readline                  8.2                  h8228510_1    conda-forge
-reproc                    14.2.4.post0         hd590300_1    conda-forge
-reproc-cpp                14.2.4.post0         h59595ed_1    conda-forge
+reproc                    14.2.5.post0         hb9d3cd8_0    conda-forge
+reproc-cpp                14.2.5.post0         h5888daf_0    conda-forge
 requests                  2.32.3             pyhd8ed1ab_0    conda-forge
 ruamel.yaml               0.18.6          py312h66e93f0_1    conda-forge
 ruamel.yaml.clib          0.2.8           py312h66e93f0_1    conda-forge
-setuptools                75.3.0             pyhd8ed1ab_0    conda-forge
+setuptools                75.5.0             pyhff2d567_0    conda-forge
 tk                        8.6.13          noxft_h4845f30_101    conda-forge
 tqdm                      4.67.0             pyhd8ed1ab_0    conda-forge
 traitlets                 5.14.3             pyhd8ed1ab_0    conda-forge
@@ -171,13 +171,13 @@ grep/now 3.11-4build1 amd64 [installed,local]
 gzip/now 1.12-1ubuntu3 amd64 [installed,local]
 hostname/now 3.23+nmu2ubuntu2 amd64 [installed,local]
 init-system-helpers/now 1.66ubuntu1 all [installed,local]
-libacl1/now 2.3.2-1build1 amd64 [installed,local]
+libacl1/now 2.3.2-1build1.1 amd64 [installed,local]
 libapparmor1/now 4.0.1really4.0.1-0ubuntu0.24.04.3 amd64 [installed,local]
 libapt-pkg6.0t64/now 2.7.14build2 amd64 [installed,local]
 libassuan0/now 2.5.6-1build1 amd64 [installed,local]
 libattr1/now 1:2.5.2-1build1 amd64 [installed,local]
-libaudit-common/now 1:3.1.2-2.1build1 all [installed,local]
-libaudit1/now 1:3.1.2-2.1build1 amd64 [installed,local]
+libaudit-common/now 1:3.1.2-2.1build1.1 all [installed,local]
+libaudit1/now 1:3.1.2-2.1build1.1 amd64 [installed,local]
 libblkid1/now 2.39.3-9ubuntu6.1 amd64 [installed,local]
 libbz2-1.0/now 1.0.8-5.1build0.1 amd64 [installed,local]
 libc-bin/now 2.39-0ubuntu8.3 amd64 [installed,local]

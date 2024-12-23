@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2024-12-16T03:19:12Z
+- Build timestamp: 2024-12-23T03:09:04Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:87b37b4fd818`
 - Docker image size: 363MB
 - Git commit SHA: [87b37b4fd818b219ecd4d42f2c14c8d454569d1b](https://github.com/jupyter/docker-stacks/commit/87b37b4fd818b219ecd4d42f2c14c8d454569d1b)
@@ -37,16 +37,16 @@ List of packages in environment: "/opt/conda"
   bzip2                    1.0.8         h4bc722e_7          conda-forge
   c-ares                   1.34.4        hb9d3cd8_0          conda-forge
   ca-certificates          2024.12.14    hbcca054_0          conda-forge
-  certifi                  2024.8.30     pyhd8ed1ab_0        conda-forge
+  certifi                  2024.12.14    pyhd8ed1ab_0        conda-forge
   cffi                     1.17.1        py312h06ac9bb_0     conda-forge
   charset-normalizer       3.4.0         pyhd8ed1ab_1        conda-forge
   colorama                 0.4.6         pyhd8ed1ab_1        conda-forge
-  conda                    24.11.0       py312h7900ff3_0     conda-forge
+  conda                    24.11.2       py312h7900ff3_0     conda-forge
   conda-libmamba-solver    24.11.1       pyhd8ed1ab_0        conda-forge
   conda-package-handling   2.4.0         pyha770c72_1        conda-forge
   conda-package-streaming  0.11.0        pyhd8ed1ab_0        conda-forge
   cpp-expected             1.1.0         hf52228f_0          conda-forge
-  distro                   1.9.0         pyhd8ed1ab_0        conda-forge
+  distro                   1.9.0         pyhd8ed1ab_1        conda-forge
   fmt                      11.0.2        h434a139_0          conda-forge
   frozendict               2.4.6         py312h66e93f0_0     conda-forge
   h2                       4.1.0         pyhd8ed1ab_1        conda-forge
@@ -91,7 +91,7 @@ List of packages in environment: "/opt/conda"
   nlohmann_json            3.11.3        he02047a_1          conda-forge
   openssl                  3.4.0         hb9d3cd8_0          conda-forge
   packaging                24.2          pyhd8ed1ab_2        conda-forge
-  pip                      24.3.1        pyh8b19718_0        conda-forge
+  pip                      24.3.1        pyh8b19718_2        conda-forge
   platformdirs             4.3.6         pyhd8ed1ab_1        conda-forge
   pluggy                   1.5.0         pyhd8ed1ab_1        conda-forge
   pybind11-abi             4             hd8ed1ab_3          conda-forge
@@ -114,7 +114,7 @@ List of packages in environment: "/opt/conda"
   traitlets                5.14.3        pyhd8ed1ab_1        conda-forge
   truststore               0.10.0        pyhd8ed1ab_0        conda-forge
   tzdata                   2024b         hc8b5060_0          conda-forge
-  urllib3                  2.2.3         pyhd8ed1ab_1        conda-forge
+  urllib3                  2.3.0         pyhd8ed1ab_0        conda-forge
   wheel                    0.45.1        pyhd8ed1ab_1        conda-forge
   yaml-cpp                 0.8.0         h59595ed_0          conda-forge
   zstandard                0.23.0        py312hef9b889_1     conda-forge

@@ -13,6 +13,10 @@ All the builds are grouped by month.
 Note: we only store the last 4500 manifest files because of GitHub limits.
 That's why old manifest files might not be available. If you want to clone this repo and access the Git history, use the following command: `git clone git@github.com:jupyter/docker-stacks.wiki.git`
 
+<!-- YEAR_MONTHLY_TABLES -->
+
+## 2024
+
 | Month                  |
 | ---------------------- |
 | [`2024-12`](./2024-12) |
@@ -27,6 +31,11 @@ That's why old manifest files might not be available. If you want to clone this 
 | [`2024-03`](./2024-03) |
 | [`2024-02`](./2024-02) |
 | [`2024-01`](./2024-01) |
+
+## 2023
+
+| Month                  |
+| ---------------------- |
 | [`2023-12`](./2023-12) |
 | [`2023-11`](./2023-11) |
 | [`2023-10`](./2023-10) |
@@ -39,6 +48,11 @@ That's why old manifest files might not be available. If you want to clone this 
 | [`2023-03`](./2023-03) |
 | [`2023-02`](./2023-02) |
 | [`2023-01`](./2023-01) |
+
+## 2022
+
+| Month                  |
+| ---------------------- |
 | [`2022-12`](./2022-12) |
 | [`2022-11`](./2022-11) |
 | [`2022-10`](./2022-10) |
@@ -51,6 +65,11 @@ That's why old manifest files might not be available. If you want to clone this 
 | [`2022-03`](./2022-03) |
 | [`2022-02`](./2022-02) |
 | [`2022-01`](./2022-01) |
+
+## 2021
+
+| Month                  |
+| ---------------------- |
 | [`2021-12`](./2021-12) |
 | [`2021-11`](./2021-11) |
 | [`2021-10`](./2021-10) |
@@ -63,6 +82,11 @@ That's why old manifest files might not be available. If you want to clone this 
 | [`2021-03`](./2021-03) |
 | [`2021-02`](./2021-02) |
 | [`2021-01`](./2021-01) |
+
+## 2020
+
+| Month                  |
+| ---------------------- |
 | [`2020-12`](./2020-12) |
 | [`2020-11`](./2020-11) |
 | [`2020-10`](./2020-10) |
@@ -75,6 +99,11 @@ That's why old manifest files might not be available. If you want to clone this 
 | [`2020-03`](./2020-03) |
 | [`2020-02`](./2020-02) |
 | [`2020-01`](./2020-01) |
+
+## 2019
+
+| Month                  |
+| ---------------------- |
 | [`2019-12`](./2019-12) |
 | [`2019-11`](./2019-11) |
 | [`2019-09`](./2019-09) |

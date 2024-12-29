@@ -15,7 +15,7 @@ That's why old manifest files might not be available. If you want to clone this 
 
 In the tables below, each line represents:
 
-- `Builds`: # of times build was triggered
+- `Builds`: # of times build workflow finished
 - `Images`: # of single platform images pushed
 
 <!-- Everything below is auto-generated and all manual changes will be erased -->

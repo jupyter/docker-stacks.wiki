@@ -15,6 +15,7 @@ That's why old manifest files might not be available. If you want to clone this 
 
 In the tables below, each line represents:
 
+- `YYYY-MM`: link to a page with a list of images built
 - `Builds`: # of times build workflow finished
 - `Images`: # of single platform images pushed
 - `Commits`: # of commits made

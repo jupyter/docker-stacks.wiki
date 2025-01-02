@@ -20,7 +20,7 @@ In the tables below, each line represents:
 - `Images`: # of single platform images pushed
 - `Commits`: # of commits made and a GitHub link
 
-<!-- Everything below is auto-generated and all manual changes will be erased -->
+<!-- Everything below is auto-generated, and all manual changes will be erased -->
 <!-- YEAR_MONTHLY_TABLES -->
 
 ## 2024

@@ -23,6 +23,13 @@ In the tables below, each line represents:
 <!-- Everything below is auto-generated, and all manual changes will be erased -->
 <!-- YEAR_MONTHLY_TABLES -->
 
+## 2025
+
+| Month                  | Builds | Images | Commits                                                                                         |
+| ---------------------- | ------ | ------ | ----------------------------------------------------------------------------------------------- |
+| [`2025-01`](./2025-01) | 1      | 25     | [1](https://github.com/jupyter/docker-stacks/commits/main/?since=2025-01-01&until=2025-01-31)   |
+| **Total**              | 1      | 25     | [1](https://github.com/jupyter/docker-stacks/commits/main/?since=2025-01-01&until=2025-12-31)   |
+
 ## 2024
 
 | Month                  | Builds | Images | Commits                                                                                         |

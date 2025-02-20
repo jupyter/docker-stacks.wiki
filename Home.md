@@ -30,9 +30,9 @@ In the tables below, each line represents:
 
 | Month                  | Builds | Images | Commits                                                                                         |
 | ---------------------- | ------ | ------ | ----------------------------------------------------------------------------------------------- |
-| [`2025-02`](./2025-02) | 15     | 375    | [33](https://github.com/jupyter/docker-stacks/commits/main/?since=2025-02-01&until=2025-02-28)  |
+| [`2025-02`](./2025-02) | 16     | 400    | [34](https://github.com/jupyter/docker-stacks/commits/main/?since=2025-02-01&until=2025-02-28)  |
 | [`2025-01`](./2025-01) | 6      | 150    | [10](https://github.com/jupyter/docker-stacks/commits/main/?since=2025-01-01&until=2025-01-31)  |
-| **Total**              | 21     | 525    | [43](https://github.com/jupyter/docker-stacks/commits/main/?since=2025-01-01&until=2025-12-31)  |
+| **Total**              | 22     | 550    | [44](https://github.com/jupyter/docker-stacks/commits/main/?since=2025-01-01&until=2025-12-31)  |
 
 ## 2024
 

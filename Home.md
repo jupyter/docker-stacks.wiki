@@ -1,5 +1,7 @@
 # Jupyter Docker Stacks build manifests
 
+<!-- Note: this file is copied to wiki from the main repo, edits on wiki page will be overridden -->
+
 Welcome!
 Please see [the documentation](https://jupyter-docker-stacks.readthedocs.io/en/latest/) for help with
 using, contributing to, and maintaining the Jupyter Docker stacks images.
@@ -8,10 +10,11 @@ using, contributing to, and maintaining the Jupyter Docker stacks images.
 
 This is an auto-generated index of information from the build system.
 In this index, you can find image tags, links to commits, and build manifests that describe the image.
-All the builds are grouped by month.
+All the builds are grouped by year and then month.
 
 Note: we only store the last 4500 manifest files because of GitHub limits.
-That's why old manifest files might not be available. If you want to clone this repo and access the Git history, use the following command: `git clone git@github.com:jupyter/docker-stacks.wiki.git`
+That's why old manifest files might not be available.
+If you want to clone this repo and access the Git history, use the following command: `git clone git@github.com:jupyter/docker-stacks.wiki.git`
 
 In the tables below, each line represents:
 
@@ -20,16 +23,16 @@ In the tables below, each line represents:
 - `Images`: # of single platform images pushed
 - `Commits`: # of commits made and a GitHub link
 
-<!-- Everything below is auto-generated, and all manual changes will be erased -->
+<!-- Everything below is auto-generated, all manual changes will be erased -->
 <!-- YEAR_MONTHLY_TABLES -->
 
 ## 2025
 
 | Month                  | Builds | Images | Commits                                                                                         |
 | ---------------------- | ------ | ------ | ----------------------------------------------------------------------------------------------- |
-| [`2025-02`](./2025-02) | 14     | 350    | [32](https://github.com/jupyter/docker-stacks/commits/main/?since=2025-02-01&until=2025-02-28)  |
+| [`2025-02`](./2025-02) | 15     | 375    | [33](https://github.com/jupyter/docker-stacks/commits/main/?since=2025-02-01&until=2025-02-28)  |
 | [`2025-01`](./2025-01) | 6      | 150    | [10](https://github.com/jupyter/docker-stacks/commits/main/?since=2025-01-01&until=2025-01-31)  |
-| **Total**              | 20     | 500    | [42](https://github.com/jupyter/docker-stacks/commits/main/?since=2025-01-01&until=2025-12-31)  |
+| **Total**              | 21     | 525    | [43](https://github.com/jupyter/docker-stacks/commits/main/?since=2025-01-01&until=2025-12-31)  |
 
 ## 2024
 

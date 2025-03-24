@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-03-23T14:23:32Z
+- Build timestamp: 2025-03-24T03:38:25Z
 - Docker image: `quay.io/jupyter/tensorflow-notebook:33d3b308c4f7`
 - Docker image size: 5.08GB
 - Git commit SHA: [33d3b308c4f7ba6db872f7f998b4f6bcc6f9a600](https://github.com/jupyter/docker-stacks/commit/33d3b308c4f7ba6db872f7f998b4f6bcc6f9a600)
@@ -30,7 +30,7 @@ Python 3.12.9
     conda-build version : not installed
          python version : 3.12.9.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=neoverse_n1
+       virtual packages : __archspec=1=neoverse_n2
                           __conda=25.1.1=0
                           __glibc=2.39=0
                           __linux=6.8.0=0
@@ -383,7 +383,7 @@ List of packages in environment: "/opt/conda"
   python-dateutil                   2.9.0.post0     pyhff2d567_1             conda-forge
   python-fastjsonschema             2.21.1          pyhd8ed1ab_0             conda-forge
   python-json-logger                2.0.7           pyhd8ed1ab_0             conda-forge
-  python-tzdata                     2025.1          pyhd8ed1ab_0             conda-forge
+  python-tzdata                     2025.2          pyhd8ed1ab_0             conda-forge
   python_abi                        3.12            5_cp312                  conda-forge
   pytz                              2024.1          pyhd8ed1ab_0             conda-forge
   pywavelets                        1.8.0           py312h681ec18_0          conda-forge

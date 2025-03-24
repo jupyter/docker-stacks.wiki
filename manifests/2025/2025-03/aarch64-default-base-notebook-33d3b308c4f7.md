@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-03-23T14:04:44Z
+- Build timestamp: 2025-03-24T03:21:09Z
 - Docker image: `quay.io/jupyter/base-notebook:33d3b308c4f7`
 - Docker image size: 973MB
 - Git commit SHA: [33d3b308c4f7ba6db872f7f998b4f6bcc6f9a600](https://github.com/jupyter/docker-stacks/commit/33d3b308c4f7ba6db872f7f998b4f6bcc6f9a600)
@@ -30,7 +30,7 @@ Python 3.12.9
     conda-build version : not installed
          python version : 3.12.9.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=neoverse_n1
+       virtual packages : __archspec=1=neoverse_n2
                           __conda=25.1.1=0
                           __glibc=2.39=0
                           __linux=6.8.0=0

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-08-15T14:26:19Z
+- Build timestamp: 2025-08-18T03:32:40Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:45abbce05f12`
 - Docker image size: 369MB
 - Git commit SHA: [45abbce05f12916d93c913a62c6c65da75203683](https://github.com/jupyter/docker-stacks/commit/45abbce05f12916d93c913a62c6c65da75203683)

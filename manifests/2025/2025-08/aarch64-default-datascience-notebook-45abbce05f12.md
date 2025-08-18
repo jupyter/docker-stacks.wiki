@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2025-08-15T14:55:50Z
+- Build timestamp: 2025-08-18T04:00:30Z
 - Docker image: `quay.io/jupyter/datascience-notebook:45abbce05f12`
-- Docker image size: 6.89GB
+- Docker image size: 6.9GB
 - Git commit SHA: [45abbce05f12916d93c913a62c6c65da75203683](https://github.com/jupyter/docker-stacks/commit/45abbce05f12916d93c913a62c6c65da75203683)
 - Git commit message:
 
@@ -308,7 +308,7 @@ List of packages in environment: "/opt/conda"
   libmambapy                        2.3.1           py313h5aa6904_1          conda-forge
   libmpdec                          4.0.0           h86ecc28_0               conda-forge
   libnghttp2                        1.64.0          hc8609a4_0               conda-forge
-  libopenblas                       0.3.30          pthreads_h9d3fd7e_1      conda-forge
+  libopenblas                       0.3.30          pthreads_h9d3fd7e_2      conda-forge
   libopentelemetry-cpp              1.21.0          h3f2e541_1               conda-forge
   libopentelemetry-cpp-headers      1.21.0          h8af1aa0_1               conda-forge
   libparquet                        21.0.0          h27879a0_1_cpu           conda-forge
@@ -368,7 +368,7 @@ List of packages in environment: "/opt/conda"
   numexpr                           2.10.2          py313hb4ee040_0          conda-forge
   numpy                             2.2.6           py313hcf1be6b_0          conda-forge
   oauthlib                          3.3.1           pyhd8ed1ab_0             conda-forge
-  openblas                          0.3.30          pthreads_h3a8cbd8_1      conda-forge
+  openblas                          0.3.30          pthreads_h3a8cbd8_2      conda-forge
   openjpeg                          2.5.3           h5da879a_1               conda-forge
   openpyxl                          3.1.5           py313h271034a_1          conda-forge
   openssl                           3.5.2           h8e36d6e_0               conda-forge
@@ -415,7 +415,7 @@ List of packages in environment: "/opt/conda"
   pytables                          3.10.2          py313h27c71d7_7          conda-forge
   python                            3.13.5          h2382df9_102_cp313       conda-forge
   python-dateutil                   2.9.0.post0     pyhe01879c_2             conda-forge
-  python-fastjsonschema             2.21.1          pyhd8ed1ab_0             conda-forge
+  python-fastjsonschema             2.21.2          pyhe01879c_0             conda-forge
   python-json-logger                2.0.7           pyhd8ed1ab_0             conda-forge
   python-tzdata                     2025.2          pyhd8ed1ab_0             conda-forge
   python_abi                        3.13            8_cp313                  conda-forge
@@ -1497,6 +1497,6 @@ nothing
 Status `/opt/julia/environments/v1.11/Project.toml`
   [f67ccb44] HDF5 v0.17.2
   [7073ff75] IJulia v1.29.2
-  [c3e4b0f8] Pluto v0.20.15
+  [c3e4b0f8] Pluto v0.20.16
 nothing
 ```

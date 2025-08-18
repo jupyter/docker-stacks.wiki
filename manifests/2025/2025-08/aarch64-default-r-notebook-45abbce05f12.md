@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2025-08-15T14:40:34Z
+- Build timestamp: 2025-08-18T03:45:22Z
 - Docker image: `quay.io/jupyter/r-notebook:45abbce05f12`
-- Docker image size: 3.61GB
+- Docker image size: 3.62GB
 - Git commit SHA: [45abbce05f12916d93c913a62c6c65da75203683](https://github.com/jupyter/docker-stacks/commit/45abbce05f12916d93c913a62c6c65da75203683)
 - Git commit message:
 
@@ -217,7 +217,7 @@ List of packages in environment: "/opt/conda"
   libmambapy                     2.3.1           py313h5aa6904_1       conda-forge
   libmpdec                       4.0.0           h86ecc28_0            conda-forge
   libnghttp2                     1.64.0          hc8609a4_0            conda-forge
-  libopenblas                    0.3.30          pthreads_h9d3fd7e_1   conda-forge
+  libopenblas                    0.3.30          pthreads_h9d3fd7e_2   conda-forge
   libpng                         1.6.50          h1abf092_1            conda-forge
   libsanitizer                   15.1.0          hfec4e15_4            conda-forge
   libsodium                      1.0.20          h68df207_0            conda-forge
@@ -284,7 +284,7 @@ List of packages in environment: "/opt/conda"
   pysocks                        1.7.1           pyha55dd90_7          conda-forge
   python                         3.13.5          h2382df9_102_cp313    conda-forge
   python-dateutil                2.9.0.post0     pyhe01879c_2          conda-forge
-  python-fastjsonschema          2.21.1          pyhd8ed1ab_0          conda-forge
+  python-fastjsonschema          2.21.2          pyhe01879c_0          conda-forge
   python-json-logger             2.0.7           pyhd8ed1ab_0          conda-forge
   python_abi                     3.13            8_cp313               conda-forge
   pytz                           2025.2          pyhd8ed1ab_0          conda-forge
@@ -342,7 +342,7 @@ List of packages in environment: "/opt/conda"
   r-fontawesome                  0.5.3           r44hc72bb7e_0         conda-forge
   r-forcats                      1.0.0           r44hc72bb7e_2         conda-forge
   r-foreach                      1.5.2           r44hc72bb7e_3         conda-forge
-  r-forecast                     8.24.0          r44headdeea_0         conda-forge
+  r-forecast                     8.24.0          r44h459e73b_1         conda-forge
   r-fracdiff                     1.5_3           r44h7ec8b4a_1         conda-forge
   r-fs                           1.6.6           r44h21d2c02_0         conda-forge
   r-furrr                        0.3.1           r44hc72bb7e_3         conda-forge

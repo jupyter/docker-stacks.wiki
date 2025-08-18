@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-08-15T14:44:02Z
+- Build timestamp: 2025-08-18T03:50:21Z
 - Docker image: `quay.io/jupyter/pytorch-notebook:45abbce05f12`
 - Docker image size: 4.3GB
 - Git commit SHA: [45abbce05f12916d93c913a62c6c65da75203683](https://github.com/jupyter/docker-stacks/commit/45abbce05f12916d93c913a62c6c65da75203683)
@@ -279,7 +279,7 @@ List of packages in environment: "/opt/conda"
   libmambapy                        2.3.1           py313h78de39b_1          conda-forge
   libmpdec                          4.0.0           hb9d3cd8_0               conda-forge
   libnghttp2                        1.64.0          h161d5f1_0               conda-forge
-  libopenblas                       0.3.30          pthreads_h94d23a6_1      conda-forge
+  libopenblas                       0.3.30          pthreads_h94d23a6_2      conda-forge
   libopentelemetry-cpp              1.21.0          hb9b0907_1               conda-forge
   libopentelemetry-cpp-headers      1.21.0          ha770c72_1               conda-forge
   libparquet                        21.0.0          h790f06f_1_cpu           conda-forge
@@ -335,7 +335,7 @@ List of packages in environment: "/opt/conda"
   numexpr                           2.10.2          py313h5f97788_100        conda-forge
   numpy                             2.2.6           py313h17eae1a_0          conda-forge
   oauthlib                          3.3.1           pyhd8ed1ab_0             conda-forge
-  openblas                          0.3.30          pthreads_h6ec200e_1      conda-forge
+  openblas                          0.3.30          pthreads_h6ec200e_2      conda-forge
   openjpeg                          2.5.3           h55fea9a_1               conda-forge
   openpyxl                          3.1.5           py313h9c9eb82_1          conda-forge
   openssl                           3.5.2           h26f9b46_0               conda-forge
@@ -377,7 +377,7 @@ List of packages in environment: "/opt/conda"
   pytables                          3.10.2          py313h0546747_7          conda-forge
   python                            3.13.5          hec9711d_102_cp313       conda-forge
   python-dateutil                   2.9.0.post0     pyhe01879c_2             conda-forge
-  python-fastjsonschema             2.21.1          pyhd8ed1ab_0             conda-forge
+  python-fastjsonschema             2.21.2          pyhe01879c_0             conda-forge
   python-json-logger                2.0.7           pyhd8ed1ab_0             conda-forge
   python-tzdata                     2025.2          pyhd8ed1ab_0             conda-forge
   python_abi                        3.13            8_cp313                  conda-forge

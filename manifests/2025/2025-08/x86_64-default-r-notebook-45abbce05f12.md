@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2025-08-15T14:37:47Z
+- Build timestamp: 2025-08-18T03:44:03Z
 - Docker image: `quay.io/jupyter/r-notebook:45abbce05f12`
-- Docker image size: 3.52GB
+- Docker image size: 3.53GB
 - Git commit SHA: [45abbce05f12916d93c913a62c6c65da75203683](https://github.com/jupyter/docker-stacks/commit/45abbce05f12916d93c913a62c6c65da75203683)
 - Git commit message:
 
@@ -218,7 +218,7 @@ List of packages in environment: "/opt/conda"
   libmambapy                     2.3.1           py313h78de39b_1       conda-forge
   libmpdec                       4.0.0           hb9d3cd8_0            conda-forge
   libnghttp2                     1.64.0          h161d5f1_0            conda-forge
-  libopenblas                    0.3.30          pthreads_h94d23a6_1   conda-forge
+  libopenblas                    0.3.30          pthreads_h94d23a6_2   conda-forge
   libpng                         1.6.50          h421ea60_1            conda-forge
   libsanitizer                   15.1.0          h97b714f_4            conda-forge
   libsodium                      1.0.20          h4ab18f5_0            conda-forge
@@ -285,7 +285,7 @@ List of packages in environment: "/opt/conda"
   pysocks                        1.7.1           pyha55dd90_7          conda-forge
   python                         3.13.5          hec9711d_102_cp313    conda-forge
   python-dateutil                2.9.0.post0     pyhe01879c_2          conda-forge
-  python-fastjsonschema          2.21.1          pyhd8ed1ab_0          conda-forge
+  python-fastjsonschema          2.21.2          pyhe01879c_0          conda-forge
   python-json-logger             2.0.7           pyhd8ed1ab_0          conda-forge
   python_abi                     3.13            8_cp313               conda-forge
   pytz                           2025.2          pyhd8ed1ab_0          conda-forge

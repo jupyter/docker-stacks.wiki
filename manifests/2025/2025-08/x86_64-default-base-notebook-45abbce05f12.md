@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2025-08-15T14:28:42Z
+- Build timestamp: 2025-08-18T03:34:52Z
 - Docker image: `quay.io/jupyter/base-notebook:45abbce05f12`
-- Docker image size: 939MB
+- Docker image size: 944MB
 - Git commit SHA: [45abbce05f12916d93c913a62c6c65da75203683](https://github.com/jupyter/docker-stacks/commit/45abbce05f12916d93c913a62c6c65da75203683)
 - Git commit message:
 
@@ -235,7 +235,7 @@ List of packages in environment: "/opt/conda"
   pysocks                        1.7.1           pyha55dd90_7        conda-forge
   python                         3.13.5          hec9711d_102_cp313  conda-forge
   python-dateutil                2.9.0.post0     pyhe01879c_2        conda-forge
-  python-fastjsonschema          2.21.1          pyhd8ed1ab_0        conda-forge
+  python-fastjsonschema          2.21.2          pyhe01879c_0        conda-forge
   python-json-logger             2.0.7           pyhd8ed1ab_0        conda-forge
   python_abi                     3.13            8_cp313             conda-forge
   pytz                           2025.2          pyhd8ed1ab_0        conda-forge

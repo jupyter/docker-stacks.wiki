@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-08-15T14:47:30Z
+- Build timestamp: 2025-08-18T03:52:57Z
 - Docker image: `quay.io/jupyter/julia-notebook:45abbce05f12`
 - Docker image size: 3.26GB
 - Git commit SHA: [45abbce05f12916d93c913a62c6c65da75203683](https://github.com/jupyter/docker-stacks/commit/45abbce05f12916d93c913a62c6c65da75203683)
@@ -243,7 +243,7 @@ List of packages in environment: "/opt/conda"
   pysocks                        1.7.1           pyha55dd90_7        conda-forge
   python                         3.13.5          h2382df9_102_cp313  conda-forge
   python-dateutil                2.9.0.post0     pyhe01879c_2        conda-forge
-  python-fastjsonschema          2.21.1          pyhd8ed1ab_0        conda-forge
+  python-fastjsonschema          2.21.2          pyhe01879c_0        conda-forge
   python-json-logger             2.0.7           pyhd8ed1ab_0        conda-forge
   python_abi                     3.13            8_cp313             conda-forge
   pytz                           2025.2          pyhd8ed1ab_0        conda-forge
@@ -550,6 +550,6 @@ nothing
 Status `/opt/julia/environments/v1.11/Project.toml`
   [f67ccb44] HDF5 v0.17.2
   [7073ff75] IJulia v1.29.2
-  [c3e4b0f8] Pluto v0.20.15
+  [c3e4b0f8] Pluto v0.20.16
 nothing
 ```

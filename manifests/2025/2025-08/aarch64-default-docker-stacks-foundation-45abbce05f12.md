@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-08-18T03:32:59Z
+- Build timestamp: 2025-08-25T03:25:21Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:45abbce05f12`
 - Docker image size: 453MB
 - Git commit SHA: [45abbce05f12916d93c913a62c6c65da75203683](https://github.com/jupyter/docker-stacks/commit/45abbce05f12916d93c913a62c6c65da75203683)
@@ -47,7 +47,7 @@ Python 3.13.5
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-aarch64
-             user-agent : conda/25.7.0 requests/2.32.4 CPython/3.13.5 Linux/6.11.0-1015-azure ubuntu/24.04.3 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.1
+             user-agent : conda/25.7.0 requests/2.32.5 CPython/3.13.5 Linux/6.11.0-1015-azure ubuntu/24.04.3 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.1
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -102,7 +102,7 @@ List of packages in environment: "/opt/conda"
   cpp-expected             1.1.0         h17cf362_1          conda-forge
   distro                   1.9.0         pyhd8ed1ab_1        conda-forge
   fmt                      11.2.0        h97e1849_0          conda-forge
-  frozendict               2.4.6         py313h31d5739_0     conda-forge
+  frozendict               2.4.6         py313h6194ac5_1     conda-forge
   h2                       4.2.0         pyhd8ed1ab_0        conda-forge
   hpack                    4.1.0         pyhd8ed1ab_0        conda-forge
   hyperframe               6.1.0         pyhd8ed1ab_0        conda-forge
@@ -157,8 +157,8 @@ List of packages in environment: "/opt/conda"
   readline                 8.2           h8382b9d_2          conda-forge
   reproc                   14.2.5.post0  h86ecc28_0          conda-forge
   reproc-cpp               14.2.5.post0  h5ad3122_0          conda-forge
-  requests                 2.32.4        pyhd8ed1ab_0        conda-forge
-  ruamel.yaml              0.18.14       py313h31d5739_0     conda-forge
+  requests                 2.32.5        pyhd8ed1ab_0        conda-forge
+  ruamel.yaml              0.18.15       py313h6194ac5_0     conda-forge
   ruamel.yaml.clib         0.2.8         py313h31d5739_1     conda-forge
   setuptools               80.9.0        pyhff2d567_0        conda-forge
   simdjson                 3.13.0        h17cf362_0          conda-forge
@@ -169,7 +169,7 @@ List of packages in environment: "/opt/conda"
   tzdata                   2025b         h78e105d_0          conda-forge
   urllib3                  2.5.0         pyhd8ed1ab_0        conda-forge
   yaml-cpp                 0.8.0         h5ad3122_0          conda-forge
-  zstandard                0.23.0        py313h31d5739_2     conda-forge
+  zstandard                0.23.0        py313h6194ac5_3     conda-forge
   zstd                     1.5.7         hbcf94c1_2          conda-forge
 ```
 

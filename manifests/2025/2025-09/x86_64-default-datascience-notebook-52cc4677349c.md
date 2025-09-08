@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-09-07T11:03:59Z
+- Build timestamp: 2025-09-08T03:46:17Z
 - Docker image: `quay.io/jupyter/datascience-notebook:52cc4677349c`
 - Docker image size: 6.79GB
 - Git commit SHA: [52cc4677349c4a94e7481811d3953c2cc3e9e2fe](https://github.com/jupyter/docker-stacks/commit/52cc4677349c4a94e7481811d3953c2cc3e9e2fe)
@@ -376,7 +376,7 @@ List of packages in environment: "/opt/conda"
   packaging                         25.0            pyh29332c3_1             conda-forge
   pamela                            1.2.0           pyhd8ed1ab_1             conda-forge
   pandas                            2.3.2           py313h08cd8bf_0          conda-forge
-  pandoc                            3.7.0.2         ha770c72_0               conda-forge
+  pandoc                            3.8             ha770c72_0               conda-forge
   pandocfilters                     1.5.0           pyhd8ed1ab_0             conda-forge
   pango                             1.56.4          hadf4263_0               conda-forge
   parso                             0.8.5           pyhcf101f3_0             conda-forge

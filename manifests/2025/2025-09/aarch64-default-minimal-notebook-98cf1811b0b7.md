@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-09-19T11:20:33Z
+- Build timestamp: 2025-09-22T03:28:14Z
 - Docker image: `quay.io/jupyter/minimal-notebook:98cf1811b0b7`
 - Docker image size: 1.62GB
 - Git commit SHA: [98cf1811b0b75b70f84d4f5699e7861210dc8d9a](https://github.com/jupyter/docker-stacks/commit/98cf1811b0b75b70f84d4f5699e7861210dc8d9a)
@@ -115,7 +115,7 @@ List of packages in environment: "/opt/conda"
   conda-package-streaming        0.12.0          pyhd8ed1ab_0        conda-forge
   cpp-expected                   1.1.0           h17cf362_1          conda-forge
   cpython                        3.13.7          py313hd8ed1ab_100   conda-forge
-  cryptography                   46.0.1          py313hbc6eba2_1     conda-forge
+  cryptography                   46.0.1          py313hbc6eba2_2     conda-forge
   debugpy                        1.8.17          py313h59403f9_0     conda-forge
   decorator                      5.2.1           pyhd8ed1ab_0        conda-forge
   defusedxml                     0.7.1           pyhd8ed1ab_0        conda-forge

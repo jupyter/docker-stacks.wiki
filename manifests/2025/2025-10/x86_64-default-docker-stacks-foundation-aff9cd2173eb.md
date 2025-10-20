@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-10-13T18:12:36Z
+- Build timestamp: 2025-10-20T03:28:01Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:aff9cd2173eb`
 - Docker image size: 428MB
 - Git commit SHA: [aff9cd2173ebd365cd61172e741b005c71fd117e](https://github.com/jupyter/docker-stacks/commit/aff9cd2173ebd365cd61172e741b005c71fd117e)
@@ -16,7 +16,7 @@ Co-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.c
 
 ## Python Packages
 
-Python 3.13.8
+Python 3.13.9
 
 `conda info`:
 
@@ -26,12 +26,12 @@ Python 3.13.8
  populated config files : /opt/conda/.condarc
           conda version : 25.9.1
     conda-build version : not installed
-         python version : 3.13.8.final.0
+         python version : 3.13.9.final.0
                  solver : libmamba (default)
        virtual packages : __archspec=1=zen2
                           __conda=25.9.1=0
                           __glibc=2.39=0
-                          __linux=6.11.0=0
+                          __linux=6.14.0=0
                           __unix=0=0
        base environment : /opt/conda  (writable)
       conda av data dir : /opt/conda/etc/conda
@@ -43,7 +43,7 @@ Python 3.13.8
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/25.9.1 requests/2.32.5 CPython/3.13.8 Linux/6.11.0-1018-azure ubuntu/24.04.3 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.2
+             user-agent : conda/25.9.1 requests/2.32.5 CPython/3.13.9 Linux/6.14.0-1012-azure ubuntu/24.04.3 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.3
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -52,10 +52,10 @@ Python 3.13.8
 `mamba info`:
 
 ```text
-       libmamba version : 2.3.2
-          mamba version : 2.3.2
+       libmamba version : 2.3.3
+          mamba version : 2.3.3
            curl version : libcurl/8.14.1 OpenSSL/3.5.4 zlib/1.3.1 zstd/1.5.7 libssh2/1.11.1 nghttp2/1.67.0
-     libarchive version : libarchive 3.8.1 zlib/1.3.1 liblzma/5.8.1 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7 liblzo2/2.10 openssl/3.5.2 libb2/bundled
+     libarchive version : libarchive 3.8.2 zlib/1.3.1 liblzma/5.8.1 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7 liblzo2/2.10 openssl/3.5.4 libb2/bundled
        envs directories : /opt/conda/envs
           package cache : /opt/conda/pkgs
                           /home/jovyan/.mamba/pkgs
@@ -64,7 +64,7 @@ Python 3.13.8
       user config files : /home/jovyan/.mambarc
  populated config files : /opt/conda/.condarc
        virtual packages : __unix=0=0
-                          __linux=6.11.0=0
+                          __linux=6.14.0=0
                           __glibc=2.39=0
                           __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
@@ -90,7 +90,7 @@ List of packages in environment: "/opt/conda"
   ca-certificates          2025.10.5     hbd8a1cb_0          conda-forge
   certifi                  2025.10.5     pyhd8ed1ab_0        conda-forge
   cffi                     2.0.0         py313hf01b4d8_0     conda-forge
-  charset-normalizer       3.4.3         pyhd8ed1ab_0        conda-forge
+  charset-normalizer       3.4.4         pyhd8ed1ab_0        conda-forge
   colorama                 0.4.6         pyhd8ed1ab_1        conda-forge
   conda                    25.9.1        py313h78bf25f_0     conda-forge
   conda-libmamba-solver    25.4.0        pyhd8ed1ab_0        conda-forge
@@ -98,7 +98,7 @@ List of packages in environment: "/opt/conda"
   conda-package-streaming  0.12.0        pyhd8ed1ab_0        conda-forge
   cpp-expected             1.3.1         h171cf75_0          conda-forge
   distro                   1.9.0         pyhd8ed1ab_1        conda-forge
-  fmt                      11.2.0        h07f6e7f_0          conda-forge
+  fmt                      12.0.0        h2b0788b_0          conda-forge
   frozendict               2.4.6         py313h07c4f96_1     conda-forge
   h2                       4.3.0         pyhcf101f3_0        conda-forge
   hpack                    4.1.0         pyhd8ed1ab_0        conda-forge
@@ -107,11 +107,11 @@ List of packages in environment: "/opt/conda"
   idna                     3.11          pyhd8ed1ab_0        conda-forge
   jsonpatch                1.33          pyhd8ed1ab_1        conda-forge
   jsonpointer              3.0.0         py313h78bf25f_2     conda-forge
-  jupyter_core             5.8.1         pyh31011fe_0        conda-forge
+  jupyter_core             5.9.1         pyhc90fa1f_0        conda-forge
   keyutils                 1.6.3         hb9d3cd8_0          conda-forge
   krb5                     1.21.3        h659f571_0          conda-forge
   ld_impl_linux-64         2.44          ha97dd6f_2          conda-forge
-  libarchive               3.8.1         gpl_h7be2006_101    conda-forge
+  libarchive               3.8.2         gpl_h7be2006_100    conda-forge
   libcurl                  8.14.1        h332b0f4_0          conda-forge
   libedit                  3.1.20250104  pl5321h7949ede_0    conda-forge
   libev                    4.33          hd590300_2          conda-forge
@@ -122,8 +122,8 @@ List of packages in environment: "/opt/conda"
   libgomp                  15.2.0        h767d61c_7          conda-forge
   libiconv                 1.18          h3b78370_2          conda-forge
   liblzma                  5.8.1         hb9d3cd8_2          conda-forge
-  libmamba                 2.3.2         hae34dd5_2          conda-forge
-  libmambapy               2.3.2         py313h2dcffc8_2     conda-forge
+  libmamba                 2.3.3         h09abcb8_1          conda-forge
+  libmambapy               2.3.3         py313hda67085_1     conda-forge
   libmpdec                 4.0.0         hb9d3cd8_0          conda-forge
   libnghttp2               1.67.0        had1ee68_0          conda-forge
   libsolv                  0.7.35        h9463b59_0          conda-forge
@@ -137,8 +137,8 @@ List of packages in environment: "/opt/conda"
   libzlib                  1.3.1         hb9d3cd8_2          conda-forge
   lz4-c                    1.10.0        h5888daf_1          conda-forge
   lzo                      2.10          h280c20c_1002       conda-forge
-  mamba                    2.3.2         h4a52834_2          conda-forge
-  menuinst                 2.4.0         py313h78bf25f_0     conda-forge
+  mamba                    2.3.3         heaf8479_1          conda-forge
+  menuinst                 2.4.0         py313h78bf25f_1     conda-forge
   ncurses                  6.5           h2d0b736_3          conda-forge
   nlohmann_json-abi        3.12.0        h0f90c79_1          conda-forge
   openssl                  3.5.4         h26f9b46_0          conda-forge
@@ -150,14 +150,14 @@ List of packages in environment: "/opt/conda"
   pycosat                  0.6.6         py313h07c4f96_3     conda-forge
   pycparser                2.22          pyh29332c3_1        conda-forge
   pysocks                  1.7.1         pyha55dd90_7        conda-forge
-  python                   3.13.8        h2b335a9_101_cp313  conda-forge
+  python                   3.13.9        h2b335a9_100_cp313  conda-forge
   python_abi               3.13          8_cp313             conda-forge
   readline                 8.2           h8c095d6_2          conda-forge
   reproc                   14.2.5.post0  hb9d3cd8_0          conda-forge
   reproc-cpp               14.2.5.post0  h5888daf_0          conda-forge
   requests                 2.32.5        pyhd8ed1ab_0        conda-forge
   ruamel.yaml              0.18.15       py313h07c4f96_1     conda-forge
-  ruamel.yaml.clib         0.2.12        py313h07c4f96_1     conda-forge
+  ruamel.yaml.clib         0.2.14        py313h07c4f96_0     conda-forge
   setuptools               80.9.0        pyhff2d567_0        conda-forge
   simdjson                 4.0.7         hb700be7_0          conda-forge
   tk                       8.6.13        noxft_hd72426e_102  conda-forge

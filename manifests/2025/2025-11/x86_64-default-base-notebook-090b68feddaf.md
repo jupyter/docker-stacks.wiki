@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-11-02T12:32:12Z
+- Build timestamp: 2025-11-03T03:31:26Z
 - Docker image: `quay.io/jupyter/base-notebook:090b68feddaf`
 - Docker image size: 932MB
 - Git commit SHA: [090b68feddafba73ec7c96fbcafc53592f467b80](https://github.com/jupyter/docker-stacks/commit/090b68feddafba73ec7c96fbcafc53592f467b80)
@@ -221,7 +221,7 @@ List of packages in environment: "/opt/conda"
   pluggy                         1.6.0         pyhd8ed1ab_0        conda-forge
   prometheus_client              0.23.1        pyhd8ed1ab_0        conda-forge
   prompt-toolkit                 3.0.52        pyha770c72_0        conda-forge
-  psutil                         7.1.2         py313h54dd161_1     conda-forge
+  psutil                         7.1.3         py313h54dd161_0     conda-forge
   ptyprocess                     0.7.0         pyhd8ed1ab_1        conda-forge
   pure_eval                      0.2.3         pyhd8ed1ab_1        conda-forge
   pybind11-abi                   4             hd8ed1ab_3          conda-forge

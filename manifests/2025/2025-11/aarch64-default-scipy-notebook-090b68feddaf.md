@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-11-02T12:39:40Z
+- Build timestamp: 2025-11-03T03:40:48Z
 - Docker image: `quay.io/jupyter/scipy-notebook:090b68feddaf`
 - Docker image size: 3.62GB
 - Git commit SHA: [090b68feddafba73ec7c96fbcafc53592f467b80](https://github.com/jupyter/docker-stacks/commit/090b68feddafba73ec7c96fbcafc53592f467b80)
@@ -266,7 +266,7 @@ List of packages in environment: "/opt/conda"
   libgrpc                           1.73.1        h002f8c2_1               conda-forge
   libhwy                            1.3.0         h81d0cf9_1               conda-forge
   libiconv                          1.18          h90929bb_2               conda-forge
-  libjpeg-turbo                     3.1.0         h86ecc28_0               conda-forge
+  libjpeg-turbo                     3.1.2         he30d5cf_0               conda-forge
   libjxl                            0.11.1        h55d7d70_5               conda-forge
   liblapack                         3.9.0         38_h88aeb00_openblas     conda-forge
   liblapacke                        3.9.0         38_hb558247_openblas     conda-forge
@@ -355,7 +355,7 @@ List of packages in environment: "/opt/conda"
   prometheus_client                 0.23.1        pyhd8ed1ab_0             conda-forge
   prompt-toolkit                    3.0.52        pyha770c72_0             conda-forge
   protobuf                          6.31.1        py313hcc7e830_2          conda-forge
-  psutil                            7.1.2         py313h62ef0ea_1          conda-forge
+  psutil                            7.1.3         py313h62ef0ea_0          conda-forge
   pthread-stubs                     0.4           h86ecc28_1002            conda-forge
   ptyprocess                        0.7.0         pyhd8ed1ab_1             conda-forge
   pure_eval                         0.2.3         pyhd8ed1ab_1             conda-forge

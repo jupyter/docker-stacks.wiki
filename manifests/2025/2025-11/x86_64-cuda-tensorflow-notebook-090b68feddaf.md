@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-11-02T12:52:08Z
+- Build timestamp: 2025-11-03T03:53:04Z
 - Docker image: `quay.io/jupyter/tensorflow-notebook:090b68feddaf`
 - Docker image size: 9.78GB
 - Git commit SHA: [090b68feddafba73ec7c96fbcafc53592f467b80](https://github.com/jupyter/docker-stacks/commit/090b68feddafba73ec7c96fbcafc53592f467b80)
@@ -281,7 +281,7 @@ List of packages in environment: "/opt/conda"
   libgrpc                           1.73.1        h3288cfb_1               conda-forge
   libhwy                            1.3.0         h4c17acf_1               conda-forge
   libiconv                          1.18          h3b78370_2               conda-forge
-  libjpeg-turbo                     3.1.0         hb9d3cd8_0               conda-forge
+  libjpeg-turbo                     3.1.2         hb03c661_0               conda-forge
   libjxl                            0.11.1        hf08fa70_5               conda-forge
   liblapack                         3.9.0         38_h47877c9_openblas     conda-forge
   liblapacke                        3.9.0         38_h6ae95b6_openblas     conda-forge
@@ -391,7 +391,7 @@ List of packages in environment: "/opt/conda"
   prompt-toolkit                    3.0.52        pyha770c72_0             conda-forge
   propcache                         0.3.1         py313h8060acc_0          conda-forge
   protobuf                          6.31.1        py313h8c92afc_2          conda-forge
-  psutil                            7.1.2         py313h54dd161_1          conda-forge
+  psutil                            7.1.3         py313h54dd161_0          conda-forge
   pthread-stubs                     0.4           hb9d3cd8_1002            conda-forge
   ptyprocess                        0.7.0         pyhd8ed1ab_1             conda-forge
   pure_eval                         0.2.3         pyhd8ed1ab_1             conda-forge

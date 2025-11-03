@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-11-02T12:47:31Z
+- Build timestamp: 2025-11-03T03:49:03Z
 - Docker image: `quay.io/jupyter/julia-notebook:090b68feddaf`
 - Docker image size: 3.2GB
 - Git commit SHA: [090b68feddafba73ec7c96fbcafc53592f467b80](https://github.com/jupyter/docker-stacks/commit/090b68feddafba73ec7c96fbcafc53592f467b80)
@@ -229,7 +229,7 @@ List of packages in environment: "/opt/conda"
   prometheus_client              0.23.1        pyhd8ed1ab_0        conda-forge
   prompt-toolkit                 3.0.52        pyha770c72_0        conda-forge
   propcache                      0.3.1         py313h857f82b_0     conda-forge
-  psutil                         7.1.2         py313h62ef0ea_1     conda-forge
+  psutil                         7.1.3         py313h62ef0ea_0     conda-forge
   ptyprocess                     0.7.0         pyhd8ed1ab_1        conda-forge
   pure_eval                      0.2.3         pyhd8ed1ab_1        conda-forge
   pybind11-abi                   11            hc364b38_1          conda-forge

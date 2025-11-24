@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-11-20T02:10:43Z
+- Build timestamp: 2025-11-24T03:40:02Z
 - Docker image: `quay.io/jupyter/minimal-notebook:1eee85d04f8e`
 - Docker image size: 1.63GB
 - Git commit SHA: [1eee85d04f8e4aefc4947b1283ccf9c83b59bdcf](https://github.com/jupyter/docker-stacks/commit/1eee85d04f8e4aefc4947b1283ccf9c83b59bdcf)
@@ -41,7 +41,7 @@ Python 3.13.9
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-aarch64
-             user-agent : conda/25.9.1 requests/2.32.5 CPython/3.13.9 Linux/6.14.0-1012-azure ubuntu/24.04.3 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.3.3
+             user-agent : conda/25.9.1 requests/2.32.5 CPython/3.13.9 Linux/6.14.0-1012-azure ubuntu/24.04.3 glibc/2.39 solver/libmamba conda-libmamba-solver/25.4.0 libmambapy/2.4.0
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -50,8 +50,8 @@ Python 3.13.9
 `mamba info`:
 
 ```text
-       libmamba version : 2.3.3
-          mamba version : 2.3.3
+       libmamba version : 2.4.0
+          mamba version : 2.4.0
            curl version : libcurl/8.17.0 OpenSSL/3.6.0 zlib/1.3.1 zstd/1.5.7 libssh2/1.11.1 nghttp2/1.67.0 mit-krb5/1.21.3
      libarchive version : libarchive 3.8.2 zlib/1.3.1 liblzma/5.8.1 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7 liblzo2/2.10 openssl/3.5.4 libb2/bundled
        envs directories : /opt/conda/envs
@@ -119,7 +119,7 @@ List of packages in environment: "/opt/conda"
   decorator                      5.2.1         pyhd8ed1ab_0        conda-forge
   defusedxml                     0.7.1         pyhd8ed1ab_0        conda-forge
   distro                         1.9.0         pyhd8ed1ab_1        conda-forge
-  exceptiongroup                 1.3.0         pyhd8ed1ab_0        conda-forge
+  exceptiongroup                 1.3.1         pyhd8ed1ab_0        conda-forge
   executing                      2.2.1         pyhd8ed1ab_0        conda-forge
   fmt                            12.0.0        h416241a_0          conda-forge
   fqdn                           1.5.1         pyhd8ed1ab_1        conda-forge
@@ -162,7 +162,7 @@ List of packages in environment: "/opt/conda"
   keyutils                       1.6.3         h86ecc28_0          conda-forge
   krb5                           1.21.3        h50a48e9_0          conda-forge
   lark                           1.3.1         pyhd8ed1ab_0        conda-forge
-  ld_impl_linux-aarch64          2.45          hd32f0e1_0          conda-forge
+  ld_impl_linux-aarch64          2.45          default_1234567_3   conda-forge
   libarchive                     3.8.2         gpl_hd746d8a_100    conda-forge
   libcurl                        8.17.0        h7bfdcfb_0          conda-forge
   libedit                        3.1.20250104  pl5321h976ea20_0    conda-forge
@@ -174,8 +174,8 @@ List of packages in environment: "/opt/conda"
   libgomp                        15.2.0        he277a41_7          conda-forge
   libiconv                       1.18          h90929bb_2          conda-forge
   liblzma                        5.8.1         h86ecc28_2          conda-forge
-  libmamba                       2.3.3         hdcf0ffa_2          conda-forge
-  libmambapy                     2.3.3         py313h363f11b_2     conda-forge
+  libmamba                       2.4.0         h493998d_0          conda-forge
+  libmambapy                     2.4.0         py313hf6c8222_0     conda-forge
   libmpdec                       4.0.0         h86ecc28_0          conda-forge
   libnghttp2                     1.67.0        ha888d0e_0          conda-forge
   libsodium                      1.0.20        h68df207_0          conda-forge
@@ -191,7 +191,7 @@ List of packages in environment: "/opt/conda"
   lz4-c                          1.10.0        h5ad3122_1          conda-forge
   lzo                            2.10          h80f16a2_1002       conda-forge
   mako                           1.3.10        pyhd8ed1ab_0        conda-forge
-  mamba                          2.3.3         hc40348c_2          conda-forge
+  mamba                          2.4.0         h9f03fac_0          conda-forge
   markupsafe                     3.0.3         py313hfa222a2_0     conda-forge
   matplotlib-inline              0.2.1         pyhd8ed1ab_0        conda-forge
   menuinst                       2.4.1         py313hd81a959_0     conda-forge
@@ -252,7 +252,7 @@ List of packages in environment: "/opt/conda"
   ruamel.yaml.clib               0.2.14        py313h6194ac5_0     conda-forge
   send2trash                     1.8.3         pyh0d859eb_1        conda-forge
   setuptools                     80.9.0        pyhff2d567_0        conda-forge
-  simdjson                       4.0.7         hfefdfc9_0          conda-forge
+  simdjson                       4.2.2         hfefdfc9_0          conda-forge
   six                            1.17.0        pyhe01879c_1        conda-forge
   sniffio                        1.3.1         pyhd8ed1ab_2        conda-forge
   soupsieve                      2.8           pyhd8ed1ab_0        conda-forge

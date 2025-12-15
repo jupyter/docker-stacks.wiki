@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-12-10T17:14:38Z
+- Build timestamp: 2025-12-15T03:39:58Z
 - Docker image: `quay.io/jupyter/minimal-notebook:9beef81fef78`
 - Docker image size: 2.28GB
 - Git commit SHA: [9beef81fef78abc59e940838d6418523877befeb](https://github.com/jupyter/docker-stacks/commit/9beef81fef78abc59e940838d6418523877befeb)
@@ -118,7 +118,7 @@ List of packages in environment: "/opt/conda"
   cpp-expected                   1.3.1         h171cf75_0            conda-forge
   cpython                        3.13.11       py313hd8ed1ab_100     conda-forge
   cryptography                   46.0.3        py313heb322e3_1       conda-forge
-  debugpy                        1.8.17        py313h5d5ffb9_1       conda-forge
+  debugpy                        1.8.18        py313h5d5ffb9_0       conda-forge
   decorator                      5.2.1         pyhd8ed1ab_0          conda-forge
   defusedxml                     0.7.1         pyhd8ed1ab_0          conda-forge
   distro                         1.9.0         pyhd8ed1ab_1          conda-forge
@@ -156,8 +156,8 @@ List of packages in environment: "/opt/conda"
   jupyter_events                 0.12.0        pyh29332c3_0          conda-forge
   jupyter_server                 2.17.0        pyhcf101f3_0          conda-forge
   jupyter_server_terminals       0.5.3         pyhd8ed1ab_1          conda-forge
-  jupyterhub-base                5.4.2         pyhc90fa1f_0          conda-forge
-  jupyterhub-singleuser          5.4.2         h0b4b229_0            conda-forge
+  jupyterhub-base                5.4.3         pyhc90fa1f_0          conda-forge
+  jupyterhub-singleuser          5.4.3         h22fd4b0_0            conda-forge
   jupyterlab                     4.5.0         pyhd8ed1ab_0          conda-forge
   jupyterlab_pygments            0.3.0         pyhd8ed1ab_2          conda-forge
   jupyterlab_server              2.28.0        pyhcf101f3_0          conda-forge
@@ -196,7 +196,7 @@ List of packages in environment: "/opt/conda"
   mamba                          2.4.0         h7ae174a_1            conda-forge
   markupsafe                     3.0.3         py313h3dea7bd_0       conda-forge
   matplotlib-inline              0.2.1         pyhd8ed1ab_0          conda-forge
-  menuinst                       2.4.1         py313h78bf25f_0       conda-forge
+  menuinst                       2.4.2         py313h78bf25f_0       conda-forge
   mistune                        3.1.4         pyhcf101f3_0          conda-forge
   msgpack-python                 1.1.2         py313h7037e92_1       conda-forge
   nbclassic                      1.3.3         pyhcf101f3_0          conda-forge
@@ -237,7 +237,7 @@ List of packages in environment: "/opt/conda"
   python-fastjsonschema          2.21.2        pyhe01879c_0          conda-forge
   python-gil                     3.13.11       h4df99d1_100          conda-forge
   python-json-logger             2.0.7         pyhd8ed1ab_0          conda-forge
-  python-tzdata                  2025.2        pyhd8ed1ab_0          conda-forge
+  python-tzdata                  2025.3        pyhd8ed1ab_0          conda-forge
   python_abi                     3.13          8_cp313               conda-forge
   pytz                           2025.2        pyhd8ed1ab_0          conda-forge
   pyyaml                         6.0.3         py313h3dea7bd_0       conda-forge
@@ -255,7 +255,7 @@ List of packages in environment: "/opt/conda"
   ruamel.yaml.clib               0.2.14        py313h07c4f96_0       conda-forge
   send2trash                     1.8.3         pyh0d859eb_1          conda-forge
   setuptools                     80.9.0        pyhff2d567_0          conda-forge
-  simdjson                       4.2.2         hb700be7_0            conda-forge
+  simdjson                       4.2.3         hb700be7_0            conda-forge
   six                            1.17.0        pyhe01879c_1          conda-forge
   sniffio                        1.3.1         pyhd8ed1ab_2          conda-forge
   soupsieve                      2.8           pyhd8ed1ab_0          conda-forge
@@ -265,7 +265,7 @@ List of packages in environment: "/opt/conda"
   tinycss2                       1.5.1         pyhcf101f3_0          conda-forge
   tk                             8.6.13        noxft_ha0e22de_103    conda-forge
   tomli                          2.3.0         pyhcf101f3_0          conda-forge
-  tornado                        6.5.2         py313h07c4f96_2       conda-forge
+  tornado                        6.5.3         py313h07c4f96_0       conda-forge
   tqdm                           4.67.1        pyhd8ed1ab_1          conda-forge
   traitlets                      5.14.3        pyhd8ed1ab_1          conda-forge
   truststore                     0.10.3        pyhe01879c_0          conda-forge
@@ -273,9 +273,9 @@ List of packages in environment: "/opt/conda"
   typing-inspection              0.4.2         pyhd8ed1ab_1          conda-forge
   typing_extensions              4.15.0        pyhcf101f3_0          conda-forge
   typing_utils                   0.1.0         pyhd8ed1ab_1          conda-forge
-  tzdata                         2025b         h78e105d_0            conda-forge
+  tzdata                         2025c         h8577fbf_0            conda-forge
   uri-template                   1.3.0         pyhd8ed1ab_1          conda-forge
-  urllib3                        2.6.1         pyhd8ed1ab_0          conda-forge
+  urllib3                        2.6.2         pyhd8ed1ab_0          conda-forge
   wcwidth                        0.2.14        pyhd8ed1ab_0          conda-forge
   webcolors                      25.10.0       pyhd8ed1ab_0          conda-forge
   webencodings                   0.5.1         pyhd8ed1ab_3          conda-forge
@@ -402,7 +402,7 @@ libpcre2-8-0/now 10.42-4ubuntu2.1 amd64 [installed,local]
 libpdfbox-java/now 1:1.8.16-5 all [installed,local]
 libperl5.38t64/now 5.38.2-3.2ubuntu0.2 amd64 [installed,local]
 libpixman-1-0/now 0.42.2-1build1 amd64 [installed,local]
-libpng16-16t64/now 1.6.43-5build1 amd64 [installed,local]
+libpng16-16t64/now 1.6.43-5ubuntu0.1 amd64 [installed,local]
 libpotrace0/now 1.16-2build1 amd64 [installed,local]
 libproc2-0/now 2:4.0.4-4ubuntu3.2 amd64 [installed,local]
 libpsl5t64/now 0.21.2-1.1build1 amd64 [installed,local]

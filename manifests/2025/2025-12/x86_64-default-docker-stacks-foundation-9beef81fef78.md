@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-12-10T17:08:11Z
+- Build timestamp: 2025-12-15T03:33:16Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:9beef81fef78`
 - Docker image size: 581MB
 - Git commit SHA: [9beef81fef78abc59e940838d6418523877befeb](https://github.com/jupyter/docker-stacks/commit/9beef81fef78abc59e940838d6418523877befeb)
@@ -137,7 +137,7 @@ List of packages in environment: "/opt/conda"
   lz4-c                    1.10.0        h5888daf_1            conda-forge
   lzo                      2.10          h280c20c_1002         conda-forge
   mamba                    2.4.0         h7ae174a_1            conda-forge
-  menuinst                 2.4.1         py313h78bf25f_0       conda-forge
+  menuinst                 2.4.2         py313h78bf25f_0       conda-forge
   msgpack-python           1.1.2         py313h7037e92_1       conda-forge
   ncurses                  6.5           h2d0b736_3            conda-forge
   nlohmann_json-abi        3.12.0        h0f90c79_1            conda-forge
@@ -159,13 +159,13 @@ List of packages in environment: "/opt/conda"
   ruamel.yaml              0.18.16       py313h07c4f96_0       conda-forge
   ruamel.yaml.clib         0.2.14        py313h07c4f96_0       conda-forge
   setuptools               80.9.0        pyhff2d567_0          conda-forge
-  simdjson                 4.2.2         hb700be7_0            conda-forge
+  simdjson                 4.2.3         hb700be7_0            conda-forge
   tk                       8.6.13        noxft_ha0e22de_103    conda-forge
   tqdm                     4.67.1        pyhd8ed1ab_1          conda-forge
   traitlets                5.14.3        pyhd8ed1ab_1          conda-forge
   truststore               0.10.3        pyhe01879c_0          conda-forge
-  tzdata                   2025b         h78e105d_0            conda-forge
-  urllib3                  2.6.1         pyhd8ed1ab_0          conda-forge
+  tzdata                   2025c         h8577fbf_0            conda-forge
+  urllib3                  2.6.2         pyhd8ed1ab_0          conda-forge
   yaml-cpp                 0.8.0         h3f2d84a_0            conda-forge
   zstandard                0.25.0        py313h54dd161_1       conda-forge
   zstd                     1.5.7         hb78ec9c_6            conda-forge

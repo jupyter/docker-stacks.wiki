@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2025-12-22T02:06:15Z
+- Build timestamp: 2025-12-22T03:46:00Z
 - Docker image: `quay.io/jupyter/scipy-notebook:2b1df177f3b9`
 - Docker image size: 5.23GB
 - Git commit SHA: [2b1df177f3b9d45c830803006a51decf5a78dd6c](https://github.com/jupyter/docker-stacks/commit/2b1df177f3b9d45c830803006a51decf5a78dd6c)
@@ -26,7 +26,7 @@ Python 3.13.11
     conda-build version : not installed
          python version : 3.13.11.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=zen2
+       virtual packages : __archspec=1=icelake
                           __conda=25.11.1=0
                           __glibc=2.39=0
                           __linux=6.11.0=0
@@ -64,7 +64,7 @@ Python 3.13.11
        virtual packages : __unix=0=0
                           __linux=6.11.0=0
                           __glibc=2.39=0
-                          __archspec=1=x86_64_v3
+                          __archspec=1=x86_64_v4
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda

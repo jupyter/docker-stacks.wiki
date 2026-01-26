@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2026-01-19T03:35:33Z
+- Build timestamp: 2026-01-26T03:39:20Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:4440193fa5b3`
-- Docker image size: 649MB
+- Docker image size: 648MB
 - Git commit SHA: [4440193fa5b332645e6adcf10a824cae5405521a](https://github.com/jupyter/docker-stacks/commit/4440193fa5b332645e6adcf10a824cae5405521a)
 - Git commit message:
 
@@ -26,7 +26,7 @@ Python 3.13.11
     conda-build version : not installed
          python version : 3.13.11.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=icelake
+       virtual packages : __archspec=1=zen2
                           __conda=25.11.1=0
                           __glibc=2.39=0
                           __linux=6.11.0=0
@@ -64,7 +64,7 @@ Python 3.13.11
        virtual packages : __unix=0=0
                           __linux=6.11.0=0
                           __glibc=2.39=0
-                          __archspec=1=x86_64_v4
+                          __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda
@@ -143,7 +143,7 @@ List of packages in environment: "/opt/conda"
   ncurses                  6.5           h2d0b736_3            conda-forge
   nlohmann_json-abi        3.12.0        h0f90c79_1            conda-forge
   openssl                  3.6.0         h26f9b46_0            conda-forge
-  packaging                25.0          pyh29332c3_1          conda-forge
+  packaging                26.0          pyhcf101f3_0          conda-forge
   pip                      25.3          pyh145f28c_0          conda-forge
   platformdirs             4.5.1         pyhcf101f3_0          conda-forge
   pluggy                   1.6.0         pyhf9edf01_1          conda-forge
@@ -159,7 +159,7 @@ List of packages in environment: "/opt/conda"
   requests                 2.32.5        pyhcf101f3_1          conda-forge
   ruamel.yaml              0.18.17       py313h54dd161_2       conda-forge
   ruamel.yaml.clib         0.2.15        py313h54dd161_1       conda-forge
-  setuptools               80.9.0        pyhff2d567_0          conda-forge
+  setuptools               80.10.1       pyh332efcf_0          conda-forge
   simdjson                 4.2.4         hb700be7_0            conda-forge
   spdlog                   1.17.0        hab81395_1            conda-forge
   tk                       8.6.13        noxft_ha0e22de_103    conda-forge

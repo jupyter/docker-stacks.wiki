@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-02-08T18:07:36Z
+- Build timestamp: 2026-02-09T04:15:26Z
 - Docker image: `quay.io/jupyter/julia-notebook:118b7e4aad00`
 - Docker image size: 4.51GB
 - Git commit SHA: [118b7e4aad0061d4edf23b9e7eae8843066d42be](https://github.com/jupyter/docker-stacks/commit/118b7e4aad0061d4edf23b9e7eae8843066d42be)
@@ -567,7 +567,7 @@ nothing
 ```text
 Status `/opt/julia/environments/v1.12/Project.toml`
   [f67ccb44] HDF5 v0.17.2
-  [7073ff75] IJulia v1.34.1
+  [7073ff75] IJulia v1.34.2
   [c3e4b0f8] Pluto v0.20.21
 nothing
 ```

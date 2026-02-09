@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-02-08T17:59:22Z
+- Build timestamp: 2026-02-09T04:06:18Z
 - Docker image: `quay.io/jupyter/r-notebook:118b7e4aad00`
 - Docker image size: 5.32GB
 - Git commit SHA: [118b7e4aad0061d4edf23b9e7eae8843066d42be](https://github.com/jupyter/docker-stacks/commit/118b7e4aad0061d4edf23b9e7eae8843066d42be)
@@ -476,7 +476,7 @@ List of packages in environment: "/opt/conda"
   r-rpart                        4.1.24        r45h54b55ab_1         conda-forge
   r-rprojroot                    2.1.1         r45hc72bb7e_1         conda-forge
   r-rsample                      1.3.2         r45hc72bb7e_0         conda-forge
-  r-rsqlite                      2.4.5         r45h3697838_0         conda-forge
+  r-rsqlite                      2.4.6         r45h3697838_0         conda-forge
   r-rstudioapi                   0.18.0        r45hc72bb7e_0         conda-forge
   r-rversions                    3.0.0         r45hc72bb7e_0         conda-forge
   r-rvest                        1.0.5         r45hc72bb7e_1         conda-forge
@@ -1095,7 +1095,7 @@ roxygen2      "roxygen2"      "7.3.3"
 rpart         "rpart"         "4.1.24"
 rprojroot     "rprojroot"     "2.1.1"
 rsample       "rsample"       "1.3.2"
-RSQLite       "RSQLite"       "2.4.5"
+RSQLite       "RSQLite"       "2.4.6"
 rstudioapi    "rstudioapi"    "0.18.0"
 rversions     "rversions"     "3.0.0"
 rvest         "rvest"         "1.0.5"

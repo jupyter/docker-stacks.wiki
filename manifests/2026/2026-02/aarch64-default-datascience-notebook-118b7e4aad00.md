@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-02-08T18:16:34Z
+- Build timestamp: 2026-02-09T04:24:01Z
 - Docker image: `quay.io/jupyter/datascience-notebook:118b7e4aad00`
 - Docker image size: 9.83GB
 - Git commit SHA: [118b7e4aad0061d4edf23b9e7eae8843066d42be](https://github.com/jupyter/docker-stacks/commit/118b7e4aad0061d4edf23b9e7eae8843066d42be)
@@ -608,7 +608,7 @@ List of packages in environment: "/opt/conda"
   r-rpart                           4.1.24        r45h0557e7b_1            conda-forge
   r-rprojroot                       2.1.1         r45hc72bb7e_1            conda-forge
   r-rsample                         1.3.2         r45hc72bb7e_0            conda-forge
-  r-rsqlite                         2.4.5         r45h08b74da_0            conda-forge
+  r-rsqlite                         2.4.6         r45h08b74da_0            conda-forge
   r-rstudioapi                      0.18.0        r45hc72bb7e_0            conda-forge
   r-rversions                       3.0.0         r45hc72bb7e_0            conda-forge
   r-rvest                           1.0.5         r45hc72bb7e_1            conda-forge
@@ -1418,7 +1418,7 @@ roxygen2      "roxygen2"      "7.3.3"
 rpart         "rpart"         "4.1.24"
 rprojroot     "rprojroot"     "2.1.1"
 rsample       "rsample"       "1.3.2"
-RSQLite       "RSQLite"       "2.4.5"
+RSQLite       "RSQLite"       "2.4.6"
 rstudioapi    "rstudioapi"    "0.18.0"
 rversions     "rversions"     "3.0.0"
 rvest         "rvest"         "1.0.5"
@@ -1513,7 +1513,7 @@ nothing
 ```text
 Status `/opt/julia/environments/v1.12/Project.toml`
   [f67ccb44] HDF5 v0.17.2
-  [7073ff75] IJulia v1.34.1
+  [7073ff75] IJulia v1.34.2
   [c3e4b0f8] Pluto v0.20.21
 nothing
 ```

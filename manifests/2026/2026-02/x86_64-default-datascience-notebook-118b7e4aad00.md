@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-02-08T18:13:29Z
+- Build timestamp: 2026-02-09T04:22:02Z
 - Docker image: `quay.io/jupyter/datascience-notebook:118b7e4aad00`
 - Docker image size: 9.67GB
 - Git commit SHA: [118b7e4aad0061d4edf23b9e7eae8843066d42be](https://github.com/jupyter/docker-stacks/commit/118b7e4aad0061d4edf23b9e7eae8843066d42be)
@@ -42,7 +42,7 @@ Python 3.13.12
     conda-build version : not installed
          python version : 3.13.12.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=icelake
+       virtual packages : __archspec=1=zen2
                           __conda=26.1.0=0
                           __glibc=2.39=0
                           __linux=6.11.0=0
@@ -81,7 +81,7 @@ Python 3.13.12
        virtual packages : __unix=0=0
                           __linux=6.11.0=0
                           __glibc=2.39=0
-                          __archspec=1=x86_64_v4
+                          __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda
@@ -610,7 +610,7 @@ List of packages in environment: "/opt/conda"
   r-rpart                           4.1.24        r45h54b55ab_1            conda-forge
   r-rprojroot                       2.1.1         r45hc72bb7e_1            conda-forge
   r-rsample                         1.3.2         r45hc72bb7e_0            conda-forge
-  r-rsqlite                         2.4.5         r45h3697838_0            conda-forge
+  r-rsqlite                         2.4.6         r45h3697838_0            conda-forge
   r-rstudioapi                      0.18.0        r45hc72bb7e_0            conda-forge
   r-rversions                       3.0.0         r45hc72bb7e_0            conda-forge
   r-rvest                           1.0.5         r45hc72bb7e_1            conda-forge
@@ -1424,7 +1424,7 @@ roxygen2      "roxygen2"      "7.3.3"
 rpart         "rpart"         "4.1.24"
 rprojroot     "rprojroot"     "2.1.1"
 rsample       "rsample"       "1.3.2"
-RSQLite       "RSQLite"       "2.4.5"
+RSQLite       "RSQLite"       "2.4.6"
 rstudioapi    "rstudioapi"    "0.18.0"
 rversions     "rversions"     "3.0.0"
 rvest         "rvest"         "1.0.5"
@@ -1503,9 +1503,9 @@ Build Info:
   Official https://julialang.org release
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 4 × Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+  CPU: 4 × AMD EPYC 7763 64-Core Processor
   WORD_SIZE: 64
-  LLVM: libLLVM-18.1.7 (ORCJIT, icelake-server)
+  LLVM: libLLVM-18.1.7 (ORCJIT, znver3)
   GC: Built with stock GC
 Threads: 1 default, 1 interactive, 1 GC (on 4 virtual cores)
 Environment:
@@ -1519,7 +1519,7 @@ nothing
 ```text
 Status `/opt/julia/environments/v1.12/Project.toml`
   [f67ccb44] HDF5 v0.17.2
-  [7073ff75] IJulia v1.34.1
+  [7073ff75] IJulia v1.34.2
   [c3e4b0f8] Pluto v0.20.21
 nothing
 ```

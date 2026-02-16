@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2026-02-09T04:06:12Z
+- Build timestamp: 2026-02-16T04:05:04Z
 - Docker image: `quay.io/jupyter/scipy-notebook:118b7e4aad00`
-- Docker image size: 5.25GB
+- Docker image size: 5.23GB
 - Git commit SHA: [118b7e4aad0061d4edf23b9e7eae8843066d42be](https://github.com/jupyter/docker-stacks/commit/118b7e4aad0061d4edf23b9e7eae8843066d42be)
 - Git commit message:
 
@@ -42,10 +42,10 @@ Python 3.13.12
     conda-build version : not installed
          python version : 3.13.12.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=icelake
+       virtual packages : __archspec=1=zen2
                           __conda=26.1.0=0
                           __glibc=2.39=0
-                          __linux=6.11.0=0
+                          __linux=6.14.0=0
                           __unix=0=0
        base environment : /opt/conda  (writable)
       conda av data dir : /opt/conda/etc/conda
@@ -58,7 +58,7 @@ Python 3.13.12
                           /home/jovyan/.conda/envs
     temporary directory : /tmp
                platform : linux-64
-             user-agent : conda/26.1.0 requests/2.32.5 CPython/3.13.12 Linux/6.11.0-1018-azure ubuntu/24.04.3 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
+             user-agent : conda/26.1.0 requests/2.32.5 CPython/3.13.12 Linux/6.14.0-1017-azure ubuntu/24.04.4 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -69,7 +69,7 @@ Python 3.13.12
 ```text
        libmamba version : 2.5.0
           mamba version : 2.5.0
-           curl version : libcurl/8.18.0 OpenSSL/3.6.1 zlib/1.3.1 zstd/1.5.7 libssh2/1.11.1 nghttp2/1.67.0 mit-krb5/1.21.3
+           curl version : libcurl/8.18.0 OpenSSL/3.6.1 zlib/1.3.1 zstd/1.5.7 libssh2/1.11.1 nghttp2/1.67.0 mit-krb5/1.22.2
      libarchive version : libarchive 3.8.5 zlib/1.3.1 liblzma/5.8.2 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7 liblzo2/2.10 openssl/3.5.4 libb2/bundled
        envs directories : /opt/conda/envs
           package cache : /opt/conda/pkgs
@@ -79,9 +79,9 @@ Python 3.13.12
       user config files : /home/jovyan/.mambarc
  populated config files : /opt/conda/.condarc
        virtual packages : __unix=0=0
-                          __linux=6.11.0=0
+                          __linux=6.14.0=0
                           __glibc=2.39=0
-                          __archspec=1=x86_64_v4
+                          __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda
@@ -95,10 +95,9 @@ List of packages in environment: "/opt/conda"
 
   Name                              Version       Build                    Channel
 ────────────────────────────────────────────────────────────────────────────────────────
-  _libgcc_mutex                     0.1           conda_forge              conda-forge
-  _openmp_mutex                     4.5           2_gnu                    conda-forge
+  _openmp_mutex                     4.5           20_gnu                   conda-forge
   _python_abi3_support              1.0           hd8ed1ab_2               conda-forge
-  alembic                           1.18.3        pyhcf101f3_0             conda-forge
+  alembic                           1.18.4        pyhcf101f3_0             conda-forge
   altair                            6.0.0         pyhd8ed1ab_1             conda-forge
   annotated-types                   0.7.0         pyhd8ed1ab_1             conda-forge
   anyio                             4.12.1        pyhcf101f3_0             conda-forge
@@ -133,8 +132,8 @@ List of packages in environment: "/opt/conda"
   beautifulsoup4                    4.14.3        pyha770c72_0             conda-forge
   blas                              2.305         openblas                 conda-forge
   blas-devel                        3.11.0        5_h1ea3ea9_openblas      conda-forge
-  bleach                            6.3.0         pyhcf101f3_0             conda-forge
-  bleach-with-css                   6.3.0         h5f6438b_0               conda-forge
+  bleach                            6.3.0         pyhcf101f3_1             conda-forge
+  bleach-with-css                   6.3.0         hbca2aae_1               conda-forge
   blinker                           1.9.0         pyhff2d567_0             conda-forge
   blosc                             1.21.6        he440d0b_1               conda-forge
   bokeh                             3.8.2         pyhd8ed1ab_0             conda-forge
@@ -166,7 +165,7 @@ List of packages in environment: "/opt/conda"
   contourpy                         1.3.3         py313hc8edb43_4          conda-forge
   cpp-expected                      1.3.1         h171cf75_0               conda-forge
   cpython                           3.13.12       py313hd8ed1ab_100        conda-forge
-  cryptography                      46.0.4        py313heb322e3_0          conda-forge
+  cryptography                      46.0.5        py313heb322e3_0          conda-forge
   cycler                            0.12.1        pyhcf101f3_2             conda-forge
   cython                            3.2.4         py313hc80a56d_0          conda-forge
   cytoolz                           1.1.0         py313h07c4f96_1          conda-forge
@@ -227,15 +226,14 @@ List of packages in environment: "/opt/conda"
   jsonschema-specifications         2025.9.1      pyhcf101f3_0             conda-forge
   jsonschema-with-format-nongpl     4.26.0        hcf101f3_0               conda-forge
   jupyter-lsp                       2.3.0         pyhcf101f3_0             conda-forge
-  jupyter-server-mathjax            0.2.6         pyhbbac1ac_2             conda-forge
   jupyter_client                    8.8.0         pyhcf101f3_0             conda-forge
   jupyter_core                      5.9.1         pyhc90fa1f_0             conda-forge
-  jupyter_events                    0.12.0        pyh29332c3_0             conda-forge
+  jupyter_events                    0.12.0        pyhe01879c_0             conda-forge
   jupyter_server                    2.17.0        pyhcf101f3_0             conda-forge
   jupyter_server_terminals          0.5.4         pyhcf101f3_0             conda-forge
   jupyterhub-base                   5.4.3         pyhc90fa1f_0             conda-forge
   jupyterhub-singleuser             5.4.3         h22fd4b0_0               conda-forge
-  jupyterlab                        4.5.3         pyhd8ed1ab_0             conda-forge
+  jupyterlab                        4.5.4         pyhd8ed1ab_0             conda-forge
   jupyterlab-git                    0.51.4        pyhd8ed1ab_0             conda-forge
   jupyterlab_pygments               0.3.0         pyhd8ed1ab_2             conda-forge
   jupyterlab_server                 2.28.0        pyhcf101f3_0             conda-forge
@@ -243,20 +241,20 @@ List of packages in environment: "/opt/conda"
   jxrlib                            1.1           hd590300_3               conda-forge
   keyutils                          1.6.3         hb9d3cd8_0               conda-forge
   kiwisolver                        1.4.9         py313hc8edb43_2          conda-forge
-  krb5                              1.21.3        h659f571_0               conda-forge
+  krb5                              1.22.2        ha1258a1_0               conda-forge
   lark                              1.3.1         pyhd8ed1ab_0             conda-forge
   lazy-loader                       0.4           pyhd8ed1ab_2             conda-forge
   lcms2                             2.18          h0c24ade_0               conda-forge
   ld_impl_linux-64                  2.45.1        default_hbd61a6d_101     conda-forge
   lerc                              4.0.0         h0aef613_1               conda-forge
-  libabseil                         20250512.1    cxx17_hba17884_0         conda-forge
+  libabseil                         20260107.1    cxx17_h7b12aa8_0         conda-forge
   libaec                            1.1.5         h088129d_0               conda-forge
   libarchive                        3.8.5         gpl_hc2c16d8_100         conda-forge
-  libarrow                          23.0.0        h40b5c2d_2_cpu           conda-forge
-  libarrow-acero                    23.0.0        h635bf11_2_cpu           conda-forge
-  libarrow-compute                  23.0.0        h8c2c5c3_2_cpu           conda-forge
-  libarrow-dataset                  23.0.0        h635bf11_2_cpu           conda-forge
-  libarrow-substrait                23.0.0        h3f74fd7_2_cpu           conda-forge
+  libarrow                          23.0.0        h2603568_3_cpu           conda-forge
+  libarrow-acero                    23.0.0        h635bf11_3_cpu           conda-forge
+  libarrow-compute                  23.0.0        h53684a4_3_cpu           conda-forge
+  libarrow-dataset                  23.0.0        h635bf11_3_cpu           conda-forge
+  libarrow-substrait                23.0.0        hb4dd7c2_3_cpu           conda-forge
   libavif16                         1.3.0         h316e467_3               conda-forge
   libblas                           3.11.0        5_h4a7cf45_openblas      conda-forge
   libbrotlicommon                   1.2.0         hb03c661_1               conda-forge
@@ -264,7 +262,7 @@ List of packages in environment: "/opt/conda"
   libbrotlienc                      1.2.0         hb03c661_1               conda-forge
   libcblas                          3.11.0        5_h0358290_openblas      conda-forge
   libcrc32c                         1.1.2         h9c3ff4c_0               conda-forge
-  libcurl                           8.18.0        h4e3cde8_0               conda-forge
+  libcurl                           8.18.0        hcf29cc6_1               conda-forge
   libdeflate                        1.25          h17f619e_0               conda-forge
   libedit                           3.1.20250104  pl5321h7949ede_0         conda-forge
   libev                             4.33          hd590300_2               conda-forge
@@ -278,13 +276,13 @@ List of packages in environment: "/opt/conda"
   libgfortran                       15.2.0        h69a702a_17              conda-forge
   libgfortran5                      15.2.0        h68bc16d_17              conda-forge
   libgomp                           15.2.0        he0feb66_17              conda-forge
-  libgoogle-cloud                   2.39.0        hdb79228_0               conda-forge
-  libgoogle-cloud-storage           2.39.0        hdbdcf42_0               conda-forge
-  libgrpc                           1.73.1        h3288cfb_1               conda-forge
+  libgoogle-cloud                   2.39.0        h9d11ab5_1               conda-forge
+  libgoogle-cloud-storage           2.39.0        hdbdcf42_1               conda-forge
+  libgrpc                           1.78.0        h1d1128b_1               conda-forge
   libhwy                            1.3.0         h4c17acf_1               conda-forge
   libiconv                          1.18          h3b78370_2               conda-forge
   libjpeg-turbo                     3.1.2         hb03c661_0               conda-forge
-  libjxl                            0.11.1        ha09017c_8               conda-forge
+  libjxl                            0.11.2        ha09017c_0               conda-forge
   liblapack                         3.11.0        5_h47877c9_openblas      conda-forge
   liblapacke                        3.11.0        5_h6ae95b6_openblas      conda-forge
   liblzma                           5.8.2         hb03c661_0               conda-forge
@@ -294,13 +292,13 @@ List of packages in environment: "/opt/conda"
   libmpdec                          4.0.0         hb03c661_1               conda-forge
   libnghttp2                        1.67.0        had1ee68_0               conda-forge
   libopenblas                       0.3.30        pthreads_h94d23a6_4      conda-forge
-  libopentelemetry-cpp              1.21.0        hb9b0907_1               conda-forge
-  libopentelemetry-cpp-headers      1.21.0        ha770c72_1               conda-forge
-  libparquet                        23.0.0        h7376487_2_cpu           conda-forge
-  libpng                            1.6.54        h421ea60_0               conda-forge
-  libprotobuf                       6.31.1        h49aed37_4               conda-forge
-  libre2-11                         2025.11.05    h7b12aa8_0               conda-forge
-  libsodium                         1.0.20        h4ab18f5_0               conda-forge
+  libopentelemetry-cpp              1.21.0        h9692893_2               conda-forge
+  libopentelemetry-cpp-headers      1.21.0        ha770c72_2               conda-forge
+  libparquet                        23.0.0        h7376487_3_cpu           conda-forge
+  libpng                            1.6.55        h421ea60_0               conda-forge
+  libprotobuf                       6.33.5        h2b00c02_0               conda-forge
+  libre2-11                         2025.11.05    h0dc7533_1               conda-forge
+  libsodium                         1.0.18        h36c2ea0_1               conda-forge
   libsolv                           0.7.35        h9463b59_0               conda-forge
   libsqlite                         3.51.2        hf4e2dac_0               conda-forge
   libssh2                           1.11.1        hcf80075_0               conda-forge
@@ -337,7 +335,7 @@ List of packages in environment: "/opt/conda"
   nbclassic                         1.3.3         pyhcf101f3_0             conda-forge
   nbclient                          0.10.4        pyhd8ed1ab_0             conda-forge
   nbconvert-core                    7.17.0        pyhcf101f3_0             conda-forge
-  nbdime                            4.0.3         pyhcf101f3_0             conda-forge
+  nbdime                            4.0.4         pyhcf101f3_0             conda-forge
   nbformat                          5.10.4        pyhd8ed1ab_1             conda-forge
   ncurses                           6.5           h2d0b736_3               conda-forge
   nest-asyncio                      1.6.0         pyhd8ed1ab_1             conda-forge
@@ -353,34 +351,34 @@ List of packages in environment: "/opt/conda"
   oauthlib                          3.3.1         pyhd8ed1ab_0             conda-forge
   openblas                          0.3.30        pthreads_h6ec200e_4      conda-forge
   openjpeg                          2.5.4         h55fea9a_0               conda-forge
-  openjph                           0.26.0        h8d634f6_0               conda-forge
+  openjph                           0.26.1        h8d634f6_0               conda-forge
   openpyxl                          3.1.5         py313ha4be090_3          conda-forge
   openssl                           3.6.1         h35e630c_1               conda-forge
-  orc                               2.2.2         h19cb568_0               conda-forge
+  orc                               2.2.2         hbb90d81_1               conda-forge
   overrides                         7.7.0         pyhd8ed1ab_1             conda-forge
   packaging                         26.0          pyhcf101f3_0             conda-forge
   pamela                            1.2.0         pyhd8ed1ab_1             conda-forge
   pandas                            3.0.0         py313hbfd7664_0          conda-forge
   pandocfilters                     1.5.0         pyhd8ed1ab_0             conda-forge
-  parso                             0.8.5         pyhcf101f3_0             conda-forge
+  parso                             0.8.6         pyhcf101f3_0             conda-forge
   partd                             1.4.2         pyhd8ed1ab_0             conda-forge
   patsy                             1.0.2         pyhcf101f3_0             conda-forge
   pexpect                           4.9.0         pyhd8ed1ab_1             conda-forge
-  pillow                            12.1.0        py313h80991f8_0          conda-forge
+  pillow                            12.1.1        py313h80991f8_0          conda-forge
   pip                               26.0.1        pyh145f28c_0             conda-forge
-  platformdirs                      4.5.1         pyhcf101f3_0             conda-forge
+  platformdirs                      4.9.1         pyhcf101f3_0             conda-forge
   pluggy                            1.6.0         pyhf9edf01_1             conda-forge
   prometheus-cpp                    1.3.0         ha5d0236_0               conda-forge
   prometheus_client                 0.24.1        pyhd8ed1ab_0             conda-forge
   prompt-toolkit                    3.0.52        pyha770c72_0             conda-forge
-  protobuf                          6.31.1        py313h8c92afc_2          conda-forge
+  protobuf                          6.33.5        py313hf481762_0          conda-forge
   psutil                            7.2.2         py313h54dd161_0          conda-forge
   pthread-stubs                     0.4           hb9d3cd8_1002            conda-forge
   ptyprocess                        0.7.0         pyhd8ed1ab_1             conda-forge
   pure_eval                         0.2.3         pyhd8ed1ab_1             conda-forge
   py-cpuinfo                        9.0.0         pyhd8ed1ab_1             conda-forge
   pyarrow                           23.0.0        py313h78bf25f_0          conda-forge
-  pyarrow-core                      23.0.0        py313he109ebe_0_cpu      conda-forge
+  pyarrow-core                      23.0.0        py313h98bfbea_0_cpu      conda-forge
   pybind11-abi                      11            hc364b38_1               conda-forge
   pycosat                           0.6.6         py313h07c4f96_3          conda-forge
   pycparser                         2.22          pyh29332c3_1             conda-forge
@@ -403,7 +401,7 @@ List of packages in environment: "/opt/conda"
   pyzmq                             27.1.0        py312hfb55c3c_0          conda-forge
   qhull                             2020.2        h434a139_5               conda-forge
   rav1e                             0.7.1         h8fae777_3               conda-forge
-  re2                               2025.11.05    h5301d42_0               conda-forge
+  re2                               2025.11.05    h5301d42_1               conda-forge
   readline                          8.3           h853b02a_0               conda-forge
   referencing                       0.37.0        pyhcf101f3_0             conda-forge
   reproc                            14.2.5.post0  hb9d3cd8_0               conda-forge
@@ -421,8 +419,8 @@ List of packages in environment: "/opt/conda"
   scipy                             1.17.0        py313h4b8bb8b_1          conda-forge
   seaborn                           0.13.2        hd8ed1ab_3               conda-forge
   seaborn-base                      0.13.2        pyhd8ed1ab_3             conda-forge
-  send2trash                        2.1.0         pyha191276_0             conda-forge
-  setuptools                        81.0.0        pyh332efcf_0             conda-forge
+  send2trash                        2.1.0         pyha191276_1             conda-forge
+  setuptools                        82.0.0        pyh332efcf_0             conda-forge
   simdjson                          4.2.4         hb700be7_0               conda-forge
   six                               1.17.0        pyhe01879c_1             conda-forge
   smmap                             5.0.2         pyhd8ed1ab_0             conda-forge
@@ -440,7 +438,7 @@ List of packages in environment: "/opt/conda"
   terminado                         0.18.1        pyhc90fa1f_1             conda-forge
   threadpoolctl                     3.6.0         pyhecae5ae_0             conda-forge
   tifffile                          2026.1.28     pyhd8ed1ab_0             conda-forge
-  tinycss2                          1.5.1         pyhcf101f3_0             conda-forge
+  tinycss2                          1.4.0         pyhd8ed1ab_0             conda-forge
   tk                                8.6.13        noxft_h366c992_103       conda-forge
   tomli                             2.4.0         pyhcf101f3_0             conda-forge
   toolz                             1.1.0         pyhd8ed1ab_1             conda-forge
@@ -455,7 +453,7 @@ List of packages in environment: "/opt/conda"
   tzdata                            2025c         hc9c84f9_1               conda-forge
   uri-template                      1.3.0         pyhd8ed1ab_1             conda-forge
   urllib3                           2.6.3         pyhd8ed1ab_0             conda-forge
-  wcwidth                           0.5.3         pyhd8ed1ab_0             conda-forge
+  wcwidth                           0.6.0         pyhd8ed1ab_0             conda-forge
   webcolors                         25.10.0       pyhd8ed1ab_0             conda-forge
   webencodings                      0.5.1         pyhd8ed1ab_3             conda-forge
   websocket-client                  1.9.0         pyhd8ed1ab_0             conda-forge
@@ -466,7 +464,7 @@ List of packages in environment: "/opt/conda"
   xyzservices                       2025.11.0     pyhd8ed1ab_0             conda-forge
   yaml                              0.2.5         h280c20c_3               conda-forge
   yaml-cpp                          0.8.0         h3f2d84a_0               conda-forge
-  zeromq                            4.3.5         h387f397_9               conda-forge
+  zeromq                            4.3.5         h59595ed_1               conda-forge
   zfp                               1.0.1         h909a3a2_5               conda-forge
   zict                              3.0.0         pyhd8ed1ab_1             conda-forge
   zipp                              3.23.0        pyhcf101f3_1             conda-forge
@@ -486,7 +484,7 @@ WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
 Listing...
 adduser/now 3.137ubuntu1 all [installed,local]
 apt/now 2.8.3 amd64 [installed,local]
-base-files/now 13ubuntu10.3 amd64 [installed,local]
+base-files/now 13ubuntu10.4 amd64 [installed,local]
 base-passwd/now 3.6.3build1 amd64 [installed,local]
 bash/now 5.2.21-2ubuntu4 amd64 [installed,local]
 binutils-common/now 2.42-4ubuntu2.8 amd64 [installed,local]
@@ -728,7 +726,7 @@ libperl5.38t64/now 5.38.2-3.2ubuntu0.2 amd64 [installed,local]
 libpgm-5.3-0t64/now 5.3.128~dfsg-2.1build1 amd64 [installed,local]
 libpixman-1-0/now 0.42.2-1build1 amd64 [installed,local]
 libplacebo338/now 6.338.2-2build1 amd64 [installed,local]
-libpng16-16t64/now 1.6.43-5ubuntu0.4 amd64 [installed,local]
+libpng16-16t64/now 1.6.43-5ubuntu0.5 amd64 [installed,local]
 libpocketsphinx3/now 0.8.0+real5prealpha+1-15ubuntu5 amd64 [installed,local]
 libpostproc57/now 7:6.1.1-3ubuntu5 amd64 [installed,local]
 libpotrace0/now 1.16-2build1 amd64 [installed,local]

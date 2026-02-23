@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-02-19T13:40:38Z
+- Build timestamp: 2026-02-23T04:16:21Z
 - Docker image: `quay.io/jupyter/tensorflow-notebook:64b506080403`
 - Docker image size: 15.3GB
 - Git commit SHA: [64b506080403b73c3d5805c76fd1d1966bd4cdd4](https://github.com/jupyter/docker-stacks/commit/64b506080403b73c3d5805c76fd1d1966bd4cdd4)
@@ -75,7 +75,7 @@ Python 3.13.12
        virtual packages : __archspec=1=zen2
                           __conda=26.1.0=0
                           __glibc=2.39=0
-                          __linux=6.14.0=0
+                          __linux=6.11.0=0
                           __unix=0=0
        base environment : /opt/conda  (writable)
       conda av data dir : /opt/conda/etc/conda
@@ -88,7 +88,7 @@ Python 3.13.12
                           /home/jovyan/.conda/envs
     temporary directory : /tmp
                platform : linux-64
-             user-agent : conda/26.1.0 requests/2.32.5 CPython/3.13.12 Linux/6.14.0-1017-azure ubuntu/24.04.4 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
+             user-agent : conda/26.1.0 requests/2.32.5 CPython/3.13.12 Linux/6.11.0-1018-azure ubuntu/24.04.4 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -109,7 +109,7 @@ Python 3.13.12
       user config files : /home/jovyan/.mambarc
  populated config files : /opt/conda/.condarc
        virtual packages : __unix=0=0
-                          __linux=6.14.0=0
+                          __linux=6.11.0=0
                           __glibc=2.39=0
                           __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
@@ -126,7 +126,7 @@ List of packages in environment: "/opt/conda"
   Name                              Version       Build                    Channel
 ────────────────────────────────────────────────────────────────────────────────────────
   Markdown                          3.10.2        pypi_0                   pypi
-  Werkzeug                          3.1.5         pypi_0                   pypi
+  Werkzeug                          3.1.6         pypi_0                   pypi
   _openmp_mutex                     4.5           20_gnu                   conda-forge
   _python_abi3_support              1.0           hd8ed1ab_2               conda-forge
   absl-py                           2.4.0         pypi_0                   pypi
@@ -144,7 +144,7 @@ List of packages in environment: "/opt/conda"
   arrow                             1.4.0         pyhcf101f3_0             conda-forge
   asttokens                         3.0.1         pyhd8ed1ab_0             conda-forge
   astunparse                        1.6.3         pypi_0                   pypi
-  async-lru                         2.1.0         pyhcf101f3_0             conda-forge
+  async-lru                         2.2.0         pyhcf101f3_0             conda-forge
   attrs                             25.4.0        pyhcf101f3_1             conda-forge
   aws-c-auth                        0.8.1         h205f482_0               conda-forge
   aws-c-cal                         0.8.1         h1a47875_3               conda-forge
@@ -235,8 +235,8 @@ List of packages in environment: "/opt/conda"
   gmp                               6.3.0         hac33072_2               conda-forge
   gmpy2                             2.2.1         py313h86d8783_2          conda-forge
   google-pasta                      0.2.0         pypi_0                   pypi
-  greenlet                          3.3.1         py313h5d5ffb9_1          conda-forge
-  grpcio                            1.78.0        pypi_0                   pypi
+  greenlet                          3.3.2         py313h5d5ffb9_0          conda-forge
+  grpcio                            1.78.1        pypi_0                   pypi
   h11                               0.16.0        pyhcf101f3_1             conda-forge
   h2                                4.3.0         pyhcf101f3_0             conda-forge
   h5py                              3.15.1        nompi_py313h253c126_101  conda-forge
@@ -377,7 +377,7 @@ List of packages in environment: "/opt/conda"
   mpfr                              4.2.1         h90cbb55_3               conda-forge
   mpmath                            1.3.0         pyhd8ed1ab_1             conda-forge
   msgpack-python                    1.1.2         py313h7037e92_1          conda-forge
-  multidict                         6.7.0         py313h3dea7bd_0          conda-forge
+  multidict                         6.7.1         py313h3dea7bd_0          conda-forge
   munkres                           1.1.4         pyhd8ed1ab_1             conda-forge
   namex                             0.1.0         pypi_0                   pypi
   narwhals                          2.16.0        pyhcf101f3_0             conda-forge
@@ -416,7 +416,7 @@ List of packages in environment: "/opt/conda"
   openpyxl                          3.1.5         py313ha4be090_3          conda-forge
   openssl                           3.6.1         h35e630c_1               conda-forge
   opt_einsum                        3.4.0         pypi_0                   pypi
-  optree                            0.18.0        pypi_0                   pypi
+  optree                            0.19.0        pypi_0                   pypi
   orc                               2.0.3         h12ee42a_2               conda-forge
   overrides                         7.7.0         pyhd8ed1ab_1             conda-forge
   packaging                         26.0          pyhcf101f3_0             conda-forge
@@ -460,7 +460,7 @@ List of packages in environment: "/opt/conda"
   python_abi                        3.13          8_cp313                  conda-forge
   pytz                              2025.2        pyhd8ed1ab_0             conda-forge
   pyyaml                            6.0.3         py313h3dea7bd_1          conda-forge
-  pyzmq                             27.1.0        py312hfb55c3c_0          conda-forge
+  pyzmq                             27.1.0        py312hda471dd_2          conda-forge
   qhull                             2020.2        h434a139_5               conda-forge
   rav1e                             0.7.1         h8fae777_3               conda-forge
   re2                               2024.07.02    h9925aae_2               conda-forge
@@ -472,7 +472,7 @@ List of packages in environment: "/opt/conda"
   rfc3339-validator                 0.1.4         pyhd8ed1ab_1             conda-forge
   rfc3986-validator                 0.1.1         pyh9f0ad1d_0             conda-forge
   rfc3987-syntax                    1.1.0         pyhe01879c_1             conda-forge
-  rich                              14.3.2        pypi_0                   pypi
+  rich                              14.3.3        pypi_0                   pypi
   rpds-py                           0.30.0        py313h843e2db_0          conda-forge
   ruamel.yaml                       0.18.17       py313h54dd161_2          conda-forge
   ruamel.yaml.clib                  0.2.15        py313h54dd161_1          conda-forge
@@ -883,7 +883,7 @@ libvorbis0a/now 1.3.7-1build3 amd64 [installed,local]
 libvorbisenc2/now 1.3.7-1build3 amd64 [installed,local]
 libvorbisfile3/now 1.3.7-1build3 amd64 [installed,local]
 libvpl2/now 2023.3.0-1build1 amd64 [installed,local]
-libvpx9/now 1.14.0-1ubuntu2.2 amd64 [installed,local]
+libvpx9/now 1.14.0-1ubuntu2.3 amd64 [installed,local]
 libvulkan1/now 1.3.275.0-1build1 amd64 [installed,local]
 libwayland-client0/now 1.22.0-2.1build1 amd64 [installed,local]
 libwayland-cursor0/now 1.22.0-2.1build1 amd64 [installed,local]

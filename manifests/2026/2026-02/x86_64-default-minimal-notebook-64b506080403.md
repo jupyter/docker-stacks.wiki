@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-02-19T13:23:51Z
+- Build timestamp: 2026-02-23T03:59:10Z
 - Docker image: `quay.io/jupyter/minimal-notebook:64b506080403`
 - Docker image size: 2.36GB
 - Git commit SHA: [64b506080403b73c3d5805c76fd1d1966bd4cdd4](https://github.com/jupyter/docker-stacks/commit/64b506080403b73c3d5805c76fd1d1966bd4cdd4)
@@ -75,7 +75,7 @@ Python 3.13.12
        virtual packages : __archspec=1=zen2
                           __conda=26.1.0=0
                           __glibc=2.39=0
-                          __linux=6.14.0=0
+                          __linux=6.11.0=0
                           __unix=0=0
        base environment : /opt/conda  (writable)
       conda av data dir : /opt/conda/etc/conda
@@ -88,7 +88,7 @@ Python 3.13.12
                           /home/jovyan/.conda/envs
     temporary directory : /tmp
                platform : linux-64
-             user-agent : conda/26.1.0 requests/2.32.5 CPython/3.13.12 Linux/6.14.0-1017-azure ubuntu/24.04.4 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
+             user-agent : conda/26.1.0 requests/2.32.5 CPython/3.13.12 Linux/6.11.0-1018-azure ubuntu/24.04.4 glibc/2.39 solver/libmamba conda-libmamba-solver/25.11.0 libmambapy/2.5.0
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -109,7 +109,7 @@ Python 3.13.12
       user config files : /home/jovyan/.mambarc
  populated config files : /opt/conda/.condarc
        virtual packages : __unix=0=0
-                          __linux=6.14.0=0
+                          __linux=6.11.0=0
                           __glibc=2.39=0
                           __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
@@ -135,7 +135,7 @@ List of packages in environment: "/opt/conda"
   argon2-cffi-bindings           25.1.0        py313h07c4f96_2       conda-forge
   arrow                          1.4.0         pyhcf101f3_0          conda-forge
   asttokens                      3.0.1         pyhd8ed1ab_0          conda-forge
-  async-lru                      2.1.0         pyhcf101f3_0          conda-forge
+  async-lru                      2.2.0         pyhcf101f3_0          conda-forge
   attrs                          25.4.0        pyhcf101f3_1          conda-forge
   babel                          2.18.0        pyhcf101f3_0          conda-forge
   backports.zstd                 1.3.0         py313h18e8e13_0       conda-forge
@@ -171,7 +171,7 @@ List of packages in environment: "/opt/conda"
   fmt                            12.1.0        hff5e90c_0            conda-forge
   fqdn                           1.5.1         pyhd8ed1ab_1          conda-forge
   frozendict                     2.4.7         py313h07c4f96_0       conda-forge
-  greenlet                       3.3.1         py313h5d5ffb9_1       conda-forge
+  greenlet                       3.3.2         py313h5d5ffb9_0       conda-forge
   h11                            0.16.0        pyhcf101f3_1          conda-forge
   h2                             4.3.0         pyhcf101f3_0          conda-forge
   hpack                          4.1.0         pyhd8ed1ab_0          conda-forge
@@ -287,7 +287,7 @@ List of packages in environment: "/opt/conda"
   python_abi                     3.13          8_cp313               conda-forge
   pytz                           2025.2        pyhd8ed1ab_0          conda-forge
   pyyaml                         6.0.3         py313h3dea7bd_1       conda-forge
-  pyzmq                          27.1.0        py312hfb55c3c_0       conda-forge
+  pyzmq                          27.1.0        py312hda471dd_2       conda-forge
   readline                       8.3           h853b02a_0            conda-forge
   referencing                    0.37.0        pyhcf101f3_0          conda-forge
   reproc                         14.2.5.post0  hb9d3cd8_0            conda-forge

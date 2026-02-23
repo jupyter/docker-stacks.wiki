@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-02-19T13:19:54Z
+- Build timestamp: 2026-02-23T03:55:01Z
 - Docker image: `quay.io/jupyter/base-notebook:64b506080403`
 - Docker image size: 1.45GB
 - Git commit SHA: [64b506080403b73c3d5805c76fd1d1966bd4cdd4](https://github.com/jupyter/docker-stacks/commit/64b506080403b73c3d5805c76fd1d1966bd4cdd4)
@@ -135,7 +135,7 @@ List of packages in environment: "/opt/conda"
   argon2-cffi-bindings           25.1.0        py313h6194ac5_2       conda-forge
   arrow                          1.4.0         pyhcf101f3_0          conda-forge
   asttokens                      3.0.1         pyhd8ed1ab_0          conda-forge
-  async-lru                      2.1.0         pyhcf101f3_0          conda-forge
+  async-lru                      2.2.0         pyhcf101f3_0          conda-forge
   attrs                          25.4.0        pyhcf101f3_1          conda-forge
   babel                          2.18.0        pyhcf101f3_0          conda-forge
   backports.zstd                 1.3.0         py313h3d57138_0       conda-forge
@@ -171,7 +171,7 @@ List of packages in environment: "/opt/conda"
   fmt                            12.1.0        h20c602a_0            conda-forge
   fqdn                           1.5.1         pyhd8ed1ab_1          conda-forge
   frozendict                     2.4.7         py313h6194ac5_0       conda-forge
-  greenlet                       3.3.1         py313h59403f9_1       conda-forge
+  greenlet                       3.3.2         py313h59403f9_0       conda-forge
   h11                            0.16.0        pyhcf101f3_1          conda-forge
   h2                             4.3.0         pyhcf101f3_0          conda-forge
   hpack                          4.1.0         pyhd8ed1ab_0          conda-forge
@@ -287,7 +287,7 @@ List of packages in environment: "/opt/conda"
   python_abi                     3.13          8_cp313               conda-forge
   pytz                           2025.2        pyhd8ed1ab_0          conda-forge
   pyyaml                         6.0.3         py313hd3a54cf_1       conda-forge
-  pyzmq                          27.1.0        py312h4552c38_0       conda-forge
+  pyzmq                          27.1.0        py312hdf0a211_2       conda-forge
   readline                       8.3           hb682ff5_0            conda-forge
   referencing                    0.37.0        pyhcf101f3_0          conda-forge
   reproc                         14.2.5.post0  h86ecc28_0            conda-forge

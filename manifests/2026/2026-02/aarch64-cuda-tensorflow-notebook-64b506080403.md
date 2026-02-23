@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-02-19T13:39:47Z
+- Build timestamp: 2026-02-23T04:15:25Z
 - Docker image: `quay.io/jupyter/tensorflow-notebook:64b506080403`
 - Docker image size: 14.1GB
 - Git commit SHA: [64b506080403b73c3d5805c76fd1d1966bd4cdd4](https://github.com/jupyter/docker-stacks/commit/64b506080403b73c3d5805c76fd1d1966bd4cdd4)
@@ -126,7 +126,7 @@ List of packages in environment: "/opt/conda"
   Name                              Version       Build                    Channel
 ────────────────────────────────────────────────────────────────────────────────────────
   Markdown                          3.10.2        pypi_0                   pypi
-  Werkzeug                          3.1.5         pypi_0                   pypi
+  Werkzeug                          3.1.6         pypi_0                   pypi
   _openmp_mutex                     4.5           20_gnu                   conda-forge
   _python_abi3_support              1.0           hd8ed1ab_2               conda-forge
   absl-py                           2.4.0         pypi_0                   pypi
@@ -144,7 +144,7 @@ List of packages in environment: "/opt/conda"
   arrow                             1.4.0         pyhcf101f3_0             conda-forge
   asttokens                         3.0.1         pyhd8ed1ab_0             conda-forge
   astunparse                        1.6.3         pypi_0                   pypi
-  async-lru                         2.1.0         pyhcf101f3_0             conda-forge
+  async-lru                         2.2.0         pyhcf101f3_0             conda-forge
   attrs                             25.4.0        pyhcf101f3_1             conda-forge
   aws-c-auth                        0.8.1         hb7ec8d5_0               conda-forge
   aws-c-cal                         0.8.1         h740c5af_3               conda-forge
@@ -235,8 +235,8 @@ List of packages in environment: "/opt/conda"
   gmp                               6.3.0         h0a1ffab_2               conda-forge
   gmpy2                             2.2.1         py313h4ba42fe_2          conda-forge
   google-pasta                      0.2.0         pypi_0                   pypi
-  greenlet                          3.3.1         py313h59403f9_1          conda-forge
-  grpcio                            1.78.0        pypi_0                   pypi
+  greenlet                          3.3.2         py313h59403f9_0          conda-forge
+  grpcio                            1.78.1        pypi_0                   pypi
   h11                               0.16.0        pyhcf101f3_1             conda-forge
   h2                                4.3.0         pyhcf101f3_0             conda-forge
   h5py                              3.15.1        nompi_py313h624fb37_101  conda-forge
@@ -377,7 +377,7 @@ List of packages in environment: "/opt/conda"
   mpfr                              4.2.1         h2305555_3               conda-forge
   mpmath                            1.3.0         pyhd8ed1ab_1             conda-forge
   msgpack-python                    1.1.2         py313he6111f0_1          conda-forge
-  multidict                         6.7.0         py313hd3a54cf_0          conda-forge
+  multidict                         6.7.1         py313hd3a54cf_0          conda-forge
   munkres                           1.1.4         pyhd8ed1ab_1             conda-forge
   namex                             0.1.0         pypi_0                   pypi
   narwhals                          2.16.0        pyhcf101f3_0             conda-forge
@@ -415,7 +415,7 @@ List of packages in environment: "/opt/conda"
   openpyxl                          3.1.5         py313h111ca60_3          conda-forge
   openssl                           3.6.1         h546c87b_1               conda-forge
   opt_einsum                        3.4.0         pypi_0                   pypi
-  optree                            0.18.0        pypi_0                   pypi
+  optree                            0.19.0        pypi_0                   pypi
   orc                               2.0.3         hdd485aa_2               conda-forge
   overrides                         7.7.0         pyhd8ed1ab_1             conda-forge
   packaging                         26.0          pyhcf101f3_0             conda-forge
@@ -459,7 +459,7 @@ List of packages in environment: "/opt/conda"
   python_abi                        3.13          8_cp313                  conda-forge
   pytz                              2025.2        pyhd8ed1ab_0             conda-forge
   pyyaml                            6.0.3         py313hd3a54cf_1          conda-forge
-  pyzmq                             27.1.0        py312h4552c38_0          conda-forge
+  pyzmq                             27.1.0        py312hdf0a211_2          conda-forge
   qhull                             2020.2        h70be974_5               conda-forge
   rav1e                             0.7.1         ha3529ed_3               conda-forge
   re2                               2024.07.02    haa97905_2               conda-forge
@@ -471,7 +471,7 @@ List of packages in environment: "/opt/conda"
   rfc3339-validator                 0.1.4         pyhd8ed1ab_1             conda-forge
   rfc3986-validator                 0.1.1         pyh9f0ad1d_0             conda-forge
   rfc3987-syntax                    1.1.0         pyhe01879c_1             conda-forge
-  rich                              14.3.2        pypi_0                   pypi
+  rich                              14.3.3        pypi_0                   pypi
   rpds-py                           0.30.0        py313h8f1d341_0          conda-forge
   ruamel.yaml                       0.18.17       py313h62ef0ea_2          conda-forge
   ruamel.yaml.clib                  0.2.15        py313h62ef0ea_1          conda-forge
@@ -878,7 +878,7 @@ libvidstab1.1/now 1.1.0-2build1 arm64 [installed,local]
 libvorbis0a/now 1.3.7-1build3 arm64 [installed,local]
 libvorbisenc2/now 1.3.7-1build3 arm64 [installed,local]
 libvorbisfile3/now 1.3.7-1build3 arm64 [installed,local]
-libvpx9/now 1.14.0-1ubuntu2.2 arm64 [installed,local]
+libvpx9/now 1.14.0-1ubuntu2.3 arm64 [installed,local]
 libvulkan1/now 1.3.275.0-1build1 arm64 [installed,local]
 libwayland-client0/now 1.22.0-2.1build1 arm64 [installed,local]
 libwayland-cursor0/now 1.22.0-2.1build1 arm64 [installed,local]

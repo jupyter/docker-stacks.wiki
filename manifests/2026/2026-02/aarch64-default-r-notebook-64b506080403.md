@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-02-19T13:30:15Z
+- Build timestamp: 2026-02-23T04:05:34Z
 - Docker image: `quay.io/jupyter/r-notebook:64b506080403`
 - Docker image size: 5.37GB
 - Git commit SHA: [64b506080403b73c3d5805c76fd1d1966bd4cdd4](https://github.com/jupyter/docker-stacks/commit/64b506080403b73c3d5805c76fd1d1966bd4cdd4)
@@ -136,7 +136,7 @@ List of packages in environment: "/opt/conda"
   argon2-cffi-bindings           25.1.0        py313h6194ac5_2       conda-forge
   arrow                          1.4.0         pyhcf101f3_0          conda-forge
   asttokens                      3.0.1         pyhd8ed1ab_0          conda-forge
-  async-lru                      2.1.0         pyhcf101f3_0          conda-forge
+  async-lru                      2.2.0         pyhcf101f3_0          conda-forge
   attrs                          25.4.0        pyhcf101f3_1          conda-forge
   babel                          2.18.0        pyhcf101f3_0          conda-forge
   backports.zstd                 1.3.0         py313h3d57138_0       conda-forge
@@ -188,7 +188,7 @@ List of packages in environment: "/opt/conda"
   gcc_impl_linux-aarch64         15.2.0        hcedddb3_18           conda-forge
   gfortran_impl_linux-aarch64    15.2.0        h2d9b6d1_18           conda-forge
   graphite2                      1.3.14        hfae3067_2            conda-forge
-  greenlet                       3.3.1         py313h59403f9_1       conda-forge
+  greenlet                       3.3.2         py313h59403f9_0       conda-forge
   gsl                            2.7           h294027d_0            conda-forge
   gxx_impl_linux-aarch64         15.2.0        h03e2352_18           conda-forge
   h11                            0.16.0        pyhcf101f3_1          conda-forge
@@ -336,7 +336,7 @@ List of packages in environment: "/opt/conda"
   python_abi                     3.13          8_cp313               conda-forge
   pytz                           2025.2        pyhd8ed1ab_0          conda-forge
   pyyaml                         6.0.3         py313hd3a54cf_1       conda-forge
-  pyzmq                          27.1.0        py312h4552c38_0       conda-forge
+  pyzmq                          27.1.0        py312hdf0a211_2       conda-forge
   r-askpass                      1.2.1         r45h0557e7b_1         conda-forge
   r-assertthat                   0.2.1         r45hc72bb7e_6         conda-forge
   r-backports                    1.5.0         r45h0557e7b_2         conda-forge
@@ -393,7 +393,7 @@ List of packages in environment: "/opt/conda"
   r-fs                           1.6.6         r45h08b74da_1         conda-forge
   r-furrr                        0.3.1         r45hc72bb7e_4         conda-forge
   r-future                       1.69.0        r45h785f33e_0         conda-forge
-  r-future.apply                 1.20.1        r45hc72bb7e_0         conda-forge
+  r-future.apply                 1.20.2        r45hc72bb7e_0         conda-forge
   r-gargle                       1.6.1         r45h785f33e_0         conda-forge
   r-generics                     0.1.4         r45hc72bb7e_1         conda-forge
   r-gert                         2.3.1         r45he7f2a76_0         conda-forge
@@ -489,7 +489,7 @@ List of packages in environment: "/opt/conda"
   r-rcpp                         1.1.1         r45h08b74da_0         conda-forge
   r-rcpparmadillo                15.2.3_1      r45h9e3ff46_0         conda-forge
   r-rcurl                        1.98_1.17     r45h45408e0_2         conda-forge
-  r-readr                        2.1.6         r45h08b74da_0         conda-forge
+  r-readr                        2.2.0         r45h08b74da_0         conda-forge
   r-readxl                       1.4.5         r45h6fb1d3a_1         conda-forge
   r-recipes                      1.3.1         r45hc72bb7e_1         conda-forge
   r-rematch                      2.0.0         r45hc72bb7e_2         conda-forge
@@ -516,7 +516,7 @@ List of packages in environment: "/opt/conda"
   r-sessioninfo                  1.2.3         r45hc72bb7e_1         conda-forge
   r-sfd                          0.1.0         r45hc72bb7e_2         conda-forge
   r-shape                        1.4.6.1       r45ha770c72_2         conda-forge
-  r-shiny                        1.12.1        r45h785f33e_0         conda-forge
+  r-shiny                        1.13.0        r45h785f33e_0         conda-forge
   r-slider                       0.3.3         r45h08b74da_0         conda-forge
   r-sourcetools                  0.1.7_1       r45h08b74da_3         conda-forge
   r-sparsevctrs                  0.3.6         r45h0557e7b_0         conda-forge
@@ -1006,7 +1006,7 @@ fracdiff      "fracdiff"      "1.5-3"
 fs            "fs"            "1.6.6"
 furrr         "furrr"         "0.3.1"
 future        "future"        "1.69.0"
-future.apply  "future.apply"  "1.20.1"
+future.apply  "future.apply"  "1.20.2"
 gargle        "gargle"        "1.6.1"
 generics      "generics"      "0.1.4"
 gert          "gert"          "2.3.1"
@@ -1107,7 +1107,7 @@ RColorBrewer  "RColorBrewer"  "1.1-3"
 Rcpp          "Rcpp"          "1.1.1"
 RcppArmadillo "RcppArmadillo" "15.2.3-1"
 RCurl         "RCurl"         "1.98-1.17"
-readr         "readr"         "2.1.6"
+readr         "readr"         "2.2.0"
 readxl        "readxl"        "1.4.5"
 recipes       "recipes"       "1.3.1"
 rematch       "rematch"       "2.0.0"
@@ -1134,7 +1134,7 @@ selectr       "selectr"       "0.5-1"
 sessioninfo   "sessioninfo"   "1.2.3"
 sfd           "sfd"           "0.1.0"
 shape         "shape"         "1.4.6.1"
-shiny         "shiny"         "1.12.1"
+shiny         "shiny"         "1.13.0"
 slider        "slider"        "0.3.3"
 sourcetools   "sourcetools"   "0.1.7-1"
 sparsevctrs   "sparsevctrs"   "0.3.6"

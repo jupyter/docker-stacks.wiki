@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2026-02-19T13:38:33Z
+- Build timestamp: 2026-02-23T04:13:29Z
 - Docker image: `quay.io/jupyter/julia-notebook:64b506080403`
-- Docker image size: 4.48GB
+- Docker image size: 4.49GB
 - Git commit SHA: [64b506080403b73c3d5805c76fd1d1966bd4cdd4](https://github.com/jupyter/docker-stacks/commit/64b506080403b73c3d5805c76fd1d1966bd4cdd4)
 - Git commit message:
 
@@ -138,7 +138,7 @@ List of packages in environment: "/opt/conda"
   argon2-cffi-bindings           25.1.0        py313h6194ac5_2       conda-forge
   arrow                          1.4.0         pyhcf101f3_0          conda-forge
   asttokens                      3.0.1         pyhd8ed1ab_0          conda-forge
-  async-lru                      2.1.0         pyhcf101f3_0          conda-forge
+  async-lru                      2.2.0         pyhcf101f3_0          conda-forge
   attrs                          25.4.0        pyhcf101f3_1          conda-forge
   babel                          2.18.0        pyhcf101f3_0          conda-forge
   backports.zstd                 1.3.0         py313h3d57138_0       conda-forge
@@ -175,7 +175,7 @@ List of packages in environment: "/opt/conda"
   fqdn                           1.5.1         pyhd8ed1ab_1          conda-forge
   frozendict                     2.4.7         py313h6194ac5_0       conda-forge
   frozenlist                     1.7.0         py313hf71145f_0       conda-forge
-  greenlet                       3.3.1         py313h59403f9_1       conda-forge
+  greenlet                       3.3.2         py313h59403f9_0       conda-forge
   h11                            0.16.0        pyhcf101f3_1          conda-forge
   h2                             4.3.0         pyhcf101f3_0          conda-forge
   hpack                          4.1.0         pyhd8ed1ab_0          conda-forge
@@ -251,7 +251,7 @@ List of packages in environment: "/opt/conda"
   menuinst                       2.4.2         py313hd81a959_0       conda-forge
   mistune                        3.2.0         pyhcf101f3_0          conda-forge
   msgpack-python                 1.1.2         py313he6111f0_1       conda-forge
-  multidict                      6.7.0         py313hd3a54cf_0       conda-forge
+  multidict                      6.7.1         py313hd3a54cf_0       conda-forge
   nbclassic                      1.3.3         pyhcf101f3_0          conda-forge
   nbclient                       0.10.4        pyhd8ed1ab_0          conda-forge
   nbconvert-core                 7.17.0        pyhcf101f3_0          conda-forge
@@ -295,7 +295,7 @@ List of packages in environment: "/opt/conda"
   python_abi                     3.13          8_cp313               conda-forge
   pytz                           2025.2        pyhd8ed1ab_0          conda-forge
   pyyaml                         6.0.3         py313hd3a54cf_1       conda-forge
-  pyzmq                          27.1.0        py312h4552c38_0       conda-forge
+  pyzmq                          27.1.0        py312hdf0a211_2       conda-forge
   readline                       8.3           hb682ff5_0            conda-forge
   referencing                    0.37.0        pyhcf101f3_0          conda-forge
   reproc                         14.2.5.post0  h86ecc28_0            conda-forge
@@ -598,6 +598,6 @@ nothing
 Status `/opt/julia/environments/v1.12/Project.toml`
   [f67ccb44] HDF5 v0.17.2
   [7073ff75] IJulia v1.34.3
-  [c3e4b0f8] Pluto v0.20.21
+  [c3e4b0f8] Pluto v0.20.22
 nothing
 ```

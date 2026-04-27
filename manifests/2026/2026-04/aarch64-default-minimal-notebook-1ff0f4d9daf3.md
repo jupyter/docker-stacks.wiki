@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-04-23T16:30:11Z
+- Build timestamp: 2026-04-27T04:22:38Z
 - Docker image: `quay.io/jupyter/minimal-notebook:1ff0f4d9daf3`
 - Docker image size: 2.34GB
 - Git commit SHA: [1ff0f4d9daf3c155406aaea9768c1d870483ef6a](https://github.com/jupyter/docker-stacks/commit/1ff0f4d9daf3c155406aaea9768c1d870483ef6a)
@@ -115,7 +115,7 @@ List of packages in environment: "/opt/conda"
   conda-package-streaming        0.12.0        pyhd8ed1ab_0          conda-forge
   cpp-expected                   1.3.1         hdc560ac_0            conda-forge
   cpython                        3.13.13       py313hd8ed1ab_100     conda-forge
-  cryptography                   46.0.7        py313h2e85185_0       conda-forge
+  cryptography                   47.0.0        py313h2e85185_0       conda-forge
   debugpy                        1.8.20        py313h59403f9_0       conda-forge
   decorator                      5.2.1         pyhd8ed1ab_0          conda-forge
   defusedxml                     0.7.1         pyhd8ed1ab_0          conda-forge
@@ -136,7 +136,7 @@ List of packages in environment: "/opt/conda"
   importlib-metadata             8.8.0         pyhcf101f3_0          conda-forge
   importlib_resources            7.1.0         pyhd8ed1ab_0          conda-forge
   ipykernel                      7.2.0         pyha191276_1          conda-forge
-  ipython                        9.12.0        pyhecfbec7_0          conda-forge
+  ipython                        9.13.0        pyh53cf698_0          conda-forge
   ipython_genutils               0.2.0         pyhd8ed1ab_2          conda-forge
   ipython_pygments_lexers        1.1.1         pyhd8ed1ab_0          conda-forge
   isoduration                    20.11.0       pyhd8ed1ab_1          conda-forge
@@ -209,7 +209,7 @@ List of packages in environment: "/opt/conda"
   oauthlib                       3.3.1         pyhd8ed1ab_0          conda-forge
   openssl                        3.6.2         h546c87b_0            conda-forge
   overrides                      7.7.0         pyhd8ed1ab_1          conda-forge
-  packaging                      26.1          pyhc364b38_0          conda-forge
+  packaging                      26.2          pyhc364b38_0          conda-forge
   pamela                         1.2.0         pyhd8ed1ab_1          conda-forge
   pandocfilters                  1.5.0         pyhd8ed1ab_0          conda-forge
   parso                          0.8.6         pyhcf101f3_0          conda-forge
@@ -235,7 +235,7 @@ List of packages in environment: "/opt/conda"
   python-fastjsonschema          2.21.2        pyhe01879c_0          conda-forge
   python-gil                     3.13.13       h4df99d1_100          conda-forge
   python-json-logger             2.0.7         pyhd8ed1ab_0          conda-forge
-  python-tzdata                  2026.1        pyhd8ed1ab_0          conda-forge
+  python-tzdata                  2026.2        pyhd8ed1ab_0          conda-forge
   python_abi                     3.13          8_cp313               conda-forge
   pyyaml                         6.0.3         py313hd3a54cf_1       conda-forge
   pyzmq                          27.1.0        py312hdf0a211_2       conda-forge
@@ -243,7 +243,7 @@ List of packages in environment: "/opt/conda"
   referencing                    0.37.0        pyhcf101f3_0          conda-forge
   reproc                         14.2.7.post0  he30d5cf_0            conda-forge
   reproc-cpp                     14.2.7.post0  hfae3067_0            conda-forge
-  requests                       2.33.1        pyhcf101f3_0          conda-forge
+  requests                       2.33.1        pyhcf101f3_1          conda-forge
   rfc3339-validator              0.1.4         pyhd8ed1ab_1          conda-forge
   rfc3986-validator              0.1.1         pyh9f0ad1d_0          conda-forge
   rfc3987-syntax                 1.1.0         pyhe01879c_1          conda-forge
@@ -268,7 +268,7 @@ List of packages in environment: "/opt/conda"
   traitlets                      5.14.3        pyhd8ed1ab_1          conda-forge
   truststore                     0.10.4        pyhcf101f3_0          conda-forge
   typing-extensions              4.15.0        h396c80c_0            conda-forge
-  typing-inspection              0.4.2         pyhd8ed1ab_1          conda-forge
+  typing-inspection              0.4.2         pyhcf101f3_2          conda-forge
   typing_extensions              4.15.0        pyhcf101f3_0          conda-forge
   typing_utils                   0.1.0         pyhd8ed1ab_1          conda-forge
   tzdata                         2025c         hc9c84f9_1            conda-forge

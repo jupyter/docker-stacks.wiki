@@ -30,12 +30,12 @@ In the tables below, each line represents:
 
 | Month                  |   Builds |   Images | Commits                                                                                        |
 |------------------------|----------|----------|------------------------------------------------------------------------------------------------|
-| [`2026-05`](./2026-05) |        1 |       28 | [2](https://github.com/jupyter/docker-stacks/commits/main/?since=2026-05-01&until=2026-05-31)  |
+| [`2026-05`](./2026-05) |        2 |       56 | [4](https://github.com/jupyter/docker-stacks/commits/main/?since=2026-05-01&until=2026-05-31)  |
 | [`2026-04`](./2026-04) |        8 |      224 | [8](https://github.com/jupyter/docker-stacks/commits/main/?since=2026-04-01&until=2026-04-30)  |
 | [`2026-03`](./2026-03) |        4 |      112 | [14](https://github.com/jupyter/docker-stacks/commits/main/?since=2026-03-01&until=2026-03-31) |
 | [`2026-02`](./2026-02) |        6 |      168 | [4](https://github.com/jupyter/docker-stacks/commits/main/?since=2026-02-01&until=2026-02-28)  |
 | [`2026-01`](./2026-01) |        5 |      140 | [10](https://github.com/jupyter/docker-stacks/commits/main/?since=2026-01-01&until=2026-01-31) |
-| **Total**              |       24 |      672 | [38](https://github.com/jupyter/docker-stacks/commits/main/?since=2026-01-01&until=2026-12-31) |
+| **Total**              |       25 |      700 | [40](https://github.com/jupyter/docker-stacks/commits/main/?since=2026-01-01&until=2026-12-31) |
 
 ## 2025
 

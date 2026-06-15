@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-06-13T08:01:25Z
+- Build timestamp: 2026-06-15T05:03:39Z
 - Docker image: `quay.io/jupyter/datascience-notebook:3c428a398be3`
 - Docker image size: 9.75GB
 - Git commit SHA: [3c428a398be35d6f9c06cb1d6bd6dd8df7ec6db8](https://github.com/jupyter/docker-stacks/commit/3c428a398be35d6f9c06cb1d6bd6dd8df7ec6db8)
@@ -121,7 +121,7 @@ List of packages in environment: "/opt/conda"
   azure-storage-common-cpp          12.13.0       ha7a2c86_0               conda-forge
   azure-storage-files-datalake-cpp  12.15.0       h1e5b466_0               conda-forge
   babel                             2.18.0        pyhcf101f3_1             conda-forge
-  backports.zstd                    1.5.0         py313h18e8e13_0          conda-forge
+  backports.zstd                    1.6.0         py313h18e8e13_0          conda-forge
   beautifulsoup4                    4.15.0        pyha770c72_0             conda-forge
   binutils_impl_linux-64            2.45.1        default_hfdba357_102     conda-forge
   binutils_linux-64                 2.45.1        default_h4852527_102     conda-forge
@@ -167,7 +167,7 @@ List of packages in environment: "/opt/conda"
   contourpy                         1.3.3         py313hc8edb43_4          conda-forge
   cpp-expected                      1.3.1         h171cf75_0               conda-forge
   cpython                           3.13.14       py313hd8ed1ab_100        conda-forge
-  cryptography                      48.0.1        py313heb322e3_0          conda-forge
+  cryptography                      49.0.0        py313heb322e3_0          conda-forge
   curl                              8.20.0        hcf29cc6_0               conda-forge
   cycler                            0.12.1        pyhcf101f3_2             conda-forge
   cython                            3.2.5         py313hc80a56d_0          conda-forge
@@ -184,7 +184,7 @@ List of packages in environment: "/opt/conda"
   et_xmlfile                        2.0.0         pyhd8ed1ab_1             conda-forge
   exceptiongroup                    1.3.1         pyhd8ed1ab_0             conda-forge
   executing                         2.2.1         pyhd8ed1ab_0             conda-forge
-  filelock                          3.29.3        pyhd8ed1ab_0             conda-forge
+  filelock                          3.29.4        pyhd8ed1ab_0             conda-forge
   fmt                               12.1.0        hff5e90c_0               conda-forge
   font-ttf-dejavu-sans-mono         2.37          hab24e00_0               conda-forge
   font-ttf-inconsolata              3.000         h77eed37_0               conda-forge
@@ -386,7 +386,7 @@ List of packages in environment: "/opt/conda"
   oauthlib                          3.3.1         pyhd8ed1ab_0             conda-forge
   openblas                          0.3.33        pthreads_h6ec200e_0      conda-forge
   openjpeg                          2.5.4         h55fea9a_0               conda-forge
-  openjph                           0.28.0        h8d634f6_0               conda-forge
+  openjph                           0.28.1        h8d634f6_0               conda-forge
   openpyxl                          3.1.5         py313ha4be090_3          conda-forge
   openssl                           3.6.3         h35e630c_0               conda-forge
   orc                               2.3.0         h21090e2_0               conda-forge
@@ -612,7 +612,7 @@ List of packages in environment: "/opt/conda"
   r-rlang                           1.2.0         r45h3697838_0            conda-forge
   r-rmarkdown                       2.31          r45hc72bb7e_0            conda-forge
   r-rodbc                           1.3_26.1      r45h54b55ab_0            conda-forge
-  r-roxygen2                        7.3.3         r45h3697838_1            conda-forge
+  r-roxygen2                        8.0.0         r45h3697838_1            conda-forge
   r-rpart                           4.1.27        r45h54b55ab_0            conda-forge
   r-rprojroot                       2.1.1         r45hc72bb7e_1            conda-forge
   r-rsample                         1.3.2         r45hc72bb7e_0            conda-forge
@@ -666,8 +666,8 @@ List of packages in environment: "/opt/conda"
   r-withr                           3.0.2         r45hc72bb7e_1            conda-forge
   r-workflows                       1.3.0         r45hc72bb7e_1            conda-forge
   r-workflowsets                    1.1.1         r45h785f33e_1            conda-forge
-  r-xfun                            0.57          r45h3697838_0            conda-forge
-  r-xml2                            1.5.2         r45he78afff_0            conda-forge
+  r-xfun                            0.58          r45h3697838_0            conda-forge
+  r-xml2                            1.5.2         r45he78afff_1            conda-forge
   r-xopen                           1.0.1         r45hc72bb7e_2            conda-forge
   r-xtable                          1.8_8         r45hc72bb7e_0            conda-forge
   r-xts                             0.14.2        r45h54b55ab_0            conda-forge
@@ -1431,7 +1431,7 @@ reshape2      "reshape2"      "1.4.5"
 rlang         "rlang"         "1.2.0"
 rmarkdown     "rmarkdown"     "2.31"
 RODBC         "RODBC"         "1.3-26.1"
-roxygen2      "roxygen2"      "7.3.3"
+roxygen2      "roxygen2"      "8.0.0"
 rpart         "rpart"         "4.1.27"
 rprojroot     "rprojroot"     "2.1.1"
 rsample       "rsample"       "1.3.2"
@@ -1491,7 +1491,7 @@ whisker       "whisker"       "0.4.1"
 withr         "withr"         "3.0.2"
 workflows     "workflows"     "1.3.0"
 workflowsets  "workflowsets"  "1.1.1"
-xfun          "xfun"          "0.57"
+xfun          "xfun"          "0.58"
 xml2          "xml2"          "1.5.2"
 xopen         "xopen"         "1.0.1"
 xtable        "xtable"        "1.8-8"
@@ -1514,9 +1514,9 @@ Build Info:
   Official https://julialang.org release
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 4 × AMD EPYC 7763 64-Core Processor
+  CPU: 4 × AMD EPYC 9V74 80-Core Processor
   WORD_SIZE: 64
-  LLVM: libLLVM-18.1.7 (ORCJIT, znver3)
+  LLVM: libLLVM-18.1.7 (ORCJIT, znver4)
   GC: Built with stock GC
 Threads: 1 default, 1 interactive, 1 GC (on 4 virtual cores)
 Environment:

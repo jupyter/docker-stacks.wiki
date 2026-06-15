@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-06-13T07:35:15Z
+- Build timestamp: 2026-06-15T04:36:02Z
 - Docker image: `quay.io/jupyter/base-notebook:3c428a398be3`
 - Docker image size: 1.49GB
 - Git commit SHA: [3c428a398be35d6f9c06cb1d6bd6dd8df7ec6db8](https://github.com/jupyter/docker-stacks/commit/3c428a398be35d6f9c06cb1d6bd6dd8df7ec6db8)
@@ -97,7 +97,7 @@ List of packages in environment: "/opt/conda"
   async-lru                      2.3.0         pyhcf101f3_0          conda-forge
   attrs                          26.1.0        pyhcf101f3_0          conda-forge
   babel                          2.18.0        pyhcf101f3_1          conda-forge
-  backports.zstd                 1.5.0         py313h18e8e13_0       conda-forge
+  backports.zstd                 1.6.0         py313h18e8e13_0       conda-forge
   beautifulsoup4                 4.15.0        pyha770c72_0          conda-forge
   bleach                         6.4.0         pyhcf101f3_0          conda-forge
   bleach-with-css                6.4.0         hac0b51c_0            conda-forge
@@ -127,14 +127,14 @@ List of packages in environment: "/opt/conda"
   conda-self                     0.2.0         pyhd8ed1ab_0          conda-forge
   cpp-expected                   1.3.1         h171cf75_0            conda-forge
   cpython                        3.13.14       py313hd8ed1ab_100     conda-forge
-  cryptography                   48.0.1        py313heb322e3_0       conda-forge
+  cryptography                   49.0.0        py313heb322e3_0       conda-forge
   debugpy                        1.8.21        py313h5d5ffb9_0       conda-forge
   decorator                      5.3.1         pyhd8ed1ab_0          conda-forge
   defusedxml                     0.7.1         pyhd8ed1ab_0          conda-forge
   distro                         1.9.0         pyhd8ed1ab_1          conda-forge
   exceptiongroup                 1.3.1         pyhd8ed1ab_0          conda-forge
   executing                      2.2.1         pyhd8ed1ab_0          conda-forge
-  filelock                       3.29.3        pyhd8ed1ab_0          conda-forge
+  filelock                       3.29.4        pyhd8ed1ab_0          conda-forge
   fmt                            12.1.0        hff5e90c_0            conda-forge
   fqdn                           1.5.1         pyhd8ed1ab_1          conda-forge
   frozendict                     2.4.7         pyh851646a_2          conda-forge

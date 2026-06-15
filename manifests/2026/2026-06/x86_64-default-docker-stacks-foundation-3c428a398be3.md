@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-06-13T07:32:52Z
+- Build timestamp: 2026-06-15T04:33:40Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:3c428a398be3`
 - Docker image size: 756MB
 - Git commit SHA: [3c428a398be35d6f9c06cb1d6bd6dd8df7ec6db8](https://github.com/jupyter/docker-stacks/commit/3c428a398be35d6f9c06cb1d6bd6dd8df7ec6db8)
@@ -89,7 +89,7 @@ List of packages in environment: "/opt/conda"
   annotated-types          0.7.0         pyhd8ed1ab_1          conda-forge
   anyio                    4.13.0        pyhcf101f3_0          conda-forge
   archspec                 0.2.5         pyhd8ed1ab_0          conda-forge
-  backports.zstd           1.5.0         py313h18e8e13_0       conda-forge
+  backports.zstd           1.6.0         py313h18e8e13_0       conda-forge
   boltons                  25.0.0        pyhd8ed1ab_0          conda-forge
   brotli-python            1.2.0         py313hf159716_1       conda-forge
   bzip2                    1.0.8         hda65f42_9            conda-forge
@@ -115,7 +115,7 @@ List of packages in environment: "/opt/conda"
   cpython                  3.13.14       py313hd8ed1ab_100     conda-forge
   distro                   1.9.0         pyhd8ed1ab_1          conda-forge
   exceptiongroup           1.3.1         pyhd8ed1ab_0          conda-forge
-  filelock                 3.29.3        pyhd8ed1ab_0          conda-forge
+  filelock                 3.29.4        pyhd8ed1ab_0          conda-forge
   fmt                      12.1.0        hff5e90c_0            conda-forge
   frozendict               2.4.7         pyh851646a_2          conda-forge
   h11                      0.16.0        pyhcf101f3_1          conda-forge

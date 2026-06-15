@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-06-13T07:56:15Z
+- Build timestamp: 2026-06-15T04:58:02Z
 - Docker image: `quay.io/jupyter/pytorch-notebook:3c428a398be3`
 - Docker image size: 15.1GB
 - Git commit SHA: [3c428a398be35d6f9c06cb1d6bd6dd8df7ec6db8](https://github.com/jupyter/docker-stacks/commit/3c428a398be35d6f9c06cb1d6bd6dd8df7ec6db8)
@@ -117,7 +117,7 @@ List of packages in environment: "/opt/conda"
   azure-storage-common-cpp          12.13.0       h2356a00_0               conda-forge
   azure-storage-files-datalake-cpp  12.15.0       hc8753c4_0               conda-forge
   babel                             2.18.0        pyhcf101f3_1             conda-forge
-  backports.zstd                    1.5.0         py313h5c42d0f_0          conda-forge
+  backports.zstd                    1.6.0         py313h5c42d0f_0          conda-forge
   beautifulsoup4                    4.15.0        pyha770c72_0             conda-forge
   blas                              2.308         openblas                 conda-forge
   blas-devel                        3.11.0        8_h9678261_openblas      conda-forge
@@ -159,7 +159,7 @@ List of packages in environment: "/opt/conda"
   contourpy                         1.3.3         py313h75bc965_4          conda-forge
   cpp-expected                      1.3.1         hdc560ac_0               conda-forge
   cpython                           3.13.14       py313hd8ed1ab_100        conda-forge
-  cryptography                      48.0.1        py313h55734c0_0          conda-forge
+  cryptography                      49.0.0        py313h55734c0_0          conda-forge
   cuda-bindings                     12.9.4        pypi_0                   pypi
   cuda-pathfinder                   1.2.2         pypi_0                   pypi
   cuda-toolkit                      12.8.1        pypi_0                   pypi
@@ -178,7 +178,7 @@ List of packages in environment: "/opt/conda"
   et_xmlfile                        2.0.0         pyhd8ed1ab_1             conda-forge
   exceptiongroup                    1.3.1         pyhd8ed1ab_0             conda-forge
   executing                         2.2.1         pyhd8ed1ab_0             conda-forge
-  filelock                          3.29.3        pyhd8ed1ab_0             conda-forge
+  filelock                          3.29.4        pyhd8ed1ab_0             conda-forge
   fmt                               12.1.0        h20c602a_0               conda-forge
   fonttools                         4.63.0        py313hd3a54cf_0          conda-forge
   fqdn                              1.5.1         pyhd8ed1ab_1             conda-forge
@@ -365,7 +365,7 @@ List of packages in environment: "/opt/conda"
   oauthlib                          3.3.1         pyhd8ed1ab_0             conda-forge
   openblas                          0.3.33        pthreads_h3a8cbd8_0      conda-forge
   openjpeg                          2.5.4         h5da879a_0               conda-forge
-  openjph                           0.28.0        h55827e0_0               conda-forge
+  openjph                           0.28.1        h55827e0_0               conda-forge
   openpyxl                          3.1.5         py313h111ca60_3          conda-forge
   openssl                           3.6.3         h546c87b_0               conda-forge
   orc                               2.3.0         hce1ac79_0               conda-forge

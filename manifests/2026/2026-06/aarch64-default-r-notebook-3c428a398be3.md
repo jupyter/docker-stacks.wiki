@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-06-13T07:46:22Z
+- Build timestamp: 2026-06-15T04:47:49Z
 - Docker image: `quay.io/jupyter/r-notebook:3c428a398be3`
 - Docker image size: 5.4GB
 - Git commit SHA: [3c428a398be35d6f9c06cb1d6bd6dd8df7ec6db8](https://github.com/jupyter/docker-stacks/commit/3c428a398be35d6f9c06cb1d6bd6dd8df7ec6db8)
@@ -98,7 +98,7 @@ List of packages in environment: "/opt/conda"
   async-lru                      2.3.0         pyhcf101f3_0          conda-forge
   attrs                          26.1.0        pyhcf101f3_0          conda-forge
   babel                          2.18.0        pyhcf101f3_1          conda-forge
-  backports.zstd                 1.5.0         py313h5c42d0f_0       conda-forge
+  backports.zstd                 1.6.0         py313h5c42d0f_0       conda-forge
   beautifulsoup4                 4.15.0        pyha770c72_0          conda-forge
   binutils_impl_linux-aarch64    2.45.1        default_h5f4c503_102  conda-forge
   binutils_linux-aarch64         2.45.1        default_hf1166c9_102  conda-forge
@@ -132,7 +132,7 @@ List of packages in environment: "/opt/conda"
   conda-self                     0.2.0         pyhd8ed1ab_0          conda-forge
   cpp-expected                   1.3.1         hdc560ac_0            conda-forge
   cpython                        3.13.14       py313hd8ed1ab_100     conda-forge
-  cryptography                   48.0.1        py313h55734c0_0       conda-forge
+  cryptography                   49.0.0        py313h55734c0_0       conda-forge
   curl                           8.20.0        hc57f145_0            conda-forge
   debugpy                        1.8.21        py313h59403f9_0       conda-forge
   decorator                      5.3.1         pyhd8ed1ab_0          conda-forge
@@ -140,7 +140,7 @@ List of packages in environment: "/opt/conda"
   distro                         1.9.0         pyhd8ed1ab_1          conda-forge
   exceptiongroup                 1.3.1         pyhd8ed1ab_0          conda-forge
   executing                      2.2.1         pyhd8ed1ab_0          conda-forge
-  filelock                       3.29.3        pyhd8ed1ab_0          conda-forge
+  filelock                       3.29.4        pyhd8ed1ab_0          conda-forge
   fmt                            12.1.0        h20c602a_0            conda-forge
   font-ttf-dejavu-sans-mono      2.37          hab24e00_0            conda-forge
   font-ttf-inconsolata           3.000         h77eed37_0            conda-forge
@@ -478,7 +478,7 @@ List of packages in environment: "/opt/conda"
   r-rlang                        1.2.0         r45h08b74da_0         conda-forge
   r-rmarkdown                    2.31          r45hc72bb7e_0         conda-forge
   r-rodbc                        1.3_26.1      r45hf488e41_0         conda-forge
-  r-roxygen2                     8.0.0         r45h08b74da_0         conda-forge
+  r-roxygen2                     8.0.0         r45hd601667_1         conda-forge
   r-rpart                        4.1.27        r45h0557e7b_0         conda-forge
   r-rprojroot                    2.1.1         r45hc72bb7e_1         conda-forge
   r-rsample                      1.3.2         r45hc72bb7e_0         conda-forge
@@ -532,8 +532,8 @@ List of packages in environment: "/opt/conda"
   r-withr                        3.0.2         r45hc72bb7e_1         conda-forge
   r-workflows                    1.3.0         r45hc72bb7e_1         conda-forge
   r-workflowsets                 1.1.1         r45h785f33e_1         conda-forge
-  r-xfun                         0.57          r45hd601667_0         conda-forge
-  r-xml2                         1.5.2         r45h15e677e_0         conda-forge
+  r-xfun                         0.58          r45hd601667_0         conda-forge
+  r-xml2                         1.5.2         r45h15e677e_1         conda-forge
   r-xopen                        1.0.1         r45hc72bb7e_2         conda-forge
   r-xtable                       1.8_8         r45hc72bb7e_0         conda-forge
   r-xts                          0.14.2        r45h0557e7b_0         conda-forge
@@ -1163,7 +1163,7 @@ whisker       "whisker"       "0.4.1"
 withr         "withr"         "3.0.2"
 workflows     "workflows"     "1.3.0"
 workflowsets  "workflowsets"  "1.1.1"
-xfun          "xfun"          "0.57"
+xfun          "xfun"          "0.58"
 xml2          "xml2"          "1.5.2"
 xopen         "xopen"         "1.0.1"
 xtable        "xtable"        "1.8-8"

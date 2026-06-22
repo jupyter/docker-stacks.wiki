@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-06-21T16:51:23Z
+- Build timestamp: 2026-06-22T04:41:11Z
 - Docker image: `quay.io/jupyter/minimal-notebook:91aceb0b50cd`
 - Docker image size: 2.39GB
 - Git commit SHA: [91aceb0b50cd35c8c914ce6cb56ed33eb10abf9a](https://github.com/jupyter/docker-stacks/commit/91aceb0b50cd35c8c914ce6cb56ed33eb10abf9a)
@@ -28,7 +28,7 @@ Python 3.13.14
     conda-build version : not installed
          python version : 3.13.14.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=x86_64_v4
+       virtual packages : __archspec=1=zen2
                           __conda=26.5.3=0
                           __glibc=2.39=0
                           __linux=6.17.0=0
@@ -67,7 +67,7 @@ Python 3.13.14
        virtual packages : __unix=0=0
                           __linux=6.17.0=0
                           __glibc=2.39=0
-                          __archspec=1=x86_64_v4
+                          __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda
@@ -206,9 +206,9 @@ List of packages in environment: "/opt/conda"
   mamba                          2.8.1         h73a5c8a_0            conda-forge
   markupsafe                     3.0.3         py313h3dea7bd_1       conda-forge
   matplotlib-inline              0.2.2         pyhd8ed1ab_0          conda-forge
-  menuinst                       2.5.0         py313h78bf25f_0       conda-forge
+  menuinst                       2.5.0         py313hd5f5364_1       conda-forge
   mistune                        3.2.1         pyhcf101f3_0          conda-forge
-  msgpack-python                 1.2.0         py313h7037e92_0       conda-forge
+  msgpack-python                 1.2.1         py313h7037e92_0       conda-forge
   nbclassic                      1.3.3         pyhcf101f3_0          conda-forge
   nbclient                       0.11.0        pyhd8ed1ab_0          conda-forge
   nbconvert-core                 7.17.1        pyhcf101f3_0          conda-forge

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-08-09T19:20:43Z
+- Build timestamp: 2026-08-10T03:59:28Z
 - Docker image: `quay.io/jupyter/datascience-notebook:26da4ae66471`
 - Docker image size: 7.09GB
 - Git commit SHA: [26da4ae66471c8b6714150db241f17d61a1e269a](https://github.com/jupyter/docker-stacks/commit/26da4ae66471c8b6714150db241f17d61a1e269a)
@@ -270,11 +270,11 @@ List of packages in environment: "/opt/conda"
   libabseil                         20260526.0    cxx17_h6983b43_1         conda-forge
   libaec                            1.1.5         hff7e48a_0               conda-forge
   libarchive                        3.8.9         gpl_hbe7d12b_100         conda-forge
-  libarrow                          25.0.0        h1c6646d_3_cpu           conda-forge
-  libarrow-acero                    25.0.0        hb326ee9_3_cpu           conda-forge
-  libarrow-compute                  25.0.0        hdd99842_3_cpu           conda-forge
-  libarrow-dataset                  25.0.0        hb326ee9_3_cpu           conda-forge
-  libarrow-substrait                25.0.0        hd99807d_3_cpu           conda-forge
+  libarrow                          25.0.0        hf28620a_4_cpu           conda-forge
+  libarrow-acero                    25.0.0        hb326ee9_4_cpu           conda-forge
+  libarrow-compute                  25.0.0        hdd99842_4_cpu           conda-forge
+  libarrow-dataset                  25.0.0        hb326ee9_4_cpu           conda-forge
+  libarrow-substrait                25.0.0        hd99807d_4_cpu           conda-forge
   libavif16                         1.4.2         he761f89_3               conda-forge
   libblas                           3.11.0        9_haddc8a3_openblas      conda-forge
   libbrotlicommon                   1.2.0         he30d5cf_1               conda-forge
@@ -299,8 +299,8 @@ List of packages in environment: "/opt/conda"
   libgit2                           1.9.6         hf175a32_0               conda-forge
   libglib                           2.88.3        h96a7f82_0               conda-forge
   libgomp                           16.1.0        h8acb6b2_1               conda-forge
-  libgoogle-cloud                   3.7.0         h2efc11c_0               conda-forge
-  libgoogle-cloud-storage           3.7.0         h66d5b86_0               conda-forge
+  libgoogle-cloud                   3.8.0         h2efc11c_0               conda-forge
+  libgoogle-cloud-storage           3.8.0         h66d5b86_0               conda-forge
   libgrpc                           1.82.1        h05b84e8_0               conda-forge
   libharfbuzz                       14.3.0        h3a99ef3_0               conda-forge
   libharfbuzz-devel                 14.3.0        h3a99ef3_0               conda-forge
@@ -320,7 +320,7 @@ List of packages in environment: "/opt/conda"
   libopenblas                       0.3.34        pthreads_h9d3fd7e_0      conda-forge
   libopentelemetry-cpp              1.27.0        hbe47268_1               conda-forge
   libopentelemetry-cpp-headers      1.27.0        h8af1aa0_1               conda-forge
-  libparquet                        25.0.0        h87079af_3_cpu           conda-forge
+  libparquet                        25.0.0        h87079af_4_cpu           conda-forge
   libpng                            1.6.58        h1abf092_0               conda-forge
   libprotobuf                       7.35.1        h30ec8a2_2               conda-forge
   libpsl                            0.23.0        h36cc0f4_0               conda-forge

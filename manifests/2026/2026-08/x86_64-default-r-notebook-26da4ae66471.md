@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-08-09T19:07:58Z
+- Build timestamp: 2026-08-10T03:45:30Z
 - Docker image: `quay.io/jupyter/r-notebook:26da4ae66471`
 - Docker image size: 3.68GB
 - Git commit SHA: [26da4ae66471c8b6714150db241f17d61a1e269a](https://github.com/jupyter/docker-stacks/commit/26da4ae66471c8b6714150db241f17d61a1e269a)
@@ -26,7 +26,7 @@ Python 3.13.14
     conda-build version : not installed
          python version : 3.13.14.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=zen2
+       virtual packages : __archspec=1=icelake
                           __conda=26.7.0=0
                           __glibc=2.39=0
                           __linux=6.17.0=0
@@ -66,7 +66,7 @@ Python 3.13.14
        virtual packages : __unix=0=0
                           __linux=6.17.0=0
                           __glibc=2.39=0
-                          __archspec=1=x86_64_v3
+                          __archspec=1=x86_64_v4
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda

@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-08-09T19:14:54Z
+- Build timestamp: 2026-08-10T03:50:44Z
 - Docker image: `quay.io/jupyter/pyspark-notebook:26da4ae66471`
 - Docker image size: 4.64GB
 - Git commit SHA: [26da4ae66471c8b6714150db241f17d61a1e269a](https://github.com/jupyter/docker-stacks/commit/26da4ae66471c8b6714150db241f17d61a1e269a)
@@ -26,7 +26,7 @@ Python 3.13.14
     conda-build version : not installed
          python version : 3.13.14.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=x86_64_v4
+       virtual packages : __archspec=1=zen2
                           __conda=26.7.0=0
                           __glibc=2.39=0
                           __linux=6.17.0=0
@@ -66,7 +66,7 @@ Python 3.13.14
        virtual packages : __unix=0=0
                           __linux=6.17.0=0
                           __glibc=2.39=0
-                          __archspec=1=x86_64_v4
+                          __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda
@@ -254,11 +254,11 @@ List of packages in environment: "/opt/conda"
   libabseil                         20260526.0    cxx17_h7b12aa8_1         conda-forge
   libaec                            1.1.5         h088129d_0               conda-forge
   libarchive                        3.8.9         gpl_hc2c16d8_100         conda-forge
-  libarrow                          25.0.0        h32b7842_3_cpu           conda-forge
-  libarrow-acero                    25.0.0        h635bf11_3_cpu           conda-forge
-  libarrow-compute                  25.0.0        h53684a4_3_cpu           conda-forge
-  libarrow-dataset                  25.0.0        h635bf11_3_cpu           conda-forge
-  libarrow-substrait                25.0.0        h66fbfdd_3_cpu           conda-forge
+  libarrow                          25.0.0        hcc2f0d9_4_cpu           conda-forge
+  libarrow-acero                    25.0.0        h635bf11_4_cpu           conda-forge
+  libarrow-compute                  25.0.0        h53684a4_4_cpu           conda-forge
+  libarrow-dataset                  25.0.0        h635bf11_4_cpu           conda-forge
+  libarrow-substrait                25.0.0        h66fbfdd_4_cpu           conda-forge
   libavif16                         1.4.2         h0ed3d04_3               conda-forge
   libblas                           3.11.0        9_h4a7cf45_openblas      conda-forge
   libbrotlicommon                   1.2.0         hb03c661_1               conda-forge
@@ -281,8 +281,8 @@ List of packages in environment: "/opt/conda"
   libgfortran5                      16.1.0        h79bb938_1               conda-forge
   libglib                           2.88.3        h0d30a3d_0               conda-forge
   libgomp                           16.1.0        he0feb66_1               conda-forge
-  libgoogle-cloud                   3.7.0         hbc29df5_0               conda-forge
-  libgoogle-cloud-storage           3.7.0         hdbdcf42_0               conda-forge
+  libgoogle-cloud                   3.8.0         hbc29df5_0               conda-forge
+  libgoogle-cloud-storage           3.8.0         hdbdcf42_0               conda-forge
   libgrpc                           1.82.1        h792040b_0               conda-forge
   libharfbuzz                       14.3.0        h17a8019_0               conda-forge
   libhwy                            1.4.0         h3a9caae_0               conda-forge
@@ -301,7 +301,7 @@ List of packages in environment: "/opt/conda"
   libopenblas                       0.3.34        pthreads_h94d23a6_0      conda-forge
   libopentelemetry-cpp              1.27.0        h3133023_1               conda-forge
   libopentelemetry-cpp-headers      1.27.0        ha770c72_1               conda-forge
-  libparquet                        25.0.0        h7376487_3_cpu           conda-forge
+  libparquet                        25.0.0        h7376487_4_cpu           conda-forge
   libpng                            1.6.58        h421ea60_0               conda-forge
   libprotobuf                       7.35.1        h2840a7c_2               conda-forge
   libpsl                            0.23.0        hf670292_0               conda-forge

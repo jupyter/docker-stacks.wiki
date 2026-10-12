@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-10-11T20:46:16Z
+- Build timestamp: 2026-10-12T03:40:15Z
 - Docker image: `quay.io/jupyter/tensorflow-notebook:adc7e9095e38`
 - Docker image size: 7.64GB
 - Git commit SHA: [adc7e9095e389eede26d02ae952342982d1f3de3](https://github.com/jupyter/docker-stacks/commit/adc7e9095e389eede26d02ae952342982d1f3de3)
@@ -28,7 +28,7 @@ Python 3.13.16
     conda-build version : not installed
          python version : 3.13.16.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=x86_64_v4
+       virtual packages : __archspec=1=zen2
                           __conda=26.9.2=0
                           __glibc=2.43=0
                           __linux=7.0.0=0
@@ -68,7 +68,7 @@ Python 3.13.16
        virtual packages : __unix=0=0
                           __linux=7.0.0=0
                           __glibc=2.43=0
-                          __archspec=1=x86_64_v4
+                          __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda
@@ -401,8 +401,8 @@ List of packages in environment: "/opt/conda"
   pycares                           5.1.0         py313h093a7de_0          conda-forge
   pycosat                           0.6.6         py313h995f894_6          conda-forge
   pycparser                         3.11          pyh5ded981_0             conda-forge
-  pydantic                          2.14.0        pyh5ded981_0             conda-forge
-  pydantic-core                     2.50.0        py313ha296275_0          conda-forge
+  pydantic                          2.14.1        pyh5ded981_0             conda-forge
+  pydantic-core                     2.50.1        py313ha296275_0          conda-forge
   pygments                          2.21.0        pyhcf101f3_0             conda-forge
   pyjwt                             2.15.1        pyh5ded981_0             conda-forge
   pyparsing                         3.3.3         pyh5ded981_0             conda-forge

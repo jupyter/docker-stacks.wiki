@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-10-11T20:28:27Z
+- Build timestamp: 2026-10-12T03:22:03Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:adc7e9095e38`
 - Docker image size: 808MB
 - Git commit SHA: [adc7e9095e389eede26d02ae952342982d1f3de3](https://github.com/jupyter/docker-stacks/commit/adc7e9095e389eede26d02ae952342982d1f3de3)
@@ -168,8 +168,8 @@ List of packages in environment: "/opt/conda"
   py-rattler               0.26.0        py311h40f29f8_0       conda-forge
   pybind11-abi             11            hc364b38_1            conda-forge
   pycosat                  0.6.6         py313hc935821_6       conda-forge
-  pydantic                 2.14.0        pyh5ded981_0          conda-forge
-  pydantic-core            2.50.0        py313h568d67c_0       conda-forge
+  pydantic                 2.14.1        pyh5ded981_0          conda-forge
+  pydantic-core            2.50.1        py313h568d67c_0       conda-forge
   pyproject_hooks          1.3.3         pyhd8ed1ab_0          conda-forge
   pysocks                  1.7.1         pyha55dd90_7          conda-forge
   python                   3.13.16       hd0fdf85_101_cp313    conda-forge

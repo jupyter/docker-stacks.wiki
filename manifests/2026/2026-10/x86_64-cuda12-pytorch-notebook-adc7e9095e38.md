@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-10-11T20:49:29Z
+- Build timestamp: 2026-10-12T03:46:30Z
 - Docker image: `quay.io/jupyter/pytorch-notebook:adc7e9095e38`
 - Docker image size: 16.4GB
 - Git commit SHA: [adc7e9095e389eede26d02ae952342982d1f3de3](https://github.com/jupyter/docker-stacks/commit/adc7e9095e389eede26d02ae952342982d1f3de3)
@@ -408,8 +408,8 @@ List of packages in environment: "/opt/conda"
   pycares                           5.1.0         py313h093a7de_0          conda-forge
   pycosat                           0.6.6         py313h995f894_6          conda-forge
   pycparser                         3.11          pyh5ded981_0             conda-forge
-  pydantic                          2.14.0        pyh5ded981_0             conda-forge
-  pydantic-core                     2.50.0        py313ha296275_0          conda-forge
+  pydantic                          2.14.1        pyh5ded981_0             conda-forge
+  pydantic-core                     2.50.1        py313ha296275_0          conda-forge
   pygments                          2.21.0        pyhcf101f3_0             conda-forge
   pyjwt                             2.15.1        pyh5ded981_0             conda-forge
   pyparsing                         3.3.3         pyh5ded981_0             conda-forge

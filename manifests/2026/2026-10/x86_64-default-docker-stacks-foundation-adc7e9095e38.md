@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2026-10-11T20:28:36Z
+- Build timestamp: 2026-10-12T03:22:17Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:adc7e9095e38`
-- Docker image size: 786MB
+- Docker image size: 787MB
 - Git commit SHA: [adc7e9095e389eede26d02ae952342982d1f3de3](https://github.com/jupyter/docker-stacks/commit/adc7e9095e389eede26d02ae952342982d1f3de3)
 - Git commit message:
 
@@ -28,7 +28,7 @@ Python 3.13.16
     conda-build version : not installed
          python version : 3.13.16.final.0
                  solver : libmamba (default)
-       virtual packages : __archspec=1=zen2
+       virtual packages : __archspec=1=sapphirerapids
                           __conda=26.9.2=0
                           __glibc=2.43=0
                           __linux=7.0.0=0
@@ -68,7 +68,7 @@ Python 3.13.16
        virtual packages : __unix=0=0
                           __linux=7.0.0=0
                           __glibc=2.43=0
-                          __archspec=1=x86_64_v3
+                          __archspec=1=x86_64_v4
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda
@@ -168,8 +168,8 @@ List of packages in environment: "/opt/conda"
   py-rattler               0.26.0        py311hc91d8b8_0       conda-forge
   pybind11-abi             11            hc364b38_1            conda-forge
   pycosat                  0.6.6         py313h995f894_6       conda-forge
-  pydantic                 2.14.0        pyh5ded981_0          conda-forge
-  pydantic-core            2.50.0        py313ha296275_0       conda-forge
+  pydantic                 2.14.1        pyh5ded981_0          conda-forge
+  pydantic-core            2.50.1        py313ha296275_0       conda-forge
   pyproject_hooks          1.3.3         pyhd8ed1ab_0          conda-forge
   pysocks                  1.7.1         pyha55dd90_7          conda-forge
   python                   3.13.16       hf47f18c_101_cp313    conda-forge

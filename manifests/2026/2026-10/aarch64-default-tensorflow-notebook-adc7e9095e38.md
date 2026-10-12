@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-10-11T20:46:05Z
+- Build timestamp: 2026-10-12T03:37:23Z
 - Docker image: `quay.io/jupyter/tensorflow-notebook:adc7e9095e38`
 - Docker image size: 7.69GB
 - Git commit SHA: [adc7e9095e389eede26d02ae952342982d1f3de3](https://github.com/jupyter/docker-stacks/commit/adc7e9095e389eede26d02ae952342982d1f3de3)
@@ -400,8 +400,8 @@ List of packages in environment: "/opt/conda"
   pycares                           5.1.0         py313h8b4c791_0          conda-forge
   pycosat                           0.6.6         py313hc935821_6          conda-forge
   pycparser                         3.11          pyh5ded981_0             conda-forge
-  pydantic                          2.14.0        pyh5ded981_0             conda-forge
-  pydantic-core                     2.50.0        py313h568d67c_0          conda-forge
+  pydantic                          2.14.1        pyh5ded981_0             conda-forge
+  pydantic-core                     2.50.1        py313h568d67c_0          conda-forge
   pygments                          2.21.0        pyhcf101f3_0             conda-forge
   pyjwt                             2.15.1        pyh5ded981_0             conda-forge
   pyparsing                         3.3.3         pyh5ded981_0             conda-forge

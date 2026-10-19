@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-10-18T18:33:44Z
+- Build timestamp: 2026-10-19T03:40:21Z
 - Docker image: `quay.io/jupyter/datascience-notebook:4b18f85568c1`
 - Docker image size: 10GB
 - Git commit SHA: [4b18f85568c197b314e994eb495a9d73c5ecfc73](https://github.com/jupyter/docker-stacks/commit/4b18f85568c197b314e994eb495a9d73c5ecfc73)
@@ -157,7 +157,7 @@ List of packages in environment: "/opt/conda"
   bzip2                             1.0.8         hda65f42_10              conda-forge
   c-ares                            1.34.8        hebe6cf0_2               conda-forge
   c-blosc2                          3.3.5         hea3f660_0               conda-forge
-  ca-certificates                   2026.7.22     hbd8a1cb_0               conda-forge
+  ca-certificates                   2026.10.18    hbd8a1cb_0               conda-forge
   cached-property                   2.0.1         pyhcf101f3_0             conda-forge
   cached_property                   2.0.1         pyhcf101f3_0             conda-forge
   cairo                             1.18.6        h3c89d7e_0               conda-forge
@@ -412,7 +412,7 @@ List of packages in environment: "/opt/conda"
   pillow                            12.3.0        py313h3b26573_4          conda-forge
   pip                               26.2.1        pyh145f28c_0             conda-forge
   pixman                            0.46.4        h54a6638_3               conda-forge
-  platformdirs                      4.13.3        pyh5ded981_0             conda-forge
+  platformdirs                      4.13.4        pyh5ded981_0             conda-forge
   pluggy                            1.7.0         pyh5ded981_0             conda-forge
   prometheus-cpp                    1.3.0         h26ae035_1               conda-forge
   prometheus_client                 0.26.0        pyhd8ed1ab_0             conda-forge
@@ -594,7 +594,7 @@ List of packages in environment: "/opt/conda"
   r-prodlim                         2026.03.11    r45h3697838_0            conda-forge
   r-profvis                         0.4.0         r45h54b55ab_1            conda-forge
   r-progress                        1.2.3         r45hc72bb7e_2            conda-forge
-  r-progressr                       1.0.0         r45hc72bb7e_0            conda-forge
+  r-progressr                       1.1.0         r45hacb3a79_0            conda-forge
   r-promises                        1.5.0         r45hc72bb7e_1            conda-forge
   r-proxy                           0.4_29        r45h54b55ab_0            conda-forge
   r-ps                              1.9.3         r45h54b55ab_0            conda-forge
@@ -696,7 +696,7 @@ List of packages in environment: "/opt/conda"
   rfc3986-validator                 0.1.1         pyh9f0ad1d_0             conda-forge
   rfc3987-syntax                    1.1.0         pyhe01879c_1             conda-forge
   rpds-py                           2026.9.1      py313ha296275_0          conda-forge
-  rpy2                              3.6.8         py313r45hfd6fa06_0       conda-forge
+  rpy2                              3.6.9         py313r45hfd6fa06_0       conda-forge
   ruamel.yaml                       0.19.1        pyhcf101f3_0             conda-forge
   ruamel.yaml.clib                  0.2.15        py313hd42f317_5          conda-forge
   s2n                               1.7.5         h7e3ee7f_1               conda-forge
@@ -1414,7 +1414,7 @@ processx      "processx"      "3.9.0"
 prodlim       "prodlim"       "2026.03.11"
 profvis       "profvis"       "0.4.0"
 progress      "progress"      "1.2.3"
-progressr     "progressr"     "1.0.0"
+progressr     "progressr"     "1.1.0"
 promises      "promises"      "1.5.0"
 proxy         "proxy"         "0.4-29"
 ps            "ps"            "1.9.3"

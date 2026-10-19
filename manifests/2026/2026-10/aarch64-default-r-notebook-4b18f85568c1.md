@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-10-18T18:17:47Z
+- Build timestamp: 2026-10-19T03:22:11Z
 - Docker image: `quay.io/jupyter/r-notebook:4b18f85568c1`
 - Docker image size: 5.53GB
 - Git commit SHA: [4b18f85568c197b314e994eb495a9d73c5ecfc73](https://github.com/jupyter/docker-stacks/commit/4b18f85568c197b314e994eb495a9d73c5ecfc73)
@@ -130,7 +130,7 @@ List of packages in environment: "/opt/conda"
   bwidget                        1.10.1        h22914b5_3            conda-forge
   bzip2                          1.0.8         h4777abc_10           conda-forge
   c-ares                         1.34.8        h29ee22c_2            conda-forge
-  ca-certificates                2026.7.22     hbd8a1cb_0            conda-forge
+  ca-certificates                2026.10.18    hbd8a1cb_0            conda-forge
   cached-property                2.0.1         pyhcf101f3_0          conda-forge
   cached_property                2.0.1         pyhcf101f3_0          conda-forge
   cairo                          1.18.6        hca320e2_0            conda-forge
@@ -301,7 +301,7 @@ List of packages in environment: "/opt/conda"
   pexpect                        4.9.0         pyhd8ed1ab_1          conda-forge
   pip                            26.2.1        pyh145f28c_0          conda-forge
   pixman                         0.46.4        h7ac5ae9_3            conda-forge
-  platformdirs                   4.13.3        pyh5ded981_0          conda-forge
+  platformdirs                   4.13.4        pyh5ded981_0          conda-forge
   pluggy                         1.7.0         pyh5ded981_0          conda-forge
   prometheus_client              0.26.0        pyhd8ed1ab_0          conda-forge
   prompt-toolkit                 3.0.53        pyha770c72_0          conda-forge
@@ -474,7 +474,7 @@ List of packages in environment: "/opt/conda"
   r-prodlim                      2026.03.11    r45h08b74da_0         conda-forge
   r-profvis                      0.4.0         r45h0557e7b_1         conda-forge
   r-progress                     1.2.3         r45hc72bb7e_2         conda-forge
-  r-progressr                    1.0.0         r45hc72bb7e_0         conda-forge
+  r-progressr                    1.1.0         r45hacb3a79_0         conda-forge
   r-promises                     1.5.0         r45hc72bb7e_1         conda-forge
   r-proxy                        0.4_29        r45h0557e7b_0         conda-forge
   r-ps                           1.9.3         r45h0557e7b_0         conda-forge
@@ -1106,7 +1106,7 @@ processx      "processx"      "3.9.0"
 prodlim       "prodlim"       "2026.03.11"
 profvis       "profvis"       "0.4.0"
 progress      "progress"      "1.2.3"
-progressr     "progressr"     "1.0.0"
+progressr     "progressr"     "1.1.0"
 promises      "promises"      "1.5.0"
 proxy         "proxy"         "0.4-29"
 ps            "ps"            "1.9.3"

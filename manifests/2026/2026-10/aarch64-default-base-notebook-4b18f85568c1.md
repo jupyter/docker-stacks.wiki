@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-10-18T18:09:02Z
+- Build timestamp: 2026-10-19T03:13:51Z
 - Docker image: `quay.io/jupyter/base-notebook:4b18f85568c1`
 - Docker image size: 1.58GB
 - Git commit SHA: [4b18f85568c197b314e994eb495a9d73c5ecfc73](https://github.com/jupyter/docker-stacks/commit/4b18f85568c197b314e994eb495a9d73c5ecfc73)
@@ -126,7 +126,7 @@ List of packages in environment: "/opt/conda"
   brotli-python                  1.2.0         py313hde08967_4       conda-forge
   bzip2                          1.0.8         h4777abc_10           conda-forge
   c-ares                         1.34.8        h29ee22c_2            conda-forge
-  ca-certificates                2026.7.22     hbd8a1cb_0            conda-forge
+  ca-certificates                2026.10.18    hbd8a1cb_0            conda-forge
   cached-property                2.0.1         pyhcf101f3_0          conda-forge
   cached_property                2.0.1         pyhcf101f3_0          conda-forge
   certifi                        2026.7.22     pyhd8ed1ab_0          conda-forge
@@ -248,7 +248,7 @@ List of packages in environment: "/opt/conda"
   parso                          0.8.7         pyhcf101f3_0          conda-forge
   pexpect                        4.9.0         pyhd8ed1ab_1          conda-forge
   pip                            26.2.1        pyh145f28c_0          conda-forge
-  platformdirs                   4.13.3        pyh5ded981_0          conda-forge
+  platformdirs                   4.13.4        pyh5ded981_0          conda-forge
   pluggy                         1.7.0         pyh5ded981_0          conda-forge
   prometheus_client              0.26.0        pyhd8ed1ab_0          conda-forge
   prompt-toolkit                 3.0.53        pyha770c72_0          conda-forge

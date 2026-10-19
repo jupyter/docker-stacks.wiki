@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-10-18T18:22:54Z
+- Build timestamp: 2026-10-19T03:26:46Z
 - Docker image: `quay.io/jupyter/tensorflow-notebook:4b18f85568c1`
 - Docker image size: 7.69GB
 - Git commit SHA: [4b18f85568c197b314e994eb495a9d73c5ecfc73](https://github.com/jupyter/docker-stacks/commit/4b18f85568c197b314e994eb495a9d73c5ecfc73)
@@ -155,7 +155,7 @@ List of packages in environment: "/opt/conda"
   bzip2                             1.0.8         h4777abc_10              conda-forge
   c-ares                            1.34.8        h29ee22c_2               conda-forge
   c-blosc2                          3.3.5         h84c80c1_0               conda-forge
-  ca-certificates                   2026.7.22     hbd8a1cb_0               conda-forge
+  ca-certificates                   2026.10.18    hbd8a1cb_0               conda-forge
   cached-property                   2.0.1         pyhcf101f3_0             conda-forge
   cached_property                   2.0.1         pyhcf101f3_0             conda-forge
   cairo                             1.18.6        hca320e2_0               conda-forge
@@ -401,7 +401,7 @@ List of packages in environment: "/opt/conda"
   pillow                            12.3.0        py313h8f2a6e6_4          conda-forge
   pip                               26.2.1        pyh145f28c_0             conda-forge
   pixman                            0.46.4        h7ac5ae9_3               conda-forge
-  platformdirs                      4.13.3        pyh5ded981_0             conda-forge
+  platformdirs                      4.13.4        pyh5ded981_0             conda-forge
   pluggy                            1.7.0         pyh5ded981_0             conda-forge
   prometheus-cpp                    1.3.0         h82622d3_1               conda-forge
   prometheus_client                 0.26.0        pyhd8ed1ab_0             conda-forge

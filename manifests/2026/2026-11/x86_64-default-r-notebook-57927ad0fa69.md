@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-11-15T20:31:32Z
+- Build timestamp: 2026-11-16T03:19:53Z
 - Docker image: `quay.io/jupyter/r-notebook:57927ad0fa69`
 - Docker image size: 5.54GB
 - Git commit SHA: [57927ad0fa694908c068a4ed4711b1f5fa217709](https://github.com/jupyter/docker-stacks/commit/57927ad0fa694908c068a4ed4711b1f5fa217709)
@@ -42,7 +42,7 @@ Python 3.13.18
     conda-build version : not installed
          python version : 3.13.18.final.0
                  solver : rattler (default)
-       virtual packages : __archspec=1=x86_64_v4
+       virtual packages : __archspec=1=icelake
                           __conda=26.10.0=0
                           __glibc=2.43=0
                           __linux=7.0.0=0
@@ -147,7 +147,7 @@ List of packages in environment: "/opt/conda"
   conda-self                     0.3.0         pyhd8ed1ab_0          conda-forge
   cpp-expected                   1.3.1         h171cf75_1            conda-forge
   cpython                        3.13.18       py313hd8ed1ab_100     conda-forge
-  cryptography                   50.0.2        py311hc91d8b8_0       conda-forge
+  cryptography                   50.0.2        py311hc91d8b8_1       conda-forge
   curl                           8.23.0        ha042cf0_0            conda-forge
   debugpy                        1.8.22        py313h901f96d_1       conda-forge
   defusedxml                     0.7.1         pyhd8ed1ab_0          conda-forge

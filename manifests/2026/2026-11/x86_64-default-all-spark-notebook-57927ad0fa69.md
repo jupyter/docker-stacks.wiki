@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-11-15T20:43:35Z
+- Build timestamp: 2026-11-16T03:33:08Z
 - Docker image: `quay.io/jupyter/all-spark-notebook:57927ad0fa69`
 - Docker image size: 8.6GB
 - Git commit SHA: [57927ad0fa694908c068a4ed4711b1f5fa217709](https://github.com/jupyter/docker-stacks/commit/57927ad0fa694908c068a4ed4711b1f5fa217709)
@@ -42,7 +42,7 @@ Python 3.13.18
     conda-build version : not installed
          python version : 3.13.18.final.0
                  solver : rattler (default)
-       virtual packages : __archspec=1=icelake
+       virtual packages : __archspec=1=x86_64_v4
                           __conda=26.10.0=0
                           __glibc=2.43=0
                           __linux=7.0.0=0
@@ -177,7 +177,7 @@ List of packages in environment: "/opt/conda"
   contourpy                         1.4.0         py313h2551ef2_1          conda-forge
   cpp-expected                      1.3.1         h171cf75_1               conda-forge
   cpython                           3.13.18       py313hd8ed1ab_100        conda-forge
-  cryptography                      50.0.2        py311hc91d8b8_0          conda-forge
+  cryptography                      50.0.2        py311hc91d8b8_1          conda-forge
   curl                              8.23.0        ha042cf0_0               conda-forge
   cycler                            0.12.1        pyhcf101f3_2             conda-forge
   cython                            3.3.1         py313hb646302_0          conda-forge

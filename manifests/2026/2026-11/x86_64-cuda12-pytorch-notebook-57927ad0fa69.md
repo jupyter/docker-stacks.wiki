@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-11-15T20:39:55Z
+- Build timestamp: 2026-11-16T03:29:54Z
 - Docker image: `quay.io/jupyter/pytorch-notebook:57927ad0fa69`
 - Docker image size: 16.5GB
 - Git commit SHA: [57927ad0fa694908c068a4ed4711b1f5fa217709](https://github.com/jupyter/docker-stacks/commit/57927ad0fa694908c068a4ed4711b1f5fa217709)
@@ -173,7 +173,7 @@ List of packages in environment: "/opt/conda"
   contourpy                         1.4.0         py313h2551ef2_1          conda-forge
   cpp-expected                      1.3.1         h171cf75_1               conda-forge
   cpython                           3.13.18       py313hd8ed1ab_100        conda-forge
-  cryptography                      50.0.2        py311hc91d8b8_0          conda-forge
+  cryptography                      50.0.2        py311hc91d8b8_1          conda-forge
   cuda-bindings                     12.9.7        pypi_0                   pypi
   cuda-pathfinder                   1.6.0         pypi_0                   pypi
   cuda-toolkit                      12.8.1        pypi_0                   pypi

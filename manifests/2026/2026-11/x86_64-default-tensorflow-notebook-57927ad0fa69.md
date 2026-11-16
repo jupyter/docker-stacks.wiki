@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-11-15T20:36:12Z
+- Build timestamp: 2026-11-16T03:25:13Z
 - Docker image: `quay.io/jupyter/tensorflow-notebook:57927ad0fa69`
 - Docker image size: 7.77GB
 - Git commit SHA: [57927ad0fa694908c068a4ed4711b1f5fa217709](https://github.com/jupyter/docker-stacks/commit/57927ad0fa694908c068a4ed4711b1f5fa217709)
@@ -175,7 +175,7 @@ List of packages in environment: "/opt/conda"
   contourpy                         1.4.0         py313h2551ef2_1          conda-forge
   cpp-expected                      1.3.1         h171cf75_1               conda-forge
   cpython                           3.13.18       py313hd8ed1ab_100        conda-forge
-  cryptography                      50.0.2        py311hc91d8b8_0          conda-forge
+  cryptography                      50.0.2        py311hc91d8b8_1          conda-forge
   cycler                            0.12.1        pyhcf101f3_2             conda-forge
   cython                            3.3.1         py313hb646302_0          conda-forge
   cytoolz                           1.2.0         py313hd42f317_0          conda-forge

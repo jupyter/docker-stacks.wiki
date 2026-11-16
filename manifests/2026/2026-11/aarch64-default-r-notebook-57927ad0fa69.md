@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2026-11-15T20:29:47Z
+- Build timestamp: 2026-11-16T03:18:06Z
 - Docker image: `quay.io/jupyter/r-notebook:57927ad0fa69`
-- Docker image size: 5.59GB
+- Docker image size: 5.6GB
 - Git commit SHA: [57927ad0fa694908c068a4ed4711b1f5fa217709](https://github.com/jupyter/docker-stacks/commit/57927ad0fa694908c068a4ed4711b1f5fa217709)
 - Git commit message:
 
@@ -147,7 +147,7 @@ List of packages in environment: "/opt/conda"
   conda-self                     0.3.0         pyhd8ed1ab_0          conda-forge
   cpp-expected                   1.3.1         hdc560ac_1            conda-forge
   cpython                        3.13.18       py313hd8ed1ab_100     conda-forge
-  cryptography                   50.0.2        py311h9269228_0       conda-forge
+  cryptography                   50.0.2        py311h9269228_1       conda-forge
   curl                           8.23.0        h86273da_0            conda-forge
   debugpy                        1.8.22        py313h6aaf4cc_1       conda-forge
   defusedxml                     0.7.1         pyhd8ed1ab_0          conda-forge

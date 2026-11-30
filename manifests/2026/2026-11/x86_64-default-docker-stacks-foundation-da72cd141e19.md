@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-11-29T23:37:57Z
+- Build timestamp: 2026-11-30T03:08:07Z
 - Docker image: `quay.io/jupyter/docker-stacks-foundation:da72cd141e19`
 - Docker image size: 826MB
 - Git commit SHA: [da72cd141e193ab8a50075e2abfa3d9b5736e7f1](https://github.com/jupyter/docker-stacks/commit/da72cd141e193ab8a50075e2abfa3d9b5736e7f1)
@@ -28,7 +28,7 @@ Python 3.13.18
     conda-build version : not installed
          python version : 3.13.18.final.0
                  solver : rattler (default)
-       virtual packages : __archspec=1=zen2
+       virtual packages : __archspec=1=x86_64_v4
                           __conda=26.10.0=0
                           __glibc=2.43=0
                           __linux=7.0.0=0
@@ -68,7 +68,7 @@ Python 3.13.18
        virtual packages : __unix=0=0
                           __linux=7.0.0=0
                           __glibc=2.43=0
-                          __archspec=1=x86_64_v3
+                          __archspec=1=x86_64_v4
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda

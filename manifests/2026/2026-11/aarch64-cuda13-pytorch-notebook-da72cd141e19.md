@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-11-29T23:55:44Z
+- Build timestamp: 2026-11-30T03:27:50Z
 - Docker image: `quay.io/jupyter/pytorch-notebook:da72cd141e19`
 - Docker image size: 14.2GB
 - Git commit SHA: [da72cd141e193ab8a50075e2abfa3d9b5736e7f1](https://github.com/jupyter/docker-stacks/commit/da72cd141e193ab8a50075e2abfa3d9b5736e7f1)

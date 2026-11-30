@@ -2,9 +2,9 @@
 
 ## Build Info
 
-- Build timestamp: 2026-11-29T23:56:56Z
+- Build timestamp: 2026-11-30T03:28:46Z
 - Docker image: `quay.io/jupyter/julia-notebook:da72cd141e19`
-- Docker image size: 4.73GB
+- Docker image size: 4.62GB
 - Git commit SHA: [da72cd141e193ab8a50075e2abfa3d9b5736e7f1](https://github.com/jupyter/docker-stacks/commit/da72cd141e193ab8a50075e2abfa3d9b5736e7f1)
 - Git commit message:
 
@@ -28,7 +28,7 @@ Python 3.13.18
     conda-build version : not installed
          python version : 3.13.18.final.0
                  solver : rattler (default)
-       virtual packages : __archspec=1=x86_64_v4
+       virtual packages : __archspec=1=zen2
                           __conda=26.10.0=0
                           __glibc=2.43=0
                           __linux=7.0.0=0
@@ -68,7 +68,7 @@ Python 3.13.18
        virtual packages : __unix=0=0
                           __linux=7.0.0=0
                           __glibc=2.43=0
-                          __archspec=1=x86_64_v4
+                          __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda
@@ -559,9 +559,9 @@ Build Info:
   Official https://julialang.org release
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 4 × AMD EPYC 9V74 80-Core Processor
+  CPU: 4 × AMD EPYC 7763 64-Core Processor
   WORD_SIZE: 64
-  LLVM: libLLVM-20.1.8 (ORCJIT, znver4)
+  LLVM: libLLVM-20.1.8 (ORCJIT, znver3)
   GC: Built with stock GC
 Threads: 1 default, 1 interactive, 1 GC (on 4 virtual cores)
 Environment:

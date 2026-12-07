@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-12-06T18:18:12Z
+- Build timestamp: 2026-12-07T03:14:50Z
 - Docker image: `quay.io/jupyter/minimal-notebook:8bf993244e0e`
 - Docker image size: 2.56GB
 - Git commit SHA: [8bf993244e0e1c72bd3394fffcd1bcf24d43f420](https://github.com/jupyter/docker-stacks/commit/8bf993244e0e1c72bd3394fffcd1bcf24d43f420)
@@ -28,7 +28,7 @@ Python 3.14.10
     conda-build version : not installed
          python version : 3.14.10.final.0
                  solver : rattler (default)
-       virtual packages : __archspec=1=x86_64_v4
+       virtual packages : __archspec=1=zen2
                           __conda=26.10.0=0
                           __glibc=2.43=0
                           __linux=7.0.0=0
@@ -68,7 +68,7 @@ Python 3.14.10
        virtual packages : __unix=0=0
                           __linux=7.0.0=0
                           __glibc=2.43=0
-                          __archspec=1=x86_64_v4
+                          __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda

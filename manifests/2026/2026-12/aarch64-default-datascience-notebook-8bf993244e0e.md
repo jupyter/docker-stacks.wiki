@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-12-06T18:40:21Z
+- Build timestamp: 2026-12-07T03:35:19Z
 - Docker image: `quay.io/jupyter/datascience-notebook:8bf993244e0e`
 - Docker image size: 10.5GB
 - Git commit SHA: [8bf993244e0e1c72bd3394fffcd1bcf24d43f420](https://github.com/jupyter/docker-stacks/commit/8bf993244e0e1c72bd3394fffcd1bcf24d43f420)
@@ -329,7 +329,6 @@ List of packages in environment: "/opt/conda"
   libssh2                           1.11.1        h82fc6c2_3               conda-forge
   libstdcxx                         16.2.0        hef695bb_7               conda-forge
   libstdcxx-devel_linux-aarch64     16.2.0        h082e5f6_107             conda-forge
-  libstdcxx-ng                      16.2.0        hdbbeba8_7               conda-forge
   libsystemd                        262.2         hd1ea486_2               conda-forge
   libsystemd0                       262.2         hd1ea486_2               conda-forge
   libthrift                         0.25.0        hbe67a72_3               conda-forge
@@ -728,7 +727,7 @@ List of packages in environment: "/opt/conda"
   unearth                           0.19.0        pyhd8ed1ab_0             conda-forge
   unixodbc                          2.3.14        h1344786_0               conda-forge
   uri-template                      1.3.0         pyhd8ed1ab_1             conda-forge
-  uriparser                         0.9.8         h0a1ffab_0               conda-forge
+  uriparser                         0.9.9         h4154aff_0               conda-forge
   urllib3                           2.8.0         pyh5ded981_1             conda-forge
   wcwidth                           0.9.6         py311h7113396_0          conda-forge
   webcolors                         25.10.0       pyhd8ed1ab_0             conda-forge
@@ -1148,7 +1147,7 @@ libzstd1/now 1.5.7+dfsg-3 arm64 [installed,local]
 libzvbi-common/now 0.2.44-1ubuntu2 all [installed,local]
 libzvbi0t64/now 0.2.44-1ubuntu2 arm64 [installed,local]
 libzzip-0-13t64/now 0.13.78+dfsg.1-0.2 arm64 [installed,local]
-linux-libc-dev/now 7.0.0-44.44 arm64 [installed,local]
+linux-libc-dev/now 7.0.0-48.48 arm64 [installed,local]
 locales/now 2.43-2ubuntu2.7 all [installed,local]
 login.defs/now 1:4.17.4-2ubuntu3 all [installed,local]
 login/now 1:4.16.0-2+really2.41.3-3ubuntu2.4 arm64 [installed,local]

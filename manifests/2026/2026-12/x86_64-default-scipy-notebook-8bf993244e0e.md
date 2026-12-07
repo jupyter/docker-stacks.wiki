@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-12-06T18:23:28Z
+- Build timestamp: 2026-12-07T03:20:37Z
 - Docker image: `quay.io/jupyter/scipy-notebook:8bf993244e0e`
 - Docker image size: 5.62GB
 - Git commit SHA: [8bf993244e0e1c72bd3394fffcd1bcf24d43f420](https://github.com/jupyter/docker-stacks/commit/8bf993244e0e1c72bd3394fffcd1bcf24d43f420)
@@ -28,7 +28,7 @@ Python 3.14.10
     conda-build version : not installed
          python version : 3.14.10.final.0
                  solver : rattler (default)
-       virtual packages : __archspec=1=sapphirerapids
+       virtual packages : __archspec=1=x86_64_v4
                           __conda=26.10.0=0
                           __glibc=2.43=0
                           __linux=7.0.0=0
@@ -274,7 +274,6 @@ List of packages in environment: "/opt/conda"
   libfreetype                       2.15.0        ha770c72_0               conda-forge
   libfreetype6                      2.15.0        h5e6c136_0               conda-forge
   libgcc                            16.2.0        ha9f2e26_7               conda-forge
-  libgcc-ng                         16.2.0        h69a702a_7               conda-forge
   libgfortran                       16.2.0        h69a702a_7               conda-forge
   libgfortran5                      16.2.0        h6b99dfc_7               conda-forge
   libglib                           2.90.2        hb382ddc_0               conda-forge
@@ -310,7 +309,6 @@ List of packages in environment: "/opt/conda"
   libsqlite                         3.54.1        hf739112_1               conda-forge
   libssh2                           1.11.1        h1814cea_3               conda-forge
   libstdcxx                         16.2.0        h934c35e_7               conda-forge
-  libstdcxx-ng                      16.2.0        hdf11a46_7               conda-forge
   libsystemd                        262.2         h26e0ef7_2               conda-forge
   libsystemd0                       262.2         h26e0ef7_2               conda-forge
   libthrift                         0.25.0        h06f262d_3               conda-forge
@@ -468,7 +466,7 @@ List of packages in environment: "/opt/conda"
   tzdata                            2026e         h5d301ff_0               conda-forge
   unearth                           0.19.0        pyhd8ed1ab_0             conda-forge
   uri-template                      1.3.0         pyhd8ed1ab_1             conda-forge
-  uriparser                         0.9.8         hac33072_0               conda-forge
+  uriparser                         0.9.9         hd2095e1_0               conda-forge
   urllib3                           2.8.0         pyh5ded981_1             conda-forge
   wcwidth                           0.9.6         py311hd139983_0          conda-forge
   webcolors                         25.10.0       pyhd8ed1ab_0             conda-forge
@@ -881,7 +879,7 @@ libzstd1/now 1.5.7+dfsg-3 amd64 [installed,local]
 libzvbi-common/now 0.2.44-1ubuntu2 all [installed,local]
 libzvbi0t64/now 0.2.44-1ubuntu2 amd64 [installed,local]
 libzzip-0-13t64/now 0.13.78+dfsg.1-0.2 amd64 [installed,local]
-linux-libc-dev/now 7.0.0-44.44 amd64 [installed,local]
+linux-libc-dev/now 7.0.0-48.48 amd64 [installed,local]
 locales/now 2.43-2ubuntu2.7 all [installed,local]
 login.defs/now 1:4.17.4-2ubuntu3 all [installed,local]
 login/now 1:4.16.0-2+really2.41.3-3ubuntu2.4 amd64 [installed,local]

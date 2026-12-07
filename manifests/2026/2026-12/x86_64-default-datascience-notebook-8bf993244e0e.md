@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-12-06T18:39:26Z
+- Build timestamp: 2026-12-07T03:40:11Z
 - Docker image: `quay.io/jupyter/datascience-notebook:8bf993244e0e`
 - Docker image size: 10.3GB
 - Git commit SHA: [8bf993244e0e1c72bd3394fffcd1bcf24d43f420](https://github.com/jupyter/docker-stacks/commit/8bf993244e0e1c72bd3394fffcd1bcf24d43f420)
@@ -28,7 +28,7 @@ Python 3.14.10
     conda-build version : not installed
          python version : 3.14.10.final.0
                  solver : rattler (default)
-       virtual packages : __archspec=1=sapphirerapids
+       virtual packages : __archspec=1=zen2
                           __conda=26.10.0=0
                           __glibc=2.43=0
                           __linux=7.0.0=0
@@ -68,7 +68,7 @@ Python 3.14.10
        virtual packages : __unix=0=0
                           __linux=7.0.0=0
                           __glibc=2.43=0
-                          __archspec=1=x86_64_v4
+                          __archspec=1=x86_64_v3
                channels : https://conda.anaconda.org/conda-forge/linux-64
                           https://conda.anaconda.org/conda-forge/noarch
        base environment : /opt/conda
@@ -329,7 +329,6 @@ List of packages in environment: "/opt/conda"
   libssh2                           1.11.1        h1814cea_3               conda-forge
   libstdcxx                         16.2.0        h934c35e_7               conda-forge
   libstdcxx-devel_linux-64          16.2.0        h86e191b_107             conda-forge
-  libstdcxx-ng                      16.2.0        hdf11a46_7               conda-forge
   libsystemd                        262.2         h26e0ef7_2               conda-forge
   libsystemd0                       262.2         h26e0ef7_2               conda-forge
   libthrift                         0.25.0        h06f262d_3               conda-forge
@@ -731,7 +730,7 @@ List of packages in environment: "/opt/conda"
   unearth                           0.19.0        pyhd8ed1ab_0             conda-forge
   unixodbc                          2.3.14        h69e2008_0               conda-forge
   uri-template                      1.3.0         pyhd8ed1ab_1             conda-forge
-  uriparser                         0.9.8         hac33072_0               conda-forge
+  uriparser                         0.9.9         hd2095e1_0               conda-forge
   urllib3                           2.8.0         pyh5ded981_1             conda-forge
   wcwidth                           0.9.6         py311hd139983_0          conda-forge
   webcolors                         25.10.0       pyhd8ed1ab_0             conda-forge
@@ -1155,7 +1154,7 @@ libzstd1/now 1.5.7+dfsg-3 amd64 [installed,local]
 libzvbi-common/now 0.2.44-1ubuntu2 all [installed,local]
 libzvbi0t64/now 0.2.44-1ubuntu2 amd64 [installed,local]
 libzzip-0-13t64/now 0.13.78+dfsg.1-0.2 amd64 [installed,local]
-linux-libc-dev/now 7.0.0-44.44 amd64 [installed,local]
+linux-libc-dev/now 7.0.0-48.48 amd64 [installed,local]
 locales/now 2.43-2ubuntu2.7 all [installed,local]
 login.defs/now 1:4.17.4-2ubuntu3 all [installed,local]
 login/now 1:4.16.0-2+really2.41.3-3ubuntu2.4 amd64 [installed,local]
@@ -1514,9 +1513,9 @@ Build Info:
   Official https://julialang.org release
 Platform Info:
   OS: Linux (x86_64-linux-gnu)
-  CPU: 4 × Intel(R) Xeon(R) 6973P-C
+  CPU: 4 × AMD EPYC 7763 64-Core Processor
   WORD_SIZE: 64
-  LLVM: libLLVM-20.1.8 (ORCJIT, graniterapids)
+  LLVM: libLLVM-20.1.8 (ORCJIT, znver3)
   GC: Built with stock GC
 Threads: 1 default, 1 interactive, 1 GC (on 4 virtual cores)
 Environment:

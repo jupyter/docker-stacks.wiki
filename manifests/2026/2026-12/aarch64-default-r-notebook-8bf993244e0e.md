@@ -2,7 +2,7 @@
 
 ## Build Info
 
-- Build timestamp: 2026-12-06T18:21:32Z
+- Build timestamp: 2026-12-07T03:20:14Z
 - Docker image: `quay.io/jupyter/r-notebook:8bf993244e0e`
 - Docker image size: 5.67GB
 - Git commit SHA: [8bf993244e0e1c72bd3394fffcd1bcf24d43f420](https://github.com/jupyter/docker-stacks/commit/8bf993244e0e1c72bd3394fffcd1bcf24d43f420)
@@ -846,7 +846,7 @@ libxxhash0/now 0.8.3-2build1 arm64 [installed,local]
 libyaml-0-2/now 0.2.5-2build3 arm64 [installed,local]
 libzstd1/now 1.5.7+dfsg-3 arm64 [installed,local]
 libzzip-0-13t64/now 0.13.78+dfsg.1-0.2 arm64 [installed,local]
-linux-libc-dev/now 7.0.0-44.44 arm64 [installed,local]
+linux-libc-dev/now 7.0.0-48.48 arm64 [installed,local]
 locales/now 2.43-2ubuntu2.7 all [installed,local]
 login.defs/now 1:4.17.4-2ubuntu3 all [installed,local]
 login/now 1:4.16.0-2+really2.41.3-3ubuntu2.4 arm64 [installed,local]
